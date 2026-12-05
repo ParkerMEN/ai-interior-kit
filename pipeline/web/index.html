@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D-прогулка по квартире</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="view" aria-label="3D-модель квартиры"></canvas>
+
+<aside id="panel">
+  <h1 id="title">Квартира</h1>
+  <p id="release" class="muted"></p>
+
+  <div class="row">
+    <button id="btn-view" title="Клавиша O">Облёт</button>
+    <button id="btn-mode" title="Клавиша L">Вечер</button>
+    <button id="btn-doors" title="Клавиша E — дверь перед вами">Открыть двери</button>
+  </div>
+
+  <h2>Точки обзора</h2>
+  <div id="stops" class="list"></div>
+
+  <h2>Сесть</h2>
+  <div id="seats" class="list"></div>
+
+  <h2>Комнаты</h2>
+  <div id="rooms" class="list"></div>
+
+  <button id="btn-info" class="link">О модели</button>
+</aside>
+
+<div id="hint">WASD или стрелки — идти · мышь с зажатой кнопкой — смотреть · двойной щелчок по полу — перейти · E — дверь · L — день и вечер · O — облёт</div>
+<div id="loading">Загружаю модель…</div>
+
+<dialog id="info">
+  <h2>О модели</h2>
+  <p id="info-basis"></p>
+  <p>Это предварительная визуализация, а не источник размеров. Размеры берутся только с листов проекта и после обмера.</p>
+  <p>Свет посчитан в Blender Cycles и запечён в карты освещения: браузер показывает готовый результат. Всё открывается локально, в интернет ничего не отправляется.</p>
+  <p class="muted">Просмотрщик использует three.js (лицензия MIT). Мебель и материалы процедурные, сторонних моделей нет.</p>
+  <form method="dialog"><button>Закрыть</button></form>
+</dialog>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
