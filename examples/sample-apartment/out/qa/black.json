@@ -1,0 +1,171 @@
+{
+ "ok": true,
+ "how": "пиксели, где R, G и B не выше 10 из 255",
+ "limit": 0.25,
+ "views": 27,
+ "mean": 0.019,
+ "worst": [
+  {
+   "view": "web/sit.png",
+   "black_share": 0.095,
+   "ok": true
+  },
+  {
+   "view": "web/room_STUDIO_0.png",
+   "black_share": 0.0667,
+   "ok": true
+  },
+  {
+   "view": "web/room_BATH_0.png",
+   "black_share": 0.0537,
+   "ok": true
+  },
+  {
+   "view": "web/V02_evening.png",
+   "black_share": 0.0447,
+   "ok": true
+  },
+  {
+   "view": "web/V01_evening.png",
+   "black_share": 0.0389,
+   "ok": true
+  }
+ ],
+ "all": [
+  {
+   "view": "web/sit.png",
+   "black_share": 0.095,
+   "ok": true
+  },
+  {
+   "view": "web/room_STUDIO_0.png",
+   "black_share": 0.0667,
+   "ok": true
+  },
+  {
+   "view": "web/room_BATH_0.png",
+   "black_share": 0.0537,
+   "ok": true
+  },
+  {
+   "view": "web/V02_evening.png",
+   "black_share": 0.0447,
+   "ok": true
+  },
+  {
+   "view": "web/V01_evening.png",
+   "black_share": 0.0389,
+   "ok": true
+  },
+  {
+   "view": "web/room_STUDIO_180.png",
+   "black_share": 0.0357,
+   "ok": true
+  },
+  {
+   "view": "web/V01_day.png",
+   "black_share": 0.0325,
+   "ok": true
+  },
+  {
+   "view": "web/doors_open.png",
+   "black_share": 0.0325,
+   "ok": true
+  },
+  {
+   "view": "web/V03_evening.png",
+   "black_share": 0.0294,
+   "ok": true
+  },
+  {
+   "view": "web/V02_day.png",
+   "black_share": 0.0291,
+   "ok": true
+  },
+  {
+   "view": "renders/V02.png",
+   "black_share": 0.0174,
+   "ok": true
+  },
+  {
+   "view": "web/V03_day.png",
+   "black_share": 0.0126,
+   "ok": true
+  },
+  {
+   "view": "web/orbit.png",
+   "black_share": 0.0082,
+   "ok": true
+  },
+  {
+   "view": "renders/V01.png",
+   "black_share": 0.0074,
+   "ok": true
+  },
+  {
+   "view": "web/room_HALL_90.png",
+   "black_share": 0.0063,
+   "ok": true
+  },
+  {
+   "view": "web/room_STUDIO_90.png",
+   "black_share": 0.0013,
+   "ok": true
+  },
+  {
+   "view": "web/room_STUDIO_270.png",
+   "black_share": 0.0009,
+   "ok": true
+  },
+  {
+   "view": "web/room_HALL_270.png",
+   "black_share": 0.0004,
+   "ok": true
+  },
+  {
+   "view": "renders/V03.png",
+   "black_share": 0.0001,
+   "ok": true
+  },
+  {
+   "view": "web/V04_day.png",
+   "black_share": 0.0001,
+   "ok": true
+  },
+  {
+   "view": "renders/V04.png",
+   "black_share": 0.0,
+   "ok": true
+  },
+  {
+   "view": "web/V04_evening.png",
+   "black_share": 0.0,
+   "ok": true
+  },
+  {
+   "view": "web/room_BATH_180.png",
+   "black_share": 0.0,
+   "ok": true
+  },
+  {
+   "view": "web/room_BATH_270.png",
+   "black_share": 0.0,
+   "ok": true
+  },
+  {
+   "view": "web/room_BATH_90.png",
+   "black_share": 0.0,
+   "ok": true
+  },
+  {
+   "view": "web/room_HALL_0.png",
+   "black_share": 0.0,
+   "ok": true
+  },
+  {
+   "view": "web/room_HALL_180.png",
+   "black_share": 0.0,
+   "ok": true
+  }
+ ]
+}

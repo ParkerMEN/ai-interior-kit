@@ -1,0 +1,54 @@
+{
+ "ok": true,
+ "date": "2026-11-29",
+ "how": "Chrome без окна через DevTools Protocol, страница открыта с локального сервера",
+ "ready": true,
+ "loadMs": 482,
+ "resources": 17,
+ "bytes": 14636841,
+ "errors": [],
+ "console_messages": 1,
+ "shots": [
+  "web/V01_day.png",
+  "web/V01_evening.png",
+  "web/V02_day.png",
+  "web/V02_evening.png",
+  "web/V03_day.png",
+  "web/V03_evening.png",
+  "web/V04_day.png",
+  "web/V04_evening.png",
+  "web/room_STUDIO_0.png",
+  "web/room_STUDIO_90.png",
+  "web/room_STUDIO_180.png",
+  "web/room_STUDIO_270.png",
+  "web/room_HALL_0.png",
+  "web/room_HALL_90.png",
+  "web/room_HALL_180.png",
+  "web/room_HALL_270.png",
+  "web/room_BATH_0.png",
+  "web/room_BATH_90.png",
+  "web/room_BATH_180.png",
+  "web/room_BATH_270.png",
+  "web/doors_open.png",
+  "web/sit.png",
+  "web/orbit.png"
+ ],
+ "stats": {
+  "triangles": 17770,
+  "calls": 92,
+  "textures": 6,
+  "geometries": 93
+ },
+ "doors": [
+  "D1",
+  "D2"
+ ],
+ "seats": [
+  "CH-1",
+  "CH-2",
+  "CH-3",
+  "SOFA",
+  "BED",
+  "BENCH"
+ ]
+}

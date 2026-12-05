@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "rule": "не больше 25 % лучей встречают препятствие ближе 0,35 м",
+ "views": {
+  "V01": {
+   "blocked_share": 0.0,
+   "median_m": 3.81,
+   "near_hits": {},
+   "ok": true
+  },
+  "V02": {
+   "blocked_share": 0.0,
+   "median_m": 3.81,
+   "near_hits": {},
+   "ok": true
+  },
+  "V03": {
+   "blocked_share": 0.0,
+   "median_m": 2.88,
+   "near_hits": {},
+   "ok": true
+  },
+  "V04": {
+   "blocked_share": 0.0,
+   "median_m": 2.23,
+   "near_hits": {},
+   "ok": true
+  }
+ }
+}

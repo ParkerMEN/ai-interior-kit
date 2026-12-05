@@ -1,0 +1,302 @@
+{
+ "tv_angle": {
+  "ok": true,
+  "tv": "TV",
+  "seat": "SOFA",
+  "distance_mm": 2520,
+  "diagonal_in": 65.0,
+  "screen_width_mm": 1439,
+  "angle_deg": 31.9,
+  "range_deg": [
+   30.0,
+   40.0
+  ],
+  "diagonal_for_range_in": [
+   61,
+   83
+  ]
+ },
+ "light_axes": {
+  "ok": true,
+  "groups": [
+   {
+    "group": "L-ST",
+    "points": 10,
+    "layout": "grid",
+    "step_mm": [
+     1200,
+     1100
+    ],
+    "margin_mm": [
+     600,
+     550
+    ],
+    "ok": true
+   },
+   {
+    "group": "L-BD",
+    "points": 2,
+    "layout": "line",
+    "step_mm": [
+     1100
+    ],
+    "margin_mm": [
+     550
+    ],
+    "ok": true
+   },
+   {
+    "group": "L-HL",
+    "points": 3,
+    "layout": "line",
+    "step_mm": [
+     700
+    ],
+    "margin_mm": [
+     350
+    ],
+    "ok": true
+   },
+   {
+    "group": "L-BT",
+    "points": 4,
+    "layout": "grid",
+    "step_mm": [
+     1100,
+     1050
+    ],
+    "margin_mm": [
+     550,
+     525
+    ],
+    "ok": true
+   }
+  ]
+ },
+ "sockets": {
+  "ok": true,
+  "total": {
+   "frames": 17,
+   "sockets": 29,
+   "spare": 4
+  },
+  "by_room": {
+   "Комната-студия": {
+    "frames": 13,
+    "sockets": 22,
+    "spare": 4
+   },
+   "Прихожая": {
+    "frames": 1,
+    "sockets": 2,
+    "spare": 0
+   },
+   "Санузел": {
+    "frames": 3,
+    "sockets": 5,
+    "spare": 0
+   }
+  }
+ },
+ "palette": {
+  "ok": true,
+  "floor": "#323232",
+  "floor_luminance": 0.0319,
+  "too_dark": [],
+  "materials": [
+   {
+    "material": "wall_warm",
+    "color": "#E4DED2",
+    "matte": true,
+    "luminance": 0.7339,
+    "ok": true
+   },
+   {
+    "material": "wall_accent",
+    "color": "#5A5651",
+    "matte": true,
+    "luminance": 0.0942,
+    "ok": true
+   },
+   {
+    "material": "ceiling",
+    "color": "#F1EEE8",
+    "matte": true,
+    "luminance": 0.8568,
+    "ok": true
+   },
+   {
+    "material": "floor_oak",
+    "color": "#A47C55",
+    "matte": true,
+    "luminance": 0.2296,
+    "ok": true
+   },
+   {
+    "material": "tile_floor",
+    "color": "#B9B2A6",
+    "matte": true,
+    "luminance": 0.4491,
+    "ok": true
+   },
+   {
+    "material": "tile_wall",
+    "color": "#D9D4CA",
+    "matte": false,
+    "luminance": 0.661,
+    "ok": true
+   },
+   {
+    "material": "walnut",
+    "color": "#5E4230",
+    "matte": true,
+    "luminance": 0.0649,
+    "ok": true
+   },
+   {
+    "material": "oak_light",
+    "color": "#B99A73",
+    "matte": true,
+    "luminance": 0.3466,
+    "ok": true
+   },
+   {
+    "material": "front_dark",
+    "color": "#4C4E4A",
+    "matte": true,
+    "luminance": 0.0748,
+    "ok": true
+   },
+   {
+    "material": "counter",
+    "color": "#D6D1C7",
+    "matte": false,
+    "luminance": 0.6402,
+    "ok": true
+   },
+   {
+    "material": "fabric_accent",
+    "color": "#B5562C",
+    "matte": true,
+    "luminance": 0.1666,
+    "ok": true
+   },
+   {
+    "material": "fabric_linen",
+    "color": "#CFC6B6",
+    "matte": true,
+    "luminance": 0.5703,
+    "ok": true
+   },
+   {
+    "material": "fabric_grey",
+    "color": "#8C867C",
+    "matte": true,
+    "luminance": 0.2408,
+    "ok": true
+   },
+   {
+    "material": "rug",
+    "color": "#BDB09A",
+    "matte": true,
+    "luminance": 0.442,
+    "ok": true
+   },
+   {
+    "material": "metal_dark",
+    "color": "#3F3B37",
+    "matte": false,
+    "luminance": 0.0446,
+    "ok": true
+   },
+   {
+    "material": "metal_steel",
+    "color": "#B8B8B4",
+    "matte": false,
+    "luminance": 0.4777,
+    "ok": true
+   },
+   {
+    "material": "ceramic",
+    "color": "#F3F2EE",
+    "matte": false,
+    "luminance": 0.8873,
+    "ok": true
+   },
+   {
+    "material": "glass",
+    "color": "#DDE6E6",
+    "matte": false,
+    "luminance": 0.7768,
+    "ok": true
+   },
+   {
+    "material": "mirror",
+    "color": "#E8ECEC",
+    "matte": false,
+    "luminance": 0.832,
+    "ok": true
+   },
+   {
+    "material": "screen",
+    "color": "#0C0C0D",
+    "matte": false,
+    "luminance": 0.0037,
+    "ok": true
+   },
+   {
+    "material": "plant",
+    "color": "#4F6B3C",
+    "matte": true,
+    "luminance": 0.125,
+    "ok": true
+   },
+   {
+    "material": "curtain",
+    "color": "#BFB6A6",
+    "matte": true,
+    "luminance": 0.4729,
+    "ok": true
+   },
+   {
+    "material": "door_leaf",
+    "color": "#D8D2C6",
+    "matte": true,
+    "luminance": 0.6477,
+    "ok": true
+   }
+  ]
+ },
+ "door_on_sink": {
+  "ok": true,
+  "pairs": [
+   {
+    "room": "Санузел",
+    "door": "D2",
+    "vanity": "VAN",
+    "offset_mm": 0,
+    "ok": true
+   }
+  ]
+ },
+ "washer": {
+  "ok": true,
+  "light": "L-WS",
+  "slats": "SLATS",
+  "offset_from_slats_mm": 310,
+  "in_ceiling": true,
+  "rule": "не ближе 200 мм к рейкам и в плоскости потолка"
+ },
+ "ok": true,
+ "crosscheck": {
+  "ok": true,
+  "checked_pairs": 108,
+  "found": {
+   "видно на листе": 89,
+   "скрытый номер в точке знака": 19
+  },
+  "missing": [],
+  "sheets": 22,
+  "dxf_files": 22
+ }
+}

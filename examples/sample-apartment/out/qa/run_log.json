@@ -1,0 +1,67 @@
+{
+ "date": "2026-11-29",
+ "machine": "Darwin arm64, 14 ядер",
+ "python": "3.13.7",
+ "blender": "Blender 5.3.0",
+ "quick": false,
+ "seconds": 286.7,
+ "ok": true,
+ "steps": [
+  {
+   "step": "Листы, ведомости, IFC, сцена",
+   "command": ".venv/bin/python pipeline/build.py examples/sample-apartment/apartment.yaml",
+   "seconds": 25.1,
+   "ok": true,
+   "optional": false
+  },
+  {
+   "step": "Сцена Blender",
+   "command": "blender -b --python pipeline/blender/build_scene.py -- examples/sample-apartment/out/scene.json",
+   "seconds": 0.6,
+   "ok": true,
+   "optional": false
+  },
+  {
+   "step": "Рендеры Cycles",
+   "command": "blender -b examples/sample-apartment/out/scene.blend --python pipeline/blender/render.py -- --out examples/sample-apartment/out/renders --samples 96 --res 1600x1000",
+   "seconds": 42.9,
+   "ok": true,
+   "optional": false
+  },
+  {
+   "step": "Лучевая проверка камер",
+   "command": "blender -b examples/sample-apartment/out/scene.blend --python pipeline/blender/raycheck.py -- --out examples/sample-apartment/out/qa/raycheck.json",
+   "seconds": 0.6,
+   "ok": true,
+   "optional": false
+  },
+  {
+   "step": "Запекание света и 3D для браузера",
+   "command": "blender -b examples/sample-apartment/out/scene.blend --python pipeline/blender/bake_web.py -- --out examples/sample-apartment/out/web",
+   "seconds": 180.2,
+   "ok": true,
+   "optional": false
+  },
+  {
+   "step": "Проверка 3D в Chrome",
+   "command": "/opt/homebrew/bin/node pipeline/web/qa_web.mjs examples/sample-apartment/out/web examples/sample-apartment/out/qa",
+   "seconds": 9.3,
+   "ok": true,
+   "optional": true
+  },
+  {
+   "step": "Доля чёрного в кадрах",
+   "command": ".venv/bin/python pipeline/qa_black.py examples/sample-apartment/out/renders examples/sample-apartment/out/qa/web --out examples/sample-apartment/out/qa/black.json",
+   "seconds": 0.7,
+   "ok": true,
+   "optional": false
+  },
+  {
+   "step": "Листы заново: с визуализациями",
+   "command": ".venv/bin/python pipeline/build.py examples/sample-apartment/apartment.yaml",
+   "seconds": 27.2,
+   "ok": true,
+   "optional": false
+  }
+ ]
+}

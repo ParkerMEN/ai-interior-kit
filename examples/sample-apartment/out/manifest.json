@@ -1,0 +1,458 @@
+{
+ "files": 113,
+ "bytes": 46947851,
+ "sha256": {
+  "cad/АР-01_Обмерный_план_и_что_замерить.dxf": {
+   "bytes": 90213,
+   "sha256": "4bb984cf59966491cab1bb545ccc778fe3e9e734e7b37946cb98ee0324d401b7"
+  },
+  "cad/АР-02_План_демонтажа.dxf": {
+   "bytes": 76592,
+   "sha256": "6bc3caffc27fdb82edbb2cf5dfe58146f84a0f43f884e555f3a55b15390aa360"
+  },
+  "cad/АР-03_План_монтажа_перегородок.dxf": {
+   "bytes": 86066,
+   "sha256": "535278625ab0a356cd08f3fababfa57a19711caf9aeb614f3353e64a6c63dc43"
+  },
+  "cad/АР-04_План_расстановки_мебели_и_оборудования.dxf": {
+   "bytes": 134376,
+   "sha256": "c64030abf48443a5525a1120465229cda6294cffca58f73a51e5cb92b0943fd7"
+  },
+  "cad/АР-05_План_полов_и_отделки.dxf": {
+   "bytes": 100541,
+   "sha256": "ce990fda46253bff9d3525b2b7360b4afaca1c3e516db2b62e58eaf976eb2bfd"
+  },
+  "cad/ВД-01_Помещения_отделка_и_палитра.dxf": {
+   "bytes": 96578,
+   "sha256": "572e275aa99578d51cfea879793916dbd2169ce0706da854b31f67dfbfed30de"
+  },
+  "cad/ВД-02.1_Единая_ведомость_точек.dxf": {
+   "bytes": 137488,
+   "sha256": "db49ce48f3eda9ec8792e109860a863b883acc8705b86b98ea472f7f01593704"
+  },
+  "cad/ВД-02.2_Единая_ведомость_точек.dxf": {
+   "bytes": 93853,
+   "sha256": "31d716bd83c1d083e8b64adc5b262eee8d895df902e1ef7be82e3ddcff8c0926"
+  },
+  "cad/ВД-03_Ведомость_светильников.dxf": {
+   "bytes": 87921,
+   "sha256": "2d341b86ba6804276aa0c46643413a8bab7ea931a0aefcd5ef5679fa6b825f39"
+  },
+  "cad/ВД-04_Спецификация_мебели_и_оборудования.dxf": {
+   "bytes": 119243,
+   "sha256": "ea078d741c3b281aba332b9580c17678f0daa95d0e82bff1db26df3ed340ddf9"
+  },
+  "cad/ВД-05_Проверки_проекта.dxf": {
+   "bytes": 71348,
+   "sha256": "89ca5b37ef830f2f2176f3d6be33095247a73f6cbd3696adb37c0948d374bd87"
+  },
+  "cad/ВИЗ-01_Гостиная_от_кухни_Кухня_и_стол_от_дивана.dxf": {
+   "bytes": 65193,
+   "sha256": "f2aafd3620d5f4d4f23e490fc9b66402b26bc4f4241f850d6991e00110d16c11"
+  },
+  "cad/ВИЗ-02_Спальная_ниша_вечер_Санузел_вход_на_раковину.dxf": {
+   "bytes": 65396,
+   "sha256": "1529aa8217670cfe20611d21d84876023dd02ad9e9219ae17f722e0a1ca834b4"
+  },
+  "cad/ВК-01_План_привязки_сантехники.dxf": {
+   "bytes": 105113,
+   "sha256": "c0e7f5638f6993b659fb33f28ea13c40b458e8ffa9f743d1b3856012c6e882eb"
+  },
+  "cad/ОБ-00_Титул.dxf": {
+   "bytes": 72008,
+   "sha256": "cc915bec74fc81b5c465150ba8071d67962136b4f21742b3109fb6498224c660"
+  },
+  "cad/ОБ-01_Состав_комплекта.dxf": {
+   "bytes": 89908,
+   "sha256": "5c912a484a65cdc0d6a0544a5d445c962c7706b73949697320b6d9231a38ea00"
+  },
+  "cad/ОБ-02_Общие_указания_и_ворота_перед_работами.dxf": {
+   "bytes": 83081,
+   "sha256": "a80483069c30ef47e7810af1ff91be1fa6791dd51eb795bde5e40d25eea82409"
+  },
+  "cad/РЗ-01_Развёртки_комната-студия.dxf": {
+   "bytes": 126780,
+   "sha256": "8eabc763e5b5f10d2c27b1d9a27b9f5861a0f27b245307791f3739b5aac18684"
+  },
+  "cad/РЗ-02_Развёртки_прихожая.dxf": {
+   "bytes": 81887,
+   "sha256": "5fe331cf17624f8337f2953153e6837af827d318b8ab92e29efb60250fc8f7f8"
+  },
+  "cad/РЗ-03_Развёртки_санузел.dxf": {
+   "bytes": 87794,
+   "sha256": "12454904c8a181989c3b747f68479f023afd553c35a5284e75d59ac8b7a4ad00"
+  },
+  "cad/УЗ-01_Узел_вошер_в_потолке_перед_рейками.dxf": {
+   "bytes": 83201,
+   "sha256": "4cc845fdfe11bb9df2a925d7961e3d766ae912f01f7c6684034e33aa55dcc2e2"
+  },
+  "cad/ЭЛ-01_План_светильников.dxf": {
+   "bytes": 179841,
+   "sha256": "226ead9ed0484e8143bfe90fcdbafe1f99466d0a10fd6da559402658e5a48238"
+  },
+  "cad/ЭЛ-02_План_выключателей_какая_клавиша_что_включает.dxf": {
+   "bytes": 116049,
+   "sha256": "88857a7f7e2bcd23dfd0f563fa6ec53d8350748814ea4088728cb28d78cf4238"
+  },
+  "cad/ЭЛ-03_План_розеток_29_гнёзд_в_17_рамках.dxf": {
+   "bytes": 146869,
+   "sha256": "8fed196173d86d8af0d7eb5746c6882e9b64b30fa603fa3775919d4cbfed115a"
+  },
+  "ifc/SAMPLE.ifc": {
+   "bytes": 168308,
+   "sha256": "f8486fd651e3ea408592b04e60781420a975606db5df3371783e7939b92dac20"
+  },
+  "pdf/SAMPLE_комплект.pdf": {
+   "bytes": 6671498,
+   "sha256": "b19d0749337c182623bc795af3235b02afeec0948f6d9bad360fcf961b39c19f"
+  },
+  "pdf/sheets/АР-01_Обмерный_план_и_что_замерить.pdf": {
+   "bytes": 259717,
+   "sha256": "37ae311249e4192b8fcc5825b8245393e8b539734e69a243e42900fd4d4eda22"
+  },
+  "pdf/sheets/АР-02_План_демонтажа.pdf": {
+   "bytes": 183963,
+   "sha256": "1e2286580d2fc16ff18a1a2ab5b0a2042c07bbc88bd0a80bbd7ec783d516d276"
+  },
+  "pdf/sheets/АР-03_План_монтажа_перегородок.pdf": {
+   "bytes": 206422,
+   "sha256": "d007f27a6952675d5b0d76d0a691b052ce6aa0f28fdd2af1f48d3ac41f4fdd55"
+  },
+  "pdf/sheets/АР-04_План_расстановки_мебели_и_оборудования.pdf": {
+   "bytes": 377587,
+   "sha256": "cb28c7a3c811bcc8b7e706d619acfa1f55781970e6b39fcd786b9c261b87b262"
+  },
+  "pdf/sheets/АР-05_План_полов_и_отделки.pdf": {
+   "bytes": 199865,
+   "sha256": "2ffb7b7bedab7a6452c7737832cac8e7c386829b4a290430e30059e30cc48a1a"
+  },
+  "pdf/sheets/ВД-01_Помещения_отделка_и_палитра.pdf": {
+   "bytes": 352499,
+   "sha256": "7a9a05a37fcd3b48c8affab4b25ad71fe14a5a8c6d7559e883dde72ebebedac7"
+  },
+  "pdf/sheets/ВД-02.1_Единая_ведомость_точек.pdf": {
+   "bytes": 674882,
+   "sha256": "28c2f0afbdc9ca6fd533d87174e156544e694ca1747a19fd639ea78fb19fc2da"
+  },
+  "pdf/sheets/ВД-02.2_Единая_ведомость_точек.pdf": {
+   "bytes": 361839,
+   "sha256": "738260612af56a018df3d6f3efbb0c9b991f236572375e3d807be8aa50d58631"
+  },
+  "pdf/sheets/ВД-03_Ведомость_светильников.pdf": {
+   "bytes": 262879,
+   "sha256": "20aff1191bb9637f9c6f41f2d4ff297e1b6c6419b72607407685ada85435c8db"
+  },
+  "pdf/sheets/ВД-04_Спецификация_мебели_и_оборудования.pdf": {
+   "bytes": 509736,
+   "sha256": "f97241213fdeafa72761189111a9377365a39af0b6ee921cf06318ccaea8cc18"
+  },
+  "pdf/sheets/ВД-05_Проверки_проекта.pdf": {
+   "bytes": 253390,
+   "sha256": "1668bbc4d1c1a2ebbbd985d0faefca7a268c603c92dcc23396ea61e6f7dd8cab"
+  },
+  "pdf/sheets/ВИЗ-01_Гостиная_от_кухни_Кухня_и_стол_от_дивана.pdf": {
+   "bytes": 362127,
+   "sha256": "0d7436b1b391b9fc0dc55f5e6d6deb5ca09712223be3ba3695e84e1d94bd8c54"
+  },
+  "pdf/sheets/ВИЗ-02_Спальная_ниша_вечер_Санузел_вход_на_раковину.pdf": {
+   "bytes": 317213,
+   "sha256": "429973fda363795511407210422700ba1b6c1a302c6abe8c905e2b4c0d1e34fe"
+  },
+  "pdf/sheets/ВК-01_План_привязки_сантехники.pdf": {
+   "bytes": 209718,
+   "sha256": "632a88c55f8cee68b1f72700ce04f90eaa0b92f366a997cb0af861db72cdb79d"
+  },
+  "pdf/sheets/ОБ-00_Титул.pdf": {
+   "bytes": 259830,
+   "sha256": "80046850ae8b9138e59dcd6f241b39235cac5c5af8529b7f25f5cb4c6f409084"
+  },
+  "pdf/sheets/ОБ-01_Состав_комплекта.pdf": {
+   "bytes": 383952,
+   "sha256": "a2480986fad1ab1034921907f411ed4c2cae1e58868f00dd15d72ec7a33a2187"
+  },
+  "pdf/sheets/ОБ-02_Общие_указания_и_ворота_перед_работами.pdf": {
+   "bytes": 413594,
+   "sha256": "0f528fec54ed66e3a6e469cd7b6a76fb3cc5369a5dfa372b9bb75ca5b0a124e9"
+  },
+  "pdf/sheets/РЗ-01_Развёртки_комната-студия.pdf": {
+   "bytes": 210886,
+   "sha256": "51d4fce11cd17b76a68c532376a0ce345b3c1acecf667edb73e7d7673674f70a"
+  },
+  "pdf/sheets/РЗ-02_Развёртки_прихожая.pdf": {
+   "bytes": 149506,
+   "sha256": "05abd3bf2deaa163d9ddf7879cf189bc317d0c6e8cc1c0fcfa15751746b36156"
+  },
+  "pdf/sheets/РЗ-03_Развёртки_санузел.pdf": {
+   "bytes": 162136,
+   "sha256": "993f1b360b69d6f5d4d0ce6ef51b73d676edfeceec1a88b7540408e3d529406f"
+  },
+  "pdf/sheets/УЗ-01_Узел_вошер_в_потолке_перед_рейками.pdf": {
+   "bytes": 195875,
+   "sha256": "c16267fa695c75279a36b7ae5b716b91123dcbcd92ca468dfa1b7084dfb64376"
+  },
+  "pdf/sheets/ЭЛ-01_План_светильников.pdf": {
+   "bytes": 311827,
+   "sha256": "f93d31a7952565d47b21bde154e470fedcd1df60f64aa29cfdb61352d47ece39"
+  },
+  "pdf/sheets/ЭЛ-02_План_выключателей_какая_клавиша_что_включает.pdf": {
+   "bytes": 261373,
+   "sha256": "4058f5c44c70aba4ca4ea7c199fd09788f43581f7659768a3970c9a91371fef4"
+  },
+  "pdf/sheets/ЭЛ-03_План_розеток_29_гнёзд_в_17_рамках.pdf": {
+   "bytes": 300581,
+   "sha256": "33d13afa6342a0698682991e215c723e8db70688e97ce76b7584effcc14cda14"
+  },
+  "qa/black.json": {
+   "bytes": 2762,
+   "sha256": "f74e4179042b4a1fbbb25c1565b80e64e575c2a418356b156c9f3d63b47d281a"
+  },
+  "qa/black_web.json": {
+   "bytes": 2471,
+   "sha256": "3cb1602f4b59e2afd88e2a57eec0015d4462c42264d057164415d292c1753dab"
+  },
+  "qa/build.json": {
+   "bytes": 3732,
+   "sha256": "df9435f10df6369ddc5ffb3aaec1d3a4c8c8ebdb004eaef0170b51a99e37e54e"
+  },
+  "qa/checks.json": {
+   "bytes": 4892,
+   "sha256": "847911a9b3b69ac088fa03bda0d1cf001b269f6a8ad45978b68521fd82d75643"
+  },
+  "qa/raycheck.json": {
+   "bytes": 521,
+   "sha256": "25c53596d4bf84eee14900d1186fb2f6224d4ae292feb22d4e3d84792bf160a5"
+  },
+  "qa/run_log.json": {
+   "bytes": 2234,
+   "sha256": "83da8c93f59742cdeb59d7ab9410c9da43a1dd0ea58dede303e3b62cff69efe5"
+  },
+  "qa/web/V01_day.png": {
+   "bytes": 676363,
+   "sha256": "7defdbc674fd470e9c09108747f3d7f9f42a40900da5815e66535e31be2b06da"
+  },
+  "qa/web/V01_evening.png": {
+   "bytes": 635268,
+   "sha256": "de8c701d32633f0ab4941096baf81b5ec24751874f2ec1727a295f3cfae946a5"
+  },
+  "qa/web/V02_day.png": {
+   "bytes": 669443,
+   "sha256": "6ff3e0a741734cee0bfeb2f31bb59637d5298f2796fe241dfd2a6d0e16ae325f"
+  },
+  "qa/web/V02_evening.png": {
+   "bytes": 583507,
+   "sha256": "c8e8f61795839661b31b71ca00cbfeb27272c70bf2a8e414ff6bb92382790eac"
+  },
+  "qa/web/V03_day.png": {
+   "bytes": 596159,
+   "sha256": "2945bc344538e84b371f23be6b82cd11b2d84c78827da5e65092f8768e3ded84"
+  },
+  "qa/web/V03_evening.png": {
+   "bytes": 569820,
+   "sha256": "aa71410955719fddd9189a39947969a529506649685331111a2b71beab4afb0f"
+  },
+  "qa/web/V04_day.png": {
+   "bytes": 326716,
+   "sha256": "df45364d32a8b0778bbe1c37668b90fd364ad020cbea76682ae5a20481ba7c0c"
+  },
+  "qa/web/V04_evening.png": {
+   "bytes": 342505,
+   "sha256": "de41d950b64b7913c5deff0798f02e10873f52670a53b131babb59e23418e6ad"
+  },
+  "qa/web/doors_open.png": {
+   "bytes": 676363,
+   "sha256": "7defdbc674fd470e9c09108747f3d7f9f42a40900da5815e66535e31be2b06da"
+  },
+  "qa/web/orbit.png": {
+   "bytes": 424692,
+   "sha256": "9a5410022115a9b6b0869381f331da07d49c55170e52460e1b75652b1fee6ac9"
+  },
+  "qa/web/room_BATH_0.png": {
+   "bytes": 348746,
+   "sha256": "0de17a5605c26bf9be045d54745baa47323573ae1ebc0998725a712d718e724b"
+  },
+  "qa/web/room_BATH_180.png": {
+   "bytes": 275213,
+   "sha256": "5962ed8fd8e898bf2e7892191f08640463422920307711f94a78df6b94b14da8"
+  },
+  "qa/web/room_BATH_270.png": {
+   "bytes": 206998,
+   "sha256": "3ba39a149e11e141d6a7f8a3d14e09b46369f609aeab181c5916659f7ddee088"
+  },
+  "qa/web/room_BATH_90.png": {
+   "bytes": 222141,
+   "sha256": "e4914d7f214e25752f4412eda5976c89922d80916bd41e4e9acd773156c68358"
+  },
+  "qa/web/room_HALL_0.png": {
+   "bytes": 84752,
+   "sha256": "59a43020f863c31d5058fe6a84061d23ea4fcd38f48093db3921eb5641c834fe"
+  },
+  "qa/web/room_HALL_180.png": {
+   "bytes": 283722,
+   "sha256": "10d47e301854098e3cd285fd6a2195238e76ebb4773786dc225a97dd911481ae"
+  },
+  "qa/web/room_HALL_270.png": {
+   "bytes": 341990,
+   "sha256": "933a7409a310d335aa1ba5c0f6e4d579dfbb5b9622b61a23a62d3ba8d52f8741"
+  },
+  "qa/web/room_HALL_90.png": {
+   "bytes": 494814,
+   "sha256": "fc9043c9c7b32aba93b5854bff0dfcc5f79a2b9292ee11c22633de7fdd42b64a"
+  },
+  "qa/web/room_STUDIO_0.png": {
+   "bytes": 569838,
+   "sha256": "91d47cce252ad6be30ba2179068cef5f710ae344eb9de03d7438cf1e4d618c56"
+  },
+  "qa/web/room_STUDIO_180.png": {
+   "bytes": 436976,
+   "sha256": "f8fec959b053908eecaa93f55742fecc7e9f497ab862b8430bc57264783ef5b6"
+  },
+  "qa/web/room_STUDIO_270.png": {
+   "bytes": 468718,
+   "sha256": "c8671331c1012db021655e367013904ccb0f0758ac8af5d2a6456ca3f7667b7a"
+  },
+  "qa/web/room_STUDIO_90.png": {
+   "bytes": 387027,
+   "sha256": "d04370f819770f6e07b8eef9d7720614313787d0d3507652665fade0282e5608"
+  },
+  "qa/web/sit.png": {
+   "bytes": 520258,
+   "sha256": "3e5bcd59dcf905c8856e87d0cea042451f1ee37848c4aa96ac6d83a062d19b66"
+  },
+  "qa/webcheck.json": {
+   "bytes": 1059,
+   "sha256": "5906075f0e873f35848001d7be6464e8ae79e8e24c0cd0561bf38315d9f14171"
+  },
+  "registers/gates.csv": {
+   "bytes": 1616,
+   "sha256": "5568b3baf8f5e0198d7d86f20f2d173375309c42bdbcd77ef9174220c0f70c28"
+  },
+  "registers/items.csv": {
+   "bytes": 2908,
+   "sha256": "bf2203d4305f8f1b6ff87479f7e205c753b8ee07d8cd7309031326c81a1edfb9"
+  },
+  "registers/lights.csv": {
+   "bytes": 1089,
+   "sha256": "bd7e90913d5fa4666cbb0b3c154f5531ee40c835ebc3d6eb91e62300ce03f609"
+  },
+  "registers/points.csv": {
+   "bytes": 5991,
+   "sha256": "52b9e4dad3e0444195bff80e8b69cd7790474ce4f9e084288bd4a803b6c625c8"
+  },
+  "registers/rooms.csv": {
+   "bytes": 385,
+   "sha256": "53fc6835ec1b08cecf8f179fdb3a3c390bec3f6d6beddd6a935998d036057708"
+  },
+  "renders/V01.png": {
+   "bytes": 1314860,
+   "sha256": "895765841f2c5bf4a9c03f257b5bab134392afb697b4d436118149c80f252e23"
+  },
+  "renders/V02.png": {
+   "bytes": 1348034,
+   "sha256": "598ee81a24752f73400a6462db239e49c0d38a31e326ac8276ebe883af1f5668"
+  },
+  "renders/V03.png": {
+   "bytes": 1285316,
+   "sha256": "bff53603f5315c7ccbac67f9503356c398f4386978fd44d4e67c094f84450d04"
+  },
+  "renders/V04.png": {
+   "bytes": 1120570,
+   "sha256": "66ba837d441f9d0548ee71f68eb21fed9fec11eeac2b35a630baac87ff31f332"
+  },
+  "renders/renders.json": {
+   "bytes": 677,
+   "sha256": "2e231f686d19445d7936244b298661d4a1d86476268249d9460498ce17fab8bd"
+  },
+  "scene.blend": {
+   "bytes": 314277,
+   "sha256": "a5855ca1488aef0cfd8d34ebf9396035f5b861bce398521bf90b7bae2015ddc6"
+  },
+  "scene.blend1": {
+   "bytes": 314277,
+   "sha256": "f9cf46b5254d72708c13054605438b7ad2ef75c502734353801681aa2cc59d9b"
+  },
+  "scene.json": {
+   "bytes": 25124,
+   "sha256": "c813458f3b65e37969a1faa9b18c64585a45064fb669e68d9a3e52cdc851b986"
+  },
+  "web/assets/lm_arch_day.png": {
+   "bytes": 2660863,
+   "sha256": "6ebcb08dfc0f37af9bd1d5db882c10412a19b61b65b3b3a7070901174a17299e"
+  },
+  "web/assets/lm_arch_evening.png": {
+   "bytes": 1764552,
+   "sha256": "c7eec5f125977ae56ce54c3b4625116e7495be14f08205f0455492db06633dea"
+  },
+  "web/assets/lm_doors_day.png": {
+   "bytes": 359227,
+   "sha256": "081e2232c4d495f48856d9bd30882320c9898606ff17798dcfae16c01018a9d5"
+  },
+  "web/assets/lm_doors_evening.png": {
+   "bytes": 273883,
+   "sha256": "e56fc7e8f9738e4240a1cf665cbc12433009250985b71d08aeea8ac862c03c7c"
+  },
+  "web/assets/lm_furn_day.png": {
+   "bytes": 3532487,
+   "sha256": "10f8a37774309e0fd19ac7c6b7b6750cb851d3028143853f98255191583b6673"
+  },
+  "web/assets/lm_furn_evening.png": {
+   "bytes": 2939505,
+   "sha256": "48b8ef1f3a9fe959e724f3c967b5806bb5bbc2704e6ed60132680c3748a7640c"
+  },
+  "web/assets/scene.glb": {
+   "bytes": 735300,
+   "sha256": "5f788f49a851920879cfb217278ecac9bdaec1fe1b6992b4bbff16ceb0e49f5a"
+  },
+  "web/assets/viewer.json": {
+   "bytes": 13728,
+   "sha256": "d656c2cc58f4725d84da06fa13eb351d4e0049584dc80575848dde6bf75779c1"
+  },
+  "web/index.html": {
+   "bytes": 2378,
+   "sha256": "65da84e521564f8041da6cfe6d3a9ceed0d8b0c40b78a3adf1f1c3118d59f175"
+  },
+  "web/main.js": {
+   "bytes": 18951,
+   "sha256": "b9bba49736bbebe793e8a1021657718f9027b7ff4cf5b46b5500a45bec236bdd"
+  },
+  "web/start.command": {
+   "bytes": 162,
+   "sha256": "a5f72a8879d6f9f623b3e0c625ef780c1b4fa62acdc014ca43a7d528e70bba80"
+  },
+  "web/start.py": {
+   "bytes": 1287,
+   "sha256": "6310cb2c2a2d7fb2304634958ba666d4710c45be45f465e1451c3010d4d22a3c"
+  },
+  "web/style.css": {
+   "bytes": 2624,
+   "sha256": "4193406bd0e58d67ac8f3e38f17e023c636a18e83817583799ece95938af9453"
+  },
+  "web/vendor/THREE-LICENSE.txt": {
+   "bytes": 1081,
+   "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  },
+  "web/vendor/addons/controls/OrbitControls.js": {
+   "bytes": 40755,
+   "sha256": "3d79d07ecb686b4e5d93232eedab255331c1beef711e13164eaa1f68655a5f2b"
+  },
+  "web/vendor/addons/loaders/GLTFLoader.js": {
+   "bytes": 117570,
+   "sha256": "131c0f78c01d19368ae495caa65b3adaa10487810a36a05bb5901b769a35ac16"
+  },
+  "web/vendor/addons/utils/BufferGeometryUtils.js": {
+   "bytes": 37712,
+   "sha256": "9fb63427ce6641fa14fd0baff9cc4d1b5f9c3d85fd084bf2e90e803c44ec1797"
+  },
+  "web/vendor/addons/utils/SkeletonUtils.js": {
+   "bytes": 11535,
+   "sha256": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f"
+  },
+  "web/vendor/three.core.js": {
+   "bytes": 1458113,
+   "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+  },
+  "web/vendor/three.module.js": {
+   "bytes": 662772,
+   "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+  }
+ }
+}

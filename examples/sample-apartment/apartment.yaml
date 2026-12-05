@@ -1,0 +1,292 @@
+# Вымышленная квартира-студия для проверки конвейера.
+# Единицы — миллиметры. Начало координат — внутренний левый нижний угол квартиры,
+# X вправо, Y вверх (как на плане). Высоты (h, z) — от чистого пола.
+#
+# Это единственный файл с геометрией: листы, IFC, сцена Blender и 3D в браузере
+# строятся из него. Замените числа на свои — и получите свой комплект.
+
+meta:
+  name: "Студия 37 м² (пример)"
+  code: "SAMPLE"
+  release: "РП-01"
+  date: "2026-11-29"
+  author: "ИИ-проектировщик"
+  ceiling_h: 2700
+  # Честный статус: размеры взяты не из обмера. Пока обмера нет, комплект — эскиз.
+  basis: "Вымышленная квартира. Натурного обмера нет: все размеры — эскиз."
+
+# --- Материалы и палитра -----------------------------------------------------
+# rough: 0 — зеркало, 1 — мел. Проверка палитры: матовое (rough ≥ 0.5) не темнее #323232.
+materials:
+  wall_warm:      {name: "Краска, тёплый светлый",      color: "#E4DED2", rough: 0.92, kind: paint}
+  wall_accent:    {name: "Краска, тёплый графит",       color: "#5A5651", rough: 0.92, kind: paint}
+  ceiling:        {name: "Потолок, тёплый белый",       color: "#F1EEE8", rough: 0.95, kind: paint}
+  floor_oak:      {name: "Инженерная доска, дуб",       color: "#A47C55", rough: 0.60, kind: wood}
+  tile_floor:     {name: "Керамогранит 600 × 600",      color: "#B9B2A6", rough: 0.55, kind: tile, tile: [600, 600]}
+  tile_wall:      {name: "Плитка стен 300 × 600",       color: "#D9D4CA", rough: 0.45, kind: tile, tile: [600, 300]}
+  walnut:         {name: "Шпон, матовый орех",          color: "#5E4230", rough: 0.60, kind: wood}
+  oak_light:      {name: "Шпон, светлый дуб",           color: "#B99A73", rough: 0.60, kind: wood}
+  front_dark:     {name: "Фасады, матовый графит",      color: "#4C4E4A", rough: 0.65, kind: paint}
+  counter:        {name: "Столешница, светлый камень",  color: "#D6D1C7", rough: 0.35, kind: stone}
+  fabric_accent:  {name: "Ткань, терракота",            color: "#B5562C", rough: 0.95, kind: fabric}
+  fabric_linen:   {name: "Ткань, лён",                  color: "#CFC6B6", rough: 0.95, kind: fabric}
+  fabric_grey:    {name: "Ткань, тёплый серый",         color: "#8C867C", rough: 0.95, kind: fabric}
+  rug:            {name: "Ковёр, песочный",             color: "#BDB09A", rough: 1.00, kind: fabric}
+  metal_dark:     {name: "Металл, тёмная бронза",       color: "#3F3B37", rough: 0.40, kind: metal}
+  metal_steel:    {name: "Металл, сталь",               color: "#B8B8B4", rough: 0.30, kind: metal}
+  ceramic:        {name: "Сантехника, белая",           color: "#F3F2EE", rough: 0.15, kind: ceramic}
+  glass:          {name: "Стекло",                      color: "#DDE6E6", rough: 0.05, kind: glass}
+  mirror:         {name: "Зеркало",                     color: "#E8ECEC", rough: 0.02, kind: mirror}
+  screen:         {name: "Экран",                       color: "#0C0C0D", rough: 0.10, kind: screen, dark_ok: true}
+  plant:          {name: "Растение",                    color: "#4F6B3C", rough: 0.80, kind: plant}
+  curtain:        {name: "Штора, плотный лён",          color: "#BFB6A6", rough: 1.00, kind: fabric}
+  door_leaf:      {name: "Дверное полотно",             color: "#D8D2C6", rough: 0.60, kind: paint}
+
+# --- Помещения ---------------------------------------------------------------
+# polygon — внутренний контур против часовой стрелки.
+rooms:
+  - id: STUDIO
+    name: "Комната-студия"
+    polygon: [[0, 2200], [4300, 2200], [4300, 0], [7200, 0], [7200, 5200], [0, 5200]]
+    floor: floor_oak
+    walls: wall_warm
+    labels:
+      - {text: "Кухня", at: [1700, 3050]}
+      - {text: "Гостиная", at: [5600, 4500]}
+      - {text: "Спальная ниша", at: [5000, 1100]}
+  - id: HALL
+    name: "Прихожая"
+    polygon: [[2300, 0], [4200, 0], [4200, 2100], [2300, 2100]]
+    floor: tile_floor
+    walls: wall_warm
+    labels:
+      - {text: "Прихожая", at: [2950, 1850]}
+  - id: BATH
+    name: "Санузел"
+    polygon: [[0, 0], [2200, 0], [2200, 2100], [0, 2100]]
+    floor: tile_floor
+    walls: tile_wall
+
+# --- Стены -------------------------------------------------------------------
+# a, b — концы оси стены; t — толщина. state: existing (есть) | new (построить).
+walls:
+  - {id: W-S, a: [-250, -125], b: [7450, -125], t: 250, kind: outer, state: existing}
+  - {id: W-N, a: [-250, 5325], b: [7450, 5325], t: 250, kind: outer, state: existing}
+  - {id: W-W, a: [-125, 0],    b: [-125, 5200], t: 250, kind: outer, state: existing}
+  - {id: W-E, a: [7325, 0],    b: [7325, 5200], t: 250, kind: outer, state: existing}
+  - {id: P1,  a: [2250, 0],    b: [2250, 2100], t: 100, kind: partition, state: existing}
+  - {id: P2,  a: [0, 2150],    b: [2300, 2150], t: 100, kind: partition, state: existing}
+  - {id: P3,  a: [2300, 2150], b: [4300, 2150], t: 100, kind: partition, state: new}
+  - {id: P4,  a: [4250, 0],    b: [4250, 2100], t: 100, kind: partition, state: new}
+
+# --- Проёмы ------------------------------------------------------------------
+# center — точка на оси стены. state: existing | new (прорезать) | fill (заложить).
+# door: hinge — точка петли (start|end относительно направления стены a→b),
+#       opens — в какую сторону открывается: left|right от направления a→b.
+openings:
+  - {id: D1, wall: W-S, type: door, center: [3100, -125], width: 900, height: 2100,
+     hinge: end, opens: left, state: existing, name: "Входная дверь"}
+  - {id: D2, wall: P1, type: door, center: [2250, 1100], width: 800, height: 2100,
+     hinge: start, opens: right, state: new, name: "Дверь санузла — на ось раковины"}
+  - {id: D0, wall: P2, type: door, center: [1150, 2150], width: 700, height: 2100,
+     state: fill, name: "Старый проём санузла — заложить"}
+  - {id: O1, wall: P3, type: portal, center: [2950, 2150], width: 900, height: 2100,
+     state: new, name: "Проём в комнату"}
+  - {id: WN1, wall: W-N, type: window, center: [1700, 5325], width: 1600, height: 1500, sill: 800,
+     state: existing, name: "Окно у кухни"}
+  - {id: WN2, wall: W-N, type: window, center: [4500, 5325], width: 1600, height: 1500, sill: 800,
+     state: existing, name: "Окно гостиной"}
+
+# --- Мебель и оборудование ---------------------------------------------------
+# at — центр предмета, size — [ширина, глубина, высота], facing — куда смотрит «лицо»:
+# E|N|W|S или угол в градусах против часовой от оси X. z — низ предмета от пола.
+furniture:
+  # Кухня вдоль левой стены
+  - {id: K-TALL, kind: kitchen_tall, name: "Колонна: холодильник и духовой шкаф", room: STUDIO,
+     at: [300, 2850], size: [1200, 600, 2300], facing: E, material: front_dark}
+  - {id: K-BASE, kind: kitchen_base, name: "Нижние шкафы с мойкой и варочной", room: STUDIO,
+     at: [300, 4300], size: [1700, 600, 900], facing: E, material: front_dark, top: counter,
+     params: {sink: 1250, hob: 450}}
+  - {id: K-UP, kind: kitchen_upper, name: "Верхние шкафы", room: STUDIO,
+     at: [175, 4300], size: [1700, 350, 800], z: 1500, facing: E, material: walnut}
+  - {id: T-DIN, kind: table, name: "Стол обеденный и рабочий", room: STUDIO,
+     at: [2150, 4250], size: [1300, 750, 750], facing: N, material: walnut}
+  - {id: CH-1, kind: chair, name: "Стул", room: STUDIO, at: [1850, 3650], size: [450, 500, 800], facing: N, material: fabric_grey, seat: true}
+  - {id: CH-2, kind: chair, name: "Стул", room: STUDIO, at: [2450, 3650], size: [450, 500, 800], facing: N, material: fabric_grey, seat: true}
+  - {id: CH-3, kind: chair, name: "Стул", room: STUDIO, at: [3050, 4250], size: [450, 500, 800], facing: W, material: fabric_grey, seat: true}
+  # Гостиная
+  - {id: SOFA, kind: sofa, name: "Диван 2200", room: STUDIO,
+     at: [4475, 3700], size: [2200, 950, 800], facing: E, material: fabric_accent, seat: true}
+  - {id: RUG, kind: rug, name: "Ковёр", room: STUDIO, at: [5700, 3700], size: [2000, 2400, 12], facing: N, material: rug}
+  - {id: CT, kind: coffee_table, name: "Журнальный стол", room: STUDIO,
+     at: [5650, 3700], size: [900, 500, 380], facing: E, material: walnut}
+  - {id: TVC, kind: console, name: "ТВ-тумба", room: STUDIO,
+     at: [6975, 3700], size: [1800, 450, 400], facing: W, material: walnut}
+  - {id: TV, kind: tv, name: "Телевизор 65″", room: STUDIO,
+     at: [7150, 3700], size: [1440, 60, 815], z: 900, facing: W, material: screen, params: {diagonal_in: 65}}
+  - {id: PLANT, kind: plant, name: "Растение", room: STUDIO, at: [6850, 4900], size: [500, 500, 1500], facing: N, material: plant}
+  - {id: AC-1, kind: ac_unit, name: "Кондиционер, внутренний блок", room: STUDIO,
+     at: [3100, 5090], size: [800, 220, 300], z: 2300, facing: S, material: ceramic}
+  - {id: CUR-1, kind: curtain, name: "Штора", room: STUDIO, at: [1700, 5120], size: [1800, 120, 2600], facing: S, material: curtain}
+  - {id: CUR-2, kind: curtain, name: "Штора", room: STUDIO, at: [4500, 5120], size: [1800, 120, 2600], facing: S, material: curtain}
+  # Спальная ниша
+  - {id: BED, kind: bed, name: "Кровать 1600 × 2000", room: STUDIO,
+     at: [6100, 1250], size: [1700, 2100, 420], facing: W, material: fabric_linen, seat: true}
+  - {id: BS-1, kind: bedside, name: "Тумба прикроватная", room: STUDIO, at: [6950, 2300], size: [400, 400, 450], facing: W, material: walnut}
+  - {id: BS-2, kind: bedside, name: "Тумба прикроватная", room: STUDIO, at: [6950, 200], size: [400, 400, 450], facing: W, material: walnut}
+  - {id: SLATS, kind: slat_wall, name: "Реечная стена изголовья", room: STUDIO,
+     at: [7180, 1100], size: [2200, 40, 2700], facing: W, material: walnut}
+  # Прихожая
+  - {id: WARD, kind: wardrobe, name: "Шкаф прихожей", room: HALL,
+     at: [3900, 1150], size: [1700, 600, 2700], facing: W, material: oak_light}
+  - {id: BENCH, kind: bench, name: "Банкетка", room: HALL, at: [2450, 250], size: [400, 300, 450], facing: E, material: fabric_grey, seat: true}
+  # Санузел: раковина на оси двери
+  - {id: VAN, kind: vanity, name: "Тумба с раковиной", room: BATH,
+     at: [230, 1100], size: [700, 460, 850], facing: E, material: walnut, top: counter}
+  - {id: MIR, kind: mirror, name: "Зеркало Ø600", room: BATH,
+     at: [20, 1100], size: [600, 30, 600], z: 1250, facing: E, material: mirror}
+  - {id: TUB, kind: bathtub, name: "Ванна 1600 × 700", room: BATH,
+     at: [800, 350], size: [1600, 700, 580], facing: N, material: ceramic}
+  - {id: WC, kind: toilet, name: "Унитаз подвесной", room: BATH,
+     at: [1500, 1830], size: [370, 540, 400], facing: S, material: ceramic}
+  - {id: WM, kind: washer_column, name: "Колонна: стиральная и сушильная", room: BATH,
+     at: [1900, 300], size: [600, 600, 2100], facing: N, material: walnut}
+
+# --- Свет --------------------------------------------------------------------
+# Точки стоят на осях с равным шагом и равными полями: задаётся прямоугольник или
+# линия и количество. Сколько точек — решает владелец; шаг считает программа.
+lights:
+  - id: L-ST
+    room: STUDIO
+    name: "Общий свет: кухня и гостиная"
+    type: spot
+    lm: 800
+    cct: 3000
+    layout: {grid: {rect: [800, 2600, 6800, 4800], nx: 5, ny: 2}}
+  - id: L-KT
+    room: STUDIO
+    name: "Подсветка столешницы"
+    type: led
+    lm_per_m: 900
+    cct: 3000
+    layout: {path: [[330, 3470], [330, 5130]], z: 1480}
+  - id: L-DN
+    room: STUDIO
+    name: "Подвес над столом"
+    type: pendant
+    lm: 1200
+    cct: 2700
+    layout: {points: [[2150, 4250]], z: 1550}
+  - id: L-BD
+    room: STUDIO
+    name: "Спальная ниша"
+    type: spot
+    lm: 500
+    cct: 2700
+    layout: {line: {from: [4675, 0], to: [4675, 2200], n: 2}}
+  - id: L-WS
+    room: STUDIO
+    name: "Вошер перед рейками изголовья"
+    type: washer
+    lm_per_m: 1500
+    cct: 2700
+    layout: {path: [[6850, 150], [6850, 2050]], z: 2690}
+  - id: L-HL
+    room: HALL
+    name: "Свет прихожей"
+    type: spot
+    lm: 600
+    cct: 3000
+    layout: {line: {from: [2950, 0], to: [2950, 2100], n: 3}}
+  - id: L-BT
+    room: BATH
+    name: "Свет санузла"
+    type: spot
+    lm: 700
+    cct: 3000
+    layout: {grid: {rect: [0, 0, 2200, 2100], nx: 2, ny: 2}}
+  - id: L-MR
+    room: BATH
+    name: "Свет у зеркала"
+    type: sconce
+    lm: 600
+    cct: 3000
+    layout: {points: [[60, 1100]], z: 1950}
+
+# --- Выключатели -------------------------------------------------------------
+switches:
+  - {id: SW-1, room: HALL,   at: [2500, 40],    h: 900, keys: [L-HL], note: "у входной двери"}
+  - {id: SW-2, room: STUDIO, at: [3480, 2240], h: 900, keys: [L-ST, L-DN, L-KT], note: "у проёма из прихожей"}
+  - {id: SW-3, room: STUDIO, at: [7160, 2300], h: 700, keys: [L-BD, L-WS], note: "у кровати"}
+  - {id: SW-4, room: HALL,   at: [2340, 1650], h: 900, keys: [L-BT, L-MR], note: "у двери санузла, снаружи"}
+
+# --- Розетки -----------------------------------------------------------------
+# n — число гнёзд в рамке, spare — сколько из них резерв.
+sockets:
+  - {id: S-01, room: STUDIO, at: [40, 2650],   h: 300,  n: 1, use: "Холодильник"}
+  - {id: S-02, room: STUDIO, at: [40, 3050],   h: 1100, n: 1, use: "Духовой шкаф"}
+  - {id: S-03, room: STUDIO, at: [40, 3800],   h: 1100, n: 2, use: "Столешница: чайник, кофемашина"}
+  - {id: S-04, room: STUDIO, at: [40, 4500],   h: 1100, n: 2, use: "Столешница: мелкая техника"}
+  - {id: S-05, room: STUDIO, at: [40, 4850],   h: 600,  n: 1, use: "Варочная панель — вывод"}
+  - {id: S-06, room: STUDIO, at: [40, 4100],   h: 500,  n: 1, use: "Посудомоечная машина"}
+  - {id: S-07, room: STUDIO, at: [2650, 5160], h: 300,  n: 2, use: "Стол: ноутбук, зарядки", spare: 1}
+  - {id: S-08, room: STUDIO, at: [7160, 3400], h: 500,  n: 4, use: "ТВ, приставка, колонка, роутер", spare: 1}
+  - {id: S-09, room: STUDIO, at: [5900, 5160], h: 300,  n: 2, use: "Торшер, пылесос", spare: 1}
+  - {id: S-10, room: STUDIO, at: [3100, 5160], h: 2400, n: 1, use: "Кондиционер"}
+  - {id: S-11, room: STUDIO, at: [7160, 2450], h: 600,  n: 2, use: "У кровати: зарядка, лампа"}
+  - {id: S-12, room: STUDIO, at: [7160, 60],   h: 600,  n: 2, use: "У кровати: зарядка, лампа"}
+  - {id: S-13, room: STUDIO, at: [4340, 1100], h: 300,  n: 1, use: "Пылесос, утюг", spare: 1}
+  - {id: S-14, room: HALL,   at: [2340, 300],  h: 300,  n: 2, use: "Сушилка обуви, робот-пылесос"}
+  - {id: S-15, room: BATH,   at: [40, 1450],   h: 1100, n: 2, use: "Фен, щётка"}
+  - {id: S-16, room: BATH,   at: [1900, 40],   h: 1000, n: 2, use: "Стиральная и сушильная машины"}
+  - {id: S-17, room: BATH,   at: [1100, 2060], h: 1500, n: 1, use: "Полотенцесушитель"}
+
+# --- Вода и канализация ------------------------------------------------------
+water:
+  - {id: V-01, room: STUDIO, at: [40, 3900],  h: 550, kind: "ХВ + ГВ + слив Ø50", use: "Мойка кухни"}
+  - {id: V-02, room: STUDIO, at: [40, 4150],  h: 550, kind: "ХВ + слив", use: "Посудомоечная машина"}
+  - {id: V-03, room: BATH,   at: [40, 1100],  h: 550, kind: "ХВ + ГВ + слив Ø40", use: "Раковина"}
+  - {id: V-04, room: BATH,   at: [300, 40],   h: 150, kind: "ХВ + ГВ + слив Ø50", use: "Ванна, смеситель на борту"}
+  - {id: V-05, room: BATH,   at: [1500, 2060], h: 230, kind: "ХВ + слив Ø110", use: "Инсталляция унитаза"}
+  - {id: V-06, room: BATH,   at: [1900, 40],  h: 600, kind: "ХВ + слив Ø50", use: "Стиральная машина"}
+
+# --- Точки обзора для рендеров и 3D-прогулки ---------------------------------
+cameras:
+  - {id: V01, title: "Гостиная от кухни",       eye: [900, 2700, 1550],  target: [6000, 4000, 1100], fov: 68, mode: day}
+  - {id: V02, title: "Кухня и стол от дивана",  eye: [5400, 2800, 1500], target: [600, 4300, 1100],  fov: 68, mode: day}
+  - {id: V03, title: "Спальная ниша, вечер",    eye: [4420, 2420, 1500], target: [7100, 700, 1050],  fov: 76, mode: evening}
+  - {id: V04, title: "Санузел: вход на раковину", eye: [2150, 1100, 1550], target: [0, 1100, 1150],  fov: 72, mode: evening}
+
+# --- Проверки ----------------------------------------------------------------
+checks:
+  tv: {tv: TV, seat: SOFA, min_deg: 30, max_deg: 40}
+  light_axes: true
+  palette_floor: "#323232"
+
+# Узел «вошер перед рейками»: подсветка стоит в потолке перед рейками, а не внутри них.
+details:
+  washer: {light: L-WS, slats: SLATS, offset: 300, slat_depth: 40, beam_deg: 60}
+
+# --- Ворота перед работами ---------------------------------------------------
+# Пока ворота не закрыты, работы за ними не начинают.
+gates:
+  - {id: G01, title: "Натурный обмер", need: "Обмер по листу АР-01: все стены, проёмы, высоты, стояки", who: "замерщик", blocks: "все размеры, заказ мебели и стекла"}
+  - {id: G02, title: "Перегородки и новый проём", need: "Тип перегородки, перемычка, согласование", who: "конструктор, управляющая компания", blocks: "демонтаж и новый проём санузла (D2), закладка D0"}
+  - {id: G03, title: "Электрика", need: "Выделенная мощность, схема щита, расчёт линий", who: "электрик", blocks: "щит, кабели, варочная, стиральная машина, кондиционер"}
+  - {id: G04, title: "Вода и канализация", need: "Положение стояков и отметки выпусков", who: "сантехник", blocks: "мойка, ванна, инсталляция, стиральная машина"}
+  - {id: G05, title: "Вентиляция", need: "Каналы, расход, обратный клапан", who: "инженер вентиляции", blocks: "вытяжка кухни, вентилятор санузла"}
+  - {id: G06, title: "Кондиционер", need: "Место наружного блока, трасса и дренаж", who: "инженер ОВиК, управляющая компания", blocks: "AC-1, розетка S-10"}
+  - {id: G07, title: "Окна и шторы", need: "Марки окон, откосы, ниши карнизов", who: "оконщик", blocks: "карнизы, CUR-1, CUR-2"}
+  - {id: G08, title: "Пол", need: "Состав стяжки, отметка чистого пола, пороги", who: "замерщик пола", blocks: "покрытия, двери, плинтус"}
+
+measure:
+  - {id: M1, what: "Длины всех стен по внутреннему контуру, по две отметки"}
+  - {id: M2, what: "Диагонали каждого помещения"}
+  - {id: M3, what: "Высота от плиты до плиты в каждом углу"}
+  - {id: M4, what: "Проёмы: ширина, высота, привязка к углу, толщина стены"}
+  - {id: M5, what: "Окна: ширина, высота, подоконник, откосы"}
+  - {id: M6, what: "Стояки воды и канализации: привязка и диаметр"}
+  - {id: M7, what: "Вентканалы: привязка, размер, отметка"}
+  - {id: M8, what: "Электрощит: место и ввод"}
+  - {id: M9, what: "Радиаторы: привязка, длина, подводка"}
+  - {id: M10, what: "Отклонение стен и пола: уровень и правило 2 м"}

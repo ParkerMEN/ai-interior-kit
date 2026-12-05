@@ -1,0 +1,39 @@
+{
+ "device": "METAL",
+ "samples": 96,
+ "resolution": [
+  1600,
+  1000
+ ],
+ "views": [
+  {
+   "view": "V01",
+   "title": "Гостиная от кухни",
+   "mode": "day",
+   "seconds": 10.0,
+   "file": "V01.png"
+  },
+  {
+   "view": "V02",
+   "title": "Кухня и стол от дивана",
+   "mode": "day",
+   "seconds": 9.3,
+   "file": "V02.png"
+  },
+  {
+   "view": "V03",
+   "title": "Спальная ниша, вечер",
+   "mode": "evening",
+   "seconds": 11.2,
+   "file": "V03.png"
+  },
+  {
+   "view": "V04",
+   "title": "Санузел: вход на раковину",
+   "mode": "evening",
+   "seconds": 11.9,
+   "file": "V04.png"
+  }
+ ],
+ "seconds": 42.4
+}
