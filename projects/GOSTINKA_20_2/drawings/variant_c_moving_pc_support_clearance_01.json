@@ -196,5 +196,17 @@
     ],
     "shared_candidate_cannot_be_double_counted": true,
     "fixed_shelf_location_assigned": false
+  },
+  "cable_topology_follow_up": {
+    "report": "VARIANT_C_CABLE_TOPOLOGY_01.md",
+    "json": "drawings/variant_c_cable_topology_01.json",
+    "svg": "drawings/КАБЕЛЬНАЯ_ТОПОЛОГИЯ_SVC_A_SVC_B_TEST_01.svg",
+    "svc_b_boundary_crossings": [
+      "UPS_output_to_moving_PC_power",
+      "router_LAN_to_moving_PC_Ethernet"
+    ],
+    "video_and_local_usb_inside_moving_assembly": true,
+    "monitor_power_source_unresolved": true,
+    "cable_lengths_assigned": false
   }
 }
