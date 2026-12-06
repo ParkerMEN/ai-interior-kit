@@ -582,3 +582,13 @@ confidence: "high"
 - reflecta Table Screen 40″ / celexon Professional Mini 50″ — переносные настольные модели, не настенное постоянное решение. Проверенные Projecta Compact Electrol (min advertised 1600 mm), celexon HomeCinema Tension 80″ (1800-mm image, 2172-mm casing) и Elite Manual HT 92″ выходят за диапазон W-EAST.
 - ADEO/VISIVO предлагают изготовление/конфигурирование под размер, но минимальный габарит конкретной моторизованной 16:9 модели и её корпус ≤1400 мм не подтверждены. Пока нет подтверждённого продукта, одновременно подходящего по image width, формату, полному корпусу, механизму и smart interface.
 - Обновлены CONCEPT_OPTIONS, HANDOFF, README, knowledge/hot.md и project_manifest; JSON проверяется синтаксически. apartment.yaml и CSV-реестры не менялись. FIT/PASS, выбор экрана/проектора, покупка и монтаж не одобрены. Полный lint не запускался.
+
+
+## 2026-12-06 · дополнительные кастомные моторизованные экраны 16:9
+
+- В существующий раздел 9 PROJECTOR_SCREEN_GEOMETRY_TEST_01.md и парный JSON внесены дополнительные продуктовые направления SPACE Standard, Macada Compact Home Cinema, Screenint Compact и ADEO Rugby PRO.
+- SPACE Standard: производитель описывает made-to-measure, ориентировочный малый формат 16:9 — 100×56 см, корпус 110×110 или 140×140 мм; двигатель 230 В; доступны настенный выключатель и radio/IR remote. Полная длина корпуса и smart-home protocol не опубликованы.
+- Macada Compact Home Cinema: 16:9 made-to-measure; корпус 94×112 мм; motor 230 В / 6 Н·м / 17 rpm, настенное/потолочное крепление; min image width, casing length and external control interface не опубликованы.
+- Screenint Compact: стандартное 16:9 начинается с 1600 мм; bespoke опция есть, но lower limit <1400 мм не подтверждён; опции управления включают RF, 12V, low-voltage contact и RS485.
+- ADEO Rugby PRO: производитель подтверждает PSS/16:9/RF/domotic options; dealer указывает 1580 мм minimum image width и case100×120 мм, значит минимум выше текущего 1400-мм скрининга.
+- Вывод изменён: появились два перспективных направления SPACE/Macada, но ни одно не подтверждено по полной длине кассеты и внешнему smart-home интерфейсу. Обновлены CONCEPT_OPTIONS, HANDOFF, README, knowledge/hot.md и manifest. JSON валиден; apartment.yaml и CSV не менялись; FIT/PASS и покупка/монтаж не одобрены. Полный lint не запускался.
