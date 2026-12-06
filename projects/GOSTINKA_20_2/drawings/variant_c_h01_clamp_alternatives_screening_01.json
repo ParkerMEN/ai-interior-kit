@@ -1,0 +1,183 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-H01-CLAMP-ALTERNATIVES-SCREENING-01",
+  "date": "2026-12-06",
+  "status": "CONDITIONAL_LEG_CLAMP_CANDIDATES_SCREENED_FLEXISPOT_INTERFACE_UNVERIFIED",
+  "owner_approved": false,
+  "purchase_approved": false,
+  "installation_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "registries_changed": false,
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+  },
+  "baseline_svc_b_partial_mass_before_holder_kg_approx": 20.01,
+  "candidates": [
+    {
+      "model": "Arozzi Arena PC Mount",
+      "sku": "AZ-PCMOUNT-FST",
+      "mounting": "Clamp directly to desk leg; 360-degree mounting flexibility",
+      "pc_width_range_mm": [
+        110,
+        285
+      ],
+      "pc_height_range_mm": [
+        345,
+        555
+      ],
+      "max_pc_mass_kg": 30,
+      "holder_net_mass_kg": 3,
+      "numeric_width_fit": true,
+      "numeric_height_fit": true,
+      "numeric_mass_fit": true,
+      "width_margin_mm": {
+        "above_min": 95,
+        "below_max": 80
+      },
+      "height_margin_mm": {
+        "above_min": 92.1,
+        "below_max": 117.9
+      },
+      "mass_headroom_kg": 19.5,
+      "svc_b_partial_mass_with_holder_kg_approx": 23.01,
+      "max_pc_depth_published": false,
+      "leg_section_range_published": false,
+      "e7_pro_euv3_column_fit": "UNVERIFIED",
+      "telescopic_stage_motion_fit": "UNVERIFIED",
+      "current_store_page_price_sek": 649,
+      "current_store_page_stock": "In stock at check time; selected variant on official Arozzi Europe page",
+      "shipping_from_sweden": true,
+      "priority": 1,
+      "purchase_approved": false,
+      "sources": [
+        "https://arozzi.se/products/arena-pc-mount",
+        "https://cdn.shopify.com/s/files/1/0665/3847/1603/files/PC_Mount.pdf?v=1749024130"
+      ]
+    },
+    {
+      "model": "VIVO MOUNT-PCLC1",
+      "mounting": "Dual clamps to vertical desk leg",
+      "desk_leg_thickness_range_mm_manual": [
+        10,
+        85
+      ],
+      "page_width_adjustment_range_mm": [
+        198.12,
+        325.12
+      ],
+      "manual_slot_a_width_range_mm": [
+        163,
+        287
+      ],
+      "manual_slot_b_width_range_mm": [
+        167,
+        322
+      ],
+      "manual_optional_wide_side_bracket_range_mm": [
+        178,
+        371
+      ],
+      "pc_height_range_mm": [
+        370.84,
+        640.08
+      ],
+      "max_pc_mass_kg": 19.958,
+      "numeric_width_fit": true,
+      "numeric_height_fit": true,
+      "numeric_mass_fit": true,
+      "actual_e7_leg_section": "UNKNOWN",
+      "e7_column_fit": "UNVERIFIED",
+      "holder_net_mass_kg": null,
+      "local_sweden_supply_verified": false,
+      "priority": 2,
+      "purchase_approved": false,
+      "sources": [
+        "https://vivo-us.com/products/mount-pclc1",
+        "https://cdn.shopify.com/s/files/1/1190/2562/files/MOUNT-PCLC1_REV1_online.pdf?v=1752768828"
+      ],
+      "correction": "Manual includes alternate side-bracket settings that accommodate 205mm PC width; the 198.12mm page-level lower bound is not the only published setting."
+    },
+    {
+      "model": "Mount-It! MI-7159",
+      "mounting": "No-drill desk-edge clamp",
+      "pc_width_range_mm": [
+        180.34,
+        299.72
+      ],
+      "pc_height_range_mm": [
+        408.94,
+        650.24
+      ],
+      "desk_top_thickness_range_mm": [
+        14.99,
+        60.96
+      ],
+      "max_pc_mass_kg": 29.937,
+      "numeric_width_fit": true,
+      "numeric_height_fit": true,
+      "numeric_mass_fit": true,
+      "pc_depth_limit_published": false,
+      "tabletop_thickness_actual": "UNKNOWN",
+      "edge_and_frame_clearance": "UNVERIFIED",
+      "store_stock_at_check": "OUT_OF_STOCK",
+      "local_sweden_supply_verified": false,
+      "priority": 3,
+      "purchase_approved": false,
+      "sources": [
+        "https://www.mount-it.com/products/heavy-duty-clamp-on-cpu-mount",
+        "https://downloads.mount-it.com/manuals/mi-7159/mi-7159-user-manual.pdf"
+      ]
+    },
+    {
+      "model": "VIVO MOUNT-PC01C",
+      "mounting": "Dual clamps to vertical desk leg",
+      "max_pc_width_mm": 198.12,
+      "max_pc_mass_kg": 9.979,
+      "numeric_width_fit": false,
+      "numeric_mass_fit": false,
+      "width_excess_mm": 6.88,
+      "mass_excess_kg_approx": 0.521,
+      "status": "REJECTED_ON_TWO_NUMERIC_LIMITS",
+      "sources": [
+        "https://vivo-us.com/products/mount-pc01c"
+      ]
+    },
+    {
+      "model": "Neomounts CPU-D025BLACK",
+      "mounting": "Eight screws to tabletop underside",
+      "status": "HISTORICAL_NUMERIC_CANDIDATE_SHARED_UNDERSIDE_INTERFACE_UNVERIFIED",
+      "purchase_approved": false,
+      "sources": [
+        "https://www.neomounts.com/sectors/gaming/pc-mounts/neomounts-cpu-d025black-cpu-holder-max-20-kg-universal/",
+        "https://www.neomounts.com/_clientfiles/PDF/Manuals/CPU-D025BLACK_Nmanual.pdf"
+      ]
+    }
+  ],
+  "e7_pro_euv3_interface_gates": [
+    "Exact lifting-column outer section dimensions/profile are not established in accessible project material.",
+    "Arozzi generic desk-leg clamp range/profile compatibility is not published.",
+    "VIVO PCLC1 requires desk-leg thickness 10-85mm; actual E7 column section measurement is unknown.",
+    "The clamp location relative to telescoping column segments and whether it moves synchronously through the full 650mm travel is unverified.",
+    "No verified full-height swept-volume clearance for PC+holder against beam, cable tray, leg, foot, floor or user's knee/leg zone.",
+    "PC depth 404.5mm and holder support geometry/center-of-mass interaction are not verified for Arozzi/VIVO.",
+    "Moving mass subtotal and eccentric moment must be re-evaluated for each holder. Arozzi-only partial subtotal is approximately 23.01kg."
+  ],
+  "owner_constraints": {
+    "request_dimensioned_drawings": false,
+    "request_written_manufacturer_confirmation": false,
+    "infer_flexispot_geometry_from_schematics": false,
+    "alter_apartment_yaml_or_geometry": false
+  },
+  "priority_for_next_check": "Arozzi Arena PC Mount",
+  "fallback_for_next_check": "VIVO MOUNT-PCLC1",
+  "no_candidate_selected_or_purchase_approved": true
+}
