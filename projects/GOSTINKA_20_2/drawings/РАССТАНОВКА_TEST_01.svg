@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700">
+<title>GOSTINKA_20_2 — координатный тест расстановки L-01</title>
+<desc>Две тестовые раскладки мебели в комнате 3940 на 3230 мм по E-01. Все размеры мебели предварительные. Показаны дверные сектора, кухня, рабочие подходы, диван и спортивная площадка в варианте A. Не является рабочим планом.</desc>
+<defs>
+  <clipPath id="roomClip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="3940" height="3230"/></clipPath>
+  <style>
+    .hdr{font:700 21px 'DejaVu Sans',Arial,sans-serif;fill:#26343d}
+    .sub{font:12px 'DejaVu Sans',Arial,sans-serif;fill:#5f6c74}
+    .lbl{font:700 88px 'DejaVu Sans',Arial,sans-serif;fill:#35424a;text-anchor:middle}
+    .small{font:78px 'DejaVu Sans',Arial,sans-serif;fill:#35424a;text-anchor:middle}
+    .legend{font:13px 'DejaVu Sans',Arial,sans-serif;fill:#35424a}
+    .panel{font:700 16px 'DejaVu Sans',Arial,sans-serif;fill:#26343d}
+    .call{font:12px 'DejaVu Sans',Arial,sans-serif;fill:#35424a}
+  </style>
+</defs>
+<rect width="1160" height="700" fill="#ffffff"/>
+<text x="34" y="38" class="hdr">GOSTINKA_20_2 · E-01 · LAYOUT TEST 01</text>
+<text x="34" y="62" class="sub">Локальная система комнаты: X = X владельца; Y = Y владельца − 1710 · единицы мм · CONCEPT TEST ONLY</text>
+<text x="54" y="108" class="panel">A — СВОБОДНЫЙ ЦЕНТР</text>
+<text x="634" y="108" class="panel">B — ПОПЕРЕЧНЫЙ ДИВАН</text>
+
+<g transform="translate(54 132) scale(.105)">
+    <rect x="0" y="0" width="3940" height="3230" fill="#f6f6f3" stroke="#283640" stroke-width="32"/>
+    <g clip-path="url(#roomClip)">
+      <path d="M350 -70 L1250 -70 A900 900 0 0 1 350 830 Z" fill="#d98272" fill-opacity=".32" stroke="#b45d4e" stroke-width="18"/>
+      <path d="M3300 3480 L2500 3480 A800 800 0 0 1 3300 2680 Z" fill="#d98272" fill-opacity=".32" stroke="#b45d4e" stroke-width="18"/>
+      <rect x="1540" y="0" width="2400" height="600" fill="#d8c6a9" stroke="#7c684e" stroke-width="24"/>
+      <text x="2740" y="350" class="lbl">КУХНЯ</text><text x="2740" y="455" class="small">2400×600</text>
+      <rect x="1540" y="600" width="2400" height="900" fill="#edcf80" fill-opacity=".17" stroke="#b58b30" stroke-width="18" stroke-dasharray="70 45"/>
+      <rect x="2340" y="900" width="900" height="1400" fill="#7fa3ba" fill-opacity=".13" stroke="#477c9a" stroke-width="18" stroke-dasharray="70 45"/>
+      <rect x="0" y="1030" width="1450" height="2200" rx="12" fill="#b6a58d" stroke="#6a5946" stroke-width="24"/><text x="725" y="2100" class="lbl">ДИВАН</text><text x="725" y="2220" class="small">1450×2200</text>
+      <rect x="3240" y="900" width="700" height="1400" rx="10" fill="#8ba3af" stroke="#496674" stroke-width="24"/>
+      <text x="3590" y="1600" class="small" transform="rotate(-90 3590 1600)">СТОЛ 1400×700</text>
+      <rect x="1490" y="1550" width="800" height="1500" fill="#98b79d" fill-opacity=".78" stroke="#446d4e" stroke-width="22"/><text x="1890" y="2220" class="lbl">СПОРТ</text><text x="1890" y="2340" class="small">800×1500</text>
+      <rect x="1450" y="650" width="1400" height="2000" fill="#d65d51" fill-opacity=".08" stroke="#b43e34" stroke-width="28" stroke-dasharray="110 75"/><text x="2150" y="1730" class="lbl" fill="#9a3029">МАТРАС?</text><text x="2150" y="1850" class="small" fill="#9a3029">1400×2000</text>
+    </g>
+    <text x="1970" y="3400" class="small">КОМНАТА 3940×3230 мм</text>
+  </g><g transform="translate(634 132) scale(.105)">
+    <rect x="0" y="0" width="3940" height="3230" fill="#f6f6f3" stroke="#283640" stroke-width="32"/>
+    <g clip-path="url(#roomClip)">
+      <path d="M350 -70 L1250 -70 A900 900 0 0 1 350 830 Z" fill="#d98272" fill-opacity=".32" stroke="#b45d4e" stroke-width="18"/>
+      <path d="M3300 3480 L2500 3480 A800 800 0 0 1 3300 2680 Z" fill="#d98272" fill-opacity=".32" stroke="#b45d4e" stroke-width="18"/>
+      <rect x="1540" y="0" width="2400" height="600" fill="#d8c6a9" stroke="#7c684e" stroke-width="24"/>
+      <text x="2740" y="350" class="lbl">КУХНЯ</text><text x="2740" y="455" class="small">2400×600</text>
+      <rect x="1540" y="600" width="2400" height="900" fill="#edcf80" fill-opacity=".17" stroke="#b58b30" stroke-width="18" stroke-dasharray="70 45"/>
+      <rect x="2340" y="900" width="900" height="1400" fill="#7fa3ba" fill-opacity=".13" stroke="#477c9a" stroke-width="18" stroke-dasharray="70 45"/>
+      <rect x="0" y="1780" width="2200" height="1450" rx="12" fill="#b6a58d" stroke="#6a5946" stroke-width="24"/><text x="1100" y="2450" class="lbl">ДИВАН</text><text x="1100" y="2570" class="small">2200×1450</text>
+      <rect x="3240" y="900" width="700" height="1400" rx="10" fill="#8ba3af" stroke="#496674" stroke-width="24"/>
+      <text x="3590" y="1600" class="small" transform="rotate(-90 3590 1600)">СТОЛ 1400×700</text>
+      <text x="1970" y="2930" class="lbl" fill="#a13c34">ЗОНА 800×1500</text><text x="1970" y="3050" class="small" fill="#a13c34">не найдена</text>
+      
+    </g>
+    <text x="1970" y="3400" class="small">КОМНАТА 3940×3230 мм</text>
+  </g>
+
+<g transform="translate(34 535)">
+  <rect x="0" y="0" width="18" height="18" fill="#d8c6a9" stroke="#7c684e"/><text x="28" y="14" class="legend">тестовая кухня 2400×600</text>
+  <rect x="260" y="0" width="18" height="18" fill="#edcf80" fill-opacity=".35" stroke="#b58b30" stroke-dasharray="4 2"/><text x="288" y="14" class="legend">подход к кухне 900 мм</text>
+  <rect x="570" y="0" width="18" height="18" fill="#8ba3af" stroke="#496674"/><text x="598" y="14" class="legend">рабочий стол 1400×700</text>
+  <rect x="860" y="0" width="18" height="18" fill="#7fa3ba" fill-opacity=".2" stroke="#477c9a" stroke-dasharray="4 2"/><text x="888" y="14" class="legend">зона кресла 900 мм</text>
+  <rect x="0" y="34" width="18" height="18" fill="#d98272" fill-opacity=".32" stroke="#b45d4e"/><text x="28" y="48" class="legend">сектор открывания двери</text>
+  <rect x="260" y="34" width="18" height="18" fill="#b6a58d" stroke="#6a5946"/><text x="288" y="48" class="legend">диван в разложенном тестовом контуре</text>
+  <rect x="570" y="34" width="18" height="18" fill="#98b79d" stroke="#446d4e"/><text x="598" y="48" class="legend">тестовая свободная зона упражнений</text>
+  <rect x="860" y="34" width="18" height="18" fill="#d65d51" fill-opacity=".08" stroke="#b43e34" stroke-dasharray="4 2"/><text x="888" y="48" class="legend">гостевой матрас / конфликт</text>
+</g>
+<text x="34" y="635" class="sub">Мебельные габариты и 900-мм подходы — допущения координационного теста, не выбранные изделия и не нормы.</text>
+<text x="34" y="658" class="sub">В A матрас блокирует кухонный и рабочий подходы; в B отдельная площадка 800×1500 мм не найдена при сохранении этих подходов.</text>
+<text x="34" y="681" class="sub">Схема не является рабочим планом. Проверка реализована в drawings/layout_test_01.json и описана в LAYOUT_TEST_01.md.</text>
+</svg>
