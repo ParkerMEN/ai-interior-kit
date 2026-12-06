@@ -858,7 +858,8 @@
     "kitchen_body_clearance_mm": 770,
     "l02_desk_body_clearance_mm": 1770,
     "overlaps": [],
-    "note": "A possible folded-day envelope along the west wall; not a full furniture or mechanism clearance check."
+    "note": "Initial west-wall day-screen candidate [0,850,770,2250]. Its 20 mm clearance to the D-ROOM conservative bounding box is too small to keep as the preferred reference; see l02_arctic_day_function_screen.",
+    "superseded_as_preferred_reference": true
   },
   "l02_arctic_guest_10mm_search": {
     "search_step_mm": 10,
@@ -1024,14 +1025,140 @@
       "unfolded_depth": 2100
     },
     "next_scope": [
-      "Use Arctic 140 as the single working sofa-bed reference for further layout coordination.",
-      "Check the folded 1400x770 mm footprint and its relation to the fixed L-02 workspace.",
-      "Use the 1400x2000 mm sleeping surface and 2100 mm unfolded depth only as needed for guest-night coordination.",
-      "Do not continue broad sofa-market comparison or deep mechanism/material research unless a concrete layout issue requires it."
+      "Keep Hovden Arctic 140 as the single working sofa-bed reference.",
+      "Use [0,1330,770,2730] mm only as the preferred daytime coordination hypothesis along the west wall; it is not an owner-approved exact placement.",
+      "Use the 1400x2000 mm sleeping surface and 2100 mm unfolded depth only for guest-night coordination.",
+      "Do not repeat the fixed-L-02 night-pair search unless a defined input or owner constraint changes; the previous 10 mm search found no pair with a confirmed double mattress.",
+      "Do not continue broad sofa-market comparison or deep mechanism/material research."
     ],
     "purchase_approved": false,
     "installation_approved": false,
     "fit_pass_assigned": false,
     "owner_preferred_for_layout": true
+  },
+  "l02_arctic_day_function_screen": {
+    "status": "CONCEPT_DAY_COORDINATION_ONLY",
+    "preferred_orientation": "1400 mm side along west wall; 770 mm projection into the room",
+    "initial_candidate_rect_local_mm": [
+      0,
+      850,
+      770,
+      2250
+    ],
+    "reference_candidate_rect_local_mm": [
+      0,
+      1330,
+      770,
+      2730
+    ],
+    "reference_candidate_size_mm": [
+      770,
+      1400
+    ],
+    "placement_logic": "The west-wall segment below the D-ROOM sector bounding extent Y=830 and above the south wall Y=3230 is 2400 mm. Centering a 1400 mm long sofa envelope leaves 500 mm at each end. This is a geometric planning hypothesis, not a normative clearance.",
+    "room_rect_local_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ],
+    "sofa_footprint_m2": 1.078,
+    "room_rectangular_area_m2": 12.7262,
+    "sofa_footprint_share_of_room_percent": 8.47,
+    "tested_zones": {
+      "D_ROOM_sector_bbox_local_mm": [
+        350,
+        0,
+        1250,
+        830
+      ],
+      "kitchen_body_local_mm": [
+        1540,
+        0,
+        3940,
+        600
+      ],
+      "kitchen_operating_strip_local_mm": [
+        1540,
+        600,
+        3940,
+        1500
+      ],
+      "L02_chair_approach_local_mm": [
+        1640,
+        1630,
+        2540,
+        2330
+      ],
+      "L02_desk_body_local_mm": [
+        2540,
+        1630,
+        3940,
+        2330
+      ],
+      "exercise_pad_local_mm": [
+        1490,
+        1500,
+        2290,
+        3000
+      ],
+      "D_BALCONY_sector_bbox_local_mm": [
+        2500,
+        2680,
+        3300,
+        3230
+      ]
+    },
+    "clearances_mm": {
+      "D_ROOM_bbox_lower_bound": 500,
+      "south_wall": 500,
+      "kitchen_body_euclidean": 1061,
+      "kitchen_operating_strip_horizontal": 770,
+      "L02_chair_approach_horizontal": 870,
+      "L02_desk_body_horizontal": 1770,
+      "exercise_pad_horizontal": 720,
+      "D_BALCONY_bbox_horizontal": 1730
+    },
+    "overlaps_m2": {
+      "D_ROOM_bbox": 0,
+      "kitchen_body": 0,
+      "kitchen_operating_strip": 0,
+      "L02_chair_approach": 0,
+      "L02_desk_body": 0,
+      "exercise_pad": 0,
+      "D_BALCONY_bbox": 0
+    },
+    "independent_existing_conflicts": {
+      "exercise_pad_vs_L02_chair_approach_m2": 0.455,
+      "note": "This overlap predates the sofa screen; exercise and chair-approach use remain time-shared."
+    },
+    "rotated_orientation_screen": {
+      "rect_local_mm": [
+        0,
+        1645,
+        1400,
+        2415
+      ],
+      "clearances_mm": {
+        "kitchen_operating_strip_diagonal": 202,
+        "L02_chair_approach_horizontal": 240,
+        "exercise_pad_horizontal": 90,
+        "L02_desk_body_horizontal": 1140
+      },
+      "result": "NO_RECTANGULAR_OVERLAPS_BUT_WORSE_ADJACENCY"
+    },
+    "result": "NO_RECTANGULAR_OVERLAPS_FOUND_FOR_REFERENCE_CANDIDATE",
+    "limitations": [
+      "No final walking-route or user-manoeuvring analysis.",
+      "Door-sector bounds are conservative rectangles; door hardware, trims and installation tolerances are not modelled.",
+      "Arctic mechanism sweep and actual exterior envelope are not verified by this rectangle screen.",
+      "Actual chair rolling envelope and placement of monitor, laptop, system unit and cables are not revalidated here.",
+      "Exercise pad is a prior conceptual 800x1500 mm test rectangle, not selected equipment or a normative exercise-clearance requirement.",
+      "This screen does not resolve the night-time paired-sleep conflict under fixed L-02."
+    ],
+    "owner_approved_exact_position": false,
+    "purchase_approved": false,
+    "installation_approved": false,
+    "fit_pass_assigned": false
   }
 }
