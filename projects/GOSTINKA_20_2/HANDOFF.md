@@ -85,7 +85,7 @@ SVC-A (неподвижные ПК и роутер) и SVC-B (ПК на подв
 
 ## 5. Основные документы по текущим веткам
 
-- Совместная ночёвка и реальные двухместные матрасы: `SLEEP_LAYOUT_TEST_01.md` + `drawings/sleep_layout_test_01.json`.
+- Гостевой ночной режим с одним односпальным матрасом; прежние проверки двухместных моделей сохранены как история: `SLEEP_LAYOUT_TEST_01.md` + `drawings/sleep_layout_test_01.json`.
 - Координация гостевого anchor с открытым рабочим местом: VARIANT_C_DESK_ELEVATION_TEST_02.md, раздел 18 + drawings/variant_c_desk_elevation_test_02.json + drawings/СОВМЕЩЕНИЕ_ARCTIC_R90_GUEST_TEST_01.svg.
 - Сервисная зона без UPS: `VARIANT_C_OPEN_SERVICE_ZONE_02_NO_UPS.md` + `drawings/variant_c_open_service_zone_02_no_ups.json`.
 - Кабельная топология без UPS: `VARIANT_C_CABLE_TOPOLOGY_02_NO_UPS.md` + парный JSON.
