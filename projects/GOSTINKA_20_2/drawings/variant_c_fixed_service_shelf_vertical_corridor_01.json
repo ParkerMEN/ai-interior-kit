@@ -177,5 +177,52 @@
     "https://www.arctic.de/en/X1-3D",
     "https://support.arctic.de/en/x1-3d",
     "https://s3.springbeetle.eu/prod-eu-s3/E7-Pro-EUV3%28ET223%28IB%29-HD-ZX%29_20260810_0Mu2LdxE.pdf"
-  ]
+  ],
+  "ups_screening": {
+    "report": "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
+    "ups_selected": false,
+    "compact_candidate": "CyberPower CP1600EPFCLCD",
+    "compact_candidate_status": "FURTHER_SCREENING_ONLY_NOT_SELECTED",
+    "ups_dimensions_w_h_d_mm": [
+      100,
+      280,
+      355
+    ],
+    "ups_height_mm": 280,
+    "ups_mass_kg": 11,
+    "router": "TP-Link Archer AX55",
+    "router_dimensions_mm": [
+      261.1,
+      134.5,
+      41
+    ],
+    "router_mass_kg": null,
+    "router_antenna_count": 4,
+    "bare_body_plan_envelope_mm": [
+      361.1,
+      355
+    ],
+    "excludes": [
+      "antennas",
+      "plugs",
+      "cable loops",
+      "ventilation",
+      "battery service access",
+      "shelf and brackets"
+    ],
+    "minimum_known_shelf_load": "more than 11kg before router, shelf and support hardware",
+    "panel_only_vertical_gap_mm": [
+      659.87,
+      694.87
+    ],
+    "remaining_headroom_above_ups_mm": [
+      379.87,
+      414.87
+    ],
+    "calculation_assumption": "UPS height 280mm placed above highest corrected panel envelope; no shelf or service allowances subtracted",
+    "wall_material": "UNKNOWN",
+    "wall_fixing_capacity": "UNKNOWN",
+    "arm_sweep_collision_verified": false,
+    "shelf_coordinates_assigned": false
+  }
 }

@@ -240,5 +240,58 @@
     "panel_only_ceiling_margin_at_t55_mm": 659.87,
     "tabletop_thickness_actual_mm": null,
     "complete_arm_swept_volume_verified": false
+  },
+  "ups_screening": {
+    "report": "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
+    "json": "drawings/variant_c_ups_load_and_runtime_screening_01.json",
+    "ups_selected": false,
+    "candidate_for_further_screening": "CyberPower CP1600EPFCLCD",
+    "candidate_status": "NOT_APPROVED_RUNTIME_NOT_CONFIRMED",
+    "scenario_total_load_w": [
+      218,
+      318,
+      418,
+      518
+    ],
+    "minimum_output_energy_15m_wh": [
+      54.5,
+      79.5,
+      104.5,
+      129.5
+    ],
+    "minimum_output_energy_120m_wh": [
+      436,
+      636,
+      836,
+      1036
+    ],
+    "pc_actual_ac_load_known": false,
+    "exact_psu_for_selected_sku_known": false,
+    "router_actual_ac_load_known": false,
+    "any_candidate_confirmed_15m": false,
+    "any_candidate_confirmed_2h": false
+  },
+  "ups_candidate_dimensions": {
+    "model": "CyberPower CP1600EPFCLCD",
+    "body_dimensions_w_h_d_mm": [
+      100,
+      280,
+      355
+    ],
+    "mass_kg": 11,
+    "router_model": "TP-Link Archer AX55",
+    "router_body_dimensions_mm": [
+      261.1,
+      134.5,
+      41
+    ],
+    "bare_side_by_side_plan_envelope_mm": [
+      361.1,
+      355
+    ],
+    "includes_antennas": false,
+    "includes_plugs_cables_ventilation_service_clearance": false,
+    "shelf_load_known_minimum_kg": ">11kg before router, shelf and support hardware",
+    "shelf_fit_confirmed": false
   }
 }

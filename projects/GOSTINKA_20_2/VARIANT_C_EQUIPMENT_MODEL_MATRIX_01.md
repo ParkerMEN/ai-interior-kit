@@ -157,3 +157,12 @@ Dell S2725DC выбран как общий дисплей для трёх ис�
 С учётом хода FlexiSpot 650 мм, высотная оболочка экрана относительно пола выражается как **[666,87+t; 1990,85+t] мм**, где t — неизвестная толщина столешницы. Это вертикальный интервал панели в альбомной ориентации; он не задаёт полный объём движения в плане и не учитывает наклон, портретный разворот, толщину кабелей и горизонтальный вылет руки.
 
 WS-EAST-01 нельзя назначать только по этому вертикальному интервалу: сначала нужна плановая точка зажима X1-3D и её swept envelope относительно восточной стены. Никакие координаты монитора, кронштейна или полки в apartment.yaml не назначены.
+
+
+## 12. UPS screening — 06.12.2026
+
+UPS remains NOT_SELECTED. Scenario calculations and product candidates are in VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md.
+
+The exact PSU option fitted to Lenovo 91DF0095MW is UNKNOWN. Lenovo PSREF for the LOQ Tower 26ADR10 family lists 500W/88% and 850W/90% options. PSU output rating is not actual PC wall draw. TP-Link AX55 adapter is rated 12V×1.5A =18W DC output; actual AC wall draw is not measured. The 18W is a screening proxy only.
+
+CyberPower CP1600EPFCLCD remains a candidate for further screening only: 1000W, pure sine, Active PFC compatible, 6 Schuko, 11kg, 100×280×355mm; manufacturer states 9.7 min at 500W and 2.6 min at 1000W. It does not demonstrate 15 minutes at the upper screening scenario, and does not demonstrate 2 hours. Eaton 5P1550I and 9SX2000I + 9SXEBM96T are comparison architectures only. No UPS selection recorded.

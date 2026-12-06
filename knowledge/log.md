@@ -209,3 +209,16 @@ confidence: "high"
 - Установлено только условие для полки при плановом пересечении с панелью: нижняя плоскость выше 1985,13+t+C_panel. Это не полный envelope руки X1-3D.
 - WS-EAST-01 остаётся гипотезой без координаты/высоты, стеновой материал и крепёж не подтверждены, UPS не выбран, SVC-A/SVC-B не утверждены.
 - apartment.yaml и CSV-реестры не менялись.
+
+
+## 2026-12-06 · UPS load and runtime screening
+
+- Создан VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md и машинный JSON.
+- Для Lenovo LOQ 26L 91DF0095MW фактическое AC-потребление неизвестно, точная конфигурация PSU для SKU не подтверждена. PSREF family listing: 500W/88% или 850W/90%; номинал PSU не равен рабочей нагрузке.
+- TP-Link Archer AX55: адаптер 12V×1,5A = 18W DC nameplate; используется как proxy, actual AC consumption unknown.
+- Сценарии PC AC 200/300/400/500W плюс 18W proxy: 218/318/418/518W. Output energy lower-bound: 54,5/79,5/104,5/129,5Wh за 15min и 436/636/836/1036Wh за 2h.
+- CyberPower CP1600EPFCLCD: pure sine, 1600VA/1000W, Active PFC, 6 Schuko, 11kg, 100×280×355mm, 9,7min @500W / 2,6min @1000W. Не подтверждает 15min для upper scenario и 2h не доказаны.
+- Eaton 5P1550I: 1550VA/1100W, sine, 15,6kg, C13 outputs, no EBM, не приоритетен.
+- Eaton 9SX2000I + 9SXEBM96T: суммарная масса 82kg; только техническая архитектура внешнего батарейного расширения, не для current wall shelf.
+- Голый footprint CP1600 + AX55 side-by-side около 361,1×355mm; без антенн, сервисного и вентиляционного места. Известная нагрузка полки >11kg до массы роутера/полки/крепежа.
+- UPS не выбран; WS-EAST-01 не размещена. apartment.yaml и CSV не менялись; SVC-A/SVC-B не утверждены.

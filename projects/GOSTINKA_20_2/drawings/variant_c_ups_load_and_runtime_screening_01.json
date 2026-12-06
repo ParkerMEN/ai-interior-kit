@@ -1,0 +1,254 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-UPS-LOAD-AND-RUNTIME-SCREENING-01",
+  "date": "2026-12-06",
+  "status": "UPS_NOT_SELECTED_LOAD_SCENARIOS_AND_CANDIDATES_SCREENED",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "target": {
+    "powered_equipment": [
+      "Lenovo LOQ Tower 26L 91DF0095MW",
+      "TP-Link Archer AX55"
+    ],
+    "runtime_target_minutes": [
+      15,
+      120
+    ],
+    "monitor_on_ups": "NOT_DECIDED"
+  },
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "cpu": "AMD Ryzen 7 8745HX",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti 8GB",
+    "mass_kg": 10.5,
+    "dimensions_wdh_mm": [
+      205,
+      404.5,
+      437.1
+    ],
+    "exact_psu_option_for_sku": "UNKNOWN",
+    "family_psu_options": [
+      {
+        "dc_output_w": 500,
+        "efficiency_percent": 88
+      },
+      {
+        "dc_output_w": 850,
+        "efficiency_percent": 90
+      }
+    ],
+    "theoretical_ac_input_at_rated_output_w": [
+      568.18,
+      944.44
+    ],
+    "warning": "These are rated PSU output values converted to approximate input. They are not actual PC draw.",
+    "sources": [
+      "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html?ver=7c213cf1-4b23-4277-b144-81a4861dd5b2",
+      "https://www.elgiganten.se/product/datorer-kontor/datorer/stationar-dator/lenovo-loq-tower-26l-r7-8745hx161tb5060ti-gamingdator/1043557"
+    ]
+  },
+  "router": {
+    "model": "TP-Link Archer AX55",
+    "dimensions_mm": [
+      261.1,
+      134.5,
+      41
+    ],
+    "antenna_count": 4,
+    "adapter_dc_v": 12,
+    "adapter_dc_a": 1.5,
+    "adapter_output_w": 18,
+    "actual_ac_input_w": null,
+    "mass_kg": null,
+    "source": "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/",
+    "warning": "18W is the adapter DC output rating, not measured AC draw."
+  },
+  "load_scenarios": [
+    {
+      "id": "L1",
+      "pc_assumed_ac_w": 200,
+      "router_proxy_w": 18,
+      "total_screening_w": 218,
+      "energy_15m_wh": 54.5,
+      "energy_120m_wh": 436
+    },
+    {
+      "id": "L2",
+      "pc_assumed_ac_w": 300,
+      "router_proxy_w": 18,
+      "total_screening_w": 318,
+      "energy_15m_wh": 79.5,
+      "energy_120m_wh": 636
+    },
+    {
+      "id": "L3",
+      "pc_assumed_ac_w": 400,
+      "router_proxy_w": 18,
+      "total_screening_w": 418,
+      "energy_15m_wh": 104.5,
+      "energy_120m_wh": 836
+    },
+    {
+      "id": "L4",
+      "pc_assumed_ac_w": 500,
+      "router_proxy_w": 18,
+      "total_screening_w": 518,
+      "energy_15m_wh": 129.5,
+      "energy_120m_wh": 1036
+    }
+  ],
+  "energy_calculation": {
+    "formula": "E_out_Wh = P_total_W * time_hours",
+    "runtime_15m_hours": 0.25,
+    "runtime_120m_hours": 2,
+    "includes_inverter_losses": false,
+    "includes_battery_rate_effects": false,
+    "includes_age_reserve_temperature": false,
+    "status": "LOWER_BOUND_OUTPUT_ENERGY_ARITHMETIC_ONLY"
+  },
+  "candidates": [
+    {
+      "model": "CyberPower CP1600EPFCLCD",
+      "status": "FURTHER_SCREENING_ONLY_NOT_SELECTED",
+      "capacity_va": 1600,
+      "max_output_w": 1000,
+      "output_waveform": "Pure Sine Wave",
+      "active_pfc_compatible": true,
+      "topology": "Line-interactive with AVR",
+      "outlets": "6 Schuko battery backed",
+      "typical_transfer_ms": 8,
+      "mass_kg": 11,
+      "dimensions_w_h_d_mm": [
+        100,
+        280,
+        355
+      ],
+      "half_load_w": 500,
+      "half_load_runtime_min": 9.7,
+      "full_load_w": 1000,
+      "full_load_runtime_min": 2.6,
+      "replacement_battery": "RBP0142",
+      "compatible_ebm_listed": false,
+      "price_sek_snapshot": 3786,
+      "price_source": "https://www.prisjakt.nu/produkt.php?p=18612818",
+      "bare_combined_body_footprint_with_router_mm": [
+        361.1,
+        355
+      ],
+      "assessment": "Compact and pure sine. 15min is not demonstrated at any scenario; the 500W manufacturer point is 9.7min. 2h is not demonstrated.",
+      "sources": [
+        "https://www.cyberpower.com/eu/en/product/sku/cp1600epfclcd",
+        "https://www.prisjakt.nu/produkt.php?p=18612818"
+      ]
+    },
+    {
+      "model": "Eaton 5P1550I",
+      "status": "SECONDARY_COMPARISON_NOT_SELECTED",
+      "capacity_va": 1550,
+      "max_output_w": 1100,
+      "output_waveform": "Sine wave",
+      "topology": "Line-interactive",
+      "outlets": "8 IEC C13",
+      "mass_kg": 15.6,
+      "dimensions_w_h_d_mm": [
+        150,
+        230,
+        445
+      ],
+      "battery_count": 3,
+      "battery_each_v_ah": [
+        12,
+        9
+      ],
+      "extended_battery_capability": false,
+      "runtime_values_in_accessible_official_text": null,
+      "market_listing_runtime_half_load_min": 13,
+      "market_listing_runtime_full_load_min": 4,
+      "price_sek_snapshot": 10108,
+      "assessment": "Pure sine and 1100W, but expensive vs CP candidate, C13 outputs require correct router cabling, no external battery option. Target runtime not verified.",
+      "sources": [
+        "https://www.eaton.com/se/sv-se/skuPage.5P1550I.html",
+        "https://www.prisjakt.nu/produkt.php?p=1880789"
+      ]
+    },
+    {
+      "model": "Eaton 9SX2000I",
+      "status": "EXTENDED_RUNTIME_ARCHITECTURE_ONLY_NOT_SELECTED",
+      "capacity_va": 2000,
+      "max_output_w": 1800,
+      "output_waveform": "Sine wave",
+      "topology": "Online double conversion",
+      "outlets": "8 IEC C13",
+      "mass_kg": 33.3,
+      "dimensions_w_h_d_mm": [
+        214,
+        346,
+        412
+      ],
+      "internal_battery_count": 8,
+      "battery_each_v_ah": [
+        12,
+        7
+      ],
+      "external_battery_module": "9SXEBM96T",
+      "external_battery_module_mass_kg": 48.7,
+      "external_battery_module_dimensions_w_h_d_mm": [
+        214,
+        346,
+        412
+      ],
+      "combined_ups_plus_one_ebm_mass_kg": 82,
+      "exact_runtime_graph_values_extracted": false,
+      "price_sek_snapshot": 20035,
+      "assessment": "Expandable online UPS, but UPS plus one EBM weighs 82kg before shelf/support. Not suitable for the current wall shelf concept.",
+      "sources": [
+        "https://www.eaton.com/se/sv-se/skuPage.9SX2000I.html",
+        "https://www.eaton.com/se/sv-se/skuPage.9SXEBM96T.html",
+        "https://cdon.se/produkt/eaton-9sx2000i-oavbruten-stromforsorjning-ups-17a2fa9605c542b4/"
+      ]
+    }
+  ],
+  "outcomes": {
+    "ups_selected": false,
+    "fifteen_min_target_confirmed_for_any_candidate": false,
+    "two_hour_target_confirmed_for_any_candidate": false,
+    "pc_actual_ac_load_known": false,
+    "exact_pc_psu_known": false,
+    "router_actual_ac_load_known": false,
+    "wall_shelf_fit_confirmed": false,
+    "ws_east_01_coordinates_assigned": false,
+    "svc_a_selected": false,
+    "svc_b_selected": false
+  },
+  "shelf_screening": {
+    "wall_candidate": "WS-EAST-01",
+    "cp1600_ups_height_mm": 280,
+    "router_height_mm": 41,
+    "combined_bare_body_plan_envelope_mm": [
+      361.1,
+      355
+    ],
+    "cp1600_mass_kg": 11,
+    "minimum_known_shelf_load_kg": "More than 11kg; router, shelf and support mass unknown",
+    "panel_only_ceiling_gap_mm": [
+      659.87,
+      694.87
+    ],
+    "remaining_headroom_above_ups_mm": [
+      379.87,
+      414.87
+    ],
+    "wall_material_and_fixing_capacity": "UNKNOWN",
+    "plan_overlap_with_arm_sweep": "UNVERIFIED",
+    "shelf_coordinates": null
+  },
+  "next_steps": [
+    "Keep UPS NOT_SELECTED.",
+    "Treat CP1600EPFCLCD as a further runtime-screening candidate, not as passed for 15 minutes.",
+    "Separate 15min shutdown-safe operation from 2h powered operation.",
+    "Do not size battery from PSU wattage alone.",
+    "Keep WS-EAST-01 unassigned and do not change apartment.yaml or CSV registers."
+  ]
+}

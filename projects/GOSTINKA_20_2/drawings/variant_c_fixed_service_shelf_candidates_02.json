@@ -32,7 +32,54 @@
     "target_runtime_minutes_range": [
       15,
       120
-    ]
+    ],
+    "ups_screening_report": "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
+    "ups_status": "NOT_SELECTED",
+    "shortlist": [
+      {
+        "model": "CyberPower CP1600EPFCLCD",
+        "status": "FURTHER_SCREENING_ONLY",
+        "dimensions_w_h_d_mm": [
+          100,
+          280,
+          355
+        ],
+        "mass_kg": 11
+      },
+      {
+        "model": "Eaton 5P1550I",
+        "status": "SECONDARY_COMPARISON_ONLY",
+        "dimensions_w_h_d_mm": [
+          150,
+          230,
+          445
+        ],
+        "mass_kg": 15.6
+      },
+      {
+        "model": "Eaton 9SX2000I plus 9SXEBM96T",
+        "status": "EXTENDED_RUNTIME_ARCHITECTURE_ONLY",
+        "combined_mass_kg": 82
+      }
+    ],
+    "cp1600_plus_router_bare_plan_envelope_mm": [
+      361.1,
+      355
+    ],
+    "cp1600_plus_router_bare_plan_envelope_includes": [
+      "UPS case",
+      "router case"
+    ],
+    "cp1600_plus_router_bare_plan_envelope_excludes": [
+      "router antennas",
+      "plugs",
+      "cable bending",
+      "ventilation",
+      "battery service",
+      "shelf thickness",
+      "mounting brackets"
+    ],
+    "minimum_known_shelf_load_kg": "greater than 11kg before router, shelf and support hardware"
   },
   "floor_candidate_screening": [
     {

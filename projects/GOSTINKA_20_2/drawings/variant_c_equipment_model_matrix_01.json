@@ -102,16 +102,41 @@
           205,
           404.5,
           437.1
+        ],
+        "psu_family_variants": [
+          {
+            "rated_dc_output_w": 500,
+            "efficiency_percent": 88
+          },
+          {
+            "rated_dc_output_w": 850,
+            "efficiency_percent": 90
+          }
+        ],
+        "psu_variant_exact_91DF0095MW": "UNKNOWN",
+        "theoretical_ac_input_at_rated_output_w": [
+          {
+            "rated_dc_output_w": 500,
+            "efficiency_percent": 88,
+            "derived_ac_input_w": 568.18
+          },
+          {
+            "rated_dc_output_w": 850,
+            "efficiency_percent": 90,
+            "derived_ac_input_w": 944.44
+          }
         ]
       },
       "observed_price_sek": 22990,
       "sources": [
         "https://www.elgiganten.se/product/datorer-kontor/datorer/stationar-dator/lenovo-loq-tower-26l-r7-8745hx161tb5060ti-gamingdator/1043557",
-        "https://www.prisjakt.nu/produkt.php?p=17024357"
+        "https://www.prisjakt.nu/produkt.php?p=17024357",
+        "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html?ver=7c213cf1-4b23-4277-b144-81a4861dd5b2"
       ],
       "caveats": [
         "Stock RAM is 16GB. For heavier creative applications, 32GB is a reasonable future target; no RAM kit has been selected.",
-        "The selected graphics card has 8GB VRAM; this is not a high-VRAM workstation for demanding local AI workloads."
+        "The selected graphics card has 8GB VRAM; this is not a high-VRAM workstation for demanding local AI workloads.",
+        "Actual AC load for UPS sizing is unknown; PSU rated DC output must not be treated as measured wall consumption. Exact PSU option for SKU 91DF0095MW not confirmed."
       ]
     },
     "console": {
@@ -145,12 +170,22 @@
           261.1,
           134.5,
           41
-        ]
+        ],
+        "power_adapter_output_v_a": [
+          12,
+          1.5
+        ],
+        "power_adapter_output_w_derived": 18,
+        "power_actual_ac_consumption_w": "UNKNOWN",
+        "antenna_count": 4
       },
       "observed_price_sek": 895,
       "sources": [
         "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/",
         "https://www.prisjakt.nu/produkt.php?p=5859814"
+      ],
+      "caveats": [
+        "18W is the DC adapter output rating, not measured router wall consumption; use only as a screening proxy."
       ]
     },
     "lifting_frame": {
@@ -366,7 +401,31 @@
     "ups": {
       "model": null,
       "status": "NOT_SELECTED",
-      "reason": "The existing requirement to power the desktop PC and router for 15 minutes to approximately 2 hours remains. Select only after measuring/estimating the actual PC + router load and checking the UPS runtime curve."
+      "reason": "No candidate currently confirms both the 15 minute minimum and 2 hour upper target at an established PC + router load.",
+      "screening_report": "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
+      "screening_json": "drawings/variant_c_ups_load_and_runtime_screening_01.json",
+      "candidate_status": "NO_MODEL_SELECTED",
+      "preliminary_candidates": [
+        {
+          "model": "CyberPower CP1600EPFCLCD",
+          "status": "FURTHER_SCREENING_ONLY",
+          "output_w": 1000,
+          "half_load_runtime_min": 9.7,
+          "full_load_runtime_min": 2.6
+        },
+        {
+          "model": "Eaton 5P1550I",
+          "status": "SECONDARY_COMPARISON_ONLY",
+          "output_w": 1100,
+          "external_battery": false
+        },
+        {
+          "model": "Eaton 9SX2000I + 9SXEBM96T",
+          "status": "EXTENDED_RUNTIME_ARCHITECTURE_ONLY",
+          "output_w": 1800,
+          "combined_ups_ebm_mass_kg": 82
+        }
+      ]
     }
   },
   "connection_plan": {
