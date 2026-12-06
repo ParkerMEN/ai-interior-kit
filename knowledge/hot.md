@@ -25,7 +25,7 @@ confidence: "high"
 
 **Рамы и ограничения:** FlexiSpot E7-Pro-EUV3 и EFG Izi Pro не выбраны; совместимость выреза 60×350 мм с опорами/креплениями UNVERIFIED. По прямому указанию владельца не получать дополнительные размерные чертежи, не выводить размеры из схем и не запрашивать письменные подтверждения изготовителей.
 
-**Последние отчёты:** VARIANT_C_DESK_ELEVATION_TEST_02.md; VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md; VARIANT_C_DESK_EQUIPMENT_ENVELOPE_01.md; VARIANT_C_OPEN_SERVICE_ZONE_01.md; VARIANT_C_MOVING_PC_SUPPORT_CLEARANCE_01.md; VARIANT_C_FIXED_SERVICE_SHELF_ZONING_01.md; VARIANT_C_CABLE_TOPOLOGY_01.md. Все варианты остаются концептуальными. Не менять apartment.yaml и CSV-реестры без отдельной причины; решение принимает только владелец.
+**Последние отчёты:** VARIANT_C_DESK_ELEVATION_TEST_02.md; VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md; VARIANT_C_DESK_EQUIPMENT_ENVELOPE_01.md; VARIANT_C_OPEN_SERVICE_ZONE_01.md; VARIANT_C_MOVING_PC_SUPPORT_CLEARANCE_01.md; VARIANT_C_FIXED_SERVICE_SHELF_ZONING_01.md; VARIANT_C_CABLE_TOPOLOGY_01.md. VARIANT_C_EQUIPMENT_INTERFACE_AND_MOVING_LOAD_01.md. Все варианты остаются концептуальными. Не менять apartment.yaml и CSV-реестры без отдельной причины; решение принимает только владелец.
 
 
 **Кабели и подвижная нагрузка (06.12.2026):** SVC-A — гибкий видеокабель к подвижному монитору; SVC-B — гибкие питание и Ethernet к подвижному ПК. Питание монитора от фиксированного источника подвижно в обоих случаях. Матрица интерфейсов и формула массы SVC-B — в VARIANT_C_EQUIPMENT_INTERFACE_AND_MOVING_LOAD_01.md. Модели и массы неизвестны; запас рамы не рассчитан, варианты не выбраны.
