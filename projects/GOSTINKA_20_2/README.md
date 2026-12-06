@@ -44,6 +44,26 @@ python projects/GOSTINKA_20_2/scripts/build_e01_concept.py projects/GOSTINKA_20_
 
 Зависимости: `pyyaml`, `shapely`, `ezdxf`, `reportlab`, `pillow`. Скрипт формирует PDF, DXF и JSON QA; 3D/IFC не запускаются. PNG-превью PDF создаётся отдельным рендером.
 
+
+
+## Одноразовый импорт полного снимка в Git
+
+Если бинарные файлы должны быть доступны следующему агенту непосредственно из GitHub, скачайте из текущего чата `GOSTINKA_20_2_E01_COMPLETE_SNAPSHOT.zip` в корень локального клона репозитория. Затем из корня выполните:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File projects/GOSTINKA_20_2/scripts/IMPORT_COMPLETE_SNAPSHOT.ps1
+```
+
+Скрипт проверит список и SHA-256 файлов по вложенному `project_manifest.json`, распакует комплект в `projects/GOSTINKA_20_2/` и выполнит `git add`. Он не создаёт commit и не отправляет изменения автоматически. После проверки:
+
+```powershell
+git status --short
+git commit -m "Import complete GOSTINKA_20_2 E-01 concept artifacts"
+git push
+```
+
+После этого PDF/DXF/PNG/WebP/XLSX и исторические бинарные версии будут доступны следующему агенту непосредственно в GitHub. ZIP сам по себе не включён в ZIP; он остаётся рядом с репозиторием как одноразочный переносчик.
+
 ## Следующий агент
 
 Сначала прочитать этот README, `HANDOFF.md`, `QA_REPORT.md`, корневые `AGENTS.md` и `knowledge/hot.md`. Затем разрабатывать концептуальные варианты планировки с учётом четырёх ограничений владельца, сохраняя неизвестные параметры как допущения.
