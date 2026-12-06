@@ -168,5 +168,13 @@
     "actual_pc_holder_fit_confirmed": false,
     "knee_clearance_confirmed": false,
     "moving_load_verified": false
+  },
+  "follow_up_fixed_shelf_zoning": {
+    "report": "VARIANT_C_FIXED_SERVICE_SHELF_ZONING_01.md",
+    "json": "drawings/variant_c_fixed_service_shelf_zoning_01.json",
+    "svg": "drawings/ФИКСИРОВАННАЯ_ОТКРЫТАЯ_ПОЛКА_UPS_ROUTER_TEST_01.svg",
+    "fixed_shelf_location_assigned": false,
+    "south_remainder_is_not_confirmed_shelf_footprint": true,
+    "apartment_yaml_changed": false
   }
 }
