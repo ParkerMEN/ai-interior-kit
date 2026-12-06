@@ -138,7 +138,7 @@
     "sport": "Sports zone is not considered available during guest-night mode.",
     "storage": "Mattress is assumed deflated and stored inside during daytime; storage location and volume not yet assigned."
   },
-  "conclusion": "Raw footprints can fit for all three shown guest-night variants. G1 leaves only 340 mm between beds; G3 leaves 540 mm, but 1200x1900 mm suitability for two adults is unverified. All options block 50-58% of kitchen front access and disable the desk-chair zone while the primary bed is open. CON-G20-003 remains open. SLEEP-01 uses an alternative southwest workstation position, not the southeast workstation in L-02. With the L-02 desk held fixed, no guest mattress placement was found among the tested sizes and rotations.",
+  "conclusion": "Actual sofa-bed screening found Hovden Juby: manufacturer bed size 1400x2000 mm and unfolded outer envelope 2020x1440 mm. In the alternate SLEEP-01 desk position, Juby plus the smallest confirmed two-person mattress yields a 550 mm aisle, but overlaps 55.18% of the kitchen operating strip and 1.246 m2 of the chair zone; the bedroom door conservative bbox clearance is only 20 mm. With L-02 retained, a new 10 mm grid search found no non-overlapping pair for Juby and the 1910x1370 mm Bestway 67002 in either orientation. CON-G20-003 remains open; no sofa or mattress selected.",
   "workstation_configuration": {
     "sleep_test_desk_rect_local_mm": [
       0,
@@ -388,5 +388,268 @@
       "h01_changed": false,
       "csv_registers_changed": false
     }
+  },
+  "sofa_bed_market_screen": [
+    {
+      "id": "HOVDEN_JUBY",
+      "manufacturer": "Hovden",
+      "role": "working_model_for_layout_test_only",
+      "manufacturer_mattress_size_mm": [
+        1400,
+        2000
+      ],
+      "manufacturer_open_outer_envelope_mm": [
+        2020,
+        1440
+      ],
+      "height_mm": 840,
+      "fold_depth_mm": 1040,
+      "fold_depth_source_scope": "Retailer Tumbo Möbler; not confirmed on the reviewed Hovden manufacturer page.",
+      "features": [
+        "pocket springs in all surfaces",
+        "separate bedding storage box",
+        "seat folds forward and back folds down"
+      ],
+      "sources": [
+        "https://hovdenmobel.no/produkt/juby-gode-senger-enkel-anvendelse-og-stor-oppbevaring/",
+        "https://tumbomobler.se/sortiment/vardagsrum/soffor/baddsoffor/juby-baddsoffa-med-forvaring/"
+      ],
+      "status": "REFERENCE_ONLY_NOT_SELECTED"
+    },
+    {
+      "id": "INNOVATION_LIVING_AKELLO",
+      "manufacturer": "Innovation Living",
+      "sofa_dimensions_mm_wdh": [
+        2000,
+        1030,
+        660
+      ],
+      "manufacturer_bed_surface_mm_wl": [
+        1430,
+        2000
+      ],
+      "bed_height_mm": 400,
+      "storage_box_mm_wdh": [
+        920,
+        620,
+        180
+      ],
+      "maximum_supported_weight_kg": 330,
+      "discrepancy": "Product description says 140x200 cm bed; technical measurement table states Bed Width 143 cm and Bed Length 200 cm. Use 1430x2000 mm for conservative surface comparison.",
+      "limitation": "Full external unfolded frame envelope is not separately published in the reviewed manufacturer page.",
+      "sources": [
+        "https://www.innovationliving.com/products/by-type/sofa-beds/product-details/akello-sofa-bed"
+      ],
+      "status": "REFERENCE_ONLY_NOT_SELECTED"
+    },
+    {
+      "id": "HOVDEN_ARCTIC_140",
+      "manufacturer": "Hovden",
+      "sofa_dimensions_mm_wdh": [
+        1400,
+        770,
+        780
+      ],
+      "unfolded_outer_envelope_mm": [
+        1400,
+        2100
+      ],
+      "mattress_size_mm": [
+        1400,
+        2000
+      ],
+      "features": [
+        "pocket spring mattress",
+        "front unfolding after removing cushions"
+      ],
+      "sources": [
+        "https://www.aomobler.se/product/hovden-arctic-140-baddsoffa"
+      ],
+      "status": "REFERENCE_ONLY_NOT_SELECTED"
+    }
+  ],
+  "juby_comparison_to_old_test": {
+    "old_assumed_outer_envelope_mm": [
+      2200,
+      1450
+    ],
+    "juby_open_outer_envelope_mm": [
+      2020,
+      1440
+    ],
+    "old_area_m2": 3.19,
+    "juby_outer_area_m2": 2.9088,
+    "area_reduction_m2": 0.2812,
+    "area_reduction_percent": 8.81
+  },
+  "juby_sleep_01_candidate": {
+    "status": "COORDINATE_PROJECTION_ONLY_NOT_SELECTED",
+    "primary_bed_rect_local_mm": [
+      0,
+      850,
+      2020,
+      2290
+    ],
+    "alternate_desk_rect_local_mm": [
+      0,
+      2300,
+      1400,
+      3000
+    ],
+    "alternate_desk_chair_zone_local_mm": [
+      0,
+      1400,
+      1400,
+      2300
+    ],
+    "room_door_conservative_bbox_local_mm": [
+      350,
+      0,
+      1250,
+      830
+    ],
+    "balcony_door_conservative_bbox_local_mm": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "kitchen_body_local_mm": [
+      1540,
+      0,
+      3940,
+      600
+    ],
+    "kitchen_front_strip_local_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "kitchen_front_strip_area_m2": 2.16,
+    "primary_bed_vs_desk_chair_overlap_m2": 1.246,
+    "primary_bed_room_door_bbox_clearance_mm": 20,
+    "primary_bed_desk_body_clearance_mm": 10,
+    "guest_candidates": [
+      {
+        "id": "BESTWAY_67002_26",
+        "guest_rect_local_mm": [
+          2570,
+          630,
+          3940,
+          2540
+        ],
+        "shared_aisle_mm": 550,
+        "kitchen_body_clearance_mm": 30,
+        "kitchen_front_overlap_m2": 1.1919,
+        "kitchen_front_overlap_percent": 55.18,
+        "balcony_door_bbox_clearance_mm": 140,
+        "desk_body_overlap_m2": 0
+      },
+      {
+        "id": "COLEMAN_MAXI_COMFORT_DOUBLE_2000039169",
+        "guest_rect_local_mm": [
+          2570,
+          630,
+          3940,
+          2610
+        ],
+        "shared_aisle_mm": 550,
+        "kitchen_body_clearance_mm": 30,
+        "kitchen_front_overlap_m2": 1.1919,
+        "kitchen_front_overlap_percent": 55.18,
+        "balcony_door_bbox_clearance_mm": 70,
+        "desk_body_overlap_m2": 0
+      },
+      {
+        "id": "BESTWAY_67003",
+        "guest_rect_local_mm": [
+          2420,
+          630,
+          3940,
+          2660
+        ],
+        "shared_aisle_mm": 400,
+        "kitchen_body_clearance_mm": 30,
+        "kitchen_front_overlap_m2": 1.3224,
+        "kitchen_front_overlap_percent": 61.22,
+        "balcony_door_bbox_clearance_mm": 20,
+        "desk_body_overlap_m2": 0
+      }
+    ],
+    "aisle_threshold_mm": 500,
+    "aisle_threshold_is_norm": false,
+    "sports_zone_available": false,
+    "status_note": "The two bestway/collman projections physically avoid the hard kitchen rectangle and desk body, but the kitchen operating strip and almost all chair zone are obstructed. Door/desk gaps are geometric screening only; handles, trim, product tolerances and installation clearances are not modelled."
+  },
+  "l02_juby_guest_10mm_search": {
+    "search_step_mm": 10,
+    "primary_sofa_envelope_mm": [
+      2020,
+      1440
+    ],
+    "guest_mattress_size_mm": [
+      1910,
+      1370
+    ],
+    "primary_and_guest_both_rotated": true,
+    "obstacles": [
+      {
+        "id": "kitchen_body",
+        "rect_local_mm": [
+          1540,
+          0,
+          3940,
+          600
+        ]
+      },
+      {
+        "id": "L02_desk_body",
+        "rect_local_mm": [
+          2540,
+          1630,
+          3940,
+          2330
+        ]
+      },
+      {
+        "id": "D_ROOM_conservative_bbox",
+        "rect_local_mm": [
+          350,
+          0,
+          1250,
+          830
+        ]
+      },
+      {
+        "id": "D_BALCONY_conservative_bbox",
+        "rect_local_mm": [
+          2500,
+          2680,
+          3300,
+          3230
+        ]
+      }
+    ],
+    "allowed_primary_positions_by_orientation": {
+      "2020x1440": 4921,
+      "1440x2020": 4173
+    },
+    "allowed_guest_positions_by_orientation": {
+      "1910x1370": 6436,
+      "1370x1910": 5700
+    },
+    "non_overlapping_pairs_by_orientation": {
+      "2020x1440__1910x1370": 0,
+      "2020x1440__1370x1910": 0,
+      "1440x2020__1910x1370": 0,
+      "1440x2020__1370x1910": 0
+    },
+    "result": "NO_PAIRED_PLACEMENT_FOUND",
+    "limitations": [
+      "Kitchen operating strip and chair zone were not hard obstacles in this search.",
+      "Door sectors were represented by conservative bounding rectangles.",
+      "This is a conceptual grid screen only; not a fit/pass or construction clearance check."
+    ]
   }
 }
