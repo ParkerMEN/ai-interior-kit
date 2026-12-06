@@ -56,9 +56,12 @@
 <rect x="90" y="626" width="205" height="58" rx="8" class="node"/>
 <text x="192" y="650" text-anchor="middle" class="small">Ввод сети / WAN</text>
 <text x="192" y="670" text-anchor="middle" class="tiny">координата неизвестна</text>
-<path d="M247 564 L247 626" class="lineFixed"/>
-<path d="M138 564 L138 590 L330 590" class="lineFixed"/>
-<text x="190" y="588" class="tiny">LAN</text>
+<path d="M247 626 L247 564" class="lineFixed"/>
+<path d="M247 564 L247 588 L138 588 L138 564" class="lineFixed"/>
+<text x="190" y="584" class="tiny">LAN</text>
+<rect x="90" y="710" width="205" height="58" rx="8" class="node"/>
+<text x="192" y="734" text-anchor="middle" class="small">Источник питания?</text>
+<text x="192" y="754" text-anchor="middle" class="tiny">монитор · не выбран</text>
 
 <line x1="370" y1="196" x2="370" y2="770" class="boundary"/>
 <text x="382" y="738" class="tiny" transform="rotate(-90 382 738)">граница движения</text>
@@ -79,7 +82,8 @@
 <rect x="432" y="575" width="245" height="68" rx="8" class="nodeMoving"/>
 <text x="555" y="602" text-anchor="middle" class="text">Питание монитора*</text>
 <text x="555" y="625" text-anchor="middle" class="small">от неподвижного источника</text>
-<path d="M295 420 C350 420 340 608 432 608" class="lineMove"/>
+<path d="M295 739 C344 739 380 608 432 608" class="lineMove"/>
+<text x="340" y="688" class="tiny">питание*</text>
 <rect x="420" y="684" width="270" height="82" rx="8" class="note"/>
 <text x="437" y="712" class="noteText">* Условные линии:</text>
 <text x="437" y="734" class="noteText">USB — только для проводных устройств;</text>
@@ -105,7 +109,10 @@
 <rect x="818" y="626" width="205" height="58" rx="8" class="node"/>
 <text x="920" y="650" text-anchor="middle" class="small">Ввод сети / WAN</text>
 <text x="920" y="670" text-anchor="middle" class="tiny">координата неизвестна</text>
-<path d="M920 570 L920 626" class="lineFixed"/>
+<path d="M920 626 L920 570" class="lineFixed"/>
+<rect x="818" y="710" width="205" height="58" rx="8" class="node"/>
+<text x="920" y="734" text-anchor="middle" class="small">Источник питания?</text>
+<text x="920" y="754" text-anchor="middle" class="tiny">монитор · не выбран</text>
 
 <line x1="1082" y1="196" x2="1082" y2="770" class="boundary"/>
 <text x="1094" y="738" class="tiny" transform="rotate(-90 1094 738)">граница движения</text>
@@ -132,7 +139,8 @@
 <rect x="1144" y="626" width="265" height="68" rx="8" class="nodeMoving"/>
 <text x="1276" y="653" text-anchor="middle" class="text">Питание монитора*</text>
 <text x="1276" y="676" text-anchor="middle" class="small">от неподвижного источника</text>
-<path d="M1023 420 C1100 420 1095 660 1144 660" class="lineMove"/>
+<path d="M1023 739 C1070 739 1090 660 1144 660" class="lineMove"/>
+<text x="1080" y="700" class="tiny">питание*</text>
 
 <!-- legend -->
 <rect x="36" y="900" width="1428" height="168" rx="12" class="panel"/>
