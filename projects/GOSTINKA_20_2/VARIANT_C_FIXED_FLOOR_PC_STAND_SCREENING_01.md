@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
 title: "Напольные опоры ПК для варианта SVC-A-F без UPS"
-status: "floor-stand-candidates-screened-no-model-selected"
+status: "REVISED_ACTIVE_PAIR_NO_MODEL_SELECTED_FIT_UNVERIFIED"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "pc-placement", "floor-stand", "no-ups", "service-zone"]
@@ -9,6 +9,9 @@ confidence: "medium"
 ---
 
 # GOSTINKA_20_2 — скрининг напольных опор ПК SVC-A-F — 01
+
+> **Актуализация 05 от 06.12.2026:** текущая активная пара — TooQ UMCS0024-B и Techly ICA-CS61 без ранжирования. Прежняя трактовка 360 мм как потенциального лимита глубины Techly superseded: официальные страница и datasheet говорят, что длина/глубина корпуса не ограничена; 360 мм — размер элемента держателя, не заявленный предел корпуса. Официальная инструкция Techly содержит отдельный конфликт по ширине: 120–212 мм на обложке против 80–700 мм на странице/datasheet/схеме. Lenovo 205 мм численно помещается в оба диапазона. Все физические fit-проверки остаются UNVERIFIED. См. VARIANT_C_FIXED_FLOOR_STAND_SCOPE_RESET_05.md.
+
 
 **Идентификатор:** VARIANT-C-FIXED-FLOOR-PC-STAND-SCREENING-01  
 **Статус:** CONDITIONAL FLOOR-STAND CANDIDATES · NO MODEL SELECTED · FLOOR / 3D CLEARANCE UNVERIFIED  

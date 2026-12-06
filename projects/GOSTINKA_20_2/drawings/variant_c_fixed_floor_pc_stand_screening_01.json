@@ -3,7 +3,7 @@
   "model": "E-01",
   "artifact_id": "VARIANT-C-FIXED-FLOOR-PC-STAND-SCREENING-01",
   "date": "2026-12-06",
-  "status": "CONDITIONAL_FLOOR_STAND_CANDIDATES_SCREENED_NO_MODEL_SELECTED",
+  "status": "ACTIVE_TWO_PC_SPECIFIC_CANDIDATES_NO_MODEL_SELECTED_FIT_UNVERIFIED",
   "owner_approved": false,
   "purchase_approved": false,
   "installation_approved": false,
@@ -104,7 +104,7 @@
       "pc_mass_utilization_fraction": 0.42,
       "capacity_headroom_kg": 14.5,
       "pc_plus_stand_stationary_mass_kg_approx": 12.82,
-      "purchase_or_fit_status": "FIRST_PRIORITY_FOR_STATIC_FIT_MOCKUP_ONLY_NOT_SELECTED",
+      "purchase_or_fit_status": "ACTIVE_CANDIDATE_NUMERIC_SCREEN_ONLY_NOT_SELECTED",
       "floor_base_contact_fit": "UNVERIFIED",
       "caster_orientation_envelope": "UNVERIFIED",
       "sources": [
@@ -139,20 +139,21 @@
         40
       ],
       "case_depth_retailer_conflict_mm": 360,
-      "case_depth_conflict": "Manufacturer states no depth/length limit; some reseller listings state max 360mm. 360mm is also a local component dimension on manufacturer's drawing and must not automatically be treated as case-depth limit.",
+      "case_depth_conflict": "RESOLVED_AS_TO_INTERPRETATION_ONLY: manufacturer product page and official datasheet state no case-length/depth limit; 360mm is a local floor-holder assembly/rail dimension, not a published max supported case depth. Actual track contact and case-foot support remain UNVERIFIED.",
       "pc_width_inside_range": true,
       "pc_height_inside_range": true,
       "pc_mass_utilization_fraction": 0.525,
       "capacity_headroom_kg": 9.5,
       "pc_plus_stand_stationary_mass_kg_approx": 11.76,
-      "purchase_or_fit_status": "SECONDARY_CANDIDATE_DEPTH_SUPPORT_UNVERIFIED",
+      "purchase_or_fit_status": "ACTIVE_CANDIDATE_NUMERIC_SCREEN_ONLY_NOT_SELECTED",
       "rail_case_contact": "UNVERIFIED",
       "sources": [
         "https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html",
         "https://www.techly.it/amfilerating/file/download/file_id/10327/",
         "https://cdon.se/produkt/techly-ica-cs-61-bordsmonterad-cpu-hallare-skrivbord-20-kg-svart-vagrat-4-hjul-bd2fb6bda20047a3/",
         "https://www.senetic.se/category/techly-kontorstall-och-fasten-andra-28648/"
-      ]
+      ],
+      "manual_cover_width_conflict": "Official manual cover says 120-212mm; current product page, official datasheet and floor assembly drawing state 80-700mm. Lenovo width 205mm fits both numeric intervals, with 7mm margin to the cover maximum."
     }
   ],
   "geometry_test": {
@@ -231,12 +232,40 @@
     "complete_moving_mass_still_unknown": true
   },
   "next_steps": [
-    "Static-fit TooQ width/depth adjustment to actual Lenovo case base/feet; depth allowance is only 4.5mm above minimum.",
-    "Resolve Techly ICA-CS61 depth conflict and verify case contact against the two tracks.",
-    "Check caster locks/stability and ability to park the PC under the desk.",
-    "Check full knee/foot space and service access.",
-    "Check the moving underside/frame sweep above the fixed floor stand through the full 650mm desk travel.",
-    "Keep PC power and Ethernet fixed; design a flexible DisplayPort path to the moving monitor only after locations are established.",
-    "Do not assign coordinates or modify apartment.yaml, geometry, H-01 coordinates or CSV registers."
-  ]
+    "Compare actual Lenovo foot contact against TooQ supports and Techly twin tracks using published sources only.",
+    "Keep TooQ 4.5mm lower depth-margin as tight numeric clearance, not fit proof.",
+    "Keep Techly manual-cover width 120-212mm vs page/datasheet/floor diagram 80-700mm as documented inconsistency.",
+    "Check caster swivel, brake evidence, ventilation, service access, cable routing, floor placement, feet/knees and E7 650mm collision only where dimensions are published.",
+    "No selection, purchase, installation or SVC-A-F coordinate assignment without sufficient evidence."
+  ],
+  "active_scope_override": {
+    "report": "projects/GOSTINKA_20_2/VARIANT_C_FIXED_FLOOR_STAND_SCOPE_RESET_05.md",
+    "active_candidates": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "ranking": "NO_LEAD_CANDIDATE",
+    "no_model_selected": true
+  },
+  "manufacturer_verification_update": {
+    "date": "2026-12-06",
+    "techly_official_product_page": "https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html",
+    "techly_official_datasheet": "https://www.techly.it/amfilerating/file/download/file_id/10327/",
+    "techly_official_manual": "https://www.techly.com/amfilerating/file/download/file_id/14880/",
+    "official_depth_claim": "NO_LIMIT",
+    "dimension_360mm": "FLOOR_HOLDER_COMPONENT_OR_ASSEMBLY_DIMENSION_NOT_A_PUBLISHED_MAXIMUM_CASE_DEPTH",
+    "manual_width_discrepancy": "Manual cover 120-212mm vs current product page / datasheet / floor drawing 80-700mm",
+    "actual_track_contact": "UNVERIFIED"
+  },
+  "conclusion": {
+    "active_candidates": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "ranking": "NO_LEAD_CANDIDATE",
+    "model_selected": false,
+    "fit_pass": "NOT_GRANTED",
+    "purchase_approved": false,
+    "installation_approved": false
+  }
 }
