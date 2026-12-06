@@ -1,0 +1,212 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-UPS-STAGE-A-COMPACT-SCREENING-01",
+  "date": "2026-12-06",
+  "status": "UPS_NOT_SELECTED_NO_RUNTIME_PASS",
+  "scope": {
+    "active_stage": "A",
+    "cancelled_stage": "B",
+    "stage_b_status": "CANCELLED_BY_OWNER",
+    "active_target_minutes": 15,
+    "protected_devices": [
+      "Lenovo LOQ Tower 26L 91DF0095MW",
+      "TP-Link Archer AX55"
+    ],
+    "purpose": "Save data and shut down the PC correctly while keeping the router powered.",
+    "monitor_included": false,
+    "external_battery_modules_to_be_screened": false
+  },
+  "load_scenarios": [
+    {
+      "id": "L1",
+      "pc_ac_assumption_w": 200,
+      "router_adapter_dc_proxy_w": 18,
+      "total_proxy_w": 218,
+      "output_energy_for_15min_wh": 54.5
+    },
+    {
+      "id": "L2",
+      "pc_ac_assumption_w": 300,
+      "router_adapter_dc_proxy_w": 18,
+      "total_proxy_w": 318,
+      "output_energy_for_15min_wh": 79.5
+    },
+    {
+      "id": "L3",
+      "pc_ac_assumption_w": 400,
+      "router_adapter_dc_proxy_w": 18,
+      "total_proxy_w": 418,
+      "output_energy_for_15min_wh": 104.5
+    },
+    {
+      "id": "L4",
+      "pc_ac_assumption_w": 500,
+      "router_adapter_dc_proxy_w": 18,
+      "total_proxy_w": 518,
+      "output_energy_for_15min_wh": 129.5
+    }
+  ],
+  "load_caveats": [
+    "PC AC load is unknown; exact PSU option fitted to SKU 91DF0095MW is unknown.",
+    "PSU rated output is not measured PC AC consumption.",
+    "TP-Link AX55 adapter 12V x 1.5A = 18W is nominal DC output, not measured AC input.",
+    "Energy figures are output-side arithmetic for 15 minutes only and exclude conversion losses, battery discharge-rate effects, aging, temperature and reserve."
+  ],
+  "acceptance": {
+    "minimum_runtime_minutes": 15,
+    "manufacturer_runtime_curve_at_project_load_required": true,
+    "strict_eaton_runtime_rule": "Eaton states runtime may vary +/-15% around typical values. A typical value >=17.65 min at the target load is required for a conservative 15-minute lower estimate.",
+    "cyberpower_uncertainty": "A numerical tolerance was not established in the accessed manufacturer sources; do not assume Eaton's +/-15% applies.",
+    "pc_va_and_watt_rating_must_both_be_checked": true
+  },
+  "candidates": [
+    {
+      "model": "Eaton 5P Gen2 Lithium-ion 5P1550IRT2UG2-L",
+      "status": "FURTHER_RUNTIME_VERIFICATION_ONLY",
+      "rated_va": 1550,
+      "rated_w": 1350,
+      "voltage_v": 230,
+      "output": "Pure sine wave",
+      "input": "IEC C14",
+      "outputs": "8 x IEC C13",
+      "battery": "Lithium-ion, 24 x 6Ah",
+      "external_battery_capability": false,
+      "dimensions_mm_wdh": [
+        438,
+        360,
+        85.5
+      ],
+      "weight_kg": 13.3,
+      "half_load_runtime_min": 11.8,
+      "half_load_w": 675,
+      "full_load_runtime_min": 6,
+      "full_load_w": 1350,
+      "runtime_graph_variation_percent": 15,
+      "usb_hid": true,
+      "rs232": true,
+      "ethernet_builtin": false,
+      "assessment": "Potentially the lighter candidate. The published 11.8 min at 675W does not prove runtime at 518W; exact graph value is required. No PASS."
+    },
+    {
+      "model": "CyberPower PR1500ELCD",
+      "status": "FURTHER_RUNTIME_VERIFICATION_ONLY",
+      "rated_va": 1500,
+      "rated_w": 1350,
+      "voltage_v": 230,
+      "output": "Pure sine wave; Active PFC compatible",
+      "input": "IEC C14",
+      "outputs": "8 x IEC C13",
+      "half_load_runtime_min": 17,
+      "half_load_w": 675,
+      "full_load_runtime_min": 4,
+      "full_load_w": 1350,
+      "dimensions_mm_whd": [
+        170,
+        221,
+        432
+      ],
+      "weight_kg": 25.1,
+      "battery": "Sealed lead-acid, user-replaceable, hot-swappable",
+      "typical_transfer_time_ms": 4,
+      "runtime_uncertainty": "Not numerically stated in the accessed manufacturer source",
+      "assessment": "More favorable published half-load runtime than several alternatives, but not proof of >=15 min at 518W. Heavy at 25.1kg. No PASS."
+    },
+    {
+      "model": "Eaton 5P Gen2 Lithium-ion 5P1150IRT2UG2-L",
+      "status": "NOT_QUALIFIED_FOR_518W_CONSERVATIVE_SCENARIO",
+      "rated_va": 1150,
+      "rated_w": 920,
+      "half_load_runtime_min": 17.1,
+      "half_load_w": 460,
+      "full_load_runtime_min": 8.8,
+      "runtime_graph_variation_percent": 15,
+      "conservative_lower_half_load_min": 14.535,
+      "assessment": "At 460W half load the typical value is 17.1 min, giving a 14.535 min conservative lower estimate after -15%; at 518W runtime is expected to be lower. Do not treat as PASS for the 518W scenario."
+    },
+    {
+      "model": "CyberPower CP1600EPFCLCD",
+      "status": "DOES_NOT_MEET_15MIN_AT_500W_TEST_POINT",
+      "rated_va": 1600,
+      "rated_w": 1000,
+      "half_load_runtime_min": 9.7,
+      "half_load_w": 500,
+      "weight_kg": 11,
+      "assessment": "Published 9.7 min at 500W is below the active 15-minute target. Retain only as a compact footprint reference."
+    },
+    {
+      "model": "Eaton 5PX1000IRT2UG2",
+      "status": "DOES_NOT_MEET_CONSERVATIVE_15MIN_AT_500W",
+      "rated_va": 1000,
+      "rated_w": 1000,
+      "half_load_runtime_min": 17,
+      "half_load_w": 500,
+      "weight_kg": 19.6,
+      "runtime_graph_variation_percent": 15,
+      "conservative_lower_half_load_min": 14.45,
+      "assessment": "At 500W typical 17min gives 14.45min after the Eaton -15% variation. Not a conservative PASS."
+    },
+    {
+      "model": "Eaton 9SX2000I + 9SXEBM96T",
+      "status": "HISTORICAL_STAGE_B_REFERENCE_ONLY_CANCELLED",
+      "combined_mass_kg": 82,
+      "assessment": "Do not continue screening; Stage B was cancelled by the owner."
+    }
+  ],
+  "outcomes": {
+    "selected_model": null,
+    "pass_confirmed": false,
+    "installation_location": "WS-EAST-01 remains a hypothesis; no coordinates, wall support or shelf capacity are verified.",
+    "apartment_yaml_changed": false,
+    "registers_changed": false
+  },
+  "next_steps": [
+    "Obtain numerical manufacturer runtime values for Eaton 5P1550IRT2UG2-L and CyberPower PR1500ELCD at 518W or at a better-grounded combined load.",
+    "Check the conservative 15-minute lower estimate, not the typical half-load figure alone.",
+    "Verify IEC C13 output distribution and the router power adapter plug/interface.",
+    "Only after runtime PASS compare physical footprint, mass, service access and the WS-EAST-01 hypothesis.",
+    "Do not investigate two-hour UPS systems, EBM or external battery modules."
+  ],
+  "sources": [
+    {
+      "publisher": "Eaton",
+      "title": "5P1550IRT2UG2-L product specification",
+      "url": "https://www.eaton.com/se/sv-se/skuPage.5P1550IRT2UG2-L.html"
+    },
+    {
+      "publisher": "Eaton",
+      "title": "Runtime graph 5P1550IRT2UG2-L",
+      "url": "https://eg.eaton.com/ups-battery-runtime/en-gb/5P1550IRT2UG2-L"
+    },
+    {
+      "publisher": "Eaton",
+      "title": "5P1150IRT2UG2-L product specification",
+      "url": "https://www.eaton.com/de/en-gb/skuPage.5P1150IRT2UG2-L.html"
+    },
+    {
+      "publisher": "CyberPower",
+      "title": "PR1500ELCD product specification",
+      "url": "https://www.cyberpower.com/EU/EN/product/sku/pr1500elcd"
+    },
+    {
+      "publisher": "CyberPower",
+      "title": "Professional Tower series",
+      "url": "https://www.cyberpower.com/EU/EN/product/series/professional_tower"
+    },
+    {
+      "publisher": "CyberPower",
+      "title": "CP1600EPFCLCD product specification",
+      "url": "https://www.cyberpower.com/eu/en/product/sku/cp1600epfclcd"
+    },
+    {
+      "publisher": "Lenovo",
+      "title": "LOQ Tower 26ADR10 PSREF",
+      "url": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+    },
+    {
+      "publisher": "TP-Link",
+      "title": "Archer AX55 specifications",
+      "url": "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/"
+    }
+  ]
+}

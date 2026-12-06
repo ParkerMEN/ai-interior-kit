@@ -401,10 +401,10 @@
     "ups": {
       "model": null,
       "status": "NOT_SELECTED",
-      "reason": "No UPS selected. Continue only compact UPS screening for at least 15 minutes at a justified combined PC + router load. Stage B (two-hour autonomy / extended battery system) was cancelled by the owner on 2026-12-06. Actual PC/router AC load and the exact PSU option for SKU 91DF0095MW remain unestablished.",
+      "reason": "No UPS selected. Stage A only: continue compact UPS screening for >=15 minutes. Eaton 5P1550IRT2UG2-L and CyberPower PR1500ELCD remain candidates for exact runtime verification at 518W; neither is proven PASS. Stage B two-hour system cancelled by owner.",
       "screening_report": "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
       "screening_json": "drawings/variant_c_ups_load_and_runtime_screening_01.json",
-      "candidate_status": "NO_MODEL_SELECTED",
+      "candidate_status": "NO_MODEL_SELECTED_NO_15_MIN_PASS",
       "preliminary_candidates": [
         {
           "model": "CyberPower CP1600EPFCLCD",
@@ -427,6 +427,58 @@
           "status": "HISTORICAL_STAGE_B_REFERENCE_ONLY_CANCELLED",
           "output_w": 1800,
           "combined_ups_ebm_mass_kg": 82
+        },
+        {
+          "model": "Eaton 5P Gen2 Lithium-ion 5P1550IRT2UG2-L",
+          "status": "FURTHER_RUNTIME_VERIFICATION_ONLY",
+          "output_w": 1350,
+          "output_va": 1550,
+          "half_load_runtime_min": 11.8,
+          "half_load_w": 675,
+          "weight_kg": 13.3,
+          "dimensions_mm_wdh": [
+            438,
+            360,
+            85.5
+          ],
+          "battery_type": "Lithium-ion",
+          "external_battery": false
+        },
+        {
+          "model": "CyberPower PR1500ELCD",
+          "status": "FURTHER_RUNTIME_VERIFICATION_ONLY",
+          "output_w": 1350,
+          "output_va": 1500,
+          "half_load_runtime_min": 17,
+          "half_load_w": 675,
+          "weight_kg": 25.1,
+          "dimensions_mm_whd": [
+            170,
+            221,
+            432
+          ],
+          "active_pfc_compatible": true,
+          "output_waveform": "Pure Sine Wave"
+        },
+        {
+          "model": "Eaton 5P Gen2 Lithium-ion 5P1150IRT2UG2-L",
+          "status": "NOT_QUALIFIED_FOR_518W_CONSERVATIVE_SCENARIO",
+          "output_w": 920,
+          "output_va": 1150,
+          "half_load_runtime_min": 17.1,
+          "half_load_w": 460,
+          "runtime_variation_percent": 15,
+          "conservative_runtime_min": 14.535
+        },
+        {
+          "model": "Eaton 5PX1000IRT2UG2",
+          "status": "NOT_QUALIFIED_CONSERVATIVE_15_MIN_AT_500W",
+          "output_w": 1000,
+          "output_va": 1000,
+          "half_load_runtime_min": 17,
+          "half_load_w": 500,
+          "runtime_variation_percent": 15,
+          "conservative_runtime_min": 14.45
         }
       ],
       "active_runtime_target_minutes": 15,
@@ -436,7 +488,10 @@
         "owner_decision_date": "2026-12-06",
         "target_minutes": 120,
         "instruction": "Do not pursue a separate two-hour UPS or external battery configuration."
-      }
+      },
+      "stage_a_screening_report": "VARIANT_C_UPS_STAGE_A_COMPACT_SCREENING_01.md",
+      "stage_a_screening_json": "drawings/variant_c_ups_stage_a_compact_screening_01.json",
+      "pass_confirmed": false
     }
   },
   "connection_plan": {
