@@ -1,0 +1,233 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "LAYOUT-TEST-01",
+  "status": "CONCEPT_TEST_ONLY",
+  "date": "2026-12-06",
+  "source_model_unchanged": true,
+  "coordinate_system": {
+    "local_origin_owner_mm": [
+      0,
+      1710
+    ],
+    "local_x_mm": "X_local = X_owner",
+    "local_y_mm": "Y_local = Y_owner - 1710",
+    "room_bounds_local_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ],
+    "room_dimensions_mm": [
+      3940,
+      3230
+    ]
+  },
+  "door_swing_sectors": {
+    "method": "90-degree circular-sector envelope derived from E-01 opening, hinge and opening-direction parameters; clipped to room interior; schematic only",
+    "D_ROOM": {
+      "hinge_owner_mm": [
+        350,
+        1640
+      ],
+      "radius_mm": 900,
+      "area_clipped_to_room_m2_approx": 0.5732
+    },
+    "D_BALCONY": {
+      "hinge_owner_mm": [
+        3300,
+        5190
+      ],
+      "radius_mm": 800,
+      "area_clipped_to_room_m2_approx": 0.306
+    }
+  },
+  "test_assumptions": {
+    "kitchen_envelope_mm": [
+      2400,
+      600
+    ],
+    "kitchen_front_work_strip_depth_mm": 900,
+    "desk_top_envelope_mm": [
+      1400,
+      700
+    ],
+    "desk_chair_clearance_depth_mm": 900,
+    "sofa_A_outer_envelope_mm": [
+      1450,
+      2200
+    ],
+    "sofa_B_outer_envelope_mm": [
+      2200,
+      1450
+    ],
+    "guest_mattress_test_envelope_mm": [
+      1400,
+      2000
+    ],
+    "exercise_pad_test_envelope_mm": [
+      800,
+      1500
+    ],
+    "note": "All furniture and clearance envelopes are coordination assumptions, not selected product dimensions, mandatory norms or manufacturer specifications. 900 mm strips are test criteria only."
+  },
+  "common_fixed_zones_local_mm": {
+    "kitchen": [
+      1540,
+      0,
+      3940,
+      600
+    ],
+    "kitchen_front_work_strip": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "desk_A_or_B": [
+      3240,
+      900,
+      3940,
+      2300
+    ],
+    "desk_chair_clearance_A_or_B": [
+      2340,
+      900,
+      3240,
+      2300
+    ]
+  },
+  "layouts": {
+    "A_free_center": {
+      "description": "Sofa-bed lengthwise along west wall; kitchen along north/east side; standing/sitting desk along east wall.",
+      "sofa_open_envelope_local_mm": [
+        0,
+        1030,
+        1450,
+        3230
+      ],
+      "exercise_pad_local_mm": [
+        1490,
+        1550,
+        2290,
+        3050
+      ],
+      "exercise_pad_area_m2": 1.2,
+      "fixed_furniture_pair_overlaps_m2": {
+        "kitchen_sofa": 0,
+        "kitchen_desk": 0,
+        "sofa_desk": 0
+      },
+      "fixed_furniture_door_sector_overlaps_m2": {
+        "kitchen_D_ROOM": 0,
+        "kitchen_D_BALCONY": 0,
+        "sofa_D_ROOM": 0,
+        "sofa_D_BALCONY": 0,
+        "desk_D_ROOM": 0,
+        "desk_D_BALCONY": 0
+      },
+      "exercise_pad_overlaps_m2": {
+        "kitchen_front_work_strip": 0,
+        "desk_chair_clearance": 0,
+        "sofa": 0,
+        "desk": 0,
+        "D_ROOM_sector": 0,
+        "D_BALCONY_sector": 0
+      },
+      "min_geometric_gaps_mm": {
+        "to_sofa": 40,
+        "to_desk_chair_clearance": 50,
+        "to_kitchen_front_work_strip": 50,
+        "to_south_room_boundary": 180
+      },
+      "guest_mattress": {
+        "placement_found_10mm_grid": false,
+        "tested_orientations_mm": [
+          [
+            1400,
+            2000
+          ],
+          [
+            2000,
+            1400
+          ]
+        ],
+        "illustrative_conflicting_position_local_mm": [
+          1450,
+          650,
+          2850,
+          2650
+        ],
+        "conflicts_m2": {
+          "kitchen_front_work_strip": 1.1135,
+          "desk_chair_clearance": 0.714,
+          "exercise_pad": 0.88
+        },
+        "overlaps_fixed_furniture_or_door_sectors_at_illustrative_position": false
+      }
+    },
+    "B_transverse_sofa": {
+      "description": "Sofa-bed across the southwest end; kitchen and workstation remain in the same test positions.",
+      "sofa_open_envelope_local_mm": [
+        0,
+        1780,
+        2200,
+        3230
+      ],
+      "exercise_pad": {
+        "placement_found": false,
+        "tested_envelopes_mm": [
+          [
+            800,
+            1500
+          ],
+          [
+            800,
+            1200
+          ],
+          [
+            900,
+            1200
+          ]
+        ],
+        "search_step_mm": 10,
+        "fixed_constraints": "room interior, door swing sectors, kitchen footprint, 900 mm kitchen front work strip, sofa, desk and 900 mm desk-chair clearance"
+      },
+      "fixed_furniture_pair_overlaps_m2": {
+        "kitchen_sofa": 0,
+        "kitchen_desk": 0,
+        "sofa_desk": 0
+      },
+      "fixed_furniture_door_sector_overlaps_m2": {
+        "kitchen_D_ROOM": 0,
+        "kitchen_D_BALCONY": 0,
+        "sofa_D_ROOM": 0,
+        "sofa_D_BALCONY": 0,
+        "desk_D_ROOM": 0,
+        "desk_D_BALCONY": 0
+      },
+      "guest_mattress": {
+        "placement_found_10mm_grid": false,
+        "tested_orientations_mm": [
+          [
+            1400,
+            2000
+          ],
+          [
+            2000,
+            1400
+          ]
+        ]
+      }
+    }
+  },
+  "method_and_limitations": [
+    "Rectangular furniture envelopes and clearances are provisional coordination inputs, not selected models.",
+    "Collision tests are planar rectangle/sector intersections inside the E-01 room boundary.",
+    "Grid searches use 10 mm increments and are not proofs over every possible continuous position.",
+    "Door sectors assume a 90-degree opening based on E-01 hinge and swing parameters; real hardware, offsets, stops and installation tolerances are unverified.",
+    "The 800 x 1500 mm exercise pad is only a free-floor test rectangle; it does not certify the safe envelope for barbell, treadmill, pull-up bar or other specific equipment.",
+    "No conclusion is made about construction feasibility, building rules, accessibility standards or engineering service routes."
+  ],
+  "interim_conclusion": "Layout A is the stronger first prototype for preserving a small central exercise pad. In both tested layouts, a 1400 x 2000 mm guest mattress could not be placed on a 10 mm search grid while preserving the assumed kitchen and desk operating clearances. CON-G20-003 remains open. Layout C has not yet been coordinate-tested."
+}
