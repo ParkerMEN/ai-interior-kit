@@ -1702,7 +1702,8 @@
       "night_mode_assumptions": [
         "Kitchen is not used for cooking while guest mattress is inflated.",
         "Sports equipment is stowed for the night.",
-        "Desk remains physically in place; chair is stowed and work is not performed during this night state.",
+        "The L-02 chair is moved or stowed before Arctic is unfolded; the physical desk body remains in place and is not intersected by the final sofa envelope.",
+        "The 440 mm gap between the open sofa and desk is a final-rectangle measurement only, not a verified walkway or ergonomic desk-access clearance.",
         "Arctic 140 uses the same fixed position by day and night; it is not moved every evening."
       ],
       "corridor_screen": {
@@ -1730,7 +1731,18 @@
       "source_model_changed": false,
       "purchase_approved": false,
       "installation_approved": false,
-      "fit_pass_assigned": false
+      "fit_pass_assigned": false,
+      "workplace_interaction": {
+        "sofa_overlap_with_L02_chair_approach_m2": 0.3128,
+        "chair_must_be_moved_before_unfolding": true,
+        "chair_overlap_is_accepted_temporary_operation": true,
+        "L02_desk_body_overlap_m2": 0,
+        "open_sofa_to_L02_desk_horizontal_gap_mm": 440,
+        "gap_interpretation": "FINAL_RECTANGLE_GAP_ONLY; NOT_VERIFIED_AS_WALKWAY_OR_ERGONOMIC_WORKSPACE_ACCESS",
+        "Arctic_mechanism_swept_path": "UNVERIFIED",
+        "desk_reposition_required_by_final_rectangles": false,
+        "exact_anchor_approval_pending": true
+      }
     }
   }
 }
