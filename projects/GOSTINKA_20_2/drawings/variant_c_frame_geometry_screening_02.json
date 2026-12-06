@@ -189,13 +189,17 @@
     "either_frame_approved_for_purchase": false,
     "production_ready": false,
     "complete_plan_overlay_performed": false,
-    "reason": "Dimensioned footprints and mounting-hole coordinates for the exact frames were not available for a reliable overlay against the 60x350 mm notch."
+    "reason": "Dimensioned footprints and mounting-hole coordinates for the exact frames were not available for a reliable overlay against the 60x350 mm notch.",
+    "additional_dimensioned_drawings_planned": false,
+    "written_manufacturer_confirmation_planned": false,
+    "evidence_limit_accepted_by_owner": true,
+    "compatibility_with_notch_remains_unverified": true
   },
   "next_steps": [
-    "Obtain EUV3 dimensioned underside CAD/drawing for FlexiSpot feet, support brackets and mounting holes; confirm acceptance of the custom corner notch.",
-    "Obtain the official EFG Izi Pro CAD archive and exact current order code; confirm the current load rating and custom-top acceptance in writing.",
-    "Overlay the verified feet, beams, supports and holes against the R90-700N polygon before selecting a frame.",
-    "Keep the PC/UPS equipment shelf open and accessible; do not propose a closable cabinet around the workstation."
+    "Keep the existing FlexiSpot E7-Pro-EUV3 and EFG Izi Pro published specifications and diagrams as the complete evidence set for this concept stage.",
+    "Do not request additional drawings or written manufacturer confirmation.",
+    "Proceed with a separate desktop equipment-envelope check using the existing 1400x700 mm R90-700N concept geometry.",
+    "Do not change apartment.yaml or treat either lift frame as owner-selected or production-approved."
   ],
   "source_urls": [
     "https://s3.springbeetle.eu/prod-eu-s3/E7-Pro-EUV3%28ET223%28IB%29-HD-ZX%29_20260810_0Mu2LdxE.pdf",
@@ -205,5 +209,15 @@
     "https://pdb.efg.info/files/12607935-3c26-4388-8789-d2078ab348c9/Izi%20Pro%20-%20Product%20Sheet.pdf",
     "https://pdb.efg.info/files/4911b1b9-f3de-45c8-861f-69dbfe2ffb0c/UserManual_Izi_Pro_2017_new%20%281%29.pdf",
     "https://pdb.efg.info/files/download_zip/19/en/Izi%20Pro.zip"
-  ]
+  ],
+  "owner_scope_instruction": {
+    "date": "2026-12-06",
+    "instruction": "Use only manufacturer documents and diagrams already collected in the repository research. Do not obtain additional dimensioned CAD drawings, derive dimensions from schematic drawings, or request written manufacturer confirmation.",
+    "existing_documents_retained": true,
+    "further_dimensioned_drawings_requested": false,
+    "written_manufacturer_confirmation_requested": false,
+    "schematic_diagrams_to_be_scaled_or_dimensioned": false,
+    "compatibility_with_60x350_notch_confirmed": false,
+    "note": "The remaining evidence limitation is accepted for this concept stage. This does not imply compatibility or incompatibility."
+  }
 }
