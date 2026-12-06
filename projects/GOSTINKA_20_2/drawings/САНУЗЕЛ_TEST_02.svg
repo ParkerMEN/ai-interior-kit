@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="610" viewBox="0 0 1040 610">
+<title>GOSTINKA_20_2 — исправленная проверка санузла BATH-02</title>
+<desc>Два тестовых варианта компоновки санузла 1980 на 1570 миллиметров при кандидатах короба A и B. В обоих вариантах душевая, стиральная машина, унитаз и тумба помещаются как прямоугольные контуры с полосами подхода 350 миллиметров. Не является проектом сантехники.</desc>
+<defs>
+ <pattern id="reserve" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9 L9 0" stroke="#547e9b" stroke-width="1" opacity=".38"/></pattern>
+ <pattern id="shaft" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9 L9 0" stroke="#a65e25" stroke-width="1.5" opacity=".5"/></pattern>
+ <style>
+  .hdr{font:700 20px Arial,sans-serif;fill:#26343d}
+  .sub{font:12px Arial,sans-serif;fill:#63717a}
+  .section{font:700 15px Arial,sans-serif;fill:#26343d}
+  .lab{font:700 11px Arial,sans-serif;fill:#26343d;text-anchor:middle}
+  .note{font:12px Arial,sans-serif;fill:#35424b}
+ </style>
+</defs>
+<rect width="1040" height="610" fill="#fff"/>
+<text x="30" y="34" class="hdr">GOSTINKA_20_2 · BATH LAYOUT TEST 02</text>
+<text x="30" y="56" class="sub">1980×1570 мм · локальная система санузла · сетка 10 мм · CONCEPT ONLY</text>
+<text x="55" y="105" class="section">A — короб вверху справа</text>
+<text x="555" y="105" class="section">B — короб внизу справа</text>
+<g transform="translate(55 132) scale(.18)">
+ <rect x="0" y="0" width="1980" height="1570" fill="#f8f8f5" stroke="#26343d" stroke-width="22"/>
+ <rect x="0" y="250" width="700" height="700" fill="url(#reserve)" stroke="#547e9b" stroke-width="14" stroke-dasharray="42 26"/>
+ <rect x="1480" y="0" width="500" height="400" fill="url(#shaft)" stroke="#a65e25" stroke-width="16" stroke-dasharray="42 25"/>
+ <rect x="1180" y="400" width="800" height="800" fill="#b5d0ce" stroke="#44726f" stroke-width="18"/>
+ <rect x="0" y="950" width="600" height="450" fill="#d7c5a9" stroke="#7e6343" stroke-width="18"/>
+ <rect x="1380" y="1200" width="600" height="360" fill="#dce2e8" stroke="#687c8a" stroke-width="18"/>
+ <rect x="700" y="0" width="450" height="350" fill="#e5d8c5" stroke="#92724e" stroke-width="18"/>
+ <g font-family="Arial,sans-serif" fill="#26343d" text-anchor="middle">
+  <text x="1580" y="800" font-size="75" font-weight="700">ДУШ</text>
+  <text x="300" y="1190" font-size="75" font-weight="700">МАШИНА</text>
+  <text x="1680" y="1420" font-size="75" font-weight="700">WC</text>
+  <text x="925" y="210" font-size="75" font-weight="700">ТУМБА</text>
+ </g>
+</g>
+<g transform="translate(555 132) scale(.18)">
+ <rect x="0" y="0" width="1980" height="1570" fill="#f8f8f5" stroke="#26343d" stroke-width="22"/>
+ <rect x="0" y="250" width="700" height="700" fill="url(#reserve)" stroke="#547e9b" stroke-width="14" stroke-dasharray="42 26"/>
+ <rect x="1480" y="1170" width="500" height="400" fill="url(#shaft)" stroke="#a65e25" stroke-width="16" stroke-dasharray="42 25"/>
+ <rect x="1180" y="370" width="800" height="800" fill="#b5d0ce" stroke="#44726f" stroke-width="18"/>
+ <rect x="0" y="1120" width="600" height="450" fill="#d7c5a9" stroke="#7e6343" stroke-width="18"/>
+ <rect x="1380" y="0" width="600" height="360" fill="#dce2e8" stroke="#687c8a" stroke-width="18"/>
+ <rect x="600" y="1220" width="450" height="350" fill="#e5d8c5" stroke="#92724e" stroke-width="18"/>
+ <g font-family="Arial,sans-serif" fill="#26343d" text-anchor="middle">
+  <text x="1580" y="800" font-size="75" font-weight="700">ДУШ</text>
+  <text x="300" y="1390" font-size="75" font-weight="700">МАШИНА</text>
+  <text x="1680" y="230" font-size="75" font-weight="700">WC</text>
+  <text x="825" y="1420" font-size="75" font-weight="700">ТУМБА</text>
+ </g>
+</g>
+<g font-family="Arial,sans-serif" fill="#34424b">
+ <rect x="30" y="450" width="16" height="16" fill="url(#reserve)" stroke="#547e9b"/><text x="54" y="463" font-size="12">входной резерв 700×700 мм</text>
+ <rect x="265" y="450" width="16" height="16" fill="url(#shaft)" stroke="#a65e25"/><text x="289" y="463" font-size="12">короб A/B · UNVERIFIED</text>
+ <text x="30" y="500" class="note">Оба варианта: душевая 800×800 · машина 600×450 · WC 600×360 · тумба 450×350 мм.</text>
+ <text x="30" y="525" class="note">Сетка 10 мм исправляет прежний ложный no-fit для B, вызванный шагом 25 мм.</text>
+ <text x="30" y="550" class="note">350 мм — тесный тестовый подход, не норма и не подтверждение удобства или сервиса.</text>
+ <text x="30" y="580" class="sub">Стекло, дверь душевой, слив, уклоны, инженерные трассы и люки не проверены.</text>
+</g>
+</svg>
