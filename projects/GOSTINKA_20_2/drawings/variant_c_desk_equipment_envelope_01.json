@@ -89,5 +89,14 @@
     "Reserve keyboard and mouse zones without assigning undocumented dimensions.",
     "Keep PC/UPS/router in a separate open service-support concept until their actual models and dimensions are known.",
     "Do not change apartment.yaml or infer frame-notch compatibility."
-  ]
+  ],
+  "interface_and_moving_load_follow_up": {
+    "report": "VARIANT_C_EQUIPMENT_INTERFACE_AND_MOVING_LOAD_01.md",
+    "json": "drawings/variant_c_equipment_interface_and_moving_load_01.json",
+    "svg": "drawings/ИНТЕРФЕЙСЫ_И_ПОДВИЖНАЯ_НАГРУЗКА_SVC_TEST_01.svg",
+    "actual_models_selected": false,
+    "actual_masses_known": false,
+    "actual_ports_verified": false,
+    "moving_load_margin_calculated": false
+  }
 }
