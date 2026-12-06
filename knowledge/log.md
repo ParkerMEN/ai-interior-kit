@@ -22,6 +22,16 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-06 · скрининг независимых напольных опор ПК SVC-A-F
+
+- Созданы VARIANT_C_FIXED_FLOOR_PC_STAND_SCREENING_01.md и drawings/variant_c_fixed_floor_pc_stand_screening_01.json.
+- Добавлен подвариант SVC-A-F: PC stationary on floor stand, router separately stationary; no under-table screws or FlexiSpot column clamp. PC+stand mass is stationary and is excluded from lift-table moving load.
+- TooQ UMCS0024-B: 160–300×400–510mm, max25kg, net2.32kg, 4 casters / 2 lockable. Lenovo 205×404.5mm / ≈10.5kg passes numeric range, but depth allowance is only 4.5mm; floor/contact fit not confirmed.
+- Techly ICA-CS61: official spec says depth/length no limit, 80–700mm width, 30–650mm height, max20kg, strap perimeter max1460mm; Lenovo perimeter1284.2mm. Seller listings state max depth360mm and manufacturer drawing labels 360mm for a component/track; conflict left UNVERIFIED.
+- TooQ max 300×510mm rectangle around H-01 anchor tested in 2D; inside desk polygon and outside listed 2D keepout rectangles only. No coordinate assigned and no 3D/knee/swept-volume pass.
+- apartment.yaml, geometry, H-01 coordinates and CSV registries unchanged. No model selected or purchase approved.
+
+
 ## 2026-12-06 · вторичный вес CPU-D025BLACK и уточнение подвижной массы SVC-B
 
 - В двух торговых карточках (FUSE, OX.ee; дополнительное совпадение CDON) обнаружено значение массы CPU-D025BLACK 1,07 кг.
