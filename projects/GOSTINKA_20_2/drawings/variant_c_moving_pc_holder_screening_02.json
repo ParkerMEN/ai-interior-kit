@@ -1,0 +1,257 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-MOVING-PC-HOLDER-SCREENING-02",
+  "date": "2026-12-06",
+  "status": "SCREENING_ONLY_NO_HOLDER_SELECTED_H01_NOT_VERIFIED",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "registries_changed": false,
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "plan_envelope_mm": [
+      205,
+      404.5
+    ],
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+  },
+  "h01": {
+    "body_plan_rect_mm": [
+      3540,
+      2225.5,
+      3745,
+      2630
+    ],
+    "body_only": true,
+    "holder_and_fastener_envelope_included": false,
+    "mechanical_fit": "UNVERIFIED",
+    "table_top_material": "UNKNOWN",
+    "table_top_thickness_mm": "UNKNOWN",
+    "frame_member_coordinates": "UNKNOWN_BY_OWNER_CONSTRAINT",
+    "full_3d_knee_clearance": "UNVERIFIED",
+    "full_650mm_travel_collision_check": "NOT_DONE"
+  },
+  "candidates": [
+    {
+      "model": "Neomounts CPU-D025BLACK",
+      "max_load_kg": 20,
+      "height_adjustment_mm": [
+        30,
+        600
+      ],
+      "width_adjustment_mm": [
+        80,
+        700
+      ],
+      "under_desk": true,
+      "horizontal_or_vertical_installation": true,
+      "adjustable_depth": true,
+      "installation_manual_says": "Place PC and adjust depth if necessary.",
+      "holder_mass_kg": "NOT_PUBLISHED_IN_ACCESSED_MANUFACTURER_SPEC",
+      "comparison": {
+        "pc_mass_fraction_of_max": 0.525,
+        "pc_mass_kg": 10.5,
+        "pc_case_dimensions_mm": [
+          205,
+          404.5,
+          437.1
+        ],
+        "range_axes_mapping": "NOT_FULLY_MAPPED_TO_THE_THREE_CASE_AXES",
+        "dimensional_fit": "POTENTIAL_ONLY_NOT_CONFIRMED"
+      },
+      "role": "FIRST_PRIORITY_FOR_STATIC_FIT_SCREENING_ONLY",
+      "sources": [
+        "https://www.neomounts.com/sectors/gaming/pc-mounts/neomounts-cpu-d025black-cpu-holder-max-20-kg-universal/",
+        "https://www.neomounts.com/_clientfiles/productsheets/EN/CPU-D025BLACK.pdf",
+        "https://www.neomounts.com/_clientfiles/PDF/Manuals/CPU-D025BLACK_Nmanual.pdf",
+        "https://www.neomounts.com/_clientfiles/PDF/Line%20drawings/CPU-D025BLACK_linedrawing.pdf"
+      ]
+    },
+    {
+      "model": "ROLINE 17.03.1127",
+      "max_load_kg": 30,
+      "width_adjustment_mm": [
+        134,
+        234
+      ],
+      "height_adjustment_mm": [
+        390,
+        540
+      ],
+      "holder_dimensions_mm_whd": [
+        339,
+        540,
+        134
+      ],
+      "holder_mass_kg": 3.8035,
+      "pc_width_nominally_within_range": true,
+      "pc_height_nominally_within_range": true,
+      "max_supported_pc_depth": "NOT_STATED",
+      "caution": "134mm is holder product depth, not a published maximum PC depth.",
+      "role": "CONDITIONAL_ALTERNATIVE_NO_DEPTH_PASS",
+      "sources": [
+        "https://www.secomp-international.com/en/item/roline-pc-holder-black/17.03.1127-2"
+      ]
+    },
+    {
+      "model": "Neomounts CPU-D200BLACK",
+      "max_load_kg": 30,
+      "width_adjustment_mm": [
+        130,
+        230
+      ],
+      "height_adjustment_mm": [
+        390,
+        540
+      ],
+      "material": "Steel",
+      "warranty_years": 5,
+      "holder_mass_kg": "NOT_PUBLISHED_IN_ACCESSED_MANUFACTURER_SPEC",
+      "line_drawing_mount_plate_mm": [
+        126,
+        64
+      ],
+      "line_drawing_support_platform_mm": [
+        234,
+        240
+      ],
+      "max_supported_pc_depth": "NOT_STATED",
+      "role": "CONDITIONAL_ALTERNATIVE_NO_DEPTH_PASS",
+      "caution": "Dimensions in the mount line drawing are component dimensions, not a declared maximum PC depth.",
+      "sources": [
+        "https://www.neomounts.com/sectors/gaming/pc-mounts/neomounts-cpu-d200black-cpu-holder-max-30-kg-universal/",
+        "https://www.neomounts.com/_clientfiles/productsheets/EN/CPU-D200BLACK.pdf",
+        "https://www.neomounts.com/_clientfiles/PDF/Line%20drawings/CPU-D200BLACK_linedrawing.pdf"
+      ]
+    },
+    {
+      "model": "3M CS200MB",
+      "max_load_lb": 50,
+      "max_load_kg": 22.6796,
+      "width_adjustment_mm": [
+        88.9,
+        236.22
+      ],
+      "height_adjustment_mm": [
+        317.5,
+        571.5
+      ],
+      "slide_track_in": 17,
+      "slide_track_mm": 431.8,
+      "rotation_degrees": 360,
+      "pc_width_nominally_within_range": true,
+      "pc_height_nominally_within_range": true,
+      "max_supported_pc_depth": "NOT_STATED",
+      "regional_availability_se": "NOT_CHECKED",
+      "role": "COMPARATIVE_CANDIDATE_ONLY",
+      "sources": [
+        "https://www.3m.com/3M/en_US/p/d/v000152880/"
+      ]
+    },
+    {
+      "model": "Fellowes Professional Series 8036201",
+      "max_load_lb": 40,
+      "max_load_kg": 18.1437,
+      "width_adjustment_in": [
+        3.25,
+        9
+      ],
+      "width_adjustment_mm": [
+        82.55,
+        228.6
+      ],
+      "height_adjustment_in": [
+        10.5,
+        18
+      ],
+      "height_adjustment_mm": [
+        266.7,
+        457.2
+      ],
+      "pc_width_nominally_within_range": true,
+      "pc_height_nominally_within_range": true,
+      "height_margin_to_max_mm": 20.1,
+      "max_supported_pc_depth": "NOT_STATED",
+      "source_publication_year": 2016,
+      "regional_availability_se": "NOT_CHECKED",
+      "role": "HISTORICAL_COMPARATIVE_CANDIDATE_ONLY",
+      "sources": [
+        "https://apps.fellowes.com/promos/govt/inner_links/office/sell_sheets/2016%20Full%20Line%20Ergo%20Brochure_low.pdf"
+      ]
+    },
+    {
+      "model": "Neomounts NM-CPU100BLACK",
+      "max_load_kg": 10,
+      "width_adjustment_mm": [
+        90,
+        200
+      ],
+      "height_adjustment_mm": [
+        300,
+        530
+      ],
+      "pc_width_over_max_mm": 5,
+      "pc_mass_over_max_kg": 0.5,
+      "role": "REJECTED_FOR_THIS_PC",
+      "sources": [
+        "https://www.neomounts.com/_clientfiles/pdf/manuals/nm-cpu100black_nmanual.pdf"
+      ]
+    }
+  ],
+  "evaluation": {
+    "first_priority": "Neomounts CPU-D025BLACK",
+    "rationale": "Broad adjustment ranges, strap structure, under-desk installation, adjustable depth and 20kg nominal capacity; however, no confirmed 3-axis fit, no published holder mass and no table/frame attachment check.",
+    "selected_model": null,
+    "fit_pass_confirmed": false,
+    "frame_moment_pass_confirmed": false,
+    "dynamic_travel_pass_confirmed": false
+  },
+  "required_checks": [
+    "Map the three PC case axes to the holder's actual supported envelope and contact points.",
+    "Check airflow openings, orientation, service panels and safe removal.",
+    "Map holder mounting footprint and fastening holes to the actual desktop underside without inferring frame coordinates from diagrams.",
+    "Verify top material/thickness and fastener pull-out/load path.",
+    "Compute PC + holder + hardware + cable moving mass and center-of-mass offset.",
+    "Verify off-centre moment against actual frame support limits; do not infer it from 180kg lift rating.",
+    "Check full knee/leg volume, frame member interference and 650mm travel."
+  ],
+  "sources": [
+    {
+      "publisher": "Neomounts",
+      "title": "CPU-D025BLACK",
+      "url": "https://www.neomounts.com/sectors/gaming/pc-mounts/neomounts-cpu-d025black-cpu-holder-max-20-kg-universal/"
+    },
+    {
+      "publisher": "ROLINE / SECOMP",
+      "title": "17.03.1127",
+      "url": "https://www.secomp-international.com/en/item/roline-pc-holder-black/17.03.1127-2"
+    },
+    {
+      "publisher": "Neomounts",
+      "title": "CPU-D200BLACK",
+      "url": "https://www.neomounts.com/sectors/gaming/pc-mounts/neomounts-cpu-d200black-cpu-holder-max-30-kg-universal/"
+    },
+    {
+      "publisher": "3M",
+      "title": "CS200MB",
+      "url": "https://www.3m.com/3M/en_US/p/d/v000152880/"
+    },
+    {
+      "publisher": "Fellowes",
+      "title": "Professional Series 8036201, 2016 brochure",
+      "url": "https://apps.fellowes.com/promos/govt/inner_links/office/sell_sheets/2016%20Full%20Line%20Ergo%20Brochure_low.pdf"
+    }
+  ],
+  "next_steps": [
+    "Use Neomounts CPU-D025BLACK as first candidate in a static 1:1 fit/mock-up study; do not buy until all three case axes, strap routing and mounting points are resolved.",
+    "Keep ROLINE 17.03.1127 and Neomounts CPU-D200BLACK as alternatives pending case-depth proof.",
+    "Do not change H-01 coordinates or apartment.yaml until the full holder envelope is verified."
+  ]
+}

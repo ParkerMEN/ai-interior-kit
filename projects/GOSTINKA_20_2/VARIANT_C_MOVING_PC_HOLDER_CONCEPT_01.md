@@ -16,6 +16,7 @@ confidence: "medium"
 
 **Дата:** 06.12.2026  
 **Идентификатор:** VARIANT-C-MOVING-PC-HOLDER-CONCEPT-01  
+**Связанная проверка держателей:** `VARIANT_C_MOVING_PC_HOLDER_SCREENING_02.md` / `drawings/variant_c_moving_pc_holder_screening_02.json` — ни один коммерческий вариант не выбран и не получил FIT/PASS.  
 **Статус:** CONCEPT_HOLDER_ENVELOPE_ONLY · не утверждённый узел  
 **База:** E-01 / R90-700N / Lenovo LOQ Tower 26L 91DF0095MW / FlexiSpot E7-Pro-EUV3 как концептуальный кандидат  
 **Изменение apartment.yaml:** нет  

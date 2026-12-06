@@ -27,6 +27,7 @@
 - `VARIANT_C_CABLE_TOPOLOGY_02_NO_UPS.md` и `drawings/variant_c_cable_topology_02_no_ups.json` — актуальная кабельная топология SVC-A/SVC-B после полного отказа от UPS/ИБП.
 - `VARIANT_C_MOVING_PC_SUPPORT_CLEARANCE_01.md` — проверка возможных сторон крепления подвижной опоры ПК относительно кресла, кухни и сектора балконной двери.
 - `VARIANT_C_MOVING_PC_HOLDER_CONCEPT_01.md` — плановый концепт открытой подстольной боковой люльки H-01 Rev.1 для Lenovo LOQ в SVC-B; механическая совместимость не подтверждена.
+- `VARIANT_C_MOVING_PC_HOLDER_SCREENING_02.md` и `drawings/variant_c_moving_pc_holder_screening_02.json` — скрининг коммерческих держателей для H-01; ни один не получил FIT/PASS.
 - `VARIANT_C_MOVING_PC_HOLDER_VERTICAL_ENVELOPE_01.md` — параметрический вертикальный расчёт полного хода FlexiSpot 650 мм, корпуса ПК и нерешённого коридора фиксированной полки.
 - `VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md` — исторический расчёт, superseded из-за ошибки знака.
 - `VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md` — исправленная вертикальная оболочка панели Dell S2725DC на ARCTIC X1-3D.

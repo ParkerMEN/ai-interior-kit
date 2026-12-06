@@ -22,6 +22,15 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-06 · скрининг держателей ПК для H-01
+
+- Созданы VARIANT_C_MOVING_PC_HOLDER_SCREENING_02.md и drawings/variant_c_moving_pc_holder_screening_02.json.
+- Сопоставлены Neomounts CPU-D025BLACK, ROLINE 17.03.1127, Neomounts CPU-D200BLACK, 3M CS200MB и Fellowes 8036201 с Lenovo LOQ 205×404,5×437,1 мм / около 10,5 кг.
+- Neomounts CPU-D025BLACK получил приоритет только для следующего статического fit-теста; точный трёхосевой fit, масса держателя и крепёжный интерфейс не подтверждены.
+- ROLINE/CPU-D200 имеют опубликованные ширину/высоту и грузоподъёмность, но не дают подтверждённого предела глубины корпуса. 3M/Fellowes — сравнительные варианты без подтверждённой региональной доступности.
+- Ни один держатель не выбран и не получил FIT/PASS. H-01, геометрия, apartment.yaml и реестры не менялись.
+
+
 ## 2026-12-06 · ревизия сервисной зоны и кабельной топологии без UPS
 
 - Созданы VARIANT_C_OPEN_SERVICE_ZONE_02_NO_UPS.md и JSON, а также VARIANT_C_CABLE_TOPOLOGY_02_NO_UPS.md и JSON.
