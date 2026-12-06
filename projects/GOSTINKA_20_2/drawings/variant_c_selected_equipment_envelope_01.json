@@ -269,7 +269,10 @@
     "exact_psu_for_selected_sku_known": false,
     "router_actual_ac_load_known": false,
     "any_candidate_confirmed_15m": false,
-    "any_candidate_confirmed_2h": false
+    "any_candidate_confirmed_2h": false,
+    "current_status": "CANCELLED_BY_OWNER",
+    "historical_only": true,
+    "active_runtime_target_minutes": null
   },
   "ups_candidate_dimensions": {
     "model": "CyberPower CP1600EPFCLCD",
@@ -293,5 +296,7 @@
     "includes_plugs_cables_ventilation_service_clearance": false,
     "shelf_load_known_minimum_kg": ">11kg before router, shelf and support hardware",
     "shelf_fit_confirmed": false
-  }
+  },
+  "owner_scope_update_2026_12_06": "Owner decision 2026-12-06: all UPS/ИБП and battery-backup scope is cancelled. UPS-dependent geometry, shelf sizing, protected-load assumptions and UPS cable paths in this artifact are historical only. Router and Ethernet requirements remain separate; router placement is unresolved.",
+  "ups_scope_status": "CANCELLED_BY_OWNER"
 }

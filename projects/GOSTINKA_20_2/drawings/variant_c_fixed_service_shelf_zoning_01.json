@@ -191,5 +191,7 @@
   },
   "monitor_panel_vertical_correction": {
     "corridor_report": "VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md"
-  }
+  },
+  "owner_scope_update_2026_12_06": "Owner decision 2026-12-06: all UPS/ИБП and battery-backup scope is cancelled. UPS-dependent geometry, shelf sizing, protected-load assumptions and UPS cable paths in this artifact are historical only. Router and Ethernet requirements remain separate; router placement is unresolved.",
+  "ups_scope_status": "CANCELLED_BY_OWNER"
 }

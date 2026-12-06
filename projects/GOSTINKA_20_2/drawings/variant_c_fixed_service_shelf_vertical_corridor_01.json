@@ -223,6 +223,13 @@
     "wall_material": "UNKNOWN",
     "wall_fixing_capacity": "UNKNOWN",
     "arm_sweep_collision_verified": false,
-    "shelf_coordinates_assigned": false
-  }
+    "shelf_coordinates_assigned": false,
+    "current_status": "CANCELLED_BY_OWNER",
+    "historical_only": true
+  },
+  "owner_scope_update_2026_12_06": "Owner decision 2026-12-06: all UPS/ИБП and battery-backup scope is cancelled. UPS-dependent geometry, shelf sizing, protected-load assumptions and UPS cable paths in this artifact are historical only. Router and Ethernet requirements remain separate; router placement is unresolved.",
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "ups_model": null,
+  "ups_dimensions_mm": null,
+  "ups_mass_kg": null
 }

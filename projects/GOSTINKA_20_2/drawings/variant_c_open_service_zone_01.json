@@ -184,5 +184,10 @@
     "cable_lengths_assigned": false,
     "cable_routes_verified": false,
     "svc_a_or_svc_b_selected": false
-  }
+  },
+  "owner_scope_update_2026_12_06": "Owner decision 2026-12-06: all UPS/ИБП and battery-backup scope is cancelled. UPS-dependent geometry, shelf sizing, protected-load assumptions and UPS cable paths in this artifact are historical only. Router and Ethernet requirements remain separate; router placement is unresolved.",
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "ups_for_pc_and_router": "CANCELLED_BY_OWNER",
+  "monitor_powered_by_ups": "NOT_APPLICABLE_CANCELLED",
+  "ups_model_or_dimensions_known": false
 }

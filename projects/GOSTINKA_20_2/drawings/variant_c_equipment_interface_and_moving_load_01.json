@@ -245,5 +245,7 @@
     "VARIANT_C_SELECTED_EQUIPMENT_ENVELOPE_01.md",
     "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md"
   ],
-  "superseded_note": "Its pre-selection statement that no exact monitor/laptop/PC/router models were chosen is historical. Selected model data and the Dell/ARCTIC vertical envelope are in the linked newer project reports."
+  "superseded_note": "Its pre-selection statement that no exact monitor/laptop/PC/router models were chosen is historical. Selected model data and the Dell/ARCTIC vertical envelope are in the linked newer project reports.",
+  "owner_scope_update_2026_12_06": "Owner decision 2026-12-06: all UPS/ИБП and battery-backup scope is cancelled. UPS-dependent geometry, shelf sizing, protected-load assumptions and UPS cable paths in this artifact are historical only. Router and Ethernet requirements remain separate; router placement is unresolved.",
+  "ups_scope_status": "CANCELLED_BY_OWNER"
 }

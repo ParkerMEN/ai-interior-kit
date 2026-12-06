@@ -221,5 +221,13 @@
     "fixed_shelf_footprint_assigned": false,
     "corridor_report": "VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md",
     "corridor_json": "drawings/variant_c_fixed_service_shelf_vertical_corridor_01.json"
-  }
+  },
+  "owner_scope_update_2026_12_06": "Owner decision 2026-12-06: all UPS/ИБП and battery-backup scope is cancelled. UPS-dependent geometry, shelf sizing, protected-load assumptions and UPS cable paths in this artifact are historical only. Router and Ethernet requirements remain separate; router placement is unresolved.",
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "ups_status": "NOT_REQUIRED_CANCELLED_BY_OWNER",
+  "ups_selected": false,
+  "ups_model": null,
+  "ups_dimensions_mm": null,
+  "ups_mass_kg": null,
+  "router_only_placement_status": "UNRESOLVED"
 }

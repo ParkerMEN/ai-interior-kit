@@ -3,7 +3,7 @@
   "model": "E-01",
   "test_id": "VARIANT-C-UPS-LOAD-AND-RUNTIME-SCREENING-01",
   "date": "2026-12-06",
-  "status": "COMPACT_15_MIN_UPS_SCREENING_ONLY_STAGE_B_CANCELLED",
+  "status": "CANCELLED_BY_OWNER_NO_UPS_SCOPE",
   "owner_approved": false,
   "apartment_yaml_changed": false,
   "registers_changed": false,
@@ -254,12 +254,9 @@
     "shelf_coordinates": null
   },
   "next_steps": [
-    "Do not screen two-hour UPS systems, EBM units or expanded battery configurations; Stage B was cancelled by the owner.",
-    "Continue screening compact UPS candidates for at least 15 minutes at a justified combined PC + router AC load.",
-    "Do not use PSU rated output as measured PC AC consumption; exact PSU option for Lenovo SKU 91DF0095MW remains unknown.",
-    "Verify manufacturer runtime curve/table, W/VA limits, output waveform, Active PFC compatibility, outlets/cables, size, mass and service access.",
-    "Keep WS-EAST-01 unassigned until a compact UPS is selected and its physical envelope and mass are known.",
-    "Do not change apartment.yaml or select SVC-A/SVC-B."
+    "No further UPS/ИБП screening or runtime calculations are required.",
+    "All load scenarios, runtime values and model comparisons in this file are historical only.",
+    "Do not assign a UPS shelf or UPS cable path. Router and Ethernet remain separate."
   ],
   "stage_b_two_hour_autonomy": {
     "status": "CANCELLED_BY_OWNER",
@@ -267,5 +264,9 @@
     "owner_decision_date": "2026-12-06",
     "instruction": "Do not select or continue screening a separate two-hour UPS / extended battery configuration.",
     "historical_calculations_retained": true
-  }
+  },
+  "owner_scope_update_2026_12_06": "Owner decision 2026-12-06: all UPS/ИБП and battery-backup scope is cancelled. UPS-dependent geometry, shelf sizing, protected-load assumptions and UPS cable paths in this artifact are historical only. Router and Ethernet requirements remain separate; router placement is unresolved.",
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "owner_decision_ref": "DEC-G20-UPS-003",
+  "active_requirement_ref": "REQ-G20-UPS-003"
 }

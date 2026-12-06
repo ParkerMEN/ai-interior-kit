@@ -274,5 +274,8 @@
     "owner_decision_added": false,
     "apartment_yaml_changed": false,
     "registries_changed": false
-  }
+  },
+  "owner_scope_update_2026_12_06": "Owner decision 2026-12-06: all UPS/ИБП and battery-backup scope is cancelled. UPS-dependent geometry, shelf sizing, protected-load assumptions and UPS cable paths in this artifact are historical only. Router and Ethernet requirements remain separate; router placement is unresolved.",
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "cable_topology_scope": "HISTORICAL_UPS_DEPENDENT_TOPOLOGY"
 }
