@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="860" viewBox="0 0 760 860">
+<title>GOSTINKA_20_2 — E-01 концептуальная геометрия</title>
+<desc>Схема без мебели. Координатная база владельца, X вправо, Y вниз. Не является масштабным обмерным или рабочим чертежом.</desc>
+<rect width="760" height="860" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#23313b">
+<text x="35" y="38" font-size="22" font-weight="bold">GOSTINKA_20_2 · E-01</text>
+<text x="35" y="64" font-size="13" fill="#64717a">ГЕОМЕТРИЧЕСКАЯ ОСНОВА КОНЦЕПТА · CONCEPT ONLY · не as-built / не для монтажа</text>
+</g>
+<!-- Drawing: scale 0.08 px per mm. X=90+0.08*x; Y=105+0.08*y -->
+<g transform="translate(90 105) scale(0.08)" stroke-linejoin="round">
+<!-- inner room polygons in owner coords (y down) -->
+<rect x="0" y="1710" width="3940" height="3230" fill="#f0f1ef" stroke="#34414b" stroke-width="32"/>
+<rect x="0" y="0" width="1800" height="1570" fill="#f0f1ef" stroke="#34414b" stroke-width="32"/>
+<rect x="1960" y="0" width="1980" height="1570" fill="#e7ebeb" stroke="#34414b" stroke-width="32"/>
+<!-- partitions -->
+<rect x="0" y="1570" width="3940" height="140" fill="#aeb7bc" stroke="#34414b" stroke-width="12"/>
+<rect x="1800" y="0" width="160" height="1570" fill="#aeb7bc" stroke="#34414b" stroke-width="12"/>
+<!-- outer wall conceptual band -->
+<rect x="-250" y="-250" width="4440" height="5440" fill="none" stroke="#59646c" stroke-width="28"/>
+<!-- Balcony polygon in owner coordinates -->
+<polygon points="0,5440 0,6020 1100,6820 2840,6820 3940,6020 3940,5440" fill="#f4eee4" stroke="#2875a8" stroke-width="28"/>
+<!-- windows/doors as schematic gaps and symbols; dimensions from owner inputs -->
+<g stroke="#2875a8" stroke-width="24" fill="none">
+<path d="M1150 4940 H2500"/>
+<path d="M2500 4940 H3300"/>
+</g>
+<!-- opening positions -->
+<g stroke="#23313b" stroke-width="22" fill="none">
+<path d="M720 0 H1620"/>
+<path d="M1800 250 V950"/>
+<path d="M350 1570 H1250"/>
+<path d="M720 0 l0 -900"/>
+<path d="M350 1710 l900 0"/>
+<path d="M2500 4940 l800 0"/>
+</g>
+<!-- Candidate shaft zones: dotted -->
+<g stroke="#a55d23" stroke-width="22" stroke-dasharray="65 45" fill="none">
+<rect x="3440" y="0" width="500" height="400"/>
+<rect x="3440" y="1170" width="500" height="400"/>
+</g>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#26323d" text-anchor="middle">
+<text x="248" y="210" font-size="15" font-weight="bold">КОРИДОР</text>
+<text x="248" y="230" font-size="12">1800 × 1570 мм</text>
+<text x="420" y="210" font-size="15" font-weight="bold">САНУЗЕЛ</text>
+<text x="420" y="230" font-size="12">1980 × 1570 мм</text>
+<text x="248" y="470" font-size="18" font-weight="bold">КОМНАТА-СТУДИЯ</text>
+<text x="248" y="493" font-size="13">3940 × 3230 мм</text>
+<text x="248" y="640" font-size="16" font-weight="bold">БАЛКОН A–F</text>
+<text x="248" y="662" font-size="13">4,5572 м² · периметр 9,5603 м</text>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#49565f">
+<text x="35" y="700">Система владельца: начало в левом верхнем углу прихожей; X вправо, Y вниз.</text>
+<text x="35" y="720">Балкон: A(0,5440), B(0,6020), C(1100,6820), D(2840,6820), E(3940,6020), F(3940,5440).</text>
+<text x="35" y="740">Дверные и оконные координаты приняты как входные параметры концепта, не замеры.</text>
+<text x="35" y="760">Штриховые прямоугольники справа в санузле — альтернативные зоны инженерного короба A/B.</text>
+<text x="35" y="780">Наружные стены 500 мм и короб 500×400 мм: UNVERIFIED / ASSUMPTION.</text>
+<text x="35" y="800">Площадь контуров внутри 18,6608 м²; с балконом 23,2180 м². Расхождение 0,17204 м² сохранено.</text>
+<text x="35" y="832" font-size="11" fill="#8b4b1d">Схема иллюстративная. Не использовать для заказа изделий, строительства или монтажа.</text>
+</g>
+</svg>

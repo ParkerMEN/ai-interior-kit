@@ -1,0 +1,48 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "status": "CONCEPT_ONLY",
+  "config_sha256": "f8f53375cf34837bed857c8e5e049c5a8e8c6c6cbca83284522822ce19700906",
+  "rooms": {
+    "STUDIO": {"area_m2": 12.7262, "perimeter_m": 14.34, "valid": true},
+    "HALL": {"area_m2": 2.826, "perimeter_m": 6.74, "valid": true},
+    "BATH": {"area_m2": 3.1086, "perimeter_m": 7.1, "valid": true},
+    "BALCONY": {"area_m2": 4.5572, "perimeter_m": 9.5603, "valid": true}
+  },
+  "balcony": {
+    "area_m2": 4.5572, "perimeter_m": 9.5603, "max_owner_y_mm": 6820,
+    "vertices_owner_mm": [[0,5440],[0,6020],[1100,6820],[2840,6820],[3940,6020],[3940,5440]]
+  },
+  "openings": [
+    {"id":"D-ENTRY","wall":"W-NORTH","type":"door","width_mm":900,"on_wall":true,"opening_height_mm":2100,"sill_mm":0,"head_mm":2100,"height_is_placeholder":true},
+    {"id":"D-BATH","wall":"P-HALL-BATH","type":"door","width_mm":700,"on_wall":true,"opening_height_mm":2100,"sill_mm":0,"head_mm":2100,"height_is_placeholder":true},
+    {"id":"D-ROOM","wall":"P-HALL-STUDIO","type":"door","width_mm":900,"on_wall":true,"opening_height_mm":2100,"sill_mm":0,"head_mm":2100,"height_is_placeholder":true},
+    {"id":"W-BALCONY","wall":"W-SOUTH","type":"window","width_mm":1350,"on_wall":true,"opening_height_mm":1300,"sill_mm":800,"head_mm":2100,"height_is_placeholder":true},
+    {"id":"D-BALCONY","wall":"W-SOUTH","type":"door","width_mm":800,"on_wall":true,"opening_height_mm":2100,"sill_mm":0,"head_mm":2100,"height_is_placeholder":true}
+  ],
+  "assumptions": [
+    "Наружные стены 500 мм — UNVERIFIED / ASSUMPTION",
+    "Технический короб 500×400 мм — UNVERIFIED / ASSUMPTION; кандидаты A/B не выбраны",
+    "Высоты части проёмов — технические заглушки, не спецификации изделий"
+  ],
+  "checks": {
+    "all_openings_on_walls": true,
+    "room_polygons_valid": true,
+    "balcony_area_expected": true,
+    "furniture_empty": true,
+    "lights_empty": true,
+    "points_empty": true,
+    "internal_polygon_area_m2": 18.6608,
+    "ddu_derived_internal_area_m2": 18.83284,
+    "internal_area_difference_m2": 0.17204,
+    "geometry_total_interior_plus_balcony_m2": 23.218,
+    "ddu_derived_area_plus_balcony_actual_m2": 23.39,
+    "project_scope": "CONCEPT_ONLY",
+    "field_measurement_required": false,
+    "dxf_audit": "passed",
+    "all_passed": true,
+    "dxf_audit_result": {"dxf_units":"mm","entities":37,"audit_errors":0},
+    "pdf_written": true
+  },
+  "outputs": {"pdf":"АР-01_E01_CONCEPT.pdf","dxf":"АР-01_E01_CONCEPT.dxf","pdf_pages":1,"dxf_units":"mm","preview":"АР-01_E01_CONCEPT_preview.png"}
+}
