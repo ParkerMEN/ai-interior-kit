@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1450" viewBox="0 0 1500 1450">
-<title>GOSTINKA_20_2 — C-01A vertical concept test</title>
-<desc>Concept-only kitchen elevation, workstation elevation and workstation section. All non-source dimensions are assumptions. Critical desk orientation issue is shown explicitly.</desc>
+<title>GOSTINKA_20_2 — C-01A historical test; workstation shutters rejected</title>
+<desc>Historical concept-only kitchen/workstation drawing. The closing workstation shutters shown here were rejected by the owner on 2026-12-06. The current requirement is a permanently open and accessible workstation, not inside a closable cabinet. All non-source dimensions are assumptions.</desc>
 <defs>
  <pattern id="unknown" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10 L10 0" stroke="#9674a8" stroke-width="1" opacity=".45"/></pattern>
  <pattern id="services" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0 L10 10" stroke="#6b8992" stroke-width="1" opacity=".5"/></pattern>
@@ -10,6 +10,7 @@
 <g font-family="Arial,sans-serif" fill="#25343d">
  <text x="42" y="48" font-size="28" font-weight="700">GOSTINKA_20_2 · C-01A · ВЕРТИКАЛЬНАЯ ПРОВЕРКА</text>
  <text x="42" y="76" font-size="15" fill="#697780">CONCEPT TEST ONLY · E-01 не менялась · высота помещения 2700 мм — заявленный параметр концепта</text>
+ <text x="42" y="98" font-size="13" font-weight="700" fill="#a14632">ИСТОРИЧЕСКИЙ ТЕСТ: ЗАКРЫВАЕМЫЕ СТВОРКИ РАБОЧЕГО МЕСТА ОТКЛОНЕНЫ ВЛАДЕЛЬЦЕМ 06.12.2026</text>
 </g>
 
 <!-- Kitchen elevation -->
@@ -155,7 +156,7 @@
 </g>
 <!-- closed facade state -->
 <g font-family="Arial,sans-serif">
- <text x="1080" y="180" font-size="18" font-weight="700" fill="#25343d">ЗАКРЫТОЕ СОСТОЯНИЕ</text>
+ <text x="1080" y="180" font-size="18" font-weight="700" fill="#25343d">ЗАКРЫТОЕ СОСТОЯНИЕ · ОТКЛОНЕНО</text>
  <text x="1080" y="201" font-size="11" fill="#6c7880">вид на фронт ниши · стол опущен</text>
  <rect x="1080" y="235" width="280" height="560" fill="#f2eee7" stroke="#34434b" stroke-width="2"/>
  <rect x="1080" y="235" width="140" height="560" fill="#d4c8b7" stroke="#8b765c" stroke-width="2"/>
