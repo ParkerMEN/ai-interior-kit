@@ -1,0 +1,165 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-ELEVATION-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_TEST_ONLY",
+  "source_model_changed": false,
+  "owner_approved": false,
+  "source_height": {
+    "value_mm": 2700,
+    "status": "OWNER_STATED_CONCEPT_PARAMETER",
+    "not_surveyed": true
+  },
+  "kitchen_elevation": {
+    "overall_width_mm": 2400,
+    "module_widths_mm": [
+      600,
+      600,
+      600,
+      600
+    ],
+    "floor_to_ceiling_mm": 2700,
+    "assumptions": {
+      "plinth_height_mm": 100,
+      "base_cabinet_body_range_mm": [
+        100,
+        860
+      ],
+      "countertop_range_mm": [
+        860,
+        900
+      ],
+      "microwave_niche_range_mm": [
+        1100,
+        1550
+      ],
+      "upper_storage_range_mm": [
+        1550,
+        2650
+      ],
+      "top_gap_mm": 50,
+      "upper_cabinet_depth_mm": 350
+    },
+    "modules": [
+      {
+        "id": "FRIDGE",
+        "width_mm": 600,
+        "role": "fridge niche",
+        "status": "ASSUMPTION",
+        "height_and_ventilation": "manufacturer/model not selected"
+      },
+      {
+        "id": "PREP",
+        "width_mm": 600,
+        "role": "base drawers and prep surface with microwave niche above",
+        "status": "ASSUMPTION"
+      },
+      {
+        "id": "HOB",
+        "width_mm": 600,
+        "role": "two-zone hob",
+        "status": "ASSUMPTION",
+        "hood_zone": "RESERVED_NOT_DIMENSIONED"
+      },
+      {
+        "id": "SINK",
+        "width_mm": 600,
+        "role": "sink base and upper storage",
+        "status": "ASSUMPTION"
+      }
+    ]
+  },
+  "workstation_plan_inherited": {
+    "rect_local_mm": [
+      2540,
+      1630,
+      3940,
+      2330
+    ],
+    "x_span_mm": 1400,
+    "y_span_mm": 700,
+    "east_wall_frontage_mm": 700,
+    "perpendicular_projection_from_east_wall_mm": 1400,
+    "chair_approach_rect_mm": [
+      1640,
+      1630,
+      2540,
+      2330
+    ],
+    "critical_orientation_issue": true
+  },
+  "monitor_calculation": {
+    "diagonal_inches": 27,
+    "assumed_aspect_ratio": "16:9",
+    "diagonal_mm": 685.8,
+    "nominal_visible_width_mm": 598,
+    "nominal_visible_height_mm": 336,
+    "wall_frontage_mm": 700,
+    "residual_width_mm": 102,
+    "residual_each_side_mm": 51,
+    "bezel_and_stand_included": false,
+    "note": "Derived geometry, not a selected monitor product."
+  },
+  "simultaneous_equipment_front_test": {
+    "laptop_envelope_mm": [
+      330,
+      230
+    ],
+    "laptop_dimensions_status": "ASSUMPTION",
+    "monitor_plus_laptop_width_mm": 928,
+    "frontage_mm": 700,
+    "side_by_side_fit": false,
+    "laptop_on_1400mm_depth": "NOT_TESTED"
+  },
+  "workstation_vertical_test": {
+    "desktop_top_min_z_mm": 720,
+    "desktop_top_max_z_mm": 1150,
+    "assumed_lift_travel_mm": 430,
+    "desktop_thickness_mm": 40,
+    "display_bottom_offset_above_desktop_mm": 330,
+    "monitor_top_min_z_mm": 1386,
+    "monitor_top_max_z_mm": 1816,
+    "upper_storage_bottom_z_mm": 2150,
+    "upper_storage_top_z_mm": 2650,
+    "ceiling_z_mm": 2700,
+    "monitor_to_upper_storage_gap_at_max_mm": 334,
+    "upper_storage_depth_mm": 300,
+    "all_values_status": "UNVERIFIED_ASSUMPTION_NOT_PRODUCT_DATA"
+  },
+  "concealment_test": {
+    "opening_width_mm": 700,
+    "proposed_panels": 2,
+    "panel_width_mm": 350,
+    "assumed_closed_envelope_z_mm": [
+      650,
+      2050
+    ],
+    "closure_only_when_desk_at_minimum": true,
+    "fold_and_parking_mechanism": "CONCEPT_ONLY_NOT_TESTED",
+    "open_closed_clearance": "NOT_TESTED"
+  },
+  "services": {
+    "computer": "fixed open ventilated side shelf, dimensions not assigned",
+    "ups": "fixed open shelf, dimensions and airflow not checked",
+    "router": "service shelf, exact position not assigned",
+    "ethernet": "direct wired route required by owner; location not assigned",
+    "power": "not assigned",
+    "cable_movement": "flexible service loop required for full assumed 430mm desk stroke; route not designed",
+    "equipment_fit_verified": false,
+    "ventilation_verified": false
+  },
+  "checks": {
+    "ceiling_height_supports_schematic_elevation": true,
+    "kitchen_upper_storage_floor_footprint_added": false,
+    "nominal_monitor_visible_area_fits_700mm_frontage": true,
+    "monitor_plus_assumed_laptop_side_by_side_fits_700mm_frontage": false,
+    "table_orientation_verified": false,
+    "desk_mechanism_verified": false,
+    "concealment_verified": false,
+    "pc_ups_ventilation_verified": false,
+    "cable_route_verified": false
+  },
+  "next_required_test": "Compare current and 90-degree rotated desk orientations in plan; re-check kitchen operational strip, chair area, sofa, sports zone, balcony door sector and guest mattress before detailed elevation.",
+  "registers_unchanged": true
+}

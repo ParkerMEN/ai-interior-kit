@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1260" viewBox="0 0 1500 1260">
+<title>GOSTINKA_20_2 — C-01A vertical concept test</title>
+<desc>Concept-only kitchen elevation, workstation elevation and workstation section. All non-source dimensions are assumptions. Critical desk orientation issue is shown explicitly.</desc>
+<defs>
+ <pattern id="unknown" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10 L10 0" stroke="#9674a8" stroke-width="1" opacity=".45"/></pattern>
+ <pattern id="services" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0 L10 10" stroke="#6b8992" stroke-width="1" opacity=".5"/></pattern>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#52616b"/></marker>
+</defs>
+<rect width="1500" height="1260" fill="#fbfbfa"/>
+<g font-family="Arial,sans-serif" fill="#25343d">
+ <text x="42" y="48" font-size="28" font-weight="700">GOSTINKA_20_2 · C-01A · ВЕРТИКАЛЬНАЯ ПРОВЕРКА</text>
+ <text x="42" y="76" font-size="15" fill="#697780">CONCEPT TEST ONLY · E-01 не менялась · высота помещения 2700 мм — заявленный параметр концепта</text>
+</g>
+
+<!-- Kitchen elevation -->
+<g font-family="Arial,sans-serif" fill="#25343d">
+ <text x="55" y="120" font-size="20" font-weight="700">K-E01 · РАЗВЁРТКА КУХНИ · 2400 мм</text>
+ <text x="55" y="143" font-size="12" fill="#6c7880">Условные уровни: цоколь 100 · столешница 900 · верх секций 2650 мм</text>
+</g>
+<g transform="translate(75 175)">
+ <!-- scale 0.23 px/mm; floor y=621 -->
+ <rect x="0" y="0" width="552" height="621" fill="#fff" stroke="#263640" stroke-width="2"/>
+ <line x1="0" y1="621" x2="552" y2="621" stroke="#263640" stroke-width="3"/>
+ <!-- module divisions -->
+ <line x1="138" y1="0" x2="138" y2="621" stroke="#9aa5ab" stroke-dasharray="5 4"/>
+ <line x1="276" y1="0" x2="276" y2="621" stroke="#9aa5ab" stroke-dasharray="5 4"/>
+ <line x1="414" y1="0" x2="414" y2="621" stroke="#9aa5ab" stroke-dasharray="5 4"/>
+ <!-- fridge and upper cubby -->
+ <rect x="4" y="138" width="130" height="460" fill="#b8c3c6" stroke="#34434b" stroke-width="2"/>
+ <rect x="4" y="12" width="130" height="126" fill="#d9d1c4" stroke="#34434b" stroke-width="2"/>
+ <text x="69" y="365" font-size="15" text-anchor="middle" fill="#26343d">ХОЛОД.</text>
+ <text x="69" y="82" font-size="12" text-anchor="middle" fill="#26343d">верхнее</text>
+ <text x="69" y="97" font-size="12" text-anchor="middle" fill="#26343d">хранение</text>
+ <!-- base cabinets modules 2-4 -->
+ <rect x="142" y="414" width="404" height="184" fill="#d9d0c2" stroke="#34434b" stroke-width="2"/>
+ <line x1="280" y1="414" x2="280" y2="598" stroke="#8b8175" stroke-width="2"/>
+ <line x1="418" y1="414" x2="418" y2="598" stroke="#8b8175" stroke-width="2"/>
+ <rect x="0" y="414" width="552" height="9" fill="#8b7963" stroke="#34434b" stroke-width="1"/>
+ <rect x="0" y="598" width="552" height="23" fill="#a7a49c" stroke="#34434b" stroke-width="1"/>
+ <!-- prep upper cabinet and microwave niche -->
+ <rect x="142" y="12" width="130" height="242" fill="#e0d8cb" stroke="#34434b" stroke-width="2"/>
+ <rect x="148" y="265" width="118" height="103" fill="url(#unknown)" stroke="#8b6ca0" stroke-width="2" stroke-dasharray="6 4"/>
+ <text x="207" y="306" font-size="12" text-anchor="middle" fill="#4c3e56">НИША</text>
+ <text x="207" y="322" font-size="12" text-anchor="middle" fill="#4c3e56">СВЧ</text>
+ <text x="207" y="338" font-size="10" text-anchor="middle" fill="#4c3e56">модель не выбрана</text>
+ <!-- hob zone reserved -->
+ <rect x="280" y="90" width="130" height="278" fill="url(#unknown)" stroke="#8b6ca0" stroke-width="2" stroke-dasharray="7 5"/>
+ <text x="345" y="220" font-size="12" text-anchor="middle" fill="#4c3e56">ЗОНА</text>
+ <text x="345" y="236" font-size="12" text-anchor="middle" fill="#4c3e56">ВЫТЯЖКИ</text>
+ <text x="345" y="254" font-size="10" text-anchor="middle" fill="#4c3e56">не назначена</text>
+ <!-- sink upper -->
+ <rect x="418" y="12" width="130" height="356" fill="#d7e0dc" stroke="#34434b" stroke-width="2"/>
+ <!-- countertop details -->
+ <line x1="0" y1="414" x2="552" y2="414" stroke="#34434b" stroke-width="4"/>
+ <g font-size="10" fill="#25343d" text-anchor="middle">
+  <text x="69" y="645">600 · ХОЛОД.</text>
+  <text x="207" y="645">600 · ПОДГОТОВКА</text>
+  <text x="345" y="645">600 · ПАНЕЛЬ</text>
+  <text x="483" y="645">600 · МОЙКА</text>
+ </g>
+ <g stroke="#52616b" stroke-width="1" fill="none">
+  <line x1="-12" y1="0" x2="-12" y2="621"/>
+  <line x1="-18" y1="0" x2="-6" y2="0"/>
+  <line x1="-18" y1="621" x2="-6" y2="621"/>
+ </g>
+</g>
+<g font-family="Arial,sans-serif" fill="#56646d" font-size="11">
+ <text x="75" y="850">Все верхние фасады/ниши показаны условно. Над панелью оставить незаполненную зону до выбора вытяжки и проверки паспортных расстояний.</text>
+ <text x="75" y="868">Глубина верхнего хранения 350 мм и ниша СВЧ 450 мм по высоте — тестовые допущения.</text>
+</g>
+
+<!-- Desk front elevation -->
+<g font-family="Arial,sans-serif" fill="#25343d">
+ <text x="720" y="120" font-size="20" font-weight="700">W-E01 · ФРОНТ ПО ВОСТОЧНОЙ СТЕНЕ</text>
+ <text x="720" y="143" font-size="12" fill="#8a552e">Фактическая ширина фасада в L-02 — 700 мм, не 1400 мм</text>
+</g>
+<g transform="translate(790 175)">
+ <!-- scale .22: 700 wide, 2700 high -->
+ <rect x="0" y="0" width="154" height="594" fill="#fff" stroke="#263640" stroke-width="2"/>
+ <rect x="0" y="11" width="154" height="110" fill="#d9d1c4" stroke="#34434b" stroke-width="2"/>
+ <text x="77" y="55" text-anchor="middle" font-size="10" fill="#26343d">ВЕРХНИЙ</text>
+ <text x="77" y="69" text-anchor="middle" font-size="10" fill="#26343d">ШКАФ</text>
+ <!-- low monitor -->
+ <rect x="12" y="289" width="132" height="74" fill="#b8c9d0" stroke="#365360" stroke-width="2"/>
+ <text x="78" y="324" font-size="10" text-anchor="middle" fill="#26343d">МОНИТОР</text>
+ <text x="78" y="338" font-size="9" text-anchor="middle" fill="#26343d">27″ / 16:9</text>
+ <!-- high monitor ghost -->
+ <rect x="12" y="194" width="132" height="74" fill="none" stroke="#365360" stroke-width="2" stroke-dasharray="6 4"/>
+ <text x="78" y="225" font-size="9" text-anchor="middle" fill="#365360">экран при</text>
+ <text x="78" y="238" font-size="9" text-anchor="middle" fill="#365360">верхнем столе</text>
+ <!-- desk low and high -->
+ <rect x="0" y="436" width="154" height="9" fill="#8b7963" stroke="#34434b"/>
+ <rect x="0" y="342" width="154" height="8" fill="none" stroke="#8b7963" stroke-width="2" stroke-dasharray="5 4"/>
+ <line x1="18" y1="445" x2="18" y2="575" stroke="#7b8589" stroke-width="4"/>
+ <line x1="136" y1="445" x2="136" y2="575" stroke="#7b8589" stroke-width="4"/>
+ <!-- folded concealment panels -->
+ <rect x="-49" y="145" width="45" height="290" fill="#e0d8cb" stroke="#8b765c" stroke-width="2"/>
+ <rect x="158" y="145" width="45" height="290" fill="#e0d8cb" stroke="#8b765c" stroke-width="2"/>
+ <text x="-27" y="132" font-size="9" text-anchor="middle" fill="#6c5b49">створка</text>
+ <text x="181" y="132" font-size="9" text-anchor="middle" fill="#6c5b49">створка</text>
+ <!-- service rack -->
+ <rect x="7" y="478" width="140" height="96" fill="url(#services)" stroke="#54717a" stroke-width="1.5" stroke-dasharray="5 3"/>
+ <text x="77" y="510" font-size="9" text-anchor="middle" fill="#304e57">ОТКРЫТАЯ</text>
+ <text x="77" y="523" font-size="9" text-anchor="middle" fill="#304e57">СЕРВИСНАЯ</text>
+ <text x="77" y="536" font-size="9" text-anchor="middle" fill="#304e57">ПОЛКА</text>
+ <text x="77" y="550" font-size="8" text-anchor="middle" fill="#304e57">ПК / UPS</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="11" fill="#56646d">
+ <text x="720" y="820">27″ 16:9: расчётная видимая ширина ≈598 мм; остаётся ≈51 мм с каждой стороны.</text>
+ <text x="720" y="838">Ноутбук рядом по фронту не помещается; размещение в глубину 1400 мм ещё не проверено.</text>
+ <text x="720" y="856">Створки, полка и ход стола — условные, механика и вентиляция не проверены.</text>
+</g>
+
+<!-- section across depth -->
+<g font-family="Arial,sans-serif" fill="#25343d">
+ <text x="55" y="930" font-size="20" font-weight="700">S-E01 · РАЗРЕЗ ПО ГЛУБИНЕ ТЕКУЩЕГО СТОЛА</text>
+ <text x="55" y="953" font-size="12" fill="#6c7880">По координатам L-02: 1400 мм глубина столешницы + 900 мм тестовая зона кресла = 2300 мм</text>
+</g>
+<g transform="translate(105 980)">
+ <!-- floor and wall, scale .35 horizontal and .18 vertical -->
+ <line x1="0" y1="150" x2="910" y2="150" stroke="#263640" stroke-width="3"/>
+ <line x1="910" y1="-12" x2="910" y2="150" stroke="#263640" stroke-width="5"/>
+ <text x="910" y="-24" text-anchor="end" font-size="11" fill="#56646d">ВОСТОЧНАЯ СТЕНА</text>
+ <!-- worktop body depth 1400 (490px) -->
+ <rect x="315" y="20" width="490" height="7" fill="#8b7963" stroke="#34434b" stroke-width="1"/>
+ <rect x="315" y="97" width="490" height="7" fill="none" stroke="#8b7963" stroke-width="2" stroke-dasharray="6 4"/>
+ <!-- monitor close to wall edge, nominal -->
+ <rect x="770" y="-45" width="26" height="65" fill="#b8c9d0" stroke="#365360" stroke-width="1.5"/>
+ <line x1="782" y1="20" x2="782" y2="27" stroke="#365360" stroke-width="2"/>
+ <!-- monitor arm adjustment -->
+ <path d="M760 5 Q720 -12 700 8" stroke="#365360" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+ <!-- service loop -->
+ <path d="M640 27 C620 56 660 70 640 97" fill="none" stroke="#54717a" stroke-width="2.5" stroke-dasharray="5 3"/>
+ <!-- fixed equipment shelf below -->
+ <rect x="770" y="55" width="120" height="82" fill="url(#services)" stroke="#54717a" stroke-width="1.5" stroke-dasharray="5 3"/>
+ <text x="830" y="84" text-anchor="middle" font-size="10" fill="#304e57">ПК / UPS</text>
+ <text x="830" y="98" text-anchor="middle" font-size="8" fill="#304e57">открытая полка</text>
+ <!-- chair-zone indication -->
+ <rect x="0" y="142" width="315" height="8" fill="#d4c4a9" stroke="#946c37" stroke-width="1"/>
+ <text x="157" y="131" text-anchor="middle" font-size="11" fill="#7d5b30">зона кресла / подход 900 мм</text>
+ <text x="560" y="125" text-anchor="middle" font-size="11" fill="#56646d">столешница 1400 мм в глубину</text>
+ <text x="560" y="142" text-anchor="middle" font-size="9" fill="#8a552e">не переинтерпретировать как ширину 1400 мм вдоль стены</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#56646d" font-size="11">
+ <text x="55" y="1164">Служебная полка и гибкий кабельный запас показаны схематично; габариты, зазоры, нагрузка и точки крепления не назначены.</text>
+ <text x="55" y="1182">Закрывать фасад — только при нижнем положении столешницы и убранной периферии; створки требуют отдельной проверки траектории.</text>
+ <text x="55" y="1224" font-size="12" fill="#8a552e">КРИТИЧЕСКАЯ ПОМЕТКА: фронт 700 мм / глубина 1400 мм — геометрия L-02. Сравнить с поворотом стола на 90° прежде, чем фиксировать встроенный шкаф.</text>
+</g>
+</svg>
