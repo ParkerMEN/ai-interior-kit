@@ -3,7 +3,7 @@
   "model": "E-01",
   "artifact_id": "VARIANT-C-H01-CPU-D025-STATIC-FIT-TEST-01",
   "date": "2026-12-06",
-  "status": "PLAN_ONLY_FRAME_ENVELOPE_INSIDE_DESK_POLYGON_MECHANICAL_FIT_UNVERIFIED",
+  "status": "SUPERSEDED_AS_CASE_FIT_PROOF_CORRECTED_BY_COMPATIBILITY_REVIEW_02",
   "owner_approved": false,
   "apartment_yaml_changed": false,
   "geometry_coordinates_changed": false,
@@ -130,5 +130,9 @@
       "title": "LOQ Tower 26ADR10 PSREF",
       "url": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
     }
-  ]
+  ],
+  "superseded_by": "VARIANT_C_H01_CPU_D025_COMPATIBILITY_REVIEW_02.md",
+  "prior_interpretation_valid_for_case_fit": false,
+  "prior_44_5mm_case_overhang_claim": "WITHDRAWN_INVALID_INFERENCE",
+  "note": "The 360mm, 280mm and 25mm drawing labels are local component dimensions/offsets; they are not a complete case-size limit or a confirmed full 3D holder envelope. The former 360x280mm rectangular envelope is illustrative only."
 }
