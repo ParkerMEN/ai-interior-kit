@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="980" viewBox="0 0 1380 980">
+<title>GOSTINKA_20_2 — проверка места фиксированной открытой полки UPS и роутера</title>
+<desc>Плановая схема существующих ограничений R90-700N. Южный остаток 640 на 200 миллиметров выделен как геометрический остаток, не подтверждённое место для оборудования. Подтверждённое положение полки не назначено.</desc>
+<defs>
+ <pattern id="doorHatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+  <line x1="0" y1="0" x2="0" y2="9" stroke="#b37c62" stroke-width="2"/>
+ </pattern>
+ <pattern id="remainderHatch" width="10" height="10" patternUnits="userSpaceOnUse">
+  <path d="M0 10 L10 0" stroke="#bd8a44" stroke-width="1.5"/>
+ </pattern>
+ <style>
+  .head{font:700 28px Arial,sans-serif;fill:#25343d}
+  .sub{font:15px Arial,sans-serif;fill:#65757d}
+  .room{fill:#fff;stroke:#50616a;stroke-width:3}
+  .kitchen{fill:#dce7e6;stroke:#6f8b8b;stroke-width:2}
+  .kstrip{fill:#edf3f1;stroke:#8ba3a0;stroke-width:1.6;stroke-dasharray:7 5}
+  .sofa{fill:#e2e0dc;stroke:#8d8a82;stroke-width:2}
+  .sport{fill:#e6eadb;stroke:#85956c;stroke-width:2}
+  .chair{fill:#e0eaf0;stroke:#648297;stroke-width:2;stroke-dasharray:8 5}
+  .desk{fill:#b9d0dc;stroke:#52758a;stroke-width:3}
+  .door{fill:url(#doorHatch);stroke:#b37c62;stroke-width:1.5;stroke-dasharray:6 4}
+  .remainder{fill:url(#remainderHatch);stroke:#b47a2c;stroke-width:3}
+  .label{font:700 14px Arial,sans-serif;fill:#354750}
+  .small{font:12px Arial,sans-serif;fill:#5e6f77}
+  .notehead{font:700 19px Arial,sans-serif;fill:#304650}
+  .notetext{font:14px Arial,sans-serif;fill:#394b53}
+  .warn{fill:#fbf1e7;stroke:#ba8559;stroke-width:1.5}
+  .muted{fill:#f1f3f2;stroke:#cad0d1;stroke-width:1.4}
+ </style>
+</defs>
+<rect width="1380" height="980" fill="#fafaf8"/>
+<text x="48" y="52" class="head">GOSTINKA_20_2 · ФИКСИРОВАННАЯ ОТКРЫТАЯ ПОЛКА UPS / ROUTER</text>
+<text x="48" y="80" class="sub">R90-700N · ПЛАНОВОЕ ЗОНИРОВАНИЕ · НЕ МЕСТО УСТАНОВКИ · НЕ В МАСШТАБЕ ДЛЯ МОНТАЖА</text>
+
+<rect x="100" y="140" width="788" height="646" class="room"/>
+<text x="112" y="164" class="small">СТУДИЯ 3940 × 3230 мм · локальные координаты X вправо / Y вниз</text>
+
+<rect x="408" y="140" width="480" height="120" class="kitchen"/>
+<text x="640" y="190" text-anchor="middle" class="label">КУХНЯ 2400 × 600</text>
+<rect x="408" y="260" width="480" height="180" class="kstrip"/>
+<text x="648" y="355" text-anchor="middle" class="label">ОПЕРАЦИОННАЯ ПОЛОСА КУХНИ</text>
+
+<rect x="170" y="140" width="180" height="166" class="door"/>
+<text x="260" y="214" text-anchor="middle" class="small">D-ROOM</text>
+<text x="260" y="232" text-anchor="middle" class="small">bbox</text>
+
+<rect x="100" y="346" width="290" height="440" rx="8" class="sofa"/>
+<text x="245" y="558" text-anchor="middle" class="label">ДИВАН</text>
+<text x="245" y="580" text-anchor="middle" class="small">раскрытый тест</text>
+
+<rect x="398" y="440" width="160" height="300" class="sport"/>
+<text x="478" y="570" text-anchor="middle" class="label">СПОРТ</text>
+<text x="478" y="592" text-anchor="middle" class="small">800 × 1500</text>
+
+<rect x="568" y="466" width="180" height="280" class="chair"/>
+<text x="654" y="600" text-anchor="middle" class="label">ПОДХОД</text>
+<text x="654" y="621" text-anchor="middle" class="small">КРЕСЛА</text>
+<rect x="628" y="520" width="120" height="120" rx="20" fill="#b9c9d2" stroke="#52758a" stroke-width="2"/>
+<text x="688" y="585" text-anchor="middle" class="small">кресло</text>
+<path d="M748 466 L888 466 L888 746 L760 746 L760 676 L748 676 Z" class="desk"/>
+<text x="826" y="575" text-anchor="middle" class="label">СТОЛ</text>
+<text x="826" y="597" text-anchor="middle" class="small">R90-700N</text>
+
+<rect x="600" y="676" width="160" height="110" class="door"/>
+<text x="680" y="720" text-anchor="middle" class="small">D-BALCONY</text>
+<text x="680" y="738" text-anchor="middle" class="small">bbox</text>
+
+<rect x="760" y="746" width="128" height="40" class="remainder"/>
+<path d="M888 766 L920 792" fill="none" stroke="#b47a2c" stroke-width="2"/>
+<text x="925" y="796" class="label">640 × 200 мм</text>
+<text x="925" y="815" class="small">0,128 м² · остаток, не fit</text>
+
+<path d="M110 842 L210 842 M110 836 L110 848 M210 836 L210 848" stroke="#586a72" stroke-width="2"/>
+<text x="160" y="864" text-anchor="middle" class="small">500 мм</text>
+<path d="M70 196 L70 150 M64 158 L70 150 L76 158" fill="none" stroke="#586a72" stroke-width="2"/>
+<text x="70" y="137" text-anchor="middle" class="small">С</text>
+
+<rect x="970" y="126" width="370" height="178" rx="10" class="warn"/>
+<text x="992" y="160" class="notehead">Результат проверки</text>
+<text x="992" y="193" class="notetext">Координата фиксированной полки</text>
+<text x="992" y="215" class="notetext">UPS / роутера не назначена.</text>
+<text x="992" y="253" class="notetext">640 × 200 мм — только плановый</text>
+<text x="992" y="275" class="notetext">остаток; габариты и зазоры неизвестны.</text>
+
+<text x="970" y="350" class="notehead">Легенда</text>
+<rect x="972" y="370" width="22" height="18" class="kitchen"/><text x="1006" y="384" class="notetext">Кухонный корпус</text>
+<rect x="972" y="402" width="22" height="18" class="kstrip"/><text x="1006" y="416" class="notetext">Рабочая полоса кухни</text>
+<rect x="972" y="434" width="22" height="18" class="sofa"/><text x="1006" y="448" class="notetext">Раскрытый диван, тест</text>
+<rect x="972" y="466" width="22" height="18" class="sport"/><text x="1006" y="480" class="notetext">Спортивная площадка</text>
+<rect x="972" y="498" width="22" height="18" class="chair"/><text x="1006" y="512" class="notetext">Зона подхода к креслу</text>
+<rect x="972" y="530" width="22" height="18" class="desk"/><text x="1006" y="544" class="notetext">Стол R90-700N</text>
+<rect x="972" y="562" width="22" height="18" class="door"/><text x="1006" y="576" class="notetext">Bounding box двери</text>
+<rect x="972" y="594" width="22" height="18" class="remainder"/><text x="1006" y="608" class="notetext">Юго-восточный остаток</text>
+
+<rect x="970" y="650" width="370" height="176" rx="10" class="muted"/>
+<text x="992" y="684" class="notehead">Что не подтверждено</text>
+<text x="992" y="715" class="notetext">• габариты UPS, роутера и полки;</text>
+<text x="992" y="740" class="notetext">• розетки и ввод Ethernet;</text>
+<text x="992" y="765" class="notetext">• вентиляция и сервисные зазоры;</text>
+<text x="992" y="790" class="notetext">• настенное крепление и высота.</text>
+
+<text x="48" y="930" class="sub">Прямоугольники дверей — ограничители по плану, не точная геометрия дуг. Схема не назначает полку и не разрешает монтаж.</text>
+</svg>
