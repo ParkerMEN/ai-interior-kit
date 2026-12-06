@@ -122,7 +122,10 @@
     "ventilation_service_fit": "UNVERIFIED_FOR_BOTH",
     "purchase_approved": false,
     "installation_approved": false,
-    "svc_a_f_coordinate_assigned": false
+    "svc_a_f_coordinate_assigned": false,
+    "owner_decision_id": "DEC-G20-PC-STAND-001",
+    "owner_disposition": "RETAIN_BOTH_EQUAL_CONDITIONAL",
+    "leader": null
   },
   "protected_files_must_remain_unchanged": [
     "projects/GOSTINKA_20_2/apartment.yaml",
@@ -348,9 +351,10 @@
       "purchase_approved": false,
       "installation_approved": false,
       "svc_a_f_coordinate_assigned": false,
-      "owner_gate": "RETAIN_BOTH_EQUAL_OR_EXCLUDE_ONE_FROM_CONCEPT",
-      "note": "This is a technical evidence matrix, not an owner decision or safety assessment."
+      "owner_gate": "OWNER_CONFIRMED_RETAIN_BOTH_EQUAL_CONDITIONAL",
+      "note": "This is a technical evidence matrix, not an owner decision or safety assessment.",
+      "owner_decision_id": "DEC-G20-PC-STAND-001"
     },
-    "next_action": "OWNER_DISPOSITION_OF_TWO_CANDIDATE_SHORTLIST"
+    "next_action": "CONTINUE_CONCEPT_COORDINATION_WITH_BOTH_EQUAL_CONDITIONAL_CANDIDATES; FIT_PASS_AND_INSTALLATION_GATES_REMAIN_OPEN"
   }
 }
