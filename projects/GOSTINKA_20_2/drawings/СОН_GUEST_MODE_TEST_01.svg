@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="660" viewBox="0 0 940 660">
+<title>GOSTINKA_20_2 — гостевой ночной режим SLEEP-01</title>
+<desc>Тестовый план одновременного раскрытия основного дивана-кровати 2200x1450 и гостевого надувного матраса 1200x1900 мм. Показаны общий проход 540 мм, перекрытие рабочей полосы кухни, стол, зона рабочего кресла и сектора открывания дверей. Не является утверждённой планировкой.</desc>
+<defs>
+ <clipPath id="roomclip"><rect x="0" y="0" width="3940" height="3230"/></clipPath>
+ <pattern id="kfront" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10 L10 0" stroke="#b18432" stroke-width="1" opacity=".35"/></pattern>
+ <pattern id="chair" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0 L10 10" stroke="#477c9a" stroke-width="1" opacity=".35"/></pattern>
+ <style>
+ .hdr{font:700 20px Arial,sans-serif;fill:#26343d}.sub{font:12px Arial,sans-serif;fill:#63717a}
+ .lab{font:700 100px Arial,sans-serif;fill:#26343d;text-anchor:middle}.sm{font:80px Arial,sans-serif;fill:#26343d;text-anchor:middle}
+ </style>
+</defs>
+<rect width="940" height="660" fill="#fff"/>
+<text x="30" y="34" class="hdr">GOSTINKA_20_2 · SLEEP GUEST MODE 01</text>
+<text x="30" y="56" class="sub">Сценарий G3: матрас 1200×1900 мм · локальная система E-01 · CONCEPT ONLY</text>
+<g transform="translate(80 105) scale(.145)">
+ <rect x="0" y="0" width="3940" height="3230" fill="#f8f8f5" stroke="#26343d" stroke-width="24"/>
+ <g clip-path="url(#roomclip)">
+  <rect x="1540" y="0" width="2400" height="600" fill="#d8c6a9" stroke="#725f44" stroke-width="20"/>
+  <text x="2740" y="300" class="lab">КУХНЯ</text>
+  <rect x="1540" y="600" width="2400" height="900" fill="url(#kfront)" stroke="#a77c2d" stroke-width="16" stroke-dasharray="60 40"/>
+  <text x="2740" y="1090" class="lab" fill="#936e27">РАБОЧИЙ</text>
+  <text x="2740" y="1190" class="sm" fill="#936e27">ФРОНТ</text>
+  <path d="M350 -70 L1250 -70 A900 900 0 0 1 350 830 Z" fill="#d77763" fill-opacity=".12" stroke="#ae5546" stroke-width="14" stroke-dasharray="50 30"/>
+  <path d="M3300 3480 L2500 3480 A800 800 0 0 1 3300 2680 Z" fill="#d77763" fill-opacity=".12" stroke="#ae5546" stroke-width="14" stroke-dasharray="50 30"/>
+  <rect x="0" y="850" width="2200" height="1450" rx="20" fill="#b9a58e" stroke="#715d47" stroke-width="22"/>
+  <text x="1100" y="1500" class="lab">ОСНОВНОЕ</text>
+  <text x="1100" y="1620" class="sm">2200×1450</text>
+  <rect x="2200" y="600" width="540" height="1900" fill="#92b89a" fill-opacity=".55" stroke="#47764e" stroke-width="18" stroke-dasharray="55 35"/>
+  <text x="2470" y="1550" class="lab" transform="rotate(-90 2470 1550)">ПРОХОД 540</text>
+  <rect x="2740" y="600" width="1200" height="1900" rx="18" fill="#8ba9c2" stroke="#426d8c" stroke-width="22"/>
+  <text x="3340" y="1430" class="lab">ГОСТЕВОЙ</text>
+  <text x="3340" y="1550" class="sm">1200×1900</text>
+  <rect x="0" y="1400" width="1400" height="900" fill="url(#chair)" stroke="#477c9a" stroke-width="16" stroke-dasharray="55 35"/>
+  <text x="700" y="1800" class="sm">КРЕСЛО</text>
+  <rect x="0" y="2300" width="1400" height="700" fill="#839eac" stroke="#466674" stroke-width="22"/>
+  <text x="700" y="2640" class="lab">СТОЛ</text>
+  <text x="700" y="2750" class="sm">1400×700</text>
+ </g>
+</g>
+<g font-family="Arial,sans-serif" fill="#35424b">
+ <rect x="30" y="590" width="16" height="16" fill="#d8c6a9" stroke="#725f44"/><text x="54" y="603" font-size="12">кухонная мебель, корпуса не перекрыты</text>
+ <rect x="330" y="590" width="16" height="16" fill="url(#kfront)" stroke="#a77c2d"/><text x="354" y="603" font-size="12">рабочий фронт кухни частично блокируется</text>
+ <rect x="30" y="618" width="16" height="16" fill="#92b89a" stroke="#47764e"/><text x="54" y="631" font-size="12">общий проход между спальными местами 540 мм</text>
+ <rect x="390" y="618" width="16" height="16" fill="url(#chair)" stroke="#477c9a"/><text x="414" y="631" font-size="12">зона кресла недоступна при раскрытом диване</text>
+</g>
+</svg>
