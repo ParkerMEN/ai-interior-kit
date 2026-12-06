@@ -154,7 +154,10 @@
     "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/parts/display/compatible",
     "https://www.tooq.com/product_pdf.php?id=1764",
     "https://tooq.com/repository/products_drivers/UMCS0024-B_PRESENTACION_PDF-ES.pdf",
-    "https://www.techly.com/universal-support-for-pc-case-tower-with-wheels.html"
+    "https://www.techly.com/universal-support-for-pc-case-tower-with-wheels.html",
+    "https://www.techly.com/amfilerating/file/download/file_id/10326/",
+    "https://www.techly.com/amfilerating/file/download/file_id/14880/",
+    "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.PDF?v=b480f852-25e0-4b3b-add6-3995e17613a8#page=7"
   ],
   "manufacturer_document_review": {
     "checked_on": "2026-12-06",
@@ -374,7 +377,13 @@
           "strap_contour_mm": 1284.2,
           "strap_contour_limit_mm": 1460,
           "strap_contour_margin_mm": 175.8,
-          "result": "NUMERIC_SCREEN_ONLY_WITH_DOCUMENTATION_CONFLICT_ON_WIDTH"
+          "result": "NUMERIC_SCREEN_ONLY_WITH_DOCUMENTATION_CONFLICT_ON_WIDTH",
+          "strap_contour_required_mm": 1284.2,
+          "strap_contour_headroom_mm": 175.8,
+          "width_plus_height_limit_mm": 730,
+          "pc_width_plus_height_mm": 642.1,
+          "width_height_sum_headroom_mm": 87.9,
+          "maximum_height_at_205mm_width_mm": 525
         },
         "load_screen": {
           "pc_mass_kg_approx": 10.5,
@@ -418,5 +427,80 @@
     "open_technical_conflict_ids": [
       "CON-G20-007"
     ]
+  },
+  "additional_public_source_recheck": {
+    "checked_on": "2026-12-06",
+    "techly_ica_cs61": {
+      "official_datasheet": "https://www.techly.com/amfilerating/file/download/file_id/10326/",
+      "official_manual": "https://www.techly.com/amfilerating/file/download/file_id/14880/",
+      "width_height_relation_examples_mm": [
+        {
+          "pc_width_mm": 80,
+          "maximum_height_mm": 650
+        },
+        {
+          "pc_width_mm": 700,
+          "maximum_height_mm": 30
+        }
+      ],
+      "strap_contour_formula": "2 * (width + height) <= 1460 mm",
+      "lenovo_dimensions_mm_wdh": [
+        205,
+        404.5,
+        437.1
+      ],
+      "calculation": {
+        "width_plus_height_limit_mm": 730,
+        "lenovo_width_plus_height_mm": 642.1,
+        "combined_sum_headroom_mm": 87.9,
+        "max_height_at_lenovo_width_mm": 525,
+        "lenovo_height_headroom_under_combined_limit_mm": 87.9,
+        "required_strap_contour_mm": 1284.2,
+        "strap_contour_limit_mm": 1460,
+        "strap_contour_headroom_mm": 175.8
+      },
+      "numeric_result": "PASS_ONLY_FOR_MANUFACTURER_STRAP_CONTOUR_FORMULA",
+      "physical_strap_route_and_contact": "UNVERIFIED",
+      "width_documentation_conflict_id": "CON-G20-007",
+      "manual_cover_width_range_mm": [
+        120,
+        212
+      ],
+      "official_datasheet_width_range_mm": [
+        80,
+        700
+      ],
+      "floor_drawing_local_dimensions_mm": [
+        360,
+        280,
+        40,
+        25
+      ],
+      "full_external_footprint_with_casters": "UNVERIFIED",
+      "caster_swivel_envelope": "UNVERIFIED"
+    },
+    "lenovo_psref_family_image": {
+      "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.PDF?v=b480f852-25e0-4b3b-add6-3995e17613a8#page=7",
+      "page": 7,
+      "visible_footer_date": "2026-11-25",
+      "shows": "A horizontal product view with a ventilated panel and two visible fans",
+      "exact_sku_91DF0095MW_association": "NOT_ESTABLISHED",
+      "panel_orientation_and_airflow_role": "NOT_ESTABLISHED_FROM_THIS_FAMILY_ILLUSTRATION",
+      "vent_coordinates_or_dimensions": "NOT_PUBLISHED",
+      "use_as_dimensioned_contact_or_vent_drawing": false
+    },
+    "result": {
+      "newly_closed": "Techly width-height strap-contour numeric calculation only",
+      "still_unverified": [
+        "Techly physical pad contact and strap routing on Lenovo case",
+        "TooQ factory-feet alignment and physical support contact",
+        "Stability and centre-of-gravity position for both stands",
+        "Full caster envelope and swivel sweep for both stands",
+        "Full installed height and floor-to-case interface for both stands",
+        "Airflow and service clearance for exact Lenovo MTM 91DF0095MW",
+        "Final floor coordinate, feet/knee clearance and E7 650mm collision sweep"
+      ],
+      "fit_pass": "NOT_GRANTED"
+    }
   }
 }
