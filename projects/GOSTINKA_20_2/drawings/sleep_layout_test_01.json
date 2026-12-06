@@ -72,13 +72,15 @@
         2600
       ],
       "shared_aisle_mm": 340,
-      "kitchen_front_overlap_m2": 1.26,
-      "kitchen_front_overlap_percent": 58.33,
       "door_gap_mm": {
         "room_door_from_primary_bed": 20,
         "balcony_door_from_guest": 80
       },
-      "status": "FOOTPRINT_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT"
+      "status": "FOOTPRINT_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT",
+      "guest_mattress_kitchen_front_overlap_m2": 1.26,
+      "primary_bed_kitchen_front_overlap_m2": 0.429,
+      "combined_kitchen_front_overlap_m2": 1.689,
+      "combined_kitchen_front_overlap_percent": 78.19
     },
     {
       "id": "G2",
@@ -93,13 +95,15 @@
         2500
       ],
       "shared_aisle_mm": 440,
-      "kitchen_front_overlap_m2": 1.17,
-      "kitchen_front_overlap_percent": 54.17,
       "door_gap_mm": {
         "room_door_from_primary_bed": 20,
         "balcony_door_from_guest": 180
       },
-      "status": "FOOTPRINT_ONLY; TIGHT_AISLE; TWO_PERSON_SIZE_UNVERIFIED"
+      "status": "FOOTPRINT_ONLY; TIGHT_AISLE; TWO_PERSON_SIZE_UNVERIFIED",
+      "guest_mattress_kitchen_front_overlap_m2": 1.17,
+      "primary_bed_kitchen_front_overlap_m2": 0.429,
+      "combined_kitchen_front_overlap_m2": 1.599,
+      "combined_kitchen_front_overlap_percent": 74.03
     },
     {
       "id": "G3",
@@ -114,13 +118,15 @@
         2500
       ],
       "shared_aisle_mm": 540,
-      "kitchen_front_overlap_m2": 1.08,
-      "kitchen_front_overlap_percent": 50,
       "door_gap_mm": {
         "room_door_from_primary_bed": 20,
         "balcony_door_from_guest": 180
       },
-      "status": "FOOTPRINT_ONLY; BETTER_AISLE; TWO_PERSON_SIZE_UNVERIFIED"
+      "status": "FOOTPRINT_ONLY; BETTER_AISLE; TWO_PERSON_SIZE_UNVERIFIED",
+      "guest_mattress_kitchen_front_overlap_m2": 1.08,
+      "primary_bed_kitchen_front_overlap_m2": 0.429,
+      "combined_kitchen_front_overlap_m2": 1.509,
+      "combined_kitchen_front_overlap_percent": 69.86
     }
   ],
   "checks": {
@@ -133,12 +139,12 @@
     "all_guest_mattresses_avoid_exact_tested_door_sectors": true
   },
   "night_mode_effects": {
-    "kitchen": "Guest mattress blocks 50-58% of the assumed 2400x900 mm kitchen front-operating strip. Full cooking and sink access are restricted while inflated.",
+    "kitchen": "In original G1-G3 SLEEP-01, guest mattress alone blocks 50.00-58.33% of the assumed 2400x900 mm kitchen front-operating strip. The main open sofa also blocks 0.429 m2. Combined sleeping surfaces therefore block 1.509-1.689 m2, or 69.86-78.19%. Kitchen cabinet bodies do not overlap, but full access to the operating strip is substantially restricted.",
     "work": "Desk body does not overlap the beds, but its test chair zone overlaps the open primary bed by 1.26 m2. Desk use is unavailable while the bed is open; day-state depends on actual folded sofa dimensions.",
     "sport": "Sports zone is not considered available during guest-night mode.",
     "storage": "Mattress is assumed deflated and stored inside during daytime; storage location and volume not yet assigned."
   },
-  "conclusion": "Actual sofa-bed screening found Hovden Juby: manufacturer bed size 1400x2000 mm and unfolded outer envelope 2020x1440 mm. In the alternate SLEEP-01 desk position, Juby plus the smallest confirmed two-person mattress yields a 550 mm aisle, but overlaps 55.18% of the kitchen operating strip and 1.246 m2 of the chair zone; the bedroom door conservative bbox clearance is only 20 mm. With L-02 retained, a new 10 mm grid search found no non-overlapping pair for Juby and the 1910x1370 mm Bestway 67002 in either orientation. CON-G20-003 remains open; no sofa or mattress selected.",
+  "conclusion": "The original SLEEP-01 G1-G3 guest-only kitchen overlap figures undercount total obstruction because the main open sofa also overlaps 0.429 m2 of the kitchen operating strip. Combined sleeping surfaces block 69.86-78.19% of that strip. Manufacturer-backed guest airbed dimensions are 1910x1370, 1980x1370 and 2030x1520 mm. Hovden Arctic 140 is the most compact verified daytime sofa envelope (1400x770) with a 1400x2000 pocket-spring mattress and 2100 mm unfolded depth. Its folded day envelope can fit a west-wall position alongside L-02, but 10 mm grid search finds no simultaneous night placement with a real double airbed while L-02 remains fixed. In the alternate SLEEP-01 desk location a night pair exists with 470 mm aisle, but combined kitchen-strip blockage is 72.03% and the fixed chair zone is blocked even with the sofa folded. CON-G20-003 remains open; no sofa or guest mattress is selected.",
   "workstation_configuration": {
     "sleep_test_desk_rect_local_mm": [
       0,
@@ -321,10 +327,12 @@
           2510
         ],
         "shared_aisle_mm": 370,
-        "kitchen_front_overlap_m2": 1.233,
-        "kitchen_front_overlap_percent": 57.08,
         "door_clearance_status": "NOT_RECALCULATED",
-        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT"
+        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT",
+        "guest_mattress_kitchen_front_overlap_m2": 1.233,
+        "primary_bed_kitchen_front_overlap_m2": 0.312,
+        "combined_kitchen_front_overlap_m2": 1.545,
+        "combined_kitchen_front_overlap_percent": 71.53
       },
       {
         "model_id": "COLEMAN_MAXI_COMFORT_DOUBLE_2000039169",
@@ -335,10 +343,12 @@
           2580
         ],
         "shared_aisle_mm": 370,
-        "kitchen_front_overlap_m2": 1.233,
-        "kitchen_front_overlap_percent": 57.08,
         "door_clearance_status": "NOT_RECALCULATED",
-        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT"
+        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT",
+        "guest_mattress_kitchen_front_overlap_m2": 1.233,
+        "primary_bed_kitchen_front_overlap_m2": 0.312,
+        "combined_kitchen_front_overlap_m2": 1.545,
+        "combined_kitchen_front_overlap_percent": 71.53
       },
       {
         "model_id": "BESTWAY_67003",
@@ -349,10 +359,12 @@
           2630
         ],
         "shared_aisle_mm": 220,
-        "kitchen_front_overlap_m2": 1.368,
-        "kitchen_front_overlap_percent": 63.33,
         "door_clearance_status": "NOT_RECALCULATED",
-        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT"
+        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT",
+        "guest_mattress_kitchen_front_overlap_m2": 1.368,
+        "primary_bed_kitchen_front_overlap_m2": 0.312,
+        "combined_kitchen_front_overlap_m2": 1.68,
+        "combined_kitchen_front_overlap_percent": 77.78
       }
     ],
     "l02_assessment": {
@@ -541,10 +553,13 @@
         ],
         "shared_aisle_mm": 550,
         "kitchen_body_clearance_mm": 30,
-        "kitchen_front_overlap_m2": 1.1919,
-        "kitchen_front_overlap_percent": 55.18,
         "balcony_door_bbox_clearance_mm": 140,
-        "desk_body_overlap_m2": 0
+        "desk_body_overlap_m2": 0,
+        "guest_mattress_kitchen_front_overlap_m2": 1.1919,
+        "guest_mattress_kitchen_front_overlap_percent": 55.18,
+        "primary_bed_kitchen_front_overlap_m2": 0.312,
+        "combined_kitchen_front_overlap_m2": 1.5039,
+        "combined_kitchen_front_overlap_percent": 69.62
       },
       {
         "id": "COLEMAN_MAXI_COMFORT_DOUBLE_2000039169",
@@ -556,10 +571,13 @@
         ],
         "shared_aisle_mm": 550,
         "kitchen_body_clearance_mm": 30,
-        "kitchen_front_overlap_m2": 1.1919,
-        "kitchen_front_overlap_percent": 55.18,
         "balcony_door_bbox_clearance_mm": 70,
-        "desk_body_overlap_m2": 0
+        "desk_body_overlap_m2": 0,
+        "guest_mattress_kitchen_front_overlap_m2": 1.1919,
+        "guest_mattress_kitchen_front_overlap_percent": 55.18,
+        "primary_bed_kitchen_front_overlap_m2": 0.312,
+        "combined_kitchen_front_overlap_m2": 1.5039,
+        "combined_kitchen_front_overlap_percent": 69.62
       },
       {
         "id": "BESTWAY_67003",
@@ -571,16 +589,21 @@
         ],
         "shared_aisle_mm": 400,
         "kitchen_body_clearance_mm": 30,
-        "kitchen_front_overlap_m2": 1.3224,
-        "kitchen_front_overlap_percent": 61.22,
         "balcony_door_bbox_clearance_mm": 20,
-        "desk_body_overlap_m2": 0
+        "desk_body_overlap_m2": 0,
+        "guest_mattress_kitchen_front_overlap_m2": 1.3224,
+        "guest_mattress_kitchen_front_overlap_percent": 61.22,
+        "primary_bed_kitchen_front_overlap_m2": 0.312,
+        "combined_kitchen_front_overlap_m2": 1.6344,
+        "combined_kitchen_front_overlap_percent": 75.67
       }
     ],
     "aisle_threshold_mm": 500,
     "aisle_threshold_is_norm": false,
     "sports_zone_available": false,
-    "status_note": "The two bestway/collman projections physically avoid the hard kitchen rectangle and desk body, but the kitchen operating strip and almost all chair zone are obstructed. Door/desk gaps are geometric screening only; handles, trim, product tolerances and installation clearances are not modelled."
+    "status_note": "The earlier guest-only kitchen overlap was corrected: the open primary Juby envelope also overlaps 0.3120 m2 of the same kitchen strip. Combined overlap is 69.63% for guest widths 1370 mm and 75.67% for 1520 mm. Both sleeping rectangles avoid the hard kitchen cabinet footprint and desk body, but the strip and chair zone are obstructed.",
+    "primary_bed_kitchen_front_overlap_m2": 0.312,
+    "primary_bed_kitchen_front_overlap_percent": 14.44
   },
   "l02_juby_guest_10mm_search": {
     "search_step_mm": 10,
@@ -651,5 +674,336 @@
       "Door sectors were represented by conservative bounding rectangles.",
       "This is a conceptual grid screen only; not a fit/pass or construction clearance check."
     ]
+  },
+  "compact_sofa_bed_market_screen": {
+    "checked_on": "2026-12-06",
+    "status": "REFERENCE_ONLY_NOT_SELECTED",
+    "models": [
+      {
+        "id": "HOVDEN_ARCTIC_140",
+        "manufacturer": "Hovden",
+        "sofa_dimensions_mm_wdh": [
+          1400,
+          770,
+          780
+        ],
+        "unfolded_outer_envelope_mm": [
+          1400,
+          2100
+        ],
+        "mattress_size_mm": [
+          1400,
+          2000
+        ],
+        "mattress_type": "Pocket spring",
+        "bedding_storage": "Not stated in the reviewed manufacturer technical card.",
+        "folded_footprint_m2": 1.078,
+        "unfolded_footprint_m2": 2.94,
+        "sources": [
+          "https://hovdenmobel.no/produkt/arctic-140-liten-sovesofa-med-stor-seng/"
+        ],
+        "status": "REFERENCE_ONLY_NOT_SELECTED"
+      },
+      {
+        "id": "KARUP_ROOTS_140",
+        "manufacturer": "Karup Design",
+        "sofa_dimensions_mm_wdh": [
+          1400,
+          1050,
+          850
+        ],
+        "bed_surface_mm": [
+          1400,
+          2000
+        ],
+        "external_unfolded_frame_envelope_mm": null,
+        "mattress_construction": "120 mm futon; recycled fibres with a 40 mm foam core",
+        "maximum_supported_weight_kg": 250,
+        "folded_footprint_m2": 1.47,
+        "status": "SURFACE_ONLY_NO_EXTERNAL_OPEN_FRAME_FIT",
+        "limitation": "The external unfolded frame envelope was not separately verified; do not treat the bed-surface rectangle as full outer envelope.",
+        "sources": [
+          "https://karupdesign.com/products/roots-raw-140-x-200-w-roots-mattress-linen",
+          "https://www.sleepo.eu/en/products/roots-sofa-bed-natural-140cm"
+        ]
+      },
+      {
+        "id": "INNOVATION_CUBED_140_CHROME",
+        "manufacturer": "Innovation Living",
+        "sofa_dimensions_mm_wdh": [
+          1450,
+          1030,
+          790
+        ],
+        "bed_surface_mm": [
+          1400,
+          2000
+        ],
+        "unfolded_screening_envelope_mm": [
+          1450,
+          2100
+        ],
+        "unfolded_envelope_basis": "Manufacturer measurement illustration; use as a conservative conceptual rectangle, not a measured CAD outline.",
+        "mattress_height_mm": 215,
+        "bed_height_mm": 380,
+        "mattress_construction": "No-zag spring and high-resilience foam",
+        "bedding_storage": true,
+        "automatic_folding_legs": true,
+        "maximum_supported_weight_kg": 220,
+        "folded_footprint_m2": 1.4935,
+        "unfolded_screening_footprint_m2": 3.045,
+        "sources": [
+          "https://www.innovationliving.com/products/by-type/sofa-beds/product-details/cubed-140-chrome-sofa-bed",
+          "https://www.innovationliving.com/Files/Files/Fil-Publicering/EU-Measurement-icons/EU-JPG-icons/Cubed-140-sofa-bed-chrome.jpg"
+        ],
+        "status": "REFERENCE_ONLY_NOT_SELECTED"
+      },
+      {
+        "id": "INNOVATION_CUBED_140_WOOD",
+        "manufacturer": "Innovation Living",
+        "sofa_dimensions_mm_wdh": [
+          1480,
+          980,
+          790
+        ],
+        "bed_surface_mm": [
+          1400,
+          2000
+        ],
+        "unfolded_outer_envelope_mm": null,
+        "mattress_height_mm": 215,
+        "bed_height_mm": 380,
+        "mattress_construction": "No-zag spring and high-resilience foam",
+        "bedding_storage": true,
+        "automatic_folding_legs": true,
+        "maximum_supported_weight_kg": 220,
+        "folded_footprint_m2": 1.4504,
+        "sources": [
+          "https://www.innovationliving.com/products/by-type/sofa-beds/product-details/cubed-140-wood-sofa-bed"
+        ],
+        "status": "DAY_ENVELOPE_ONLY_OPEN_FRAME_UNVERIFIED"
+      },
+      {
+        "id": "HOVDEN_BEDINSIDE_140_TACKSKIVA",
+        "manufacturer": "Hovden",
+        "sofa_dimensions_mm_wdh": [
+          1680,
+          960,
+          850
+        ],
+        "unfolded_total_depth_mm": 2120,
+        "mattress_size_mm": [
+          1400,
+          2000,
+          140
+        ],
+        "folded_footprint_m2": 1.6128,
+        "sources": [
+          "https://www.aomobler.se/product/hovden-bedinside-tackskiva-140-baddsoffa",
+          "https://www.hovden.se/upload_images/D43B49458FF34F41A0B38F9A629C48CC.pdf"
+        ],
+        "status": "REFERENCE_ONLY_NOT_SELECTED"
+      },
+      {
+        "id": "HOVDEN_JUBY",
+        "manufacturer": "Hovden",
+        "sofa_dimensions_mm_wdh_retailer": [
+          2020,
+          1040,
+          840
+        ],
+        "unfolded_outer_envelope_mm": [
+          2020,
+          1440
+        ],
+        "mattress_size_mm": [
+          1400,
+          2000
+        ],
+        "folded_footprint_m2": 2.1008,
+        "unfolded_footprint_m2": 2.9088,
+        "sources": [
+          "https://hovdenmobel.no/produkt/juby-gode-senger-enkel-anvendelse-og-stor-oppbevaring/",
+          "https://tumbomobler.se/sortiment/vardagsrum/soffor/baddsoffor/juby-baddsoffa-med-forvaring/"
+        ],
+        "status": "REFERENCE_ONLY_NOT_SELECTED"
+      }
+    ],
+    "smallest_day_footprint": "HOVDEN_ARCTIC_140",
+    "comparison_to_juby_folded_footprint_percent": {
+      "HOVDEN_ARCTIC_140": 48.7,
+      "KARUP_ROOTS_140": 30.03,
+      "INNOVATION_CUBED_140_CHROME": 28.91,
+      "INNOVATION_CUBED_140_WOOD": 30.96,
+      "HOVDEN_BEDINSIDE_140_TACKSKIVA": 23.23
+    },
+    "core_observation": "Arctic's 1400x770 mm day footprint is substantially smaller, but its 1400x2100 mm unfolded envelope is 2.94 m2, about 1.07% larger than Juby's 2.9088 m2. The benefit is daytime floor recovery, not a smaller night footprint."
+  },
+  "l02_arctic_day_position": {
+    "status": "DAY_FOOTPRINT_SCREEN_ONLY",
+    "sofa_folded_rect_local_mm": [
+      0,
+      850,
+      770,
+      2250
+    ],
+    "sofa_folded_size_mm": [
+      770,
+      1400
+    ],
+    "room_door_bbox_clearance_mm": 20,
+    "l02_chair_zone_clearance_mm": 870,
+    "kitchen_body_clearance_mm": 770,
+    "l02_desk_body_clearance_mm": 1770,
+    "overlaps": [],
+    "note": "A possible folded-day envelope along the west wall; not a full furniture or mechanism clearance check."
+  },
+  "l02_arctic_guest_10mm_search": {
+    "search_step_mm": 10,
+    "sofa_open_envelope_mm": [
+      1400,
+      2100
+    ],
+    "guest_mattress_mm": [
+      1910,
+      1370
+    ],
+    "both_orientations_checked": true,
+    "obstacles": [
+      {
+        "id": "kitchen_body",
+        "rect_local_mm": [
+          1540,
+          0,
+          3940,
+          600
+        ]
+      },
+      {
+        "id": "L02_desk_body",
+        "rect_local_mm": [
+          2540,
+          1630,
+          3940,
+          2330
+        ]
+      },
+      {
+        "id": "D_ROOM_conservative_bbox",
+        "rect_local_mm": [
+          350,
+          0,
+          1250,
+          830
+        ]
+      },
+      {
+        "id": "D_BALCONY_conservative_bbox",
+        "rect_local_mm": [
+          2500,
+          2680,
+          3300,
+          3230
+        ]
+      }
+    ],
+    "allowed_sofa_positions_by_orientation": {
+      "1400x2100": 3441,
+      "2100x1400": 4325
+    },
+    "allowed_guest_positions_by_orientation": {
+      "1910x1370": 6436,
+      "1370x1910": 5700
+    },
+    "non_overlapping_pairs_by_orientation": {
+      "1400x2100__1910x1370": 0,
+      "1400x2100__1370x1910": 0,
+      "2100x1400__1910x1370": 0,
+      "2100x1400__1370x1910": 0
+    },
+    "result": "NO_PAIRED_PLACEMENT_FOUND",
+    "limitations": [
+      "Kitchen operating strip and chair zone were not hard obstacles.",
+      "Door sectors were represented by conservative bounding rectangles.",
+      "Conceptual grid screen only; not a fit/pass or construction clearance check."
+    ]
+  },
+  "sleep01_arctic_alternate_desk": {
+    "status": "NIGHT_FOOTPRINT_ONLY_NOT_DAY_NIGHT_SOLUTION",
+    "fixed_desk_rect_local_mm": [
+      0,
+      2300,
+      1400,
+      3000
+    ],
+    "fixed_chair_zone_local_mm": [
+      0,
+      1400,
+      1400,
+      2300
+    ],
+    "primary_bed_open_rect_local_mm": [
+      0,
+      850,
+      2100,
+      2250
+    ],
+    "primary_bed_folded_rect_local_mm": [
+      0,
+      850,
+      770,
+      2250
+    ],
+    "guest_mattress_rect_local_mm": [
+      2570,
+      630,
+      3940,
+      2540
+    ],
+    "bed_to_bed_aisle_mm": 470,
+    "kitchen_strip_area_m2": 2.16,
+    "primary_bed_kitchen_overlap_m2": 0.364,
+    "guest_mattress_kitchen_overlap_m2": 1.1919,
+    "combined_kitchen_overlap_m2": 1.5559,
+    "combined_kitchen_overlap_percent": 72.03,
+    "primary_bed_chair_zone_overlap_m2": 1.19,
+    "folded_bed_chair_zone_overlap_m2": 0.6545,
+    "primary_bed_to_room_door_bbox_clearance_mm": 20,
+    "guest_to_balcony_door_bbox_clearance_mm": 140,
+    "guest_to_kitchen_body_clearance_mm": 30,
+    "primary_bed_to_desk_body_clearance_mm": 50,
+    "brute_force_night_pair_count_for_orientation": 169344,
+    "pairs_with_day_folded_sofa_clear_of_chair_zone_and_hard_obstacles": 0,
+    "note": "The nightly pair is a geometric possibility only. The fixed southwest desk/chair zone remains unavailable after the primary sofa is folded; no full day/night scenario was found."
+  },
+  "correction_2026_12_06": {
+    "reason": "The original kitchen-front percentages in G1-G3 and the Juby projection described guest-mattress overlap only, but were not clearly distinguished from total overlap by both simultaneous sleeping surfaces.",
+    "original_primary_bed_rect_local_mm": [
+      0,
+      850,
+      2200,
+      2300
+    ],
+    "kitchen_strip_local_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "primary_bed_overlap_m2": 0.429,
+    "g1_g3_combined_overlap_m2": [
+      1.689,
+      1.599,
+      1.509
+    ],
+    "g1_g3_combined_overlap_percent": [
+      78.19,
+      74.03,
+      69.86
+    ],
+    "juby_primary_bed_overlap_m2": 0.312,
+    "juby_combined_bestway_67002_overlap_m2": 1.5039,
+    "juby_combined_bestway_67002_overlap_percent": 69.63,
+    "status": "CORRECTED_IN_THIS_REVISION"
   }
 }
