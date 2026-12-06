@@ -19,7 +19,7 @@
   "github_files": [
     {
       "path": "README.md",
-      "git_blob": "087fc5b7ab534b8b9bace22306762d9ed0e12210"
+      "git_blob": "055f0201b68d40df8ce826663cc625cec5446a31"
     },
     {
       "path": "HANDOFF.md",
@@ -27,7 +27,7 @@
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "f83d84e41ed1d4116d3ef6235fb71f9f24cccfe0"
+      "git_blob": "3965d59e8e21eb726262ae31d6707d76cbef0d38"
     },
     {
       "path": "Техническая_карточка_E-01.md",
@@ -51,7 +51,7 @@
     },
     {
       "path": "drawings/README.md",
-      "git_blob": "c2a9d1e49f2737cb5f654f5125c9f8d56c446ef7"
+      "git_blob": "729f4a55807ce8a7a9a8fc1475b7203e289fac7f"
     },
     {
       "path": "references/Исходная_схема_описание.md",
@@ -72,7 +72,7 @@
     },
     {
       "path": "drawings/AV-01_PROJECTION_COORDINATION.svg",
-      "git_blob": "1929b125b2dcedaff799ec6a48b85ec379bd8b14"
+      "git_blob": "cd8547960e7226c0a2dbdc325da15274a3aee0ba"
     }
   ],
   "local_snapshot_only_files": [
