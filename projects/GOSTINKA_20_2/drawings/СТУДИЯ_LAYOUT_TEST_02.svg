@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="670" viewBox="0 0 900 670">
+<title>GOSTINKA_20_2 — исправленная координационная схема L-02</title>
+<desc>Схематичная раскладка студии: модульная кухня с 900-мм тестовой полосой, рабочий стол в юго-восточной зоне, диван в раскрытом состоянии, спортивный прямоугольник. Все мебельные размеры предварительные.</desc>
+<defs>
+ <pattern id="front" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10 L10 0" stroke="#ad812c" stroke-width="1" opacity=".35"/></pattern>
+ <pattern id="chair" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0 L10 10" stroke="#477c9a" stroke-width="1" opacity=".35"/></pattern>
+</defs>
+<rect width="900" height="670" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#25343d">
+ <text x="30" y="34" font-size="21" font-weight="700">GOSTINKA_20_2 · LAYOUT TEST 02</text>
+ <text x="30" y="56" font-size="12" fill="#66737b">Локальная система комнаты · 3940×3230 мм · E-01 не изменялась</text>
+</g>
+<!-- Plan scale .145 px/mm; room origin 90,110 -->
+<g transform="translate(90 110) scale(.145)">
+ <rect x="0" y="0" width="3940" height="3230" fill="#f8f8f5" stroke="#273640" stroke-width="26"/>
+ <!-- kitchen operational strip -->
+ <rect x="1540" y="600" width="2400" height="900" fill="url(#front)" stroke="#a77c2d" stroke-width="18" stroke-dasharray="55 35"/>
+ <g>
+  <rect x="1540" y="0" width="600" height="600" fill="#d7c4a5" stroke="#725f44" stroke-width="18"/>
+  <rect x="2140" y="0" width="600" height="600" fill="#e4d7c1" stroke="#725f44" stroke-width="18"/>
+  <rect x="2740" y="0" width="600" height="600" fill="#c7d2d1" stroke="#536b70" stroke-width="18"/>
+  <rect x="3340" y="0" width="600" height="600" fill="#b7c9c7" stroke="#536b70" stroke-width="18"/>
+  <g font-family="Arial,sans-serif" fill="#24333d" text-anchor="middle">
+   <text x="1840" y="260" font-size="100" font-weight="700">ХОЛОДИЛЬНИК</text>
+   <text x="2440" y="260" font-size="100" font-weight="700">СТОЛЕШНИЦА</text>
+   <text x="3040" y="260" font-size="100" font-weight="700">ВАРОЧНАЯ</text>
+   <text x="3640" y="260" font-size="100" font-weight="700">МОЙКА</text>
+  </g>
+ </g>
+ <!-- Door sectors as bounded test regions -->
+ <path d="M350 0 H1250 V830 H350 Z" fill="#d87c68" fill-opacity=".11" stroke="#b65c4a" stroke-width="16" stroke-dasharray="55 35"/>
+ <path d="M2500 2680 H3300 V3230 H2500 Z" fill="#d87c68" fill-opacity=".11" stroke="#b65c4a" stroke-width="16" stroke-dasharray="55 35"/>
+ <!-- Sofa open -->
+ <rect x="0" y="1030" width="1450" height="2200" rx="28" fill="#b9a58e" stroke="#715d47" stroke-width="22"/>
+ <g font-family="Arial,sans-serif" fill="#33291f" text-anchor="middle">
+  <text x="725" y="1940" font-size="105" font-weight="700">ДИВАН</text>
+  <text x="725" y="2070" font-size="85">в разложенном</text>
+  <text x="725" y="2170" font-size="85">тестовом контуре</text>
+  <text x="725" y="2280" font-size="85">1450×2200</text>
+ </g>
+ <!-- exercise pad -->
+ <rect x="1490" y="1500" width="800" height="1500" fill="#9dbc9f" fill-opacity=".76" stroke="#466f4d" stroke-width="22"/>
+ <g font-family="Arial,sans-serif" fill="#25432b" text-anchor="middle">
+  <text x="1890" y="2100" font-size="110" font-weight="700">СПОРТ</text>
+  <text x="1890" y="2220" font-size="95">800×1500</text>
+ </g>
+ <!-- Desk and chair clearance -->
+ <rect x="1640" y="1630" width="900" height="700" fill="url(#chair)" stroke="#477c9a" stroke-width="18" stroke-dasharray="55 35"/>
+ <rect x="2540" y="1630" width="1400" height="700" fill="#829dab" stroke="#415d6b" stroke-width="24"/>
+ <g font-family="Arial,sans-serif" fill="#1f3340" text-anchor="middle">
+  <text x="3240" y="1920" font-size="110" font-weight="700">СТОЛ</text>
+  <text x="3240" y="2050" font-size="90">1400×700</text>
+ </g>
+ <!-- room labels -->
+ <text x="1940" y="3150" font-family="Arial,sans-serif" font-size="85" text-anchor="middle" fill="#65727a">КОМНАТА 3940×3230 мм</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#34424b">
+ <text x="30" y="590" font-size="13" font-weight="700">УСЛОВНЫЕ КОНТУРЫ</text>
+ <rect x="30" y="605" width="16" height="16" fill="#d7c4a5" stroke="#725f44"/><text x="54" y="618" font-size="12">кухня 2400×600 + 900 мм перед ней</text>
+ <rect x="310" y="605" width="16" height="16" fill="#b9a58e" stroke="#715d47"/><text x="334" y="618" font-size="12">диван в разложенном виде</text>
+ <rect x="560" y="605" width="16" height="16" fill="#9dbc9f" stroke="#466f4d"/><text x="584" y="618" font-size="12">спортивный прямоугольник</text>
+ <rect x="30" y="632" width="16" height="16" fill="#829dab" stroke="#415d6b"/><text x="54" y="645" font-size="12">рабочий стол</text>
+ <rect x="210" y="632" width="16" height="16" fill="url(#chair)" stroke="#477c9a"/><text x="234" y="645" font-size="12">подход к креслу</text>
+ <text x="900" y="645" font-size="11" fill="#80512f" text-anchor="end">Мебельные габариты — допущения, не изделия и не нормы.</text>
+</g>
+</svg>
