@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="850" viewBox="0 0 1450 850">
+<title>GOSTINKA_20_2 — сравнение ориентации рабочего стола</title>
+<desc>Слева текущее положение L-02. Справа поворот на 90 градусов с угловым вырезом 60 на 350 миллиметров. Сектор балконной двери построен по концептуальной дуге E-01. Все мебельные размеры — допущения.</desc>
+<defs>
+ <pattern id="kstrip" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10 L10 0" stroke="#b38b3d" stroke-width="1" opacity=".45"/></pattern>
+ <pattern id="chair" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0 L12 12" stroke="#507f9b" stroke-width="1" opacity=".4"/></pattern>
+ <pattern id="trim" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#b25c43" stroke-width="1.5" opacity=".7"/></pattern>
+ <clipPath id="clip-left" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="3940" height="3230"/></clipPath>
+ <clipPath id="clip-right" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="3940" height="3230"/></clipPath>
+</defs>
+<rect width="1450" height="850" fill="#fbfbfa"/>
+<g font-family="Arial,sans-serif" fill="#26343d">
+ <text x="45" y="45" font-size="27" font-weight="700">GOSTINKA_20_2 · СРАВНЕНИЕ ОРИЕНТАЦИИ СТОЛА</text>
+ <text x="45" y="72" font-size="14" fill="#6a7780">E-01 / L-02 · локальная комната 3940×3230 мм · шаг проверки матраса 10 мм</text>
+ <text x="55" y="115" font-size="19" font-weight="700">A · ТЕКУЩЕЕ ПОЛОЖЕНИЕ L-02</text>
+ <text x="55" y="137" font-size="12" fill="#6a7780">Фронт 700 мм · глубина 1400 мм · стол 1400×700 мм</text>
+ <text x="770" y="115" font-size="19" font-weight="700">B · R90-700N · ПОВОРОТ НА 90°</text>
+ <text x="770" y="137" font-size="12" fill="#6a7780">Фронт 1400 мм · глубина 700 мм · вырез 60×350 мм</text>
+</g>
+<g transform="translate(55 160) scale(.14)" clip-path="url(#clip-left)" stroke-linejoin="round">
+ <rect x="0" y="0" width="3940" height="3230" fill="#f6f5f1" stroke="#283943" stroke-width="20"/>
+ <rect x="1540" y="0" width="2400" height="600" fill="#d8ccb8" stroke="#74644e" stroke-width="12"/>
+ <rect x="1540" y="600" width="2400" height="900" fill="url(#kstrip)" stroke="#aa8238" stroke-width="8" stroke-dasharray="34 22"/>
+ <rect x="0" y="1030" width="1450" height="2200" fill="#b9ad9e" stroke="#746352" stroke-width="12"/>
+ <rect x="1490" y="1500" width="800" height="1500" fill="#c5d4bd" stroke="#65805f" stroke-width="12" stroke-dasharray="38 24"/>
+ <rect x="1640" y="1630" width="900" height="700" fill="url(#chair)" stroke="#507f9b" stroke-width="12" stroke-dasharray="30 20"/>
+ <rect x="2540" y="1630" width="1400" height="700" fill="#92aab3" stroke="#3e5e6a" stroke-width="14"/>
+ <path d="M3300 3480 L2500 3480 A800 800 0 0 1 3300 2680 Z" fill="#d7775f" fill-opacity=".22" stroke="#b45d48" stroke-width="12"/>
+ <g fill="#26343d" stroke="none" font-family="Arial,sans-serif" text-anchor="middle">
+  <text x="1940" y="280" font-size="105">КУХНЯ</text>
+  <text x="1940" y="1120" font-size="95">ФРОНТ КУХНИ</text>
+  <text x="720" y="2160" font-size="115">ДИВАН</text>
+  <text x="1890" y="2200" font-size="100">СПОРТ</text>
+  <text x="2080" y="1970" font-size="76">КРЕСЛО</text>
+  <text x="3240" y="1940" font-size="115">СТОЛ</text>
+  <text x="3240" y="2070" font-size="90">700 мм фронт</text>
+ </g>
+</g>
+<g transform="translate(770 160) scale(.14)" clip-path="url(#clip-right)" stroke-linejoin="round">
+ <rect x="0" y="0" width="3940" height="3230" fill="#f6f5f1" stroke="#283943" stroke-width="20"/>
+ <rect x="1540" y="0" width="2400" height="600" fill="#d8ccb8" stroke="#74644e" stroke-width="12"/>
+ <rect x="1540" y="600" width="2400" height="900" fill="url(#kstrip)" stroke="#aa8238" stroke-width="8" stroke-dasharray="34 22"/>
+ <rect x="0" y="1030" width="1450" height="2200" fill="#b9ad9e" stroke="#746352" stroke-width="12"/>
+ <rect x="1490" y="1500" width="800" height="1500" fill="#c5d4bd" stroke="#65805f" stroke-width="12" stroke-dasharray="38 24"/>
+ <rect x="2340" y="1630" width="900" height="1400" fill="url(#chair)" stroke="#507f9b" stroke-width="12" stroke-dasharray="30 20"/>
+ <path d="M3240 1630 H3940 V3030 H3300 V2680 H3240 Z" fill="#92aab3" stroke="#3e5e6a" stroke-width="14"/>
+ <rect x="3240" y="2680" width="60" height="350" fill="url(#trim)" stroke="#b45d48" stroke-width="10" stroke-dasharray="22 14"/>
+ <rect x="2640" y="1900" width="600" height="600" fill="#6f91a0" fill-opacity=".85" stroke="#294b59" stroke-width="10"/>
+ <path d="M3300 3480 L2500 3480 A800 800 0 0 1 3300 2680 Z" fill="#d7775f" fill-opacity=".22" stroke="#b45d48" stroke-width="12"/>
+ <g fill="#26343d" stroke="none" font-family="Arial,sans-serif" text-anchor="middle">
+  <text x="1940" y="280" font-size="105">КУХНЯ</text>
+  <text x="1940" y="1120" font-size="95">ФРОНТ КУХНИ</text>
+  <text x="720" y="2160" font-size="115">ДИВАН</text>
+  <text x="1890" y="2200" font-size="100">СПОРТ</text>
+  <text x="2790" y="2220" font-size="75" fill="#fff">КРЕСЛО</text>
+  <text x="3590" y="2070" font-size="105">СТОЛ</text>
+  <text x="3590" y="2200" font-size="90">1400 мм фронт</text>
+ </g>
+</g>
+<g font-family="Arial,sans-serif" fill="#2e3a42">
+ <text x="55" y="635" font-size="13" font-weight="700">КЛЮЧЕВЫЕ РЕЗУЛЬТАТЫ</text>
+ <text x="55" y="660" font-size="12">L-02: кресельная зона пересекает спорт-прямоугольник на 0,455 м².</text>
+ <text x="55" y="680" font-size="12">R90-700N: стол не пересекает сектор двери; вырез 60×350 мм снимает коллизию.</text>
+ <text x="55" y="700" font-size="12">Рабочее кресло 600×600 мм размещено вне сектора двери; его перемещение в нижнюю часть зоны ограничено.</text>
+ <text x="55" y="720" font-size="12">Полоса кухни не пересекается, но 900-мм зона кухни и зона стола разделены только 130 мм.</text>
+ <text x="55" y="750" font-size="12" font-weight="700">Гостевой матрас:</text>
+ <text x="180" y="750" font-size="12">не найден для обоих положений на сетке 10 мм при сохранении кухни и раскрытого дивана.</text>
+ <text x="55" y="790" font-size="11" fill="#8a542f">Сектор двери показан по дуге из SVG E-01; мебель и кресло — тестовые прямоугольники, не выбранные изделия.</text>
+ <text x="55" y="812" font-size="11" fill="#8a542f">R90-700N — геометрическая гипотеза, не решение владельца и не рабочая документация.</text>
+</g>
+</svg>

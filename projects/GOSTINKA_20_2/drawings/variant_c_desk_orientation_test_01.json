@@ -1,0 +1,281 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-DESK-ORIENTATION-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_TEST_ONLY",
+  "source_model_changed": false,
+  "owner_approved": false,
+  "coordinate_system": {
+    "origin": "north-west inside corner of STUDIO",
+    "x": "right",
+    "y": "down",
+    "unit": "mm",
+    "room_bounds": [
+      0,
+      0,
+      3940,
+      3230
+    ]
+  },
+  "assumed_obstacles": {
+    "kitchen_body": [
+      1540,
+      0,
+      3940,
+      600
+    ],
+    "kitchen_operating_strip": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "main_sofa_open": [
+      0,
+      1030,
+      1450,
+      3230
+    ],
+    "exercise_pad": [
+      1490,
+      1500,
+      2290,
+      3000
+    ],
+    "room_door_sector_bbox": [
+      350,
+      0,
+      1250,
+      830
+    ],
+    "balcony_door_sector_source": "drawings/ЗОНЫ_ОТКРЫВАНИЯ_E01.svg",
+    "balcony_door_sector_local_description": "quarter-circle door swing path translated to room-local y=ownerY-1710 and clipped to room boundary",
+    "all_furniture_dimensions": "UNVERIFIED / ASSUMPTION"
+  },
+  "monitor_laptop_width_test": {
+    "monitor_diagonal_inches": 27,
+    "assumed_aspect_ratio": "16:9",
+    "nominal_visible_monitor_width_mm": 597.7,
+    "monitor_housing_and_stand_included": false,
+    "assumed_laptop_width_mm": 330,
+    "combined_envelope_width_mm": 927.7,
+    "residual_on_700mm_frontage_mm": -227.7,
+    "residual_on_1400mm_frontage_mm": 472.3
+  },
+  "orientations": {
+    "L02_current": {
+      "desk_rect": [
+        2540,
+        1630,
+        3940,
+        2330
+      ],
+      "size_mm": [
+        900,
+        700
+      ],
+      "wall_frontage_mm": 700,
+      "perpendicular_depth_mm": 1400,
+      "area_m2": 0.98,
+      "chair_approach_rect": [
+        1640,
+        1630,
+        2540,
+        2330
+      ],
+      "overlaps_m2": {
+        "desk_kitchen_strip": 0,
+        "desk_balcony_door_sector": 0,
+        "chair_kitchen_strip": 0,
+        "chair_balcony_door_sector": 0,
+        "chair_exercise_pad": 0.455,
+        "desk_main_sofa": 0
+      }
+    },
+    "R90_full_700": {
+      "desk_rect": [
+        3240,
+        1630,
+        3940,
+        3030
+      ],
+      "size_mm": [
+        900,
+        1400
+      ],
+      "wall_frontage_mm": 1400,
+      "perpendicular_depth_mm": 700,
+      "area_m2": 0.98,
+      "chair_approach_rect": [
+        2340,
+        1630,
+        3240,
+        3030
+      ],
+      "overlaps_m2": {
+        "desk_kitchen_strip": 0,
+        "desk_balcony_door_sector": 0.02095485,
+        "chair_kitchen_strip": 0,
+        "chair_balcony_door_sector": 0.14170498,
+        "chair_exercise_pad": 0,
+        "desk_main_sofa": 0
+      },
+      "result": "NO_GO_WITHOUT_CORNER_RELIEF"
+    },
+    "R90_700N_notched": {
+      "desk_polygon_local_mm": [
+        [
+          3240,
+          1630
+        ],
+        [
+          3940,
+          1630
+        ],
+        [
+          3940,
+          3030
+        ],
+        [
+          3300,
+          3030
+        ],
+        [
+          3300,
+          2680
+        ],
+        [
+          3240,
+          2680
+        ]
+      ],
+      "bounding_rect": [
+        3240,
+        1630,
+        3940,
+        3030
+      ],
+      "notched_cut_rect": [
+        3240,
+        2680,
+        3300,
+        3030
+      ],
+      "notch_size_mm": [
+        60,
+        350
+      ],
+      "notch_area_m2": 0.021,
+      "wall_frontage_mm": 1400,
+      "perpendicular_depth_mm": 700,
+      "worktop_area_m2": 0.95905,
+      "worktop_area_loss_percent": 2.14,
+      "kitchen_gap_mm": 130,
+      "exercise_to_chair_zone_gap_mm": 50,
+      "chair_approach_rect": [
+        2340,
+        1630,
+        3240,
+        3030
+      ],
+      "chair_approach_size_mm": [
+        900,
+        1400
+      ],
+      "parked_chair_rect": [
+        2640,
+        1900,
+        3240,
+        2500
+      ],
+      "parked_chair_size_mm": [
+        600,
+        600
+      ],
+      "overlaps_m2": {
+        "desk_kitchen_strip": 0,
+        "desk_balcony_door_sector": 0,
+        "chair_kitchen_strip": 0,
+        "chair_balcony_door_sector": 0.14170498,
+        "chair_exercise_pad": 0,
+        "desk_main_sofa": 0,
+        "parked_chair_balcony_door_sector": 0,
+        "parked_chair_kitchen_strip": 0,
+        "parked_chair_exercise_pad": 0
+      },
+      "result": "GEOMETRICALLY_FEASIBLE_WITH_CONDITIONAL_CHAIR_POSITION"
+    },
+    "R90_rect_640": {
+      "desk_rect": [
+        3300,
+        1630,
+        3940,
+        3030
+      ],
+      "size_mm": [
+        640,
+        1400
+      ],
+      "wall_frontage_mm": 1400,
+      "perpendicular_depth_mm": 640,
+      "area_m2": 0.896,
+      "worktop_area_loss_vs_L02_percent": 8.57,
+      "overlaps_m2": {
+        "desk_kitchen_strip": 0,
+        "desk_balcony_door_sector": 0
+      },
+      "result": "GEOMETRICALLY_FEASIBLE_BUT_SMALLER_WORKTOP"
+    }
+  },
+  "guest_mattress_search": {
+    "grid_step_mm": 10,
+    "desk_tested": "R90_700N_notched",
+    "obstacles": [
+      "open main sofa",
+      "kitchen body",
+      "full 900mm kitchen operating strip",
+      "desk polygon",
+      "room door sector bounding box"
+    ],
+    "movable_chair_excluded": true,
+    "exercise_pad_excluded_as_time_shared_or_stowed": true,
+    "balcony_door_sector_tested_separately": true,
+    "tested_sizes_mm": [
+      [
+        1400,
+        2000
+      ],
+      [
+        2000,
+        1400
+      ],
+      [
+        1300,
+        1900
+      ],
+      [
+        1900,
+        1300
+      ],
+      [
+        1200,
+        1900
+      ],
+      [
+        1900,
+        1200
+      ]
+    ],
+    "positions_found_without_balcony_sector": 0,
+    "positions_found_with_balcony_sector": 0,
+    "note": "No placement found even under the favorable assumption that the movable chair and exercise equipment are removed."
+  },
+  "conclusions": {
+    "R90_700N_is_better_workstation_plan_basis_than_L02": true,
+    "guest_mattress_conflict_resolved": false,
+    "owner_choice_recorded": false,
+    "next_test": "Rebuild vertical workstation elevation and section around 1400mm frontage, 700mm depth with 60x350mm corner relief; show monitor/laptop side by side, lift range, facade states, PC/UPS service shelf and cable movement."
+  },
+  "registers_unchanged": true
+}
