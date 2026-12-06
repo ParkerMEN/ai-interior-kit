@@ -205,5 +205,12 @@
     "https://s3.springbeetle.eu/dev-de-s3-flexispot/commodity/item/E7-2026-UK-MANUAL_20260120_ysK7Ucfr.pdf",
     "https://www.efg.se/en/product/izi-pro-desk-frame-sit-stand/",
     "https://www.se.com/us/en/work/products/tools/ups-selector/"
-  ]
+  ],
+  "frame_screening_revision": {
+    "date": "2026-12-06",
+    "current_reference": "drawings/variant_c_frame_geometry_screening_02.json",
+    "report_reference": "VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md",
+    "note": "The prior FlexiSpot data mixed generic E7/E7-UKV6 sources and must not be used as current E7 Pro specification. EFG numeric load was previously omitted; official product sheet says 80 kg while 2017 user manual says 100 kg. See screening 02.",
+    "predecessor_preserved_as_historical_snapshot": true
+  }
 }
