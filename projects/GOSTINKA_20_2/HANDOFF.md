@@ -17,6 +17,7 @@
 - `drawings/АР-01_E01_CONCEPT.svg` — векторная схема геометрии E-01.
 - `drawings/ЗОНЫ_ОТКРЫВАНИЯ_E01.svg` — дуги открывания дверей, выведенные из YAML E-01.
 - `drawings/layout_test_01.json` и `drawings/РАССТАНОВКА_TEST_01.svg` — исходный тест A/B; JSON содержит пометку об исправлении.
+- `drawings/layout_test_02.json` — машинные данные исправленного теста L-02.
 - `drawings/СТУДИЯ_LAYOUT_TEST_02.svg` — исправленная схема студии.
 - `drawings/bath_layout_test_01.json` и `drawings/САНУЗЕЛ_TEST_01.svg` — санузел A/B.
 - `scripts/build_e01_concept.py` — генератор PDF/DXF/QA.
