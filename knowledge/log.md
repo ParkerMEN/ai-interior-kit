@@ -419,3 +419,15 @@ confidence: "high"
 - Lenovo PSREF lists front/top/rear I/O and rear Ethernet/power/video; front/rear fans in listed configurations. The term clearance was not found in reviewed PSREF; do not invent a numeric service gap.
 - TooQ manual: 2 lockable wheels; lock brakes before placing PC; inspect stand security at least every 3 months. Techly: 4 wheels, brake locking not confirmed in primary documentation.
 - No model selected; no FIT/PASS, purchase, installation or SVC-A-F coordinate. apartment.yaml, geometry_check, H-01, CSV unchanged. UPS/ИБП cancelled.
+
+
+## 2026-12-06 · Lenovo top-panel interface review — 08
+
+- Созданы VARIANT_C_FIXED_FLOOR_STAND_TOP_PANEL_INTERFACE_08.md и drawings/variant_c_fixed_floor_stand_top_panel_interface_08.json.
+- Official Lenovo Support Type91DF documentation page lists User Guide, Hardware Maintenance Manual and Setup Guide; detailed text checked against Lenovo-authored User Guide/HMM copies. Mirror provenance is documented in the report.
+- User Guide Top section (printed p.4): top power indicator, power button, headset, USB-C and two USB-A ports.
+- HMM Top I/O Board Module (printed p.58): replacement/service access requires power cord removal, right and left covers and front bezel; module then released by two screws.
+- HMM Top Dust Cover (printed p.79): release top latches and remove upward after power cord/left cover access. HMM also describes Top Fan service; installed top fan on exact SKU 91DF0095MW is not verified.
+- Techly floor setup: 4 pads on upper case surface + 2 straps. Exact pad coordinates not published; potential overlap with Lenovo top I/O/controls/dust cover is an OPEN RISK, not a confirmed collision.
+- TooQ: 4 support pads act under the case; the top-panel contact risk does not apply by support direction. However exact Lenovo feet and TooQ pad coordinates remain unknown; bottom contact fit is not confirmed.
+- The asymmetry is recorded, but no leader selected and no candidate disqualified. FIT/PASS, purchase, installation and SVC-A-F coordinate remain unapproved. No changes to apartment.yaml, geometry, H-01 or CSV. UPS cancelled.

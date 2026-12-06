@@ -1,0 +1,178 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-FIXED-FLOOR-STAND-TOP-PANEL-INTERFACE-08",
+  "date": "2026-12-06",
+  "status": "TECHLY_TOP_PANEL_SERVICE_INTERFERENCE_POSSIBLE_NOT_CONFIRMED_TOOQ_BOTTOM_CONTACT_UNVERIFIED",
+  "scope": {
+    "active_candidates": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "additional_models_search": "NOT_IN_SCOPE_BY_OWNER",
+    "user_measurements_requested": false,
+    "manufacturer_drawings_or_confirmation_requested": false
+  },
+  "pc": {
+    "model": "Lenovo LOQ Tower 26ADR10",
+    "selected_sku_in_project": "91DF0095MW",
+    "machine_type": "91DF",
+    "psref_family_dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "sku_specific_top_fan_presence": "UNVERIFIED",
+    "sources": {
+      "lenovo_support_documentation": "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/document-userguide",
+      "psref": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+    }
+  },
+  "lenovo_document_review": {
+    "source_provenance": {
+      "official_lenovo_support_page_lists": [
+        "User Guide",
+        "Hardware Maintenance Manual",
+        "Setup Guide",
+        "Safety & Warranty Guide"
+      ],
+      "user_guide_mirror": "https://www.manualslib.com/manual/4564877/Lenovo-Loq-Tower-26Adr10.html",
+      "hardware_maintenance_manual_mirror": "https://www.manualslib.com/manual/4130816/Lenovo-Loq-Tower-26Adr10.html",
+      "mirror_is_not_manufacturer_host": true,
+      "manuals_are_lenovo_authored": true,
+      "user_guide_applicable_machine_types": [
+        "91DE",
+        "91DF"
+      ]
+    },
+    "top_panel_components": [
+      "power indicator",
+      "power button",
+      "headset connector",
+      "USB-C 10Gbps",
+      "2x USB-A 5Gbps"
+    ],
+    "user_guide_section": "Chapter 1, Top, printed page 4",
+    "setup_guide_additional_items": [
+      "dust shield",
+      "air deflector",
+      "vertical stand"
+    ],
+    "top_io_module_service": {
+      "hmm_section": "Chapter 6, Top I/O Board Module, printed page 58",
+      "prerequisites": [
+        "remove power cord",
+        "remove right computer cover",
+        "remove left computer cover",
+        "remove front bezel"
+      ],
+      "removal_steps": [
+        "remove two screws securing top I/O board module",
+        "remove top I/O board module"
+      ]
+    },
+    "top_dust_cover_service": {
+      "hmm_section": "Chapter 6, Top Dust Cover, printed page 79",
+      "prerequisites": [
+        "remove power cord",
+        "remove left computer cover"
+      ],
+      "removal_steps": [
+        "release top dust cover latches",
+        "pull dust cover upward"
+      ]
+    },
+    "top_fan_service": {
+      "hmm_section": "Chapter 6, Top Fan, printed page 79",
+      "procedure_exists": true,
+      "presence_in_sku_91DF0095MW": "UNVERIFIED",
+      "note": "HMM family service procedure does not prove that the selected SKU includes the fan; PSREF lists configuration-dependent fan arrangements."
+    },
+    "bottom_surface": {
+      "user_guide_reference": "Bottom-side image is used to locate the serial number",
+      "feet_geometry": "NOT_DIMENSIONED_IN_REVIEWED_DOCUMENTS",
+      "foot_contact_coordinates": "NOT_PUBLISHED_IN_REVIEWED_DOCUMENTS",
+      "bottom_vent_map": "NOT_ESTABLISHED_BY_THIS_REVIEW"
+    }
+  },
+  "techly_floor_setup": {
+    "contact_side": "TOP_OF_PC_CASE",
+    "base_pads_count": 4,
+    "straps_count": 2,
+    "exact_pad_coordinates_relative_to_case": "NOT_PUBLISHED",
+    "exact_pad_size": "NOT_PUBLISHED",
+    "potential_interference": [
+      "top USB-C",
+      "two top USB-A",
+      "top headset connector",
+      "power button and indicator",
+      "removable top dust cover",
+      "top fan only if installed and within pad/strap footprint"
+    ],
+    "actual_overlap_status": "UNVERIFIED",
+    "status": "TOP_PANEL_INTERFACE_RISK_OPEN_NOT_DISQUALIFIED"
+  },
+  "tooq": {
+    "contact_side": "BOTTOM_OF_PC_CASE",
+    "pads_count": 4,
+    "exact_pad_coordinates_relative_to_lenovo_feet": "NOT_PUBLISHED",
+    "exact_pad_size": "NOT_ESTABLISHED",
+    "upper_io_panel_interference_due_to_contact_direction": "NOT_APPLICABLE_BY_SUPPORT_DIRECTION",
+    "actual_bottom_support_fit": "UNVERIFIED",
+    "status": "BOTTOM_SUPPORT_INTERFACE_UNVERIFIED"
+  },
+  "comparative_assessment": {
+    "risk_asymmetry": "Techly floor setup touches the functional top panel; TooQ contacts the underside. Neither actual contact pattern has been matched to the Lenovo chassis.",
+    "leader_selected": false,
+    "techly_disqualified": false,
+    "tooq_selected": false,
+    "fit_pass": "NOT_GRANTED",
+    "purchase_approved": false,
+    "installation_approved": false,
+    "svc_a_f_coordinate_assigned": false
+  },
+  "unresolved": [
+    "Exact coordinates and footprint of Lenovo factory feet / support zones.",
+    "Exact coordinates and dimensions of TooQ pads; bottom contact stability.",
+    "Exact coordinates and dimensions of Techly top pads relative to top I/O board and top dust cover.",
+    "Whether any Techly pad or strap obstructs use/removal of Lenovo top I/O components.",
+    "Whether top fan is installed in exact SKU 91DF0095MW; do not infer from family HMM.",
+    "Techly full caster footprint and swivel envelope, as recorded in stage 07.",
+    "TooQ caster envelope and wheel/brake access after installation.",
+    "Actual case support stability, centre of gravity, ventilation and cable service route."
+  ],
+  "decision": {
+    "active_shortlist": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "selected_model": null,
+    "leader": null,
+    "fit_pass": "NOT_GRANTED",
+    "purchase_approved": false,
+    "installation_approved": false,
+    "svc_a_f_coordinate_assigned": false,
+    "new_models_searched": false
+  },
+  "protected_files_must_remain_unchanged": [
+    "projects/GOSTINKA_20_2/apartment.yaml",
+    "projects/GOSTINKA_20_2/drawings/geometry_check.json",
+    "projects/GOSTINKA_20_2/drawings/variant_c_moving_pc_holder_vertical_envelope_01.json",
+    "registers/requirements.csv",
+    "registers/decisions.csv",
+    "registers/conflicts.csv"
+  ],
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "sources": [
+    "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/document-userguide",
+    "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html",
+    "https://www.manualslib.com/manual/4564877/Lenovo-Loq-Tower-26Adr10.html",
+    "https://www.manualslib.com/manual/4130816/Lenovo-Loq-Tower-26Adr10.html",
+    "https://tooq.com/en/product/umcs0024-b/",
+    "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
+    "https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html",
+    "https://www.techly.com/amfilerating/file/download/file_id/10326/",
+    "https://www.techly.com/amfilerating/file/download/file_id/14880/"
+  ]
+}

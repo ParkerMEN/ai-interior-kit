@@ -142,3 +142,8 @@ PSREF LOQ Tower 26ADR10 указывает:
 - https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html
 - https://www.techly.com/amfilerating/file/download/file_id/10326/
 - https://www.techly.com/amfilerating/file/download/file_id/14880/
+
+
+## Дополнение 08 · верхняя панель Lenovo LOQ
+
+Проверка User Guide/HMM Lenovo семейства 26ADR10 / Type91DF уточнила состав верхней панели и её сервисные компоненты. См. отдельный отчёт `VARIANT_C_FIXED_FLOOR_STAND_TOP_PANEL_INTERFACE_08.md` и JSON. Techly floor pads находятся сверху, поэтому возможный конфликт с верхними портами, кнопкой, индикатором и съёмным dust cover записан как OPEN RISK, но не как доказанное перекрытие. Верхний вентилятор описан в HMM, однако его наличие в SKU 91DF0095MW не подтверждено. TooQ контактирует с днищем, но штатные ножки Lenovo и pads TooQ по-прежнему не сопоставлены.
