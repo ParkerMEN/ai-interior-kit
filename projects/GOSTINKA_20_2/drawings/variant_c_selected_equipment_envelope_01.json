@@ -44,7 +44,38 @@
     "tabletop_clamp_manual_recommendation_mm": ">20",
     "tabletop_thickness_condition": "TECH_SHEET_20_TO_55_MM; ACTUAL_R90_THICKNESS_UNKNOWN",
     "clamp_location_relative_to_notch_and_frame": "UNKNOWN",
-    "height_envelope_report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md"
+    "height_envelope_report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md",
+    "clamp_point_screening_report": "VARIANT_C_MONITOR_ARM_CLAMP_POINT_SCREENING_01.md",
+    "clamp_candidate_points": [
+      {
+        "id": "P-N1",
+        "xy_mm": [
+          3590,
+          1630
+        ],
+        "status": "CANDIDATE_REFERENCE_ONLY"
+      },
+      {
+        "id": "P-W1",
+        "xy_mm": [
+          3240,
+          2155
+        ],
+        "status": "CANDIDATE_REFERENCE_ONLY"
+      },
+      {
+        "id": "P-S1",
+        "xy_mm": [
+          3620,
+          3030
+        ],
+        "status": "CANDIDATE_REFERENCE_ONLY"
+      }
+    ],
+    "clamp_point_approved": false,
+    "actual_tabletop_thickness_mm": null,
+    "clamp_footprint_verified": false,
+    "horizontal_sweep_verified": false
   },
   "pc_service_location": {
     "model": "Lenovo LOQ Tower 26L 91DF0095MW",

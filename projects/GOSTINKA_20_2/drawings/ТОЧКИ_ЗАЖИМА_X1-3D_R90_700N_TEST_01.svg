@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+<title id="title">R90-700N — контрольные точки кромок для X1-3D</title>
+<desc id="desc">Plan screening only. Three candidate midpoints at north, west and south continuous desktop edges. East edge is adjacent to wall. No mounting coordinate approved.</desc>
+<rect width="1200" height="1000" fill="#ffffff"/>
+<text x="54" y="46" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#18212f">R90-700N — контрольные точки кромок X1-3D</text>
+<text x="54" y="76" font-family="Arial,sans-serif" font-size="15" fill="#667085">Плановый скрининг · координаты комнаты, мм · точки — середины рёбер, не монтажные позиции</text>
+<g font-family="Arial,sans-serif">
+  <rect x="100" y="129" width="800" height="261" fill="#eaf1e4" stroke="#9cad8c" stroke-width="2"/>
+  <text x="118" y="222" font-size="15" fill="#4a6042">Кухонная операционная полоса</text>
+  <text x="118" y="245" font-size="13" fill="#4a6042">до столешницы остаётся 130 мм</text>
+  <rect x="164" y="428" width="414" height="406" fill="#e6eff9" stroke="#7394b6" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="192" y="500" font-size="15" fill="#41617f">Подход / кресло</text>
+  <text x="192" y="523" font-size="13" fill="#41617f">зона примыкает к WEST</text>
+  <rect x="238" y="732" width="368" height="160" fill="#f7e9e7" fill-opacity="0.85" stroke="#b65c58" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="252" y="854" font-size="13" fill="#924c49">Door bounding box</text>
+  <rect x="606" y="834" width="294" height="58" fill="#f2eadc" stroke="#ab8d62" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="620" y="869" font-size="13" fill="#735837">B-SOUTH — не полка</text>
+  <polygon points="578,428 900,428 900,834 606,834 606,732 578,732" fill="#d9dde2" stroke="#293545" stroke-width="5"/>
+  <text x="670" y="477" font-size="16" font-weight="700" fill="#293545">R90-700N</text>
+  <text x="670" y="500" font-size="13" fill="#293545">1400 × 700 мм; вырез 60 × 350</text>
+  <line x1="900" y1="428" x2="900" y2="834" stroke="#9b3b38" stroke-width="9"/>
+  <text x="892" y="550" text-anchor="end" font-size="13" fill="#9b3b38">EAST / стена</text>
+  <line x1="578" y1="428" x2="900" y2="428" stroke="#c38b2d" stroke-width="8"/>
+  <line x1="578" y1="428" x2="578" y2="732" stroke="#c38b2d" stroke-width="8"/>
+  <line x1="606" y1="834" x2="900" y2="834" stroke="#c38b2d" stroke-width="8"/>
+  <g stroke="#8a5a18" fill="#fff7ed" stroke-width="4">
+   <circle cx="739" cy="428" r="13"/>
+   <circle cx="578" cy="580" r="13"/>
+   <circle cx="753" cy="834" r="13"/>
+  </g>
+  <g font-size="15" font-weight="700" fill="#8a4c10">
+   <text x="757" y="413">P-N1 (3590,1630)</text>
+   <text x="596" y="566">P-W1 (3240,2155)</text>
+   <text x="771" y="816">P-S1 (3620,3030)</text>
+  </g>
+  <g stroke="#9b3b38" stroke-width="3">
+   <line x1="891" y1="622" x2="909" y2="640"/>
+   <line x1="891" y1="640" x2="909" y2="622"/>
+  </g>
+  <text x="882" y="656" text-anchor="end" font-size="13" fill="#9b3b38">EAST исключена</text>
+</g>
+<rect x="935" y="125" width="230" height="635" rx="8" fill="#f8fafc" stroke="#d0d5dd"/>
+<g font-family="Arial,sans-serif" fill="#253041">
+ <text x="955" y="159" font-size="16" font-weight="700">Кандидаты</text>
+ <text x="955" y="194" font-size="14" font-weight="700" fill="#8a4c10">P-N1</text>
+ <text x="955" y="216" font-size="13">NORTH · 700 мм</text>
+ <text x="955" y="239" font-size="13">130 мм до кухни;</text>
+ <text x="955" y="259" font-size="13">зажим не проверен.</text>
+ <text x="955" y="301" font-size="14" font-weight="700" fill="#8a4c10">P-W1</text>
+ <text x="955" y="323" font-size="13">WEST · 1050 мм</text>
+ <text x="955" y="346" font-size="13">зона кресла граничит</text>
+ <text x="955" y="366" font-size="13">с внешней стороной.</text>
+ <text x="955" y="408" font-size="14" font-weight="700" fill="#8a4c10">P-S1</text>
+ <text x="955" y="430" font-size="13">SOUTH · 640 мм</text>
+ <text x="955" y="453" font-size="13">B-SOUTH примыкает;</text>
+ <text x="955" y="473" font-size="13">дверной sweep не проверен.</text>
+ <text x="955" y="515" font-size="14" font-weight="700" fill="#9b3b38">EAST</text>
+ <text x="955" y="537" font-size="13">стена за кромкой;</text>
+ <text x="955" y="557" font-size="13">наружный доступ не задан.</text>
+ <text x="955" y="599" font-size="14" font-weight="700">Важно</text>
+ <text x="955" y="621" font-size="13">Нет толщины столешницы,</text>
+ <text x="955" y="641" font-size="13">footprint зажима, вылета</text>
+ <text x="955" y="661" font-size="13">и координаты оси. Точки</text>
+ <text x="955" y="681" font-size="13">не являются монтажными.</text>
+</g>
+<line x1="54" y1="914" x2="1146" y2="914" stroke="#d0d5dd" stroke-width="1"/>
+<text x="54" y="943" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#8a4c10">Ни одна точка не получила PASS. Контур R90-700N и квартира не менялись.</text>
+<text x="54" y="970" font-family="Arial,sans-serif" font-size="12" fill="#667085">Схема показывает только положение середины кромки и прилегающие зоны; clamp/arm/monitor envelope не изображены и не рассчитаны.</text>
+</svg>

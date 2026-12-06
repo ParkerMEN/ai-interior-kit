@@ -1,0 +1,312 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-MONITOR-ARM-CLAMP-POINT-SCREENING-01",
+  "date": "2026-12-06",
+  "status": "EDGE_CANDIDATES_ONLY_NO_MOUNT_POINT_APPROVED",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "coordinate_system": {
+    "origin": "north-west inside corner of studio",
+    "x": "right",
+    "y": "down",
+    "unit": "mm"
+  },
+  "tabletop": {
+    "id": "R90-700N",
+    "status": "CONCEPT_TEST_ONLY",
+    "polygon_xy_mm": [
+      [
+        3240,
+        1630
+      ],
+      [
+        3940,
+        1630
+      ],
+      [
+        3940,
+        3030
+      ],
+      [
+        3300,
+        3030
+      ],
+      [
+        3300,
+        2680
+      ],
+      [
+        3240,
+        2680
+      ]
+    ],
+    "bounding_rect_xyxy_mm": [
+      3240,
+      1630,
+      3940,
+      3030
+    ],
+    "notch_rect_xyxy_mm": [
+      3240,
+      2680,
+      3300,
+      3030
+    ],
+    "notch_mm": [
+      60,
+      350
+    ],
+    "thickness_actual_mm": null,
+    "thickness_40mm_historic_assumption": true
+  },
+  "known_zones": {
+    "kitchen_strip_xyxy_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "kitchen_gap_to_north_table_edge_mm": 130,
+    "chair_approach_xyxy_mm": [
+      2340,
+      1630,
+      3240,
+      3030
+    ],
+    "B_SOUTH_xyxy_mm": [
+      3300,
+      3030,
+      3940,
+      3230
+    ],
+    "balcony_door_bbox_xyxy_mm": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "east_room_boundary_x_mm": 3940
+  },
+  "edge_segments": [
+    {
+      "id": "NORTH",
+      "start_xy_mm": [
+        3240,
+        1630
+      ],
+      "end_xy_mm": [
+        3940,
+        1630
+      ],
+      "length_mm": 700,
+      "classification": "continuous_outer_edge",
+      "adjacent_zone": "130mm_kitchen_gap",
+      "candidate_point_id": "P-N1"
+    },
+    {
+      "id": "WEST",
+      "start_xy_mm": [
+        3240,
+        1630
+      ],
+      "end_xy_mm": [
+        3240,
+        2680
+      ],
+      "length_mm": 1050,
+      "classification": "continuous_outer_edge",
+      "adjacent_zone": "chair_approach_boundary",
+      "candidate_point_id": "P-W1"
+    },
+    {
+      "id": "SOUTH",
+      "start_xy_mm": [
+        3300,
+        3030
+      ],
+      "end_xy_mm": [
+        3940,
+        3030
+      ],
+      "length_mm": 640,
+      "classification": "continuous_outer_edge",
+      "adjacent_zone": "B-SOUTH_floor_strip",
+      "candidate_point_id": "P-S1"
+    },
+    {
+      "id": "EAST",
+      "start_xy_mm": [
+        3940,
+        3030
+      ],
+      "end_xy_mm": [
+        3940,
+        1630
+      ],
+      "length_mm": 1400,
+      "classification": "continuous_outer_edge_but_wall_side_access_unassigned",
+      "candidate": false
+    },
+    {
+      "id": "NOTCH-INNER-V",
+      "start_xy_mm": [
+        3300,
+        2680
+      ],
+      "end_xy_mm": [
+        3300,
+        3030
+      ],
+      "length_mm": 350,
+      "classification": "recessed_notch_edge",
+      "candidate": false
+    },
+    {
+      "id": "NOTCH-INNER-H",
+      "start_xy_mm": [
+        3300,
+        2680
+      ],
+      "end_xy_mm": [
+        3240,
+        2680
+      ],
+      "length_mm": 60,
+      "classification": "short_recessed_notch_edge",
+      "candidate": false
+    }
+  ],
+  "candidate_points": [
+    {
+      "id": "P-N1",
+      "xy_mm": [
+        3590,
+        1630
+      ],
+      "edge": "NORTH",
+      "distance_to_segment_ends_mm": [
+        350,
+        350
+      ],
+      "role": "geometric_midpoint_reference_only",
+      "status": "CANDIDATE_NOT_VERIFIED",
+      "risks": [
+        "130mm kitchen gap outside edge",
+        "clamp body and adjustment access projection unknown"
+      ]
+    },
+    {
+      "id": "P-W1",
+      "xy_mm": [
+        3240,
+        2155
+      ],
+      "edge": "WEST",
+      "distance_to_segment_ends_mm": [
+        525,
+        525
+      ],
+      "role": "geometric_midpoint_reference_only",
+      "status": "CANDIDATE_NOT_VERIFIED",
+      "risks": [
+        "chair approach zone touches edge",
+        "clamp/handle/knee and seat clearance unverified"
+      ]
+    },
+    {
+      "id": "P-S1",
+      "xy_mm": [
+        3620,
+        3030
+      ],
+      "edge": "SOUTH",
+      "distance_to_segment_ends_mm": [
+        320,
+        320
+      ],
+      "role": "geometric_midpoint_reference_only",
+      "status": "CANDIDATE_NOT_VERIFIED",
+      "risks": [
+        "B-SOUTH begins at edge",
+        "balcony door swing and arm overhang unverified"
+      ]
+    }
+  ],
+  "excluded_edges": [
+    {
+      "id": "EAST",
+      "reason": "table edge coincides with east room boundary line; exterior clamp-side access not defined"
+    },
+    {
+      "id": "NOTCH-INNER-V",
+      "reason": "recessed notch edge; outside side lies in notch/door-clearance region"
+    },
+    {
+      "id": "NOTCH-INNER-H",
+      "reason": "only 60mm edge segment; clamp footprint is not established by existing evidence"
+    }
+  ],
+  "clamp_evidence": {
+    "model": "ARCTIC X1-3D",
+    "table_thickness_range_mm": [
+      20,
+      55
+    ],
+    "manual_recommendation": ">20mm",
+    "monitor_mass_limit_kg": 10,
+    "VESA_mm": [
+      [
+        75,
+        75
+      ],
+      [
+        100,
+        100
+      ]
+    ],
+    "VESA_head_height_above_tabletop_mm": [
+      207,
+      525
+    ],
+    "existing_spec_sheet_diagram_callouts": {
+      "horizontal_side_view_mm": [
+        55,
+        322.5
+      ],
+      "arm_section_callout_mm": 200,
+      "datum_sufficient_for_room_coordinate": false
+    },
+    "clamp_footprint_top_mm": null,
+    "clamp_underhang_envelope_mm": null,
+    "clamp_axis_offset_to_edge_mm": null,
+    "plan_reach_sweep_mm": null,
+    "dimensions_not_inferred_from_schematic": true,
+    "source_product_page": "https://www.arctic.de/en/X1-3D",
+    "source_manual": "https://support.arctic.de/ru/x1-3d",
+    "source_project_spec_sheet": "https://www.arctic.de/media/17/92/dd/1690892615/Spec_Sheet_X1-3D_DE.pdf"
+  },
+  "outcome": {
+    "actual_tabletop_thickness_known": false,
+    "clamp_fit_verified_for_any_candidate": false,
+    "frame_collision_checked": false,
+    "horizontal_monitor_sweep_checked": false,
+    "approved_mount_point": null,
+    "ws_east_01_position_found": false,
+    "svc_a_selected": false,
+    "svc_b_selected": false
+  },
+  "next_steps": [
+    "Compare candidate points using only known adjacent zones and existing project geometry.",
+    "Do not infer clamp footprint or exact reach from schematic drawings.",
+    "Keep any clamp axis offset from the edge unknown.",
+    "Do not assign mounting coordinates in apartment.yaml.",
+    "Do not request new measurements, dimensioned CAD drawings, or written manufacturer confirmation."
+  ],
+  "sources": [
+    "projects/GOSTINKA_20_2/VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md",
+    "projects/GOSTINKA_20_2/VARIANT_C_DESK_ELEVATION_TEST_02.md",
+    "projects/GOSTINKA_20_2/VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md"
+  ]
+}

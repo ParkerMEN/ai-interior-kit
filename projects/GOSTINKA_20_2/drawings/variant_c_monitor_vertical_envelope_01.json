@@ -56,7 +56,38 @@
     "source_manual": "https://support.arctic.de/en/x1-3d",
     "clamp_location_xy_mm": null,
     "clamp_location_relative_to_notch_verified": false,
-    "clamp_location_relative_to_frame_verified": false
+    "clamp_location_relative_to_frame_verified": false,
+    "clamp_screening_report": "VARIANT_C_MONITOR_ARM_CLAMP_POINT_SCREENING_01.md",
+    "clamp_screening_json": "drawings/variant_c_monitor_arm_clamp_point_screening_01.json",
+    "clamp_edge_candidates": [
+      {
+        "id": "P-N1",
+        "xy_mm": [
+          3590,
+          1630
+        ],
+        "edge": "NORTH",
+        "status": "CANDIDATE_REFERENCE_ONLY"
+      },
+      {
+        "id": "P-W1",
+        "xy_mm": [
+          3240,
+          2155
+        ],
+        "edge": "WEST",
+        "status": "CANDIDATE_REFERENCE_ONLY"
+      },
+      {
+        "id": "P-S1",
+        "xy_mm": [
+          3620,
+          3030
+        ],
+        "edge": "SOUTH",
+        "status": "CANDIDATE_REFERENCE_ONLY"
+      }
+    ]
   },
   "frame": {
     "model": "FlexiSpot E7-Pro-EUV3",
@@ -119,7 +150,9 @@
     "full_3d_swept_volume": "UNVERIFIED",
     "wall_shelf_ws_east_01_position_found": false,
     "SVC_A_selected": false,
-    "SVC_B_selected": false
+    "SVC_B_selected": false,
+    "clamp_candidate_screening": "THREE_EDGE_MIDPOINTS_MAPPED_NONE_APPROVED",
+    "actual_tabletop_thickness_known": false
   },
   "next_steps": [
     "Check existing known tabletop thickness only; do not request new measurements or supplier confirmations.",

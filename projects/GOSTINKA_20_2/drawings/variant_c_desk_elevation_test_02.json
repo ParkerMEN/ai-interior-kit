@@ -281,5 +281,45 @@
     "notch_and_frame_clearance_verified": false,
     "portrait_rotation_included": false,
     "tilt_range_included": false
+  },
+  "monitor_arm_clamp_point_screening": {
+    "report": "VARIANT_C_MONITOR_ARM_CLAMP_POINT_SCREENING_01.md",
+    "json": "drawings/variant_c_monitor_arm_clamp_point_screening_01.json",
+    "candidate_points": [
+      {
+        "id": "P-N1",
+        "xy_mm": [
+          3590,
+          1630
+        ],
+        "status": "CANDIDATE_REFERENCE_ONLY",
+        "adjacent_constraint": "130mm kitchen gap"
+      },
+      {
+        "id": "P-W1",
+        "xy_mm": [
+          3240,
+          2155
+        ],
+        "status": "CANDIDATE_REFERENCE_ONLY",
+        "adjacent_constraint": "chair approach zone"
+      },
+      {
+        "id": "P-S1",
+        "xy_mm": [
+          3620,
+          3030
+        ],
+        "status": "CANDIDATE_REFERENCE_ONLY",
+        "adjacent_constraint": "B-SOUTH and unverified door sweep"
+      }
+    ],
+    "actual_tabletop_thickness_mm": null,
+    "clamp_axis_xy_mm": null,
+    "clamp_footprint_verified": false,
+    "underside_clamp_clearance_verified": false,
+    "frame_clearance_verified": false,
+    "horizontal_monitor_sweep_verified": false,
+    "approved_mount_point": null
   }
 }

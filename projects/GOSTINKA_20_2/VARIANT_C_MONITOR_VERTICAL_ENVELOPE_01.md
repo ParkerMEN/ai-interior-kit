@@ -188,3 +188,10 @@ FlexiSpot E7-Pro-EUV3 публикует минимум 18 мм для стол�
 - ARCTIC X1-3D spec sheet: https://www.arctic.de/media/17/92/dd/1690892615/Spec_Sheet_X1-3D_DE.pdf.
 - ARCTIC X1-3D installation manual: https://support.arctic.de/en/x1-3d.
 - FlexiSpot E7-Pro-EUV3 manual and frame range are already recorded in VARIANT_C_MOVING_PC_HOLDER_VERTICAL_ENVELOPE_01.md.
+
+
+## 10. Скрининг контрольных точек зажима на столешнице — 06.12.2026
+
+См. VARIANT_C_MONITOR_ARM_CLAMP_POINT_SCREENING_01.md. На трёх внешних непрерывных кромках R90-700N обозначены midpoint-кандидаты P-N1 (3590,1630), P-W1 (3240,2155), P-S1 (3620,3030). Это только точки для сравнения, не координаты зажима и не допуск установки. Соседние ограничения: 130 мм до кухни (NORTH), примыкание зоны кресла (WEST), B-SOUTH и непроверенная дверь (SOUTH). EAST совпадает с линией стены. Фактическая толщина столешницы в существующих материалах не найдена; 40 мм — историческое допущение.
+
+Ни для одного кандидата не проверены полный footprint зажима, винт/рукоятка, вылет за край, точка оси, рама и горизонтальный sweep. Геометрия R90-700N и apartment.yaml не менялись.
