@@ -16,6 +16,12 @@
 - `apartment.yaml` — единственный источник геометрии.
 - `Техническая_карточка_E-01.md` — техническая карточка.
 - `CONCEPT_OPTIONS.md` — сценарии A/B/C и перечень следующих геометрических проверок.
+- `VARIANT_C_DESK_ORIENTATION_TEST_01.md` — сравнение L-02 и R90-700N.
+- `VARIANT_C_DESK_ELEVATION_TEST_02.md` — вертикальная проверка постоянно открытого рабочего места.
+- `drawings/variant_c_desk_orientation_test_01.json` — машинные данные ориентационного теста.
+- `drawings/variant_c_desk_elevation_test_02.json` — машинные данные вертикальной проверки.
+- `drawings/СТОЛ_ОРИЕНТАЦИИ_L02_vs_R90_TEST_01.svg` — схема сравнения L-02 и R90-700N.
+- `drawings/РАБОЧЕЕ_МЕСТО_R90_700N_ELEVATION_TEST_02.svg` — фронт, боковой разрез и план открытой рабочей станции.
 - `drawings/geometry_check.json` — результат QA.
 - `drawings/АР-01_E01_CONCEPT.svg` — векторная схема геометрии E-01.
 - `drawings/ЗОНЫ_ОТКРЫВАНИЯ_E01.svg` — дуги открывания дверей, выведенные из YAML E-01.
