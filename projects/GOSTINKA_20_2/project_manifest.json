@@ -3,46 +3,50 @@
   "model": "E-01",
   "status": "CONCEPT_ONLY",
   "generated_on": "2026-12-06",
-  "source_files": 11,
-  "notes": [
-    "Канонические исходники концепта и воспроизводимый 2D-генератор сохранены непосредственно в GitHub.",
-    "PDF/DXF являются производными файлами: их можно пересоздать скриптом из apartment.yaml; бинарные PDF/DXF и исходное растровое объявление в текущий Git-коммит не включены.",
-    "SVG-схема и JSON-проверка геометрии доступны в репозитории.",
-    "Архивные README объясняют статус NOT_APPLICABLE/SUPERSEDED; бинарные старые полевые формы и промежуточный PDF не включены.",
-    "Физический доступ, выезд, натурные замеры и фотофиксация не предусмотрены."
-  ],
-  "files": [
+  "repository_storage": "Partial source package in projects/GOSTINKA_20_2; binary artifacts remain in the locally generated complete snapshot, not in Git.",
+  "scope": {
+    "property_purchase": false,
+    "physical_access": false,
+    "site_visit": false,
+    "field_measurements": false
+  },
+  "github_files": [
     {
       "path": "README.md",
-      "git_blob": "53ea95b1e8429de7d61088b7f6930b5dc7d25500"
+      "git_blob": "f15802001e94c8825c7515939cea6828b7881f76"
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "3f56053890a0a1bca34e233be180879a6c232771"
+      "git_blob": "857d507938a39c45bde144aef4da5329418f0c6d"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "9ab22a012fa949f04e235fbceb01671907d32c1d"
+      "git_blob": "bce68a31f3d9979e8d90c8126f8555ef453b1b87"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "3bf792d08e6281c53b9c92de814ec9a140221f6d"
+      "git_blob": "3a1246dc704f2362d51d2d909c165fb1dc69369c"
+    },
+    {
+      "path": "QA_REPORT.md",
+      "git_blob": "bf85a2283f9da1ff471a815c81826f570683754c"
     },
     {
       "path": "scripts/build_e01_concept.py",
-      "git_blob": "903bd7d6ba6a88b0beda60979f66023b0e7ea5d4"
+      "git_blob": "903bd7d6ba6a88b0beda60979f66023b0e7ea5d4",
+      "note": "Version present in Git; local snapshot has a later file revision"
     },
     {
-      "path": "drawings/README.md",
-      "git_blob": "c2a9d1e49f2737cb5f654f5125c9f8d56c446ef7"
+      "path": "drawings/geometry_check.json",
+      "git_blob": "ec8762e82c84dfb410a86fabe77681cc4a51a667"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
       "git_blob": "561d2724bee03c38c0989d0982f8507cc0deb65a"
     },
     {
-      "path": "drawings/geometry_check.json",
-      "git_blob": "6a826f16ccc0d981b6b7094d0d276c804aab2e79"
+      "path": "drawings/README.md",
+      "git_blob": "c2a9d1e49f2737cb5f654f5125c9f8d56c446ef7"
     },
     {
       "path": "references/Исходная_схема_описание.md",
@@ -56,5 +60,118 @@
       "path": "archive/superseded_interim_outputs/README.md",
       "git_blob": "cf7f448fd8f0420d6c2997068b3b9793173525f4"
     }
+  ],
+  "local_snapshot_only_files": [
+    {
+      "path": "drawings/АР-01_E01_CONCEPT.pdf",
+      "bytes": 81355,
+      "sha256": "e4bd2e61d7d9a40ba4f9f022e40e319f68c812dd9143adf68cb10b849bb71b9f"
+    },
+    {
+      "path": "drawings/АР-01_E01_CONCEPT.dxf",
+      "bytes": 65759,
+      "sha256": "7e241fc7b7f3953502ee8ab34b600d05d7b7824a1588ba7c35efbceac8612b52"
+    },
+    {
+      "path": "drawings/АР-01_E01_CONCEPT_preview.png",
+      "bytes": 115120,
+      "sha256": "0d22b676f8c3d525987d0860b1e5e647850dc566c191a60d1ba74fc178a51a95"
+    },
+    {
+      "path": "references/Исходная_схема_из_объявления.webp",
+      "bytes": 14828,
+      "sha256": "f0d200ce67ece2f5d621416849a1cecfa19a56e26425fe56a3db4c7aa30"
+    },
+    {
+      "path": "archive/field_measurement_templates_NOT_APPLICABLE/Журнал_обмера_M01-M07_NOT_APPLICABLE.xlsx",
+      "bytes": 18026,
+      "sha256": "4599207300a5688891d96e269819f041e0861f8f698397e73400bc490110d6f5"
+    },
+    {
+      "path": "archive/field_measurement_templates_NOT_APPLICABLE/Журнал_обмера_M01-M07_ORIGINAL_FORMULA_GAPS_SUPERSEDED.xlsx",
+      "bytes": 17892,
+      "sha256": "8a94d46b3b775cd641c6c9bd5414675393ae9fa20bc65c51f9ded961765784e7"
+    },
+    {
+      "path": "archive/field_measurement_templates_NOT_APPLICABLE/Полевой_бланк_M01-M07_NOT_APPLICABLE.pdf",
+      "bytes": 79106,
+      "sha256": "90754af5b599fba00991e23e3c3c9cea251b3b675d004193978b07b94ba9a550"
+    },
+    {
+      "path": "archive/original_intermediate_packages/M01-M07_measurement_pack_ORIGINAL.zip",
+      "bytes": 148393,
+      "sha256": "fedb57b25c077c67402c5d9ee3290e042d519d2ad0a363f430948a681c344cff"
+    },
+    {
+      "path": "archive/superseded_interim_outputs/АР-01_Полевой_черновик_SUPERSEDED_NOT_FOR_USE.pdf",
+      "bytes": 57877,
+      "sha256": "ed188f2896c5fed5e279d6eaf994ebef13aab5c3ce2a3ca85157d7c371aaf6e0"
+    },
+    {
+      "path": "archive/superseded_interim_outputs/Геометрия_E01_ранняя_SUPERSEDED.dxf",
+      "bytes": 63024,
+      "sha256": "14a607479b5ff3f4b402a3acc26d0df03b0d6f0c854eba5f8725b0926e4358df"
+    },
+    {
+      "path": "archive/superseded_interim_outputs/apartment_ранняя_высота_окна_2100_SUPERSEDED.yaml",
+      "bytes": 15886,
+      "sha256": "c41f778f8b3bb3b7a12f59ade7b11c9fe51acb298782ffc870ccc7a0d17615"
+    },
+    {
+      "path": "archive/superseded_interim_outputs/geometry_check_ранняя_SUPERSEDED.json",
+      "bytes": 2938,
+      "sha256": "b8ff5fbc9122ebfc5423725d03873c895d02da7a441cf895491062ea6e22cf6e"
+    },
+    {
+      "path": "Техническая_карточка_E-01.md",
+      "bytes": 15268,
+      "sha256": "bb2d74fab48c4e84afc92f922349fda1680ebfd92927fde4308d81259ed09d96"
+    },
+    {
+      "path": "scripts/build_e01_concept.py",
+      "bytes": 20121,
+      "sha256": "d4e0663f8da98c79163cb6bf668af252d1a6cc4c4ca7cc51ab9cbbb5eb312c02"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6244,
+      "sha256": "2763c0eac03ebbbfc0cde620ebae2e47a2e6546976dd233b0acf953eff1608ab"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 7533,
+      "sha256": "5e89164461f07cb21296726cc3c74e37df067a3dd6c6e9e239d2cb54c3940ef0"
+    },
+    {
+      "path": "QA_REPORT.md",
+      "bytes": 9866,
+      "sha256": "935ef2dbe4c7fdbcf2103283564e2c90c2a84f313c237ea240e9c3868517a052"
+    },
+    {
+      "path": "archive/GOSTINKA_20_2_E01_COMPLETE_SNAPSHOT.zip",
+      "bytes": 544128,
+      "sha256": "1f1b72341807d4893babc3c7ef3a9acf6ca92fdda4bf7633672c121e27db21b3"
+    }
+  ],
+  "audit_summary": {
+    "internal_polygon_area_m2": 18.6608,
+    "ddu_derived_internal_area_m2": 18.83284,
+    "internal_area_difference_m2": 0.17204,
+    "balcony_area_m2": 4.5572,
+    "balcony_perimeter_m": 9.560294,
+    "geometry_total_interior_plus_balcony_m2": 23.218,
+    "all_five_openings_on_walls": true,
+    "all_room_polygons_valid": true,
+    "dxf_units": "mm",
+    "dxf_entities": 37,
+    "dxf_audit_errors": 0,
+    "workbook_tabs": 9,
+    "field_measurements_present": false,
+    "field_measurement_required": false
+  },
+  "limitations": [
+    "Binaries in local_snapshot_only_files are not currently downloadable from GitHub; add them separately to make them directly available to a new agent.",
+    "The current Git project folder contains the source YAML and a 2D generator; PDF/DXF can be recreated after dependencies are installed.",
+    "The full local snapshot ZIP is not committed to Git."
   ]
 }
