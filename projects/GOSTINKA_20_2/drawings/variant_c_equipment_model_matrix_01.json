@@ -1,0 +1,416 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-EQUIPMENT-MODEL-MATRIX-01",
+  "date": "2026-12-06",
+  "status": "ASSISTANT_SELECTED_FOR_CONCEPT_BASELINE_ON_EXPLICIT_OWNER_INSTRUCTION",
+  "market": "Sweden",
+  "currency": "SEK",
+  "purchase_approved": false,
+  "layout_approved": false,
+  "interpretation": {
+    "ps": "PlayStation 5",
+    "repeated_laptop_mention": "Counted as one laptop",
+    "selection_scope": "Standard models in the mid-budget segment, with the chair treated as a comfort/fit exception because of the owner's 160 cm height and very long work sessions."
+  },
+  "items": {
+    "monitor": {
+      "model": "Dell S2725DC",
+      "key_specs": {
+        "diagonal_in": 27,
+        "resolution": "2560x1440",
+        "panel": "IPS",
+        "refresh_rate_hz": 144,
+        "inputs": [
+          "HDMI 2.1",
+          "DisplayPort 1.4",
+          "USB-C DisplayPort Alt Mode"
+        ],
+        "usb_c_power_delivery_w": 65,
+        "vesa_mm": "100x100",
+        "dimensions_mm_without_stand": [
+          611.34,
+          355.98,
+          58.87
+        ],
+        "mass_kg_without_stand": 4.62,
+        "mass_kg_with_stand": 6.48
+      },
+      "observed_price_sek": 3225,
+      "sources": [
+        "https://www.dell.com/sv-se/shop/monitors/apd/dell-s-27-qhd-skrm-med-usb-c-s2725dc/s2725dc/-"
+      ],
+      "role": "Shared screen: desktop PC by DisplayPort, laptop by USB-C with up to 65W charging, PS5 by HDMI."
+    },
+    "laptop": {
+      "model": "Lenovo ThinkPad E14 Gen 7 21U2004TMX",
+      "key_specs": {
+        "cpu": "Intel Core Ultra 5 228V",
+        "graphics": "Intel Arc 130V",
+        "ram_gb": 32,
+        "storage": "512GB SSD",
+        "display_in": 14,
+        "ports": [
+          "USB-C / Thunderbolt 4 with DisplayPort Alt Mode and USB Power Delivery",
+          "HDMI 2.1",
+          "RJ-45 Ethernet",
+          "USB-A"
+        ],
+        "typical_mass_from_kg": 1.34
+      },
+      "observed_price_sek": 16990,
+      "sources": [
+        "https://www.prisjakt.nu/produkt.php?p=16309325",
+        "https://psref.lenovo.com/product/ThinkPad/ThinkPad_E14_Gen_7_Intel"
+      ]
+    },
+    "desktop_pc": {
+      "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+      "key_specs": {
+        "cpu": "AMD Ryzen 7 8745HX",
+        "graphics": "NVIDIA GeForce RTX 5060 Ti 8GB",
+        "ram_gb_stock": 16,
+        "storage": "1TB SSD",
+        "dimensions_mm_hwd": [
+          437.1,
+          205,
+          404.5
+        ],
+        "mass_kg": 10.5,
+        "video_outputs": [
+          "DisplayPort",
+          "HDMI"
+        ],
+        "network": [
+          "Gigabit Ethernet",
+          "Wi-Fi 6"
+        ]
+      },
+      "observed_price_sek": 22990,
+      "sources": [
+        "https://www.elgiganten.se/product/datorer-kontor/datorer/stationar-dator/lenovo-loq-tower-26l-r7-8745hx161tb5060ti-gamingdator/1043557",
+        "https://www.prisjakt.nu/produkt.php?p=17024357"
+      ],
+      "caveats": [
+        "Stock RAM is 16GB. For heavier creative applications, 32GB is a reasonable future target; no RAM kit has been selected.",
+        "The selected graphics card has 8GB VRAM; this is not a high-VRAM workstation for demanding local AI workloads."
+      ]
+    },
+    "console": {
+      "model": "Sony PlayStation 5 Slim Standard Edition E-chassis, 1TB",
+      "key_specs": {
+        "storage": "1TB SSD",
+        "optical_drive": "Disc drive",
+        "video_output": "HDMI; 4K/120Hz supported on compatible displays"
+      },
+      "observed_price_sek": 8990,
+      "sources": [
+        "https://www.pricerunner.se/pl/52-3433522850/Spelkonsoler/PlayStation-5-Slim-Standard-Edition-1TB-priser",
+        "https://www.power.se/gaming/playstation/playstation-konsoler/playstation-5-slim/p-4171067/store"
+      ],
+      "availability_note": "The 8,990 SEK level is currently advertised, but stock differs by retailer and location; availability must be checked before purchase."
+    },
+    "router": {
+      "model": "TP-Link Archer AX55",
+      "key_specs": {
+        "wifi": "Wi-Fi 6, AX3000",
+        "theoretical_phy_rates_mbps": {
+          "5GHz": 2402,
+          "2_4GHz": 574
+        },
+        "ethernet": [
+          "1x Gigabit WAN",
+          "4x Gigabit LAN"
+        ],
+        "usb": "1x USB 3.0",
+        "dimensions_mm": [
+          261.1,
+          134.5,
+          41
+        ]
+      },
+      "observed_price_sek": 895,
+      "sources": [
+        "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/",
+        "https://www.prisjakt.nu/produkt.php?p=5859814"
+      ]
+    },
+    "lifting_frame": {
+      "model": "FlexiSpot E7-Pro-EUV3",
+      "selection_status": "SELECTED_AS_CONCEPT_BASELINE_NOT_FOR_PURCHASE",
+      "key_specs": {
+        "rated_lifting_load_kg": 180,
+        "lift_speed_mm_s": 50,
+        "frame_height_mm": [
+          635,
+          1285
+        ],
+        "width_adjustment_mm": [
+          1100,
+          1900
+        ],
+        "tabletop_length_mm": [
+          1200,
+          2000
+        ],
+        "tabletop_depth_mm": [
+          600,
+          800
+        ],
+        "minimum_tabletop_thickness_mm": 18,
+        "columns": 2,
+        "feet": 2
+      },
+      "price_sek": null,
+      "sources": [
+        "https://s3.springbeetle.eu/prod-eu-s3/E7-Pro-EUV3%28ET223%28IB%29-HD-ZX%29_20260810_0Mu2LdxE.pdf"
+      ],
+      "caveats": [
+        "The 1400x700mm rectangular tabletop envelope is within the published dimensional range.",
+        "The 60x350mm corner notch and mounting clearances remain unverified.",
+        "The published 180kg rated lifting load is not the calculated available capacity after adding the actual moving assembly."
+      ]
+    },
+    "monitor_arm": {
+      "model": "ARCTIC X1-3D",
+      "key_specs": {
+        "max_monitor_mass_kg": 10,
+        "vesa_mm": [
+          "75x75",
+          "100x100"
+        ],
+        "tabletop_clamp_thickness_mm": [
+          20,
+          55
+        ],
+        "arm_mass_kg": 3.55,
+        "tilt_deg": 15,
+        "swivel_deg": 180,
+        "rotation_deg": 360
+      },
+      "observed_price_sek": 394,
+      "sources": [
+        "https://www.arctic.de/en/X1-3D"
+      ],
+      "caveat": "The Dell monitor is within the 10kg and VESA limits. R90-700N tabletop thickness is not established, so clamp fit is conditional and not approved."
+    },
+    "chair": {
+      "model": "RH Mereo 300",
+      "selected_configuration": "Base configuration, without optional armrests or headrest",
+      "user_height_cm": 160,
+      "key_specs": {
+        "seat_height_mm": [
+          395,
+          525
+        ],
+        "seat_width_mm": 407,
+        "nominal_seat_depth_mm": 470,
+        "adjustable_seat_depth_mm": [
+          403,
+          483
+        ],
+        "mass_kg": 18.9,
+        "warranty_years": 10
+      },
+      "observed_price_sek": 11625,
+      "sources": [
+        "https://www.dpj.se/ergonomiska-kontorsstolar/6127-240796-kontorsstol-rh-mereo-300.html",
+        "https://www.avropa.se/globalassets/bilagor/1.-aktuella-rao/mobler-och-inredning/arbetsstolar/martela-oyj/produktlista-arbetsstolar-rh-martela-oyj.pdf?v=8ddead1194cb380#page=67"
+      ],
+      "caveat": "Selected for the lowest listed seat height and seat-depth adjustment, not because height alone guarantees fit. The user must still try the chair; the selected price is for the base configuration."
+    },
+    "refrigerator": {
+      "model": "Samsung RB34C600ESA/EF",
+      "key_specs": {
+        "total_volume_l": 344,
+        "fridge_volume_l": 230,
+        "freezer_volume_l": 114,
+        "dimensions_mm_hwd": [
+          1853,
+          595,
+          658
+        ],
+        "mass_kg": 62,
+        "energy_class": "E",
+        "annual_energy_kwh": 254,
+        "noise_db_a": 35,
+        "cooling": "No Frost"
+      },
+      "observed_price_sek": 9999,
+      "sources": [
+        "https://www.samsung.com/se/refrigerators/bottom-mount-freezer/rb7300t-344l-silver-rb34c600esa-ef/",
+        "https://www.prisjakt.nu/produkt.php?p=13445428"
+      ],
+      "availability_note": "The manufacturer's page indicated no direct stock when checked; a retailer offer was listed at this price. Delivery availability and exact fit need rechecking."
+    },
+    "induction_hob": {
+      "model": "IKEA TILLREDA 705.931.21",
+      "type": "Portable two-zone induction hob, not built-in",
+      "key_specs": {
+        "zones": 2,
+        "connection_power_max_w": 3500,
+        "power_settings_a": [
+          10,
+          15
+        ],
+        "power_at_10a_w": 2200,
+        "dimensions_mm_wdh": [
+          280,
+          520,
+          62
+        ],
+        "mass_kg": 4.2
+      },
+      "observed_price_sek": 1295,
+      "sources": [
+        "https://www.ikea.com/se/sv/p/tillreda-portabel-induktionshaell-2-zoner-vit-70593121/"
+      ],
+      "note": "No countertop cut-out. Reserve an uninterrupted worktop surface about 280x520mm. IKEA marks the compact built-in VÄLBILDAD model as discontinued soon, so it was not chosen."
+    },
+    "kettle": {
+      "model": "Philips HD9350/90",
+      "key_specs": {
+        "capacity_l": 1.7,
+        "power_w": [
+          1850,
+          2200
+        ],
+        "voltage_v": [
+          220,
+          240
+        ],
+        "material": "Stainless steel"
+      },
+      "observed_price_sek": 390,
+      "sources": [
+        "https://www.documents.philips.com/assets/20210505/d534efe481c94009a347ad1f0137c99b.pdf#page=3",
+        "https://priceway.se/produkt/philips-philips-hd9350-90/"
+      ]
+    },
+    "coffee_machine": {
+      "model": "De'Longhi Magnifica S ECAM22.110.B",
+      "key_specs": {
+        "water_tank_l": 1.8,
+        "power_w": 1450,
+        "pressure_bar": 15,
+        "drinks": [
+          "Espresso",
+          "Espresso Lungo",
+          "Hot water"
+        ],
+        "dimensions_mm_wdh": [
+          230,
+          430,
+          340
+        ],
+        "mass_kg": 9.299
+      },
+      "observed_price_sek": 3279,
+      "sources": [
+        "https://www.delonghi.com/sv-se/p/magnifica-s-ecam22.110.b-magnifica-s-automatisk-kaffemaskin/ECAM22.110.B.html"
+      ],
+      "note": "The current direct price on De'Longhi Sweden was 3,279 SEK when checked."
+    },
+    "microwave": {
+      "model": "IKEA TILLREDA 504.867.92",
+      "key_specs": {
+        "capacity_l": 20,
+        "output_power_w": 700,
+        "dimensions_mm_wdh": [
+          439,
+          340,
+          258
+        ],
+        "mass_kg": 11
+      },
+      "observed_price_sek": 799,
+      "sources": [
+        "https://www.ikea.com/se/sv/p/tillreda-mikrovagsugn-vit-50486792/"
+      ]
+    },
+    "ups": {
+      "model": null,
+      "status": "NOT_SELECTED",
+      "reason": "The existing requirement to power the desktop PC and router for 15 minutes to approximately 2 hours remains. Select only after measuring/estimating the actual PC + router load and checking the UPS runtime curve."
+    }
+  },
+  "connection_plan": {
+    "desktop_pc_to_monitor": "DisplayPort",
+    "laptop_to_monitor": "USB-C DisplayPort Alt Mode with up to 65W charging",
+    "ps5_to_monitor": "HDMI",
+    "desktop_pc_to_router": "Gigabit Ethernet",
+    "laptop_network": "Wi-Fi 6 or Ethernet",
+    "ps5_network": "Ethernet or Wi-Fi 6",
+    "separate_dock_required": false
+  },
+  "mass_subtotals": {
+    "svc_a_known_device_subtotal_kg": 9.51,
+    "svc_a_components": {
+      "monitor_without_stand_kg": 4.62,
+      "monitor_arm_kg": 3.55,
+      "laptop_typical_minimum_kg": 1.34
+    },
+    "svc_b_known_device_subtotal_kg": 20.01,
+    "svc_b_additional_known_pc_mass_kg": 10.5,
+    "excludes": [
+      "tabletop",
+      "keyboard",
+      "mouse",
+      "other peripherals",
+      "moving cable management",
+      "PC holder and fasteners",
+      "unlisted moving accessories"
+    ],
+    "warning": "Partial known-device subtotals only; not total moving assembly mass and not a lifting-frame capacity check."
+  },
+  "geometry_findings": {
+    "existing_candidate_strip_mm": [
+      640,
+      200
+    ],
+    "selected_pc_minimum_case_side_mm": 205,
+    "outcome": "The PC case minimum side is 205mm, greater than the 200mm width of the previous residual band. It cannot be placed there as a direct floor-standing footprint. A different permanently open support/location is needed.",
+    "apartment_yaml_changed": false
+  },
+  "power_and_layout_risks": [
+    "IKEA TILLREDA hob can be set for 10A/2200W or 15A/3500W; electrical circuit capacity is unknown.",
+    "Kettle up to 2200W, coffee machine 1450W and microwave input are additional loads; do not assume all appliances can run simultaneously on the same circuit.",
+    "Refrigerator, microwave and coffee-machine final envelopes/clearances need later geometric coordination.",
+    "PS5 needs an open ventilated position; no position is assigned yet."
+  ],
+  "price_snapshot": {
+    "date": "2026-12-06",
+    "listed_items_total_sek": 80871,
+    "includes": [
+      "monitor",
+      "laptop",
+      "desktop_pc",
+      "console",
+      "router",
+      "monitor_arm",
+      "chair_base_configuration",
+      "refrigerator",
+      "induction_hob",
+      "kettle",
+      "coffee_machine",
+      "microwave"
+    ],
+    "excludes": [
+      "lifting_frame_price",
+      "UPS",
+      "shipping",
+      "installation",
+      "optional chair armrests/headrest",
+      "potential PC RAM upgrade",
+      "cables and peripherals"
+    ],
+    "note": "Indicative market snapshot; not a quote, purchase budget, or purchase approval."
+  },
+  "follow_up": {
+    "next_task": "Update interface and moving-load coordination, then test actual equipment envelopes against existing zones without assigning unsupported coordinates.",
+    "do_not_change_apartment_yaml_until": "A defensible location and footprint for each device have been established.",
+    "keep_open_workspace": true,
+    "svc_a_svc_b_selected": false,
+    "purchases_approved": false
+  }
+}

@@ -29,3 +29,5 @@ confidence: "high"
 
 
 **Кабели и подвижная нагрузка (06.12.2026):** SVC-A — гибкий видеокабель к подвижному монитору; SVC-B — гибкие питание и Ethernet к подвижному ПК. Питание монитора от фиксированного источника подвижно в обоих случаях. Матрица интерфейсов и формула массы SVC-B — в VARIANT_C_EQUIPMENT_INTERFACE_AND_MOVING_LOAD_01.md. Модели и массы неизвестны; запас рамы не рассчитан, варианты не выбраны.
+
+**Оборудование (06.12.2026):** по прямому поручению владельца выбраны базовые модели; см. VARIANT_C_EQUIPMENT_MODEL_MATRIX_01.md и drawings/variant_c_equipment_model_matrix_01.json. Dell S2725DC, ThinkPad E14 Gen7 21U2004TMX, Lenovo LOQ Tower 26L, PS5 Slim Standard, TP-Link AX55, FlexiSpot E7-Pro-EUV3, ARCTIC X1-3D, RH Mereo 300; кухня — Samsung RB34C600ESA/EF, IKEA TILLREDA hob, Philips HD9350/90, De’Longhi ECAM22.110.B, IKEA TILLREDA microwave. Корпус ПК шириной 205 мм не помещается напрямую в прежнюю полосу 640×200 мм. Зажим X1-3D не подтверждён без толщины столешницы. UPS и SVC-A/SVC-B не выбраны; геометрические места техники не утверждены.

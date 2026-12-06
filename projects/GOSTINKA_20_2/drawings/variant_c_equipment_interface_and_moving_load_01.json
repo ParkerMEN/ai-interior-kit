@@ -8,13 +8,20 @@
   "apartment_yaml_changed": false,
   "registries_changed": false,
   "selected_device_models": {
-    "pc": null,
-    "monitor": null,
-    "laptop": null,
+    "pc": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "monitor": "Dell S2725DC",
+    "laptop": "Lenovo ThinkPad E14 Gen 7 21U2004TMX",
     "ups": null,
-    "router": null,
-    "monitor_mount": null,
-    "lift_frame": null
+    "router": "TP-Link Archer AX55",
+    "monitor_mount": "ARCTIC X1-3D",
+    "lift_frame": "FlexiSpot E7-Pro-EUV3",
+    "console": "Sony PlayStation 5 Slim Standard Edition E-chassis 1TB",
+    "chair": "RH Mereo 300",
+    "refrigerator": "Samsung RB34C600ESA/EF",
+    "induction_hob": "IKEA TILLREDA 705.931.21",
+    "kettle": "Philips HD9350/90",
+    "coffee_machine": "De'Longhi Magnifica S ECAM22.110.B",
+    "microwave": "IKEA TILLREDA 504.867.92"
   },
   "owner_requirements": {
     "work_hours_per_day": [
@@ -166,7 +173,7 @@
       "id": "FlexiSpot_E7-Pro-EUV3",
       "published_lifting_capacity_kg": 180,
       "source_document": "Existing exact EU E7-Pro-EUV3 manual in VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md",
-      "selected": false,
+      "selected": true,
       "available_margin_calculable": false,
       "notch_60x350_compatibility": "UNVERIFIED",
       "off_centre_allowance": "NOT_VERIFIED"
@@ -229,5 +236,8 @@
     "quantitative_moving_load_check_performed": false,
     "interface_compatibility_verified": false,
     "purchase_specification_created": false
-  }
+  },
+  "model_selection_status": "ASSISTANT_SELECTED_FOR_CONCEPT_BASELINE",
+  "current_model_matrix": "VARIANT_C_EQUIPMENT_MODEL_MATRIX_01.md",
+  "selection_note": "Models were selected by the assistant on explicit owner instruction after this original interface study. Purchase approval and geometric compatibility are not implied."
 }
