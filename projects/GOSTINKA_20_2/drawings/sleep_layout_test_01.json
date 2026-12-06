@@ -138,5 +138,64 @@
     "sport": "Sports zone is not considered available during guest-night mode.",
     "storage": "Mattress is assumed deflated and stored inside during daytime; storage location and volume not yet assigned."
   },
-  "conclusion": "Raw footprints can fit for all three shown guest-night variants. G1 leaves only 340 mm between beds; G3 leaves 540 mm, but 1200x1900 mm suitability for two adults is unverified. All options block 50-58% of kitchen front access and disable the desk-chair zone while the primary bed is open. CON-G20-003 remains open."
+  "conclusion": "Raw footprints can fit for all three shown guest-night variants. G1 leaves only 340 mm between beds; G3 leaves 540 mm, but 1200x1900 mm suitability for two adults is unverified. All options block 50-58% of kitchen front access and disable the desk-chair zone while the primary bed is open. CON-G20-003 remains open. SLEEP-01 uses an alternative southwest workstation position, not the southeast workstation in L-02. With the L-02 desk held fixed, no guest mattress placement was found among the tested sizes and rotations.",
+  "workstation_configuration": {
+    "sleep_test_desk_rect_local_mm": [
+      0,
+      2300,
+      1400,
+      3000
+    ],
+    "sleep_test_chair_zone_local_mm": [
+      0,
+      1400,
+      1400,
+      2300
+    ],
+    "relationship_to_L02": "Alternative workstation location. Not the L-02 desk at the southeast wall.",
+    "current_L02_desk_rect_local_mm": [
+      2540,
+      1630,
+      3940,
+      2330
+    ],
+    "current_L02_fixed_desk_guest_search": {
+      "step_mm": 10,
+      "guest_test_sizes_and_rotations_mm": [
+        [
+          1400,
+          2000
+        ],
+        [
+          2000,
+          1400
+        ],
+        [
+          1300,
+          1900
+        ],
+        [
+          1900,
+          1300
+        ],
+        [
+          1200,
+          1900
+        ],
+        [
+          1900,
+          1200
+        ]
+      ],
+      "obstacles": [
+        "open primary bed",
+        "physical kitchen footprint",
+        "L-02 desk physical footprint",
+        "conservative room-door sector bounding box",
+        "conservative balcony-door sector bounding box"
+      ],
+      "result": "NO_PLACEMENT_FOUND",
+      "note": "When the L-02 southeast workstation is held fixed, none of the tested guest mattress dimensions or rotations fits. SLEEP-01 alternatives require a separate fixed desk position in the southwest; this does not imply the desk is moved nightly."
+    }
+  }
 }
