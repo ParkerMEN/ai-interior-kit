@@ -18,6 +18,8 @@
 - `CONCEPT_OPTIONS.md` — сценарии A/B/C и перечень следующих геометрических проверок.
 - `VARIANT_C_DESK_ORIENTATION_TEST_01.md` — сравнение L-02 и R90-700N.
 - `VARIANT_C_DESK_ELEVATION_TEST_02.md` — вертикальная проверка постоянно открытого рабочего места.
+- `VARIANT_C_COMPONENT_SCREENING_01.md` — предварительный скрининг серийных подъёмных рам и требований к компонентам.
+- `drawings/variant_c_component_screening_01.json` — машинные данные скрининга рам, UPS и отсутствующих характеристик устройств.
 - `drawings/variant_c_desk_orientation_test_01.json` — машинные данные ориентационного теста.
 - `drawings/variant_c_desk_elevation_test_02.json` — машинные данные вертикальной проверки.
 - `drawings/СТОЛ_ОРИЕНТАЦИИ_L02_vs_R90_TEST_01.svg` — схема сравнения L-02 и R90-700N.
