@@ -154,6 +154,21 @@
       "path": "QA_REPORT.md (full canonical local report)",
       "bytes": 11956,
       "sha256": "976b26d4545427ab30a40e891a93eacc4595207f248d6bb47285c0dfa5c6074b"
+    },
+    {
+      "path": "scripts/build_e01_concept.py (full local revision)",
+      "bytes": 20121,
+      "sha256": "d4e0663f8da98c79163cb6bf668af252d1a6cc4c4ca7cc51ab9cbbb5eb312c02"
+    },
+    {
+      "path": "Техническая_карточка_E-01.md (full local revision)",
+      "bytes": 15268,
+      "sha256": "bb2d74fab48c4e84afc92f922349fda1680ebfd92927fde4308d81259ed09d96"
+    },
+    {
+      "path": "QA_REPORT.md (full local final report)",
+      "bytes": 11956,
+      "sha256": "976b26d4545427ab30a40e891a93eacc4595207f248d6bb47285c0dfa5c6074b"
     }
   ],
   "audit_summary": {
@@ -171,5 +186,14 @@
     "workbook_tabs": 9,
     "field_measurements_present": false,
     "field_measurement_required": false
+  },
+  "snapshot_archive": {
+    "path": "archive/GOSTINKA_20_2_E01_COMPLETE_SNAPSHOT.zip",
+    "bytes": 613111,
+    "sha256": "ec54abe3ffd04851b38607cd749863c5132043b4dc89cc2e21728c5d33441176",
+    "git_committed": false,
+    "zip_members": 26,
+    "zip_test": "passed",
+    "note": "Downloadable in this chat's sandbox package; not yet a file in the Git tree."
   }
 }
