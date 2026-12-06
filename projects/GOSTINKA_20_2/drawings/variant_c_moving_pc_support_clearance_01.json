@@ -1,0 +1,187 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-MOVING-PC-SUPPORT-CLEARANCE-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_CLEARANCE_STUDY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "register_files_changed": false,
+  "coordinate_system": {
+    "origin": "north-west inside corner of studio",
+    "x": "right",
+    "y": "down",
+    "unit": "mm",
+    "room_bounds_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ]
+  },
+  "existing_zones": {
+    "desk_polygon_mm": [
+      [
+        3240,
+        1630
+      ],
+      [
+        3940,
+        1630
+      ],
+      [
+        3940,
+        3030
+      ],
+      [
+        3300,
+        3030
+      ],
+      [
+        3300,
+        2680
+      ],
+      [
+        3240,
+        2680
+      ]
+    ],
+    "desk_frontage_mm": 1400,
+    "desk_depth_mm": 700,
+    "chair_approach_rect_mm": [
+      2340,
+      1630,
+      3240,
+      3030
+    ],
+    "assumed_parked_chair_rect_mm": [
+      2640,
+      1900,
+      3240,
+      2500
+    ],
+    "kitchen_operating_strip_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "balcony_swing_bounding_rect_mm": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "southern_remainder_rect_mm": [
+      3300,
+      3030,
+      3940,
+      3230
+    ],
+    "southern_remainder_size_mm": [
+      640,
+      200
+    ],
+    "southern_remainder_area_mm2": 128000,
+    "southern_remainder_area_m2": 0.128,
+    "southern_remainder_relation": {
+      "chair_approach_area_overlap_mm2": 0,
+      "kitchen_strip_area_overlap_mm2": 0,
+      "balcony_swing_bbox_area_overlap_mm2": 0,
+      "touches_balcony_bbox_at_x_mm": 3300,
+      "touches_south_room_boundary_at_y_mm": 3230,
+      "required_clearance_known": false
+    }
+  },
+  "attachment_side_assessment": [
+    {
+      "id": "B-WEST",
+      "side": "user_and_chair_facing_long_edge",
+      "issue": "Any projection beyond x=3240 enters the chair approach envelope. A holder fully inside the desk footprint could still reduce the volume for knees and legs.",
+      "status": "NOT_PREFERRED_UNDER_KNEE_CLEARANCE_UNVERIFIED"
+    },
+    {
+      "id": "B-NORTH",
+      "side": "kitchen_facing_short_end",
+      "issue": "Only a 130 mm modelled gap exists between kitchen operating strip end y=1500 and desk start y=1630. An unmeasured protrusion could consume this separation.",
+      "status": "NOT_PREFERRED_KITCHEN_GAP_UNVERIFIED"
+    },
+    {
+      "id": "B-SOUTH",
+      "side": "south_short_end",
+      "candidate_envelope_mm": [
+        3300,
+        3030,
+        3940,
+        3230
+      ],
+      "candidate_envelope_size_mm": [
+        640,
+        200
+      ],
+      "issue": "This is a plan remainder, not a verified product fit. It touches the balcony swing bounding rectangle and the south room boundary; no installation or service clearance is included.",
+      "status": "ONLY_PLAN_GEOMETRY_CANDIDATE_FIT_UNVERIFIED"
+    },
+    {
+      "id": "B-EAST",
+      "side": "east_wall_side",
+      "issue": "Desk edge is at the east room boundary x=3940; no external projection zone is available in this room-local plan.",
+      "status": "NO_EXTERNAL_PLAN_FOOTPRINT_IDENTIFIED"
+    },
+    {
+      "id": "B-UNDER",
+      "side": "inside_desk_polygon_under_top",
+      "issue": "Would not necessarily add plan footprint but may intrude into knee/leg volume and intersect lift-frame parts. Vertical component envelopes are not available.",
+      "status": "HYPOTHESIS_KNEE_AND_FRAME_CLEARANCE_UNVERIFIED"
+    }
+  ],
+  "moving_frame": {
+    "assumed_top_height_range_mm": [
+      720,
+      1150
+    ],
+    "assumed_travel_mm": 430,
+    "travel_status": "INHERITED_CONCEPT_ASSUMPTION",
+    "selected_frame": false,
+    "system_unit_mass_known": false,
+    "holder_mass_known": false,
+    "worktop_mass_known": false,
+    "monitor_mass_known": false,
+    "laptop_mass_known": false,
+    "moving_load_budget_calculable": false,
+    "vertical_collision_check_performed": false,
+    "knee_clearance_check_performed": false
+  },
+  "cable_topology": {
+    "pc_and_monitor_on_same_moving_assembly": true,
+    "moving_video_or_usb_loop_needed_between_them_due_to_desk_motion": false,
+    "mains_power_loop_from_stationary_ups_to_pc": true,
+    "ethernet_loop_from_stationary_router_to_pc": true,
+    "cable_length_assigned": false,
+    "bend_radius_checked": false,
+    "strain_relief_checked": false,
+    "pinch_protection_checked": false,
+    "monitor_on_ups": "NOT_DECIDED"
+  },
+  "concepts": {
+    "SVC_A_fixed_open_rack": "RETAINS_FIXED_LOAD_BUT_RACK_FOOTPRINT_UNASSIGNED",
+    "SVC_B_moving_pc_holder": "REDUCES_SEPARATE_PC_FLOOR_FOOTPRINT_BUT_ADDS_MOVING_LOAD_AND_CLEARANCE_RISKS"
+  },
+  "conclusion": {
+    "SVC_B_selected": false,
+    "B_SOUTH_is_candidate_only": true,
+    "actual_pc_holder_fit_confirmed": false,
+    "knee_clearance_confirmed": false,
+    "moving_load_verified": false,
+    "vertical_clearance_verified": false,
+    "cable_route_verified": false,
+    "owner_approved": false
+  },
+  "next_steps": [
+    "Keep B-SOUTH as a conceptual placement direction only; do not add a holder footprint to apartment.yaml.",
+    "Continue comparing SVC-A and SVC-B based on the actual device information already available; do not invent PC or holder dimensions.",
+    "Keep the user-facing chair approach and knee area open; no projection into the chair envelope without a separately modelled clearance check.",
+    "Keep UPS/router on a fixed open shelf and PC holder open; no cabinet or facade.",
+    "Do not infer the load margin of a lift frame without actual masses."
+  ]
+}
