@@ -1,0 +1,93 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-DESK-EQUIPMENT-ENVELOPE-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_TEST_ONLY_ASSUMPTION_BASED",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "register_files_changed": false,
+  "source_geometry": {
+    "id": "R90-700N",
+    "frontage_mm": 1400,
+    "maximum_depth_mm": 700,
+    "notch_mm": [
+      60,
+      350
+    ],
+    "polygon_area_m2": 0.959,
+    "geometry_changed": false
+  },
+  "display": {
+    "diagonal_in": 27,
+    "aspect_ratio": "16:9",
+    "diagonal_mm": 685.8,
+    "active_width_mm": 597.7,
+    "active_height_mm": 336.2,
+    "status": "DERIVED_ACTIVE_IMAGE_AREA_NOT_OUTER_PRODUCT_DIMENSIONS",
+    "housing_dimensions_known": false,
+    "stand_or_arm_footprint_known": false,
+    "vesa_known": false
+  },
+  "laptop": {
+    "assumed_width_mm": 330,
+    "assumed_depth_mm": 230,
+    "status": "ASSUMPTION_NO_SELECTED_MODEL"
+  },
+  "frontage_check": {
+    "nominal_combined_width_mm": 927.7,
+    "available_frontage_mm": 1400,
+    "nominal_residual_mm": 472.3,
+    "width_check_passed": true,
+    "check_scope": "ACTIVE_SCREEN_WIDTH_PLUS_ASSUMED_LAPTOP_WIDTH_ONLY",
+    "product_fit_confirmed": false
+  },
+  "work_surface_depth": {
+    "available_depth_mm": 700,
+    "keyboard_dimensions_known": false,
+    "mouse_dimensions_known": false,
+    "monitor_support_depth_known": false,
+    "cable_connector_clearance_known": false,
+    "ergonomic_reach_checked": false,
+    "functional_fit_confirmed": false
+  },
+  "equipment_access": {
+    "monitor_and_laptop_used_simultaneously": true,
+    "keyboard_and_mouse_required": true,
+    "system_unit_on_open_side_support_or_surface": true,
+    "ups_and_router_open_service_area": true,
+    "closable_cabinet_prohibited": true,
+    "based_on_requirements": [
+      "REQ-G20-WORK-003",
+      "REQ-G20-WORK-005",
+      "REQ-G20-UPS-001",
+      "REQ-G20-NET-001"
+    ]
+  },
+  "frame_scope": {
+    "existing_published_documents_retained": true,
+    "additional_dimensioned_drawings_requested": false,
+    "written_manufacturer_confirmation_requested": false,
+    "schematic_illustrations_to_be_dimensioned": false,
+    "compatibility_with_60x350_notch": "UNVERIFIED",
+    "references": [
+      "VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md",
+      "drawings/variant_c_frame_geometry_screening_02.json"
+    ]
+  },
+  "conclusions": {
+    "nominal_frontage_test_passed": true,
+    "actual_monitor_and_laptop_fit_confirmed": false,
+    "depth_fit_confirmed": false,
+    "full_equipment_layout_confirmed": false,
+    "frame_selected": false,
+    "owner_approved": false
+  },
+  "next_steps": [
+    "Keep this result as an envelope-only concept check.",
+    "Use actual monitor and laptop dimensions if they are available from existing equipment information; do not invent model dimensions.",
+    "Reserve keyboard and mouse zones without assigning undocumented dimensions.",
+    "Keep PC/UPS/router in a separate open service-support concept until their actual models and dimensions are known.",
+    "Do not change apartment.yaml or infer frame-notch compatibility."
+  ]
+}
