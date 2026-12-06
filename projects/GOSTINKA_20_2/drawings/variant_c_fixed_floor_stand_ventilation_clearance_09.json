@@ -248,5 +248,109 @@
       "exact_chassis_fan_configuration": "UNVERIFIED",
       "url": "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/parts/display/compatible"
     }
+  },
+  "decision_readiness_matrix": {
+    "reviewed_stages": [
+      "05_SCOPE_RESET",
+      "06_INTERFACE_COMPARISON",
+      "07_PLAN_SERVICE_ACCESS",
+      "08_TOP_PANEL_INTERFACE",
+      "09_VENTILATION_SERVICE",
+      "09_1_MANUFACTURER_MAINTENANCE_RECHECK",
+      "09_2_EXACT_SKU_PUBLIC_LOOKUP"
+    ],
+    "candidates": {
+      "TooQ UMCS0024-B": {
+        "dimensional_screen": {
+          "pc_width_mm": 205,
+          "stand_width_range_mm": [
+            160,
+            300
+          ],
+          "width_margin_to_lower_mm": 45,
+          "width_margin_to_upper_mm": 95,
+          "pc_depth_mm": 404.5,
+          "stand_depth_range_mm": [
+            400,
+            510
+          ],
+          "depth_margin_to_lower_mm": 4.5,
+          "depth_margin_to_upper_mm": 105.5,
+          "result": "NUMERIC_SCREEN_ONLY"
+        },
+        "load_screen": {
+          "pc_mass_kg_approx": 10.5,
+          "rated_capacity_kg": 25,
+          "rated_capacity_use_percent": 42,
+          "status": "NOT_A_SAFETY_FACTOR"
+        },
+        "support_interface": "FOUR_BOTTOM_PADS; PAD_COORDINATES_AND_ALIGNMENT_WITH_LENOVO_FEET_UNVERIFIED",
+        "wheel_brakes": "TWO_LOCKABLE_WHEELS_DOCUMENTED",
+        "maintenance": "STAND_SECURITY_INSPECTION_AT_LEAST_EVERY_3_MONTHS_PER_TOOQ_MANUAL",
+        "installed_height": "113_MM_THIRD_AXIS_HAS_AMBIGUOUS_VERTICAL_DATUM",
+        "airflow": "BOTTOM_VENT_AND_FRONT_REAR_AIRFLOW_CLEARANCE_UNVERIFIED",
+        "caster_envelope": "FULL_SWIVEL_ENVELOPE_UNVERIFIED",
+        "e7_collision": "FULL_650_MM_SWEEP_UNVERIFIED",
+        "overall": "NO_FIT_PASS"
+      },
+      "Techly ICA-CS61": {
+        "dimensional_screen": {
+          "pc_width_mm": 205,
+          "official_width_range_mm": [
+            80,
+            700
+          ],
+          "instruction_cover_width_range_mm": [
+            120,
+            212
+          ],
+          "margin_to_instruction_upper_mm": 7,
+          "pc_height_mm": 437.1,
+          "supported_height_range_mm": [
+            30,
+            650
+          ],
+          "pc_depth_mm": 404.5,
+          "depth_limit": "NO_LIMIT_PER_OFFICIAL_PAGE_AND_DATASHEET",
+          "strap_contour_mm": 1284.2,
+          "strap_contour_limit_mm": 1460,
+          "strap_contour_margin_mm": 175.8,
+          "result": "NUMERIC_SCREEN_ONLY_WITH_DOCUMENTATION_CONFLICT_ON_WIDTH"
+        },
+        "load_screen": {
+          "pc_mass_kg_approx": 10.5,
+          "rated_capacity_kg": 20,
+          "rated_capacity_use_percent": 52.5,
+          "status": "NOT_A_SAFETY_FACTOR"
+        },
+        "support_interface": "FLOOR_SETUP_USES_FOUR_TOP_PADS_AND_TWO_STRAPS; PAD_COORDINATES_AND_OVERLAP_WITH_TOP_IO_OR_VENTILATION_UNVERIFIED",
+        "wheel_brakes": "NOT_CONFIRMED_IN_REVIEWED_PRIMARY_DOCUMENTATION",
+        "maintenance": "NO_SEPARATE_INTERVAL_FOUND_IN_REVIEWED_MANUAL",
+        "installed_height": "FULL_FLOOR_ASSEMBLY_HEIGHT_WITH_CASTERS_NOT_PUBLISHED",
+        "airflow": "TOP_VENT_OVERLAP_AND_FRONT_REAR_AIRFLOW_CLEARANCE_UNVERIFIED",
+        "caster_envelope": "FULL_EXTERNAL_FOOTPRINT_AND_SWIVEL_ENVELOPE_UNVERIFIED",
+        "e7_collision": "FULL_650_MM_SWEEP_UNVERIFIED",
+        "overall": "NO_FIT_PASS"
+      }
+    },
+    "common_blockers": [
+      "Lenovo model-specific minimum airflow/service clearance not found",
+      "Exact chassis-fan configuration and bottom ventilation openings for MTM 91DF0095MW not confirmed",
+      "Factory case support-foot geometry and stand contact coordinates not documented",
+      "Full caster envelope and swivel sweep not available for both assembled stands",
+      "Full installed height not confirmed for either stand",
+      "Final floor coordinate, feet/knee clearance and full FlexiSpot E7 650 mm collision sweep not established"
+    ],
+    "decision": {
+      "selected_model": null,
+      "leader": null,
+      "fit_pass": "NOT_GRANTED",
+      "purchase_approved": false,
+      "installation_approved": false,
+      "svc_a_f_coordinate_assigned": false,
+      "owner_gate": "RETAIN_BOTH_EQUAL_OR_EXCLUDE_ONE_FROM_CONCEPT",
+      "note": "This is a technical evidence matrix, not an owner decision or safety assessment."
+    },
+    "next_action": "OWNER_DISPOSITION_OF_TWO_CANDIDATE_SHORTLIST"
   }
 }

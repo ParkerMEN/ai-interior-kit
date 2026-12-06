@@ -478,3 +478,11 @@ confidence: "high"
 - Проверены визуальные колонтитулы всех страниц PSREF: стр.1 June03; стр.2–4 April17; стр.5 November25; стр.6 June03; стр.7 November25 2026. Фан-варианты на стр.4 — семейные; exact SKU fan layout остаётся UNVERIFIED.
 - Отчёт 09/JSON дополнены; README/HANDOFF/hot синхронизированы. Новый VARIANT-файл, изменения CSV, apartment.yaml, геометрии и H-01 не создавались/не выполнялись.
 - No numeric airflow/service clearance found. TooQ/Techly shortlist unchanged; no FIT/PASS, no selection, no purchase/install approval; UPS cancelled.
+
+## 2026-12-06 · дополнение 09.3 — матрица готовности к выбору TooQ / Techly
+
+- В конец VARIANT_C_FIXED_FLOOR_STAND_VENTILATION_CLEARANCE_09.md и его JSON добавлена матрица готовности к выбору на основе этапов 05–09.2.
+- Матрица разделяет numeric screening и подтверждённый fit: TooQ имеет только 4,5 мм запаса глубины, два подтверждённых тормоза и 25 кг rating; Techly имеет официальные ranges/strap contour, конфликт ширины 120–212 vs 80–700 мм, верхние pads и неподтверждённые тормоза.
+- Для обеих моделей contact fit, caster sweep, installed height, ventilation/service clearance, ноги/колени и полный E7 650 мм collision sweep остаются UNVERIFIED.
+- Ни один кандидат не прошёл FIT/PASS, победитель не назначен. Следующий gate — решение владельца о сохранении обоих кандидатов или исключении одного из концепции; это не approval покупки/монтажа.
+- README, HANDOFF, knowledge/hot.md синхронизированы. CSV, apartment.yaml, геометрия и H-01 не менялись.
