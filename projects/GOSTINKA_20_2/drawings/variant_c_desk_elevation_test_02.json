@@ -156,7 +156,7 @@
   },
   "pc_ups_services": {
     "computer": "Open ventilated support required for system unit; model, dimensions, weight and position unknown.",
-    "ups": "Open ventilated support required for UPS; model, dimensions, weight, battery service access and thermal clearances unknown.",
+    "ups": "CANCELLED_BY_OWNER. No UPS, EBM, reserve battery, protected load, UPS shelf or UPS cable is part of the current concept. See DEC-G20-UPS-003.",
     "router": "Position and clearances not assigned.",
     "support_concept": "Separate open service shelf/stand, independent of moving tabletop and without closed equipment compartment.",
     "location_assigned": false,
@@ -179,7 +179,7 @@
     },
     "fixed_open_rack_feasibility": "LOCATION_AND_FOOTPRINT_UNASSIGNED",
     "moving_pc_holder_feasibility": "MOVING_LOAD_AND_KNEE_CLEARANCE_UNVERIFIED",
-    "monitor_ups_scope": "NOT_DECIDED",
+    "monitor_ups_scope": "NOT_APPLICABLE_UPS_CANCELLED_BY_OWNER",
     "moving_pc_support_clearance_study": {
       "report": "VARIANT_C_MOVING_PC_SUPPORT_CLEARANCE_01.md",
       "json": "drawings/variant_c_moving_pc_support_clearance_01.json",
@@ -189,6 +189,31 @@
       "knee_clearance_verified": false,
       "added_moving_load_calculated": false,
       "actual_vertical_sweep_verified": false
+    },
+    "current_no_ups_scope": {
+      "decision_id": "DEC-G20-UPS-003",
+      "status": "APPROVED",
+      "excluded": [
+        "UPS",
+        "EBM",
+        "external battery modules",
+        "runtime target",
+        "protected load",
+        "UPS-dependent shelf",
+        "UPS-dependent cable routes"
+      ],
+      "retained": [
+        "ordinary mains power",
+        "TP-Link Archer AX55",
+        "wired Ethernet to Lenovo LOQ PC"
+      ]
+    },
+    "current_service_zone_study": {
+      "report": "VARIANT_C_OPEN_SERVICE_ZONE_02_NO_UPS.md",
+      "cable_report": "VARIANT_C_CABLE_TOPOLOGY_02_NO_UPS.md",
+      "owner_selected_service_scenario": false,
+      "pc_location_assigned": false,
+      "router_location_assigned": false
     }
   },
   "cables": {
@@ -231,18 +256,19 @@
     "ventilation_verified": false,
     "cable_route_verified": false,
     "permanent_open_access_compliant_in_schematic": true,
-    "owner_approved": false
+    "owner_approved": false,
+    "approved_guest_anchor_coordination_added": true,
+    "approved_guest_anchor_decision_id": "DEC-G20-GUEST-004",
+    "r90_overlay_status": "CONCEPT_COORDINATION_SCREEN_ONLY",
+    "r90_owner_approved": false
   },
   "next_checks": [
-    "Compare SVC-A fixed open rack and SVC-B moving PC holder using the cable topology report, without selecting a scenario on the owner's behalf.",
-    "Keep equipment rack and shelf footprints unassigned until actual equipment envelopes establish fit.",
-    "Maintain open access to PC, UPS and router; do not introduce a closable cabinet or facade.",
-    "Maintain UPS protected load as PC and router; monitor-on-UPS remains undecided.",
-    "Do not assign cable lengths, bend radii, fixing points or routes before equipment selection and connection coordinates are available.",
-    "Do not change apartment.yaml or CSV registers.",
-    "Use the selected Dell S2725DC plus ARCTIC X1-3D envelope from VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md; do not reuse historical 1386-1816mm monitor top values.",
-    "Confirm only from an already-known tabletop specification whether thickness falls within the X1-3D 20-55mm clamp range; do not assume t.",
-    "Keep monitor clamp coordinates and the wall shelf unassigned until plan-level clearance from the notch and frame can be screened."
+    "Compare L-02 and R90-700N against the approved Arctic/Bestway coordinates; R90 results are a concept screen only and do not imply owner approval.",
+    "Run the next plan-level screening of projection-screen planes and projector axis for the approved sofa anchor against both desk alternatives; do not select a projector, screen, mount or installation coordinate yet.",
+    "Keep the workspace permanently open under REQ-G20-WORK-005; do not introduce a closable cabinet or facade.",
+    "Continue the PC/router support study only under VARIANT_C_OPEN_SERVICE_ZONE_02_NO_UPS.md; UPS and reserve batteries are cancelled by DEC-G20-UPS-003.",
+    "Use VARIANT_C_CABLE_TOPOLOGY_02_NO_UPS.md for ordinary power and Ethernet topology. Do not assign cable lengths, bend radii, fixing points or routes before device and connection locations are known.",
+    "Keep R90-700N owner_approved=false; do not change apartment.yaml, geometry or CSV registers as part of this screening."
   ],
   "monitor_arm_vertical_envelope": {
     "report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md",
@@ -342,5 +368,122 @@
       "666.87+t",
       "1990.85+t"
     ]
+  },
+  "approved_guest_anchor_coordination": {
+    "decision_id": "DEC-G20-GUEST-004",
+    "date": "2026-12-06",
+    "coordinate_system": "studio-local; origin north-west inside corner; X right, Y down; mm",
+    "approved_coordinates": {
+      "folded_arctic": [
+        0,
+        910,
+        770,
+        2310
+      ],
+      "open_arctic": [
+        0,
+        910,
+        2100,
+        2310
+      ],
+      "bestway_single": [
+        0,
+        2390,
+        1850,
+        3150
+      ]
+    },
+    "alternatives": {
+      "L02": {
+        "desk": [
+          2540,
+          1630,
+          3940,
+          2330
+        ],
+        "chair_approach": [
+          1640,
+          1630,
+          2540,
+          2330
+        ],
+        "open_sofa_chair_approach_overlap_m2": 0.3128,
+        "open_sofa_to_desk_horizontal_gap_mm": 440,
+        "guest_to_desk_minimum_euclidean_gap_mm": 692.6
+      },
+      "R90_700N": {
+        "desk_polygon": [
+          [
+            3240,
+            1630
+          ],
+          [
+            3940,
+            1630
+          ],
+          [
+            3940,
+            3030
+          ],
+          [
+            3300,
+            3030
+          ],
+          [
+            3300,
+            2680
+          ],
+          [
+            3240,
+            2680
+          ]
+        ],
+        "desk_bounding_rect": [
+          3240,
+          1630,
+          3940,
+          3030
+        ],
+        "chair_approach": [
+          2340,
+          1630,
+          3240,
+          3030
+        ],
+        "parked_chair_test": [
+          2640,
+          1900,
+          3240,
+          2500
+        ],
+        "open_sofa_chair_approach_overlap_m2": 0,
+        "open_sofa_to_chair_approach_horizontal_gap_mm": 240,
+        "open_sofa_to_desk_horizontal_gap_mm": 1140,
+        "guest_chair_approach_overlap_m2": 0,
+        "guest_to_chair_approach_horizontal_gap_mm": 490,
+        "guest_desk_overlap_m2": 0,
+        "guest_to_desk_horizontal_gap_mm": 1390,
+        "parked_chair_open_sofa_overlap_m2": 0,
+        "parked_chair_guest_overlap_m2": 0,
+        "chair_approach_door_sector_overlap_m2_from_C02": 0.14170498,
+        "parked_chair_door_sector_overlap_m2_from_C02": 0
+      }
+    },
+    "approved_night_effects": {
+      "sofa_kitchen_body_overlap_m2": 0,
+      "guest_kitchen_body_overlap_m2": 0,
+      "sofa_kitchen_strip_overlap_m2": 0.3304,
+      "guest_kitchen_strip_overlap_m2": 0,
+      "sofa_sport_overlap_m2": 0.4941,
+      "guest_sport_overlap_m2": 0.2196,
+      "combined_sport_overlap_m2": 0.7137
+    },
+    "interpretation": {
+      "no_desk_orientation_change_approved": true,
+      "240mm_gap_is_not_a_validated_walkway": true,
+      "chair_move_instruction_under_current_L02_baseline_remains": true,
+      "no_FIT_PASS_purchase_or_installation_approved": true
+    },
+    "drawing": "drawings/СОВМЕЩЕНИЕ_ARCTIC_R90_GUEST_TEST_01.svg"
   }
 }
