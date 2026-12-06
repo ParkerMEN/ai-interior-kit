@@ -701,3 +701,22 @@ Lenovo User Guide и HMM для семейства LOQ Tower 26ADR10 / Type91DF 
 **TooQ:** 4 pads опирают корпус снизу; верхняя I/O-панель не является контактной поверхностью его опор. Но координаты заводских ножек Lenovo и pads TooQ не опубликованы/не сопоставлены; нижняя посадка, стабильность и контактная площадь остаются UNVERIFIED.
 
 Итог: интерфейсный риск Techly теперь формализован отдельно, но Techly не исключается; TooQ не получает FIT/PASS. Ни одна модель не выбрана; покупка, монтаж и SVC-A-F coordinate не одобрены. Не менять apartment.yaml, geometry, H-01 или CSV. UPS/ИБП полностью отменён.
+
+
+## 56. Вентиляция и сервисные зазоры TooQ / Techly — 09 — 06.12.2026
+
+Прочитать:
+- VARIANT_C_FIXED_FLOOR_STAND_VENTILATION_CLEARANCE_09.md
+- drawings/variant_c_fixed_floor_stand_ventilation_clearance_09.json
+- VARIANT_C_FIXED_FLOOR_STAND_TOP_PANEL_INTERFACE_08.md
+- VARIANT_C_FIXED_FLOOR_STAND_PLAN_SERVICE_ACCESS_07.md
+
+**Shortlist неизменен:** только TooQ UMCS0024-B и Techly ICA-CS61. Новые модели не искать.
+
+Lenovo Generic Safety and Compliance Notices, 14-е издание (October 2025), содержит общие требования к настольным ПК: не блокировать вентиляционные отверстия/вентиляторы/радиаторы; не эксплуатировать компьютер внутри мебели; температура воздуха на входе не выше 35°C; осматривать накопление пыли не реже одного раза в три месяца. Рекомендация держать ПК по возможности в 2 ft от high-traffic areas относится к пыли, не является минимальным airflow/service clearance. 2 ft = 609,6 мм ≈610 мм.
+
+PSREF LOQ Tower 26ADR10 (25.11.2026) задаёт рабочую ambient temperature 10–35°C и несколько вариантов фронтальных/задних вентиляторов; точная fan configuration SKU91DF0095MW остаётся UNVERIFIED. Числовой минимальный зазор от корпуса до стены/опоры для вентиляции или обслуживания в изученных модельных документах не найден.
+
+TooQ: нижняя схема контакта не подтверждает свободное днище/нижние vent openings и заводские точки опоры. Techly floor setup: 4 pads по центру верхней стороны корпуса + 2 ремня; верхние I/O/service conflicts зафиксированы в stage08, вентиляционный overlap также UNVERIFIED. Для обеих моделей фронтальный/задний airflow gap и access to cleaning/service не подтверждены. Не трактовать plan gaps stage07 как вентиляционные clearance.
+
+Положение под открытой столешницей не автоматически получает подтверждение соответствия общему правилу Lenovo “inside furniture”; закрытые шкафы/мебельные отсеки исключены, но классификация открытого under-table места остаётся UNVERIFIED. Ни одна опора не выбрана; FIT/PASS, purchase, installation и SVC-A-F coordinate не одобрены. Не менять apartment.yaml, geometry, H-01, CSV. UPS/ИБП отменён.

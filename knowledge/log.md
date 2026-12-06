@@ -431,3 +431,15 @@ confidence: "high"
 - Techly floor setup: 4 pads on upper case surface + 2 straps. Exact pad coordinates not published; potential overlap with Lenovo top I/O/controls/dust cover is an OPEN RISK, not a confirmed collision.
 - TooQ: 4 support pads act under the case; the top-panel contact risk does not apply by support direction. However exact Lenovo feet and TooQ pad coordinates remain unknown; bottom contact fit is not confirmed.
 - The asymmetry is recorded, but no leader selected and no candidate disqualified. FIT/PASS, purchase, installation and SVC-A-F coordinate remain unapproved. No changes to apartment.yaml, geometry, H-01 or CSV. UPS cancelled.
+
+
+## 2026-12-06 · Lenovo ventilation / service clearance review — 09
+
+- Созданы VARIANT_C_FIXED_FLOOR_STAND_VENTILATION_CLEARANCE_09.md и drawings/variant_c_fixed_floor_stand_ventilation_clearance_09.json.
+- Lenovo Generic Safety and Compliance Notices, Fourteenth Edition (October 2025), scope includes desktop PCs; document warns some points might not apply to every model. Section “Heat and product ventilation (for desktop computers and ThinkStation computers)” says do not block ventilation slots/fans/heatsinks or ventilation openings; do not operate/store inside furniture; intake air temperature must not exceed 35°C.
+- Same generic notice: inspect for dust at least every 3 months; clean vents and bezel perforations; 2 ft from high-traffic areas is optional dust-reduction recommendation, not ventilation clearance. Calculation: 2 × 304.8 = 609.6 mm ≈610 mm.
+- Current PSREF LOQ Tower 26ADR10 (25 Nov 2026) gives ambient operating temp 10–35°C and lists three family fan options (front + rear; 2 front; 2 front + rear). Exact fan configuration for project SKU91DF0095MW remains unknown.
+- No numeric model-specific minimum airflow gap or service clearance was identified in reviewed Lenovo materials.
+- TooQ rests under the PC; bottom vent and feet/pad alignment are unknown. Techly floor pads and straps act on top of PC; potential top ventilation overlap remains unverified. Both stands have front/rear airflow and cleaning/service access unverified.
+- Stage07 2D gaps are not airflow/service clearances. Open under-table location classification relative to Lenovo's “inside furniture” language is not established; closed cabinets/niches are excluded.
+- No model selected; no FIT/PASS, purchase, installation or SVC-A-F coordinate. No changes to apartment.yaml, geometry, H-01 or CSV. UPS cancelled.

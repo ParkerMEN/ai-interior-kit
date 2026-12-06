@@ -149,3 +149,8 @@ User Guide содержит отдельную ссылку на изображ�
 - https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html
 - https://www.techly.com/amfilerating/file/download/file_id/10326/
 - https://www.techly.com/amfilerating/file/download/file_id/14880/
+
+
+## Дополнение 09 · вентиляция и сервисные зазоры
+
+Общие правила Lenovo desktop ventilation, температурные ограничения, пылевой интервал и отсутствие числового clearance зафиксированы в VARIANT_C_FIXED_FLOOR_STAND_VENTILATION_CLEARANCE_09.md и соответствующем JSON. Для Techly возможное перекрытие вентиляционных зон сверху остаётся UNVERIFIED; для TooQ не подтверждена свобода днища и положение нижних вентиляционных отверстий относительно pads. Ни одна модель не получила FIT/PASS.

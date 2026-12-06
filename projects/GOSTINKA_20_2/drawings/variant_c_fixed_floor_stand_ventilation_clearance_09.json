@@ -1,0 +1,147 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-FIXED-FLOOR-STAND-VENTILATION-CLEARANCE-09",
+  "date": "2026-12-06",
+  "status": "VENTILATION_RULES_DOCUMENTED_NUMERIC_CLEARANCE_NOT_SPECIFIED",
+  "scope": {
+    "active_candidates": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "new_models_searched": false,
+    "field_measurements_requested": false,
+    "additional_manufacturer_drawings_requested": false,
+    "written_manufacturer_confirmations_requested": false
+  },
+  "pc": {
+    "family": "Lenovo LOQ Tower 26ADR10",
+    "machine_type": "91DF",
+    "project_sku": "91DF0095MW",
+    "psref_dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "operating_environment": {
+      "temperature_c": [
+        10,
+        35
+      ],
+      "relative_humidity_percent": [
+        20,
+        80
+      ],
+      "non_condensing": true
+    },
+    "fan_options_listed_in_family_psref": [
+      "1x120mm front + 1x120mm rear system fan",
+      "2x120mm front system fans",
+      "2x120mm front + 1x120mm rear system fan"
+    ],
+    "exact_fan_configuration_for_project_sku": "UNVERIFIED",
+    "minimum_clearance_mm": "NOT_FOUND_IN_REVIEWED_MODEL_DOCUMENTS"
+  },
+  "lenovo_generic_desktop_safety": {
+    "document": "Generic Safety and Compliance Notices",
+    "edition": 14,
+    "date": "2025-10",
+    "scope": "Desktop computers and ThinkStation computers, including traditional desktop computers; document warns some information might not apply depending on model.",
+    "source_is_rehost": true,
+    "ventilation_rules": [
+      "Never block, cover or disable ventilation slots, fans or heatsinks.",
+      "Do not restrict or block ventilation openings.",
+      "Do not store or operate desktop computer inside furniture due to overheating risk.",
+      "Airflow temperature into computer must not exceed 35 C."
+    ],
+    "dust_maintenance": {
+      "inspect_frequency_months": 3,
+      "clean": "vents and bezel perforations; if dust seen externally, examine inside including heatsink inlet fins, PSU vents and fans",
+      "more_frequent_when": "dusty or high-traffic areas",
+      "power_off_unplug_before_cleaning": true
+    },
+    "high_traffic_guidance": {
+      "avoid_distance_ft": 2,
+      "converted_distance_mm": 609.6,
+      "rounded_mm": 610,
+      "is_optional": "if possible",
+      "purpose": "reduce dust exposure from high-traffic area",
+      "not_a_clearance_requirement": true
+    },
+    "applicability_note": "General Lenovo desktop guidance, not a model-specific clearance drawing."
+  },
+  "stand_comparison": {
+    "TooQ_UMCS0024_B": {
+      "support_side": "BOTTOM",
+      "support_pads_count": 4,
+      "top_io_panel_contact_by_support_direction": false,
+      "bottom_vent_obstruction": "UNVERIFIED",
+      "factory_foot_pad_alignment": "UNVERIFIED",
+      "front_rear_airflow_clearance": "UNVERIFIED",
+      "service_cleaning_access": "UNVERIFIED",
+      "ventilation_service_fit": "UNVERIFIED"
+    },
+    "Techly_ICA_CS61": {
+      "floor_setup_support_side": "TOP",
+      "base_pads_count": 4,
+      "straps_count": 2,
+      "top_io_panel_contact_risk": "OPEN_UNVERIFIED",
+      "top_vent_contact_risk": "OPEN_UNVERIFIED_IF_TOP_VENT_PRESENT_IN_CONTACT_AREA",
+      "top_dust_filter_access": "OPEN_UNVERIFIED",
+      "bottom_vent_obstruction": "NOT_ASSESSED",
+      "front_rear_airflow_clearance": "UNVERIFIED",
+      "service_cleaning_access": "UNVERIFIED",
+      "ventilation_service_fit": "UNVERIFIED"
+    }
+  },
+  "plan_stage_07_interpretation": {
+    "previous_2d_distances_are": "Gaps to plan control-zone rectangles",
+    "they_are_not": [
+      "Airflow clearance",
+      "Distance from case vent to wall",
+      "Service clearance",
+      "Ventilation performance or recirculation check"
+    ],
+    "not_used_as_clearance": true
+  },
+  "under_desk_interpretation": {
+    "lenovo_generic_rule": "Do not operate inside furniture",
+    "closed_cabinet_or_enclosed_niche": "NOT_ACCEPTED",
+    "open_under_table_zone": "UNVERIFIED_AS_TO_HOW_LENOVO_CLASSIFIES_INSIDE_FURNITURE",
+    "note": "Do not infer compliance solely because the desk/workstation is open."
+  },
+  "decision": {
+    "active_shortlist": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "selected_model": null,
+    "excluded_models": [],
+    "fit_pass": "NOT_GRANTED",
+    "ventilation_service_fit": "UNVERIFIED_FOR_BOTH",
+    "purchase_approved": false,
+    "installation_approved": false,
+    "svc_a_f_coordinate_assigned": false
+  },
+  "protected_files_must_remain_unchanged": [
+    "projects/GOSTINKA_20_2/apartment.yaml",
+    "projects/GOSTINKA_20_2/drawings/geometry_check.json",
+    "projects/GOSTINKA_20_2/drawings/variant_c_moving_pc_holder_vertical_envelope_01.json",
+    "registers/requirements.csv",
+    "registers/decisions.csv",
+    "registers/conflicts.csv"
+  ],
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "sources": [
+    "https://pcsupport.lenovo.com/us/en/manuals/generic_notices",
+    "https://manuals.plus/m/58d149637726bb0d3db2624a60572cb5be7ceccc7052146609996f6253eed2db",
+    "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.PDF?v=b480f852-25e0-4b3b-add6-3995e17613a8",
+    "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/document-userguide",
+    "https://www.manualslib.com/manual/4564877/Lenovo-Loq-Tower-26Adr10.html",
+    "https://www.manualslib.com/manual/4130816/Lenovo-Loq-Tower-26Adr10.html",
+    "https://www.techly.com/amfilerating/file/download/file_id/14880/",
+    "https://tooq.com/en/product/umcs0024-b/",
+    "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf"
+  ]
+}
