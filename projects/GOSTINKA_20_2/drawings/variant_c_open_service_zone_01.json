@@ -176,5 +176,13 @@
     "fixed_shelf_location_assigned": false,
     "south_remainder_is_not_confirmed_shelf_footprint": true,
     "apartment_yaml_changed": false
+  },
+  "follow_up_cable_topology": {
+    "report": "VARIANT_C_CABLE_TOPOLOGY_01.md",
+    "json": "drawings/variant_c_cable_topology_01.json",
+    "svg": "drawings/КАБЕЛЬНАЯ_ТОПОЛОГИЯ_SVC_A_SVC_B_TEST_01.svg",
+    "cable_lengths_assigned": false,
+    "cable_routes_verified": false,
+    "svc_a_or_svc_b_selected": false
   }
 }
