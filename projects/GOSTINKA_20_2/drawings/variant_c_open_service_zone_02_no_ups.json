@@ -128,7 +128,7 @@
         "mouse",
         "peripherals"
       ],
-      "pc_location": "UNASSIGNED_NO_CONFIRMED_FLOOR_FOOTPRINT",
+      "pc_location": "UNASSIGNED_FLOOR_STAND_CANDIDATE",
       "router_location": "UNASSIGNED",
       "fixed_pc_ethernet": true,
       "moving_boundary_connections": [
@@ -137,7 +137,8 @@
         "monitor_power_if_stationary_source"
       ],
       "known_moving_mass_kg_approx": 9.51,
-      "status": "CONCEPT_ONLY_LOCATION_NOT_FOUND"
+      "status": "CONCEPT_ONLY_LOCATION_NOT_FOUND",
+      "floor_stand_subvariant": "SVC_A_F"
     },
     "SVC_B": {
       "name": "Moving PC on H-01, fixed router on separate open surface",
@@ -196,6 +197,31 @@
       "ventilation_clearance": "UNVERIFIED",
       "frame_collision_check": "UNVERIFIED",
       "status": "PLAN_ENVELOPE_CANDIDATE_NOT_MECHANICALLY_VERIFIED"
+    },
+    "SVC_A_F": {
+      "name": "Stationary PC on independent floor stand; router separately stationary",
+      "selected": false,
+      "pc_stationary": true,
+      "router_stationary": true,
+      "router_location": "UNASSIGNED",
+      "pc_floor_stand_location": "UNASSIGNED",
+      "pc_added_to_desk_moving_load": false,
+      "fixed_connections": [
+        "ordinary_mains_to_PC",
+        "router_LAN_to_PC_Ethernet",
+        "WAN_to_router"
+      ],
+      "moving_boundary_connections": [
+        "DisplayPort_PC_to_moving_monitor",
+        "wired_USB_if_used",
+        "monitor_power_if_source_is_stationary"
+      ],
+      "candidates": [
+        "TooQ UMCS0024-B",
+        "Techly ICA-CS61"
+      ],
+      "screen_report": "VARIANT_C_FIXED_FLOOR_PC_STAND_SCREENING_01.md",
+      "status": "PLAN_AND_NUMERIC_SCREEN_ONLY_FLOOR_AND_3D_CLEARANCE_UNVERIFIED"
     }
   },
   "router_placement": {
