@@ -240,6 +240,130 @@
       "note": "Centres the screen on sofa reference point but places 680 mm of its wall frontage over either desk zone."
     }
   },
+  "vertical_coordination": {
+    "status": "PARAMETRIC_SCREENING_ONLY",
+    "floor_z_mm": 0,
+    "room_ceiling_z_mm": 2700,
+    "room_ceiling_source": "apartment.yaml ceiling_h / M07",
+    "room_ceiling_status": "OWNER_STATED_CONCEPT_PARAMETER_NOT_SURVEYED",
+    "monitor_panel": {
+      "monitor_model": "Dell S2725DC",
+      "arm_model": "ARCTIC X1-3D",
+      "lift_frame_model": "FlexiSpot E7-Pro-EUV3",
+      "frame_reference_z_range_mm": [
+        635,
+        1285
+      ],
+      "arm_vesa_head_height_above_tabletop_mm": [
+        207,
+        525
+      ],
+      "tabletop_thickness_symbol": "t",
+      "tabletop_thickness_actual_mm": null,
+      "clamp_thickness_range_used_mm": [
+        20,
+        55
+      ],
+      "clamp_range_note": "ARCTIC clamp compatibility range only; not a measured tabletop thickness",
+      "panel_sweep_formula_from_floor_mm": [
+        "661.15+t",
+        "1985.13+t"
+      ],
+      "panel_sweep_at_t20_mm": [
+        681.15,
+        2005.13
+      ],
+      "panel_sweep_at_t55_mm": [
+        716.15,
+        2040.13
+      ],
+      "conservative_union_panel_envelope_mm": [
+        681.15,
+        2040.13
+      ],
+      "panel_orientation": "landscape",
+      "tilt_assumption": "neutral",
+      "full_arm_link_sweep_included": false,
+      "full_arm_horizontal_or_3d_sweep_verified": false,
+      "source_report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md"
+    },
+    "illustrative_screen_image": {
+      "width_mm": 1400,
+      "aspect_ratio": "16:9",
+      "image_height_mm": 787.5,
+      "screen_model_selected": false,
+      "screen_mechanism_selected": false,
+      "housing_or_cassette_height_mm": null,
+      "z_bottom_mm": null,
+      "z_top_mm": null,
+      "note": "Image area only; casing, mechanism, mount and clearances are not included."
+    },
+    "same_plan_projection_vertical_separation_test": {
+      "conditional_on_screen_and_monitor_plan_projections_overlapping": true,
+      "available_space_above_panel_to_ceiling_mm": 659.87,
+      "image_height_mm": 787.5,
+      "height_shortfall_above_mm": 127.63,
+      "image_top_if_placed_above_panel_mm": 2827.63,
+      "ceiling_excess_if_placed_above_panel_mm": 127.63,
+      "available_space_below_panel_to_floor_mm": 681.15,
+      "height_shortfall_below_mm": 106.35,
+      "image_bottom_if_placed_below_panel_mm": -106.35,
+      "below_floor_excess_if_placed_below_mm": 106.35,
+      "max_16_9_image_width_in_upper_gap_mm": 1173.1,
+      "max_16_9_image_width_in_lower_gap_mm": 1210.93,
+      "image_1400mm_fits_in_non_overlapping_z_gap": false,
+      "interpretation": "No vertical-only separation is possible for the illustrative 1400x787.5 mm image if its horizontal plan projection overlaps the full panel envelope. This does not establish a physical clash when plan projections are disjoint."
+    },
+    "primary_candidate_plan_relationship": {
+      "screen_wall": "W-EAST",
+      "screen_plane_x_mm": 3940,
+      "screen_y_span_mm": [
+        150,
+        1550
+      ],
+      "desk_frontage_start_y_mm": 1630,
+      "screen_to_desk_footprint_plan_gap_mm": 80,
+      "monitor_panel_center_xy_mm": null,
+      "monitor_orientation_in_room": null,
+      "monitor_clamp_axis_xy_mm": null,
+      "monitor_horizontal_swept_volume_verified": false,
+      "interpretation": "The 80 mm plan gap is to the desk footprint only. It does not prove separation from the monitor panel, arm, screen casing or mechanism."
+    },
+    "projector_vertical_field": {
+      "projector_axis_y_mm": 850,
+      "screen_image_height_mm": 787.5,
+      "throw_distance_samples": [
+        {
+          "distance_mm": 2440,
+          "full_vertical_angle_deg": 18.33
+        },
+        {
+          "distance_mm": 1940,
+          "full_vertical_angle_deg": 22.95
+        },
+        {
+          "distance_mm": 1740,
+          "full_vertical_angle_deg": 25.5
+        }
+      ],
+      "vertical_centerline_delta_z_formula": "Z_screen_bottom + 393.75 - Z_lens_center",
+      "screen_bottom_z_mm": null,
+      "screen_center_z_mm": null,
+      "projector_lens_center_z_mm": null,
+      "projector_mount_drop_mm": null,
+      "vertical_lens_shift_spec": null,
+      "projector_body_envelope_known": false,
+      "vertical_aim_angle_deg": null,
+      "interpretation": "Image field angles are purely geometric for the illustrative image height. Actual optical geometry, lens shift, lens offset, body and mount are unknown."
+    },
+    "lighting_coordination": {
+      "apartment_yaml_lights_array": [],
+      "fixture_coordinates_known": false,
+      "fixture_dimensions_known": false,
+      "glare_or_shadow_test_performed": false,
+      "status": "NO_LIGHT_FIXTURE_GEOMETRY_IN_E01_MODEL"
+    }
+  },
   "alternatives": {
     "north_wall": {
       "wall": "W-NORTH",
@@ -309,12 +433,18 @@
     "monitor_height_and_actual_tabletop_thickness": null,
     "eye_point_and_seated_ergonomics": null,
     "power_and_signal_connection_coordinates": null,
-    "blackout_system": null
+    "blackout_system": null,
+    "screen_vertical_z": "UNASSIGNED",
+    "monitor_panel_plan_position": "UNKNOWN",
+    "monitor_arm_full_3d_sweep": "UNVERIFIED",
+    "projector_lens_center_z_and_vertical_lens_shift": "UNKNOWN",
+    "ceiling_light_fixture_geometry": "NOT_PRESENT_IN_E01_MODEL"
   },
   "next_checks": [
-    "Check vertical screen Z envelope against the corrected Dell S2725DC and ARCTIC X1-3D panel envelope, while keeping monitor-arm horizontal swept volume UNVERIFIED.",
-    "Check projector vertical mount/beam height and any ceiling-light conflicts using only existing project inputs; do not infer structure or mounting capacity.",
-    "Compare a future projector's published throw ratio to the parametric distance range only after a model is selected.",
+    "Keep W-EAST north screen band as a plan candidate only; do not claim monitor clearance until its panel center/orientation and full horizontal arm sweep are independently known.",
+    "Before a product-level screen test, fix an image size/aspect ratio and screen mechanism; 1400 mm remains illustrative and is not selected.",
+    "After a projector candidate is chosen, use its published throw ratio, lens offset and lens shift to resolve lens position and beam geometry; do not assign a ceiling mount point in advance.",
+    "Coordinate the projector and screen with a future lighting plan; the current apartment.yaml has lights: [] and no fixture coordinates or dimensions.",
     "Do not change the approved Arctic anchor, choose L02/R90, select projector/screen, assign electrical coordinates, or claim FIT/PASS."
   ],
   "source_refs": [
@@ -326,6 +456,9 @@
     "projects/GOSTINKA_20_2/drawings/sleep_layout_test_01.json",
     "registers/requirements.csv#REQ-G20-PROJ-001",
     "registers/requirements.csv#REQ-G20-LIGHT-002",
-    "registers/requirements.csv#REQ-G20-AUTO-001"
+    "registers/requirements.csv#REQ-G20-AUTO-001",
+    "projects/GOSTINKA_20_2/VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md",
+    "projects/GOSTINKA_20_2/apartment.yaml#ceiling_h,M07,lights",
+    "registers/requirements.csv#REQ-G20-LIGHT-001"
   ]
 }
