@@ -1,0 +1,185 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-FIXED-SERVICE-SHELF-ZONING-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_ZONING_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "requirement_or_decision_registry_changed": false,
+  "coordinate_system": {
+    "origin": "north-west inside corner of studio",
+    "x": "right",
+    "y": "down",
+    "unit": "mm",
+    "room_bounds_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ]
+  },
+  "source_zones": {
+    "kitchen_footprint_mm": [
+      1540,
+      0,
+      3940,
+      600
+    ],
+    "kitchen_operating_strip_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "desk_id": "R90-700N",
+    "desk_polygon_mm": [
+      [
+        3240,
+        1630
+      ],
+      [
+        3940,
+        1630
+      ],
+      [
+        3940,
+        3030
+      ],
+      [
+        3300,
+        3030
+      ],
+      [
+        3300,
+        2680
+      ],
+      [
+        3240,
+        2680
+      ]
+    ],
+    "chair_approach_rect_mm": [
+      2340,
+      1630,
+      3240,
+      3030
+    ],
+    "parked_chair_test_rect_mm": [
+      2640,
+      1900,
+      3240,
+      2500
+    ],
+    "sofa_open_test_rect_mm": [
+      0,
+      1030,
+      1450,
+      3230
+    ],
+    "exercise_pad_mm": [
+      1490,
+      1500,
+      2290,
+      3000
+    ],
+    "room_door_swing_bbox_mm": [
+      350,
+      0,
+      1250,
+      830
+    ],
+    "balcony_door_swing_bbox_mm": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "note": "Door rectangles are bounding boxes of swing sectors, not the exact curved sectors. All furniture envelopes are concept test assumptions."
+  },
+  "known_candidate": {
+    "id": "SE_REMAINDER_640x200",
+    "rect_mm": [
+      3300,
+      3030,
+      3940,
+      3230
+    ],
+    "size_mm": [
+      640,
+      200
+    ],
+    "area_mm2": 128000,
+    "area_m2": 0.128,
+    "area_overlap_mm2": {
+      "chair_approach": 0,
+      "kitchen_operating_strip": 0,
+      "balcony_door_swing_bbox": 0
+    },
+    "boundary_relations": [
+      "touches_south_room_boundary_at_y_3230",
+      "touches_balcony_door_swing_bbox_at_x_3300",
+      "starts_at_south_edge_of_desk_test_envelope_at_y_3030"
+    ],
+    "equipment_fit": "UNVERIFIED",
+    "installation_and_service_clearance_included": false,
+    "dual_use_warning": "The same envelope is already the plan-only candidate B-SOUTH for a moving PC holder. Do not count it as an independent fixed shelf footprint in the same layout without a new combined study."
+  },
+  "candidate_assessment": [
+    {
+      "id": "SE_REMAINDER_640x200",
+      "status": "GEOMETRIC_REMAINDER_ONLY_FIT_UNVERIFIED",
+      "role": "Only explicitly identified south-end remainder; not an assigned UPS/router shelf location."
+    },
+    {
+      "id": "CHAIR_APPROACH",
+      "status": "DO_NOT_ASSIGN_FIXED_RACK",
+      "role": "Maintain access to the open workstation and user leg/knee volume."
+    },
+    {
+      "id": "KITCHEN_AND_130MM_GAP",
+      "status": "NOT_A_SHELF_CANDIDATE",
+      "role": "Keep kitchen operating strip clear; the 130 mm modelled gap is not a usable equipment footprint."
+    },
+    {
+      "id": "NW_ENTRY",
+      "status": "NOT_VERIFIED",
+      "role": "Door-swing bounding box and unverified circulation prevent assigning a fixed rack."
+    },
+    {
+      "id": "WALL_MOUNT",
+      "status": "HYPOTHESIS_ONLY",
+      "role": "Requires vertical/elevation, wall fixing, access, equipment and cable checks; no coordinate or height assigned."
+    }
+  ],
+  "electrical_and_network": {
+    "apartment_yaml_sockets_empty": true,
+    "apartment_yaml_switches_empty": true,
+    "ethernet_entry_coordinate_known": false,
+    "socket_coordinates_known": false,
+    "ups_protected_loads": [
+      "system_unit",
+      "router"
+    ],
+    "monitor_on_ups": "NOT_DECIDED",
+    "svc_a_cable_topology": "Flexible loop from fixed service rack to moving monitor/peripherals.",
+    "svc_b_cable_topology": "Flexible power and Ethernet loops from fixed UPS/router shelf to moving PC holder.",
+    "cable_lengths_or_bend_radii_calculated": false
+  },
+  "outcome": {
+    "fixed_shelf_location_assigned": false,
+    "floor_footprint_confirmed": false,
+    "wall_mount_confirmed": false,
+    "svc_a_selected": false,
+    "svc_b_selected": false,
+    "owner_decision_added": false,
+    "apartment_yaml_changed": false,
+    "registries_changed": false,
+    "no_possible_location_claimed": false
+  },
+  "next_steps": [
+    "Create a location-neutral cable topology diagram for SVC-A and SVC-B; distinguish fixed and moving cable segments.",
+    "Do not assign cable lengths, bend radii, or shelf coordinates without selected equipment dimensions and connection coordinates.",
+    "Do not count the 640x200 mm south-end remainder twice for a PC holder and fixed service shelf."
+  ]
+}
