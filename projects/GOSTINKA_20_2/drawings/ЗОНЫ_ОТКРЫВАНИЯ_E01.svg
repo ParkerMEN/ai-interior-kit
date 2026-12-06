@@ -14,8 +14,8 @@
   <text x="34" y="38" font-size="21" font-weight="700">GOSTINKA_20_2 · E-01</text>
   <text x="34" y="64" font-size="13" fill="#64717a">ЗОНЫ ОТКРЫВАНИЯ ДВЕРЕЙ · координаты владельца · CONCEPT ONLY</text>
 </g>
-<!-- Plan: scale 0.12 px/mm; origin x=120, y=115 corresponds to owner (0,1710). -->
-<g transform="translate(120 115) scale(0.12)" stroke-linejoin="round">
+<!-- Plan: scale 0.12 px/mm; owner Y=1710 maps to canvas y=115. -->
+<g transform="translate(120 -90.2) scale(0.12)" stroke-linejoin="round">
   <rect x="0" y="1710" width="3940" height="3230" fill="#f0f1ef" stroke="#34414b" stroke-width="28"/>
   <rect x="0" y="1570" width="3940" height="140" fill="#b8c0c4" stroke="#34414b" stroke-width="10"/>
   <!-- Door opening from corridor into studio. -->
