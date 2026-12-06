@@ -178,7 +178,15 @@
     "foot_geometry_verified": false,
     "compatibility_with_60x350_notch_verified": false,
     "knee_clearance_verified": false,
-    "note": "Do not infer frame dimensions or leg positions from schematic. Check selected frame footprint against notched polygon and chair/knee envelope."
+    "note": "Do not infer frame dimensions or leg positions from schematic. Check selected frame footprint against notched polygon and chair/knee envelope.",
+    "owner_scope_instruction": {
+      "date": "2026-12-06",
+      "additional_dimensioned_drawings": "NOT_REQUESTED",
+      "written_manufacturer_confirmation": "NOT_REQUESTED",
+      "use_existing_published_specs_and_diagrams_only": true,
+      "notch_compatibility": "UNVERIFIED_BY_OWNER_SCOPE",
+      "frame_selection": "NOT_MADE"
+    }
   },
   "verification": {
     "geometry_reused_from_C02": true,
@@ -196,11 +204,11 @@
     "owner_approved": false
   },
   "next_checks": [
-    "Select actual 27-inch monitor and laptop dimensions including housings, stands and connectors.",
-    "Select sit-stand frame and verify columns, feet, minimum/maximum heights and compatibility with the 60x350 mm notch.",
-    "Verify 700 mm depth for monitor support, laptop, keyboard and mouse in a real device layout.",
-    "Choose system unit and UPS models; calculate open equipment support footprint, load, ventilation and maintenance access without enclosing either device.",
-    "Route mains power and Ethernet with a flexible service loop that accommodates the complete 430 mm assumed travel.",
-    "Verify parked chair position and clearance to balcony-door swing using an actual chair envelope."
+    "Run a nominal top-surface envelope check for the 27-inch 16:9 display and the assumed 330x230 mm laptop envelope on the 1400 mm frontage.",
+    "Keep actual monitor housing, display stand or arm, laptop model, keyboard and mouse dimensions explicitly unknown.",
+    "Keep the 700 mm depth functional fit unverified until real device envelopes are available.",
+    "Retain the existing lift-frame source documents without deriving new dimensions from schematic drawings or requesting manufacturer confirmation.",
+    "Keep PC, UPS and router on a separate open service-support concept; do not specify dimensions without their actual models.",
+    "Do not change apartment.yaml or make an owner-approved furniture selection."
   ]
 }
