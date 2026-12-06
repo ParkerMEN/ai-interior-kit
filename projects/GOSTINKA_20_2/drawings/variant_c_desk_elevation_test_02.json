@@ -11,7 +11,9 @@
     "projects/GOSTINKA_20_2/drawings/variant_c_desk_orientation_test_01.json",
     "projects/GOSTINKA_20_2/apartment.yaml",
     "registers/requirements.csv#REQ-G20-WORK-005",
-    "registers/decisions.csv#DEC-G20-WORK-002"
+    "registers/decisions.csv#DEC-G20-WORK-002",
+    "projects/GOSTINKA_20_2/VARIANT_C_CABLE_TOPOLOGY_01.md",
+    "projects/GOSTINKA_20_2/drawings/variant_c_cable_topology_01.json"
   ],
   "coordinate_system": {
     "origin": "north-west inside corner of STUDIO",
@@ -230,11 +232,11 @@
     "owner_approved": false
   },
   "next_checks": [
-    "Compare SVC-A fixed open rack and SVC-B moving PC holder against the existing chair and knee-space envelope without assigning invented equipment dimensions.",
-    "Keep any equipment rack footprint unassigned until existing equipment data establish its envelope.",
+    "Compare SVC-A fixed open rack and SVC-B moving PC holder using the cable topology report, without selecting a scenario on the owner's behalf.",
+    "Keep equipment rack and shelf footprints unassigned until actual equipment envelopes establish fit.",
     "Maintain open access to PC, UPS and router; do not introduce a closable cabinet or facade.",
     "Maintain UPS protected load as PC and router; monitor-on-UPS remains undecided.",
-    "Keep power and Ethernet cable movement as a concept only; no cable length, bend radius or fixing points are specified.",
+    "Do not assign cable lengths, bend radii, fixing points or routes before equipment selection and connection coordinates are available.",
     "Do not change apartment.yaml or CSV registers."
   ]
 }
