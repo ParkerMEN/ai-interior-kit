@@ -226,7 +226,134 @@
           }
         }
       ],
-      "interpretation": "For this idealized horizontal projection cone, the tested rays stay north of both desk footprints. This is not a 3D beam/collision or shadow analysis."
+      "interpretation": "For this idealized horizontal projection cone, the tested rays stay north of both desk footprints. This is not a 3D beam/collision or shadow analysis.",
+      "location_screening": {
+        "status": "PRELIMINARY_PLAN_LOCATION_ONLY_NO_PROJECTOR_MODEL_SELECTED",
+        "screen_plane_x_mm": 3940,
+        "projection_direction_in_plan": "along +X, perpendicular to W-EAST",
+        "alignment_rule": "Lens optical axis Y aligns with centre of the actual visible image area, not automatically with housing centre.",
+        "reference_lens_center_plan_mm": {
+          "x": 2000,
+          "y_reference_band": [
+            850,
+            865
+          ]
+        },
+        "preferred_lens_center_x_mm": 2000,
+        "y_reference_band_mm": [
+          850,
+          865
+        ],
+        "x_adjustment_band_mm": [
+          1500,
+          2200
+        ],
+        "distance_to_screen_at_x_samples_mm": [
+          2440,
+          1940,
+          1740
+        ],
+        "why_x2000_is_reference": "Midpoint of existing 1500–2200 mm candidate ceiling-axis band; 1940 mm distance to screen balances the prior parametric samples without committing to a projector model.",
+        "relation_to_sofa": {
+          "sofa_east_edge_x_mm": 770,
+          "lens_x_minus_sofa_east_edge_mm": 1230
+        },
+        "relation_to_workplace": {
+          "L02_front_x_mm": 2540,
+          "R90_front_x_mm": 3240,
+          "desk_frontage_start_y_mm": 1630
+        },
+        "screen_alignment_basis": {
+          "comparison_1400mm_image_center_y_mm": 850,
+          "esmart_exm_45_assumed_body_span_y_mm": [
+            180,
+            1550
+          ],
+          "esmart_exm_45_assumed_center_y_mm": 865,
+          "esmart_image_to_casing_datum_verified": false,
+          "note": "Y=850–865 is a provisional screen-centre alignment band only. Final Y follows the actual visible image centre after screen position/datum is known."
+        },
+        "throw_ratio_at_reference_x2000_for_image_widths": [
+          {
+            "image_width_mm": 800,
+            "throw_ratio": 2.425
+          },
+          {
+            "image_width_mm": 1000,
+            "throw_ratio": 1.94
+          },
+          {
+            "image_width_mm": 1200,
+            "throw_ratio": 1.617
+          },
+          {
+            "image_width_mm": 1400,
+            "throw_ratio": 1.386
+          }
+        ],
+        "beam_field_1000mm_image_center_y865_at_desk_fronts": [
+          {
+            "projector_x_mm": 1500,
+            "at_L02_front_x2540": {
+              "y_span_mm": [
+                651.9,
+                1078.1
+              ],
+              "gap_to_desk_y1630_mm": 551.9
+            },
+            "at_R90_front_x3240": {
+              "y_span_mm": [
+                508.4,
+                1221.6
+              ],
+              "gap_to_desk_y1630_mm": 408.4
+            }
+          },
+          {
+            "projector_x_mm": 2000,
+            "at_L02_front_x2540": {
+              "y_span_mm": [
+                725.8,
+                1004.2
+              ],
+              "gap_to_desk_y1630_mm": 625.8
+            },
+            "at_R90_front_x3240": {
+              "y_span_mm": [
+                545.4,
+                1184.6
+              ],
+              "gap_to_desk_y1630_mm": 445.4
+            }
+          },
+          {
+            "projector_x_mm": 2200,
+            "at_L02_front_x2540": {
+              "y_span_mm": [
+                767.3,
+                962.7
+              ],
+              "gap_to_desk_y1630_mm": 667.3
+            },
+            "at_R90_front_x3240": {
+              "y_span_mm": [
+                566.1,
+                1163.9
+              ],
+              "gap_to_desk_y1630_mm": 466.1
+            }
+          }
+        ],
+        "physical_mount_point_selected": false,
+        "projector_body_envelope_known": false,
+        "lens_to_mount_offset_known": false,
+        "lens_center_z_mm": null,
+        "mount_drop_mm": null,
+        "ceiling_substrate_and_load_capacity_verified": false,
+        "ceiling_lighting_geometry_available": false,
+        "full_3d_beam_and_shadow_analysis_performed": false,
+        "status_note": "Plan-only reference. Not a drilling/fastening coordinate, body centre, Z coordinate, or owner-approved installation point."
+      }
     },
     "alignment_alternative": {
       "screen_center_y_mm": 1610,
@@ -441,11 +568,10 @@
     "ceiling_light_fixture_geometry": "NOT_PRESENT_IN_E01_MODEL"
   },
   "next_checks": [
-    "Public EXM product/manual materials checked in this review do not publish bracket projection, bracket spacing, or exact horizontal image-to-casing datum; keep the 1370-mm housing result as conditional body-only geometry and mounting envelope UNVERIFIED. Do not request additional drawings or manufacturer letters.",
-    "For EST-230, check USB power/standby behaviour only against the manual of a future selected projector; no projector model is currently selected and no universal USB standby assumption is allowed.",
-    "Treat Home Assistant + Broadlink RF as a plausible but unvalidated app/scene route: the ESMART RC103-RF is listed at 433.92 MHz and HA documents RF learning/transmission for RM4 Pro, but actual EXM codes, reliable replay and end-to-end automation remain untested.",
-    "Keep RM5 Plus distinct from RM plus/RM4 Pro: one forum user reported EXM control via RM5 Plus, but HA's published RF-transmitter model list does not include RM5 Plus.",
-    "Treat EXM product stock as unknown due contradictory availability labels; no purchase decision.",
+    "Keep the provisional lens-centre reference at X=2000 mm and Y aligned to the actual screen image centre (currently only an 850–865 mm planning band); use X=1500–2200 mm as a longitudinal adjustment band, not mounting holes.",
+    "Do not select a projector model at this stage. When the visible image width/centre and any selected screen position are finalized, compare the required throw ratio against a future projector only if/when the owner requests product selection.",
+    "Leave projector housing centre, lens-to-mount offset, lens Z, mount drop, vertical offset/lens shift, ceiling substrate and fixture clearances unassigned until technical basis exists.",
+    "Keep screen mounting envelope, EXM image-to-casing datum, monitor full sweep and 3D beam/shadow interactions UNVERIFIED.",
     "Do not change approved Arctic anchor, choose L02/R90, assign mounting or electrical coordinates, or claim FIT/PASS."
   ],
   "source_refs": [
