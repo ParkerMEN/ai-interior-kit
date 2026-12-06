@@ -122,3 +122,8 @@ confidence: "high"
 - [Официальная карточка Techly](https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html)
 - [Официальный datasheet Techly (Italiano)](https://www.techly.it/amfilerating/file/download/file_id/10327/)
 - [Официальное руководство Techly](https://www.techly.com/amfilerating/file/download/file_id/14880/)
+
+
+## Дополнение 06 · интерфейсное сравнение двух кандидатов
+
+Подробная документальная оценка опорных элементов, накладок, ремней, колёс, рейтинга нагрузки и остаточных неопределённостей вынесена в VARIANT_C_FIXED_FLOOR_STAND_INTERFACE_COMPARISON_06.md и соответствующий JSON. Активная пара не изменилась: TooQ UMCS0024-B / Techly ICA-CS61; равного статуса придерживаться до решения владельца. Новые изделия не искать.

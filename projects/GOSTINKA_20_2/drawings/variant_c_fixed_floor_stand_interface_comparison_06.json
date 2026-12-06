@@ -1,0 +1,172 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-FIXED-FLOOR-STAND-INTERFACE-COMPARISON-06",
+  "date": "2026-12-06",
+  "status": "DOCUMENTARY_INTERFACE_COMPARISON_COMPLETE_CONTACT_FIT_UNVERIFIED",
+  "scope": {
+    "active_candidates": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "additional_models_search": "NOT_IN_SCOPE_BY_OWNER",
+    "no_lead_candidate": true
+  },
+  "pc": {
+    "model": "Lenovo LOQ Tower 26ADR10",
+    "selected_sku": "91DF0095MW",
+    "psref_dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "psref_note": "Family specification; dimensions may vary by configuration and weight is approximate.",
+    "stock_feet_layout": "VISIBLE_IN_PRODUCT_VIEWS_BUT_NOT_DIMENSIONED",
+    "center_of_gravity": "NOT_PUBLISHED",
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+  },
+  "candidates": [
+    {
+      "model": "TooQ UMCS0024-B",
+      "manufacturer_page": "https://tooq.com/en/product/umcs0024-b/",
+      "manual": "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
+      "structure": "Adjustable metal base with two support rails/elements",
+      "pads": "4 round pads/caps (part D); material, dimensions and contact coordinates not specified",
+      "retention_straps": "NOT_LISTED_IN_REVIEWED_PARTS_LIST",
+      "width_range_mm": [
+        160,
+        300
+      ],
+      "depth_range_mm": [
+        400,
+        510
+      ],
+      "third_axis_product_dimension_mm": 113,
+      "third_axis_datum": "NOT_EXPLICITLY_DEFINED_IN_OFFICIAL_PRODUCT_CARD",
+      "load_limit_kg": 25,
+      "product_mass_kg": 2.32,
+      "wheel_count": 4,
+      "swivel_wheels": 4,
+      "lockable_wheels": 2,
+      "calculations": {
+        "width_margin_from_min_mm": 45,
+        "width_margin_to_max_mm": 95,
+        "depth_margin_from_min_mm": 4.5,
+        "depth_margin_to_max_mm": 105.5,
+        "rated_load_utilization_fraction": 0.42,
+        "arithmetic_load_headroom_kg": 14.5,
+        "pc_plus_stand_mass_kg_approx": 12.82
+      },
+      "numeric_check": "PASS_ONLY",
+      "stock_feet_contact": "UNVERIFIED",
+      "contact_area_and_stability": "UNVERIFIED",
+      "caster_swivel_envelope": "UNVERIFIED",
+      "full_installed_height": "UNVERIFIED",
+      "purchase_approved": false,
+      "installation_approved": false
+    },
+    {
+      "model": "Techly ICA-CS61",
+      "manufacturer_page": "https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html",
+      "english_datasheet": "https://www.techly.com/amfilerating/file/download/file_id/10326/",
+      "manual": "https://www.techly.com/amfilerating/file/download/file_id/14880/",
+      "structure": "Floor frame with two support rails, 4 base pads/blocks and two adjustable webbing straps",
+      "pads_count": 4,
+      "pads_location": "Manual describes base pads under the PC bottom; exact coordinates and dimensions not published",
+      "straps_count": 2,
+      "width_range_mm_page_datasheet_floor_diagram": [
+        80,
+        700
+      ],
+      "width_range_mm_manual_cover": [
+        120,
+        212
+      ],
+      "height_range_mm": [
+        30,
+        650
+      ],
+      "depth_limit_manufacturer": "NO_LIMIT_STATED",
+      "floor_drawing_local_dimensions_mm": [
+        360,
+        40,
+        280,
+        25
+      ],
+      "local_dimension_360_interpretation": "Holder/frame component dimension, not maximum PC case depth",
+      "strap_perimeter_limit_mm": 1460,
+      "load_limit_kg": 20,
+      "product_mass_kg": 1.26,
+      "wheel_count": 4,
+      "swivel_wheels": 4,
+      "brake_status": "NOT_CONFIRMED_IN_REVIEWED_PRIMARY_SOURCES",
+      "calculations": {
+        "width_margin_to_manual_cover_max_mm": 7,
+        "height_margin_to_max_mm": 212.9,
+        "strap_perimeter_required_mm": 1284.2,
+        "strap_perimeter_headroom_mm": 175.8,
+        "rated_load_utilization_fraction": 0.525,
+        "arithmetic_load_headroom_kg": 9.5,
+        "pc_plus_stand_mass_kg_approx": 11.76
+      },
+      "numeric_check": "PASS_ONLY",
+      "stock_feet_contact": "UNVERIFIED",
+      "contact_area_and_stability": "UNVERIFIED",
+      "caster_swivel_envelope": "UNVERIFIED",
+      "full_installed_height": "UNVERIFIED",
+      "purchase_approved": false,
+      "installation_approved": false
+    }
+  ],
+  "comparative_summary": {
+    "load_rating_advantage": "TooQ (25kg vs 20kg)",
+    "documented_brake_advantage": "TooQ (2 lockable wheels; Techly brake status not confirmed)",
+    "lower_stand_mass_advantage": "Techly (1.26kg vs 2.32kg; difference 1.06kg)",
+    "positive_case_retention_advantage": "Techly has two documented adjustable straps; straps are not listed in the reviewed TooQ parts list",
+    "depth_range_numeric_advantage": "Techly manufacturer states no length/depth limit; TooQ adjustment 400-510mm with only 4.5mm margin to Lenovo depth at lower bound",
+    "winner": "NONE"
+  },
+  "unresolved": {
+    "lenovo_stock_foot_coordinates": "UNVERIFIED",
+    "pad_or_rail_contact": "UNVERIFIED",
+    "stability_rocking_sliding": "UNVERIFIED",
+    "center_of_gravity": "UNVERIFIED",
+    "caster_swivel_envelope": "UNVERIFIED",
+    "techly_brakes": "UNVERIFIED",
+    "installed_vertical_envelope": "UNVERIFIED",
+    "ventilation_and_service_access": "UNVERIFIED",
+    "floor_position_and_knee_clearance": "UNVERIFIED",
+    "cable_routing": "UNVERIFIED",
+    "flexispot_e7_full_650mm_collision": "UNVERIFIED"
+  },
+  "decision": {
+    "shortlist": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "selected_model": null,
+    "fit_pass": "NOT_GRANTED",
+    "purchase_approved": false,
+    "installation_approved": false,
+    "svc_a_f_coordinate_assigned": false,
+    "next_step": "Keep two candidates at equal status; do not extend search or claim physical fit without evidence."
+  },
+  "protected_files_unchanged": [
+    "projects/GOSTINKA_20_2/apartment.yaml",
+    "projects/GOSTINKA_20_2/drawings/geometry_check.json",
+    "projects/GOSTINKA_20_2/drawings/variant_c_moving_pc_holder_vertical_envelope_01.json",
+    "registers/requirements.csv",
+    "registers/decisions.csv",
+    "registers/conflicts.csv"
+  ],
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "sources": [
+    "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html",
+    "https://tooq.com/en/product/umcs0024-b/",
+    "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
+    "https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html",
+    "https://www.techly.com/amfilerating/file/download/file_id/10326/",
+    "https://www.techly.com/amfilerating/file/download/file_id/14880/"
+  ]
+}
