@@ -4,10 +4,11 @@
   "status": "CONCEPT_ONLY",
   "generated_on": "2026-12-06",
   "notes": [
-    "The canonical full apartment.yaml and its SHA-256 match the model used for the final local E-01 geometry checks.",
-    "The committed build_e01_concept.py is byte-identical to the local builder; the full technical card in the local snapshot is a fuller revision than the concise tracked copy.",
-    "PDF/DXF binaries and the source WebP/workbook are listed under local_snapshot_only_files; the 2D PDF/DXF can be regenerated from the committed YAML and script.",
-    "The complete local snapshot was verified as a clean ZIP with all manifest hashes matching. It has not been committed as a binary ZIP."
+    "Canonical apartment.yaml is committed to Git and its Git blob matches the full local E-01 YAML byte-for-byte.",
+    "The tracked 2D builder script is a shorter/older revision than the full local builder included in the snapshot; the exact local builder is listed under local_snapshot_only_files.",
+    "The tracked technical card is concise; a longer final technical card revision is retained in the local complete snapshot.",
+    "Active PDF, DXF, PNG preview, source WebP, workbooks and archival binaries are in the verified local snapshot, not in the Git tree. PDF/DXF can be regenerated from the tracked YAML and builder.",
+    "The local full snapshot ZIP was checked: 26 members, clean ZIP test; all 25 manifest entries matched byte sizes and SHA-256 values."
   ],
   "github_files": [
     {
