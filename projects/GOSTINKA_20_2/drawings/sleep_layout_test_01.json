@@ -144,7 +144,7 @@
     "sport": "Sports zone is not considered available during guest-night mode.",
     "storage": "Mattress is assumed deflated and stored inside during daytime; storage location and volume not yet assigned."
   },
-  "conclusion": "The owner clarified that the guest mattress is used only at night; the kitchen work strip, sports pad and chair-approach zone may be temporarily occupied because cooking and exercise stop and the chair/equipment are stowed. A night-compatible fixed sofa anchor is found by moving the folded Arctic 140 420 mm north along the west wall: folded [0,910,770,2310], open [0,910,2100,2310], with the Bestway single airbed 1850x760 at [0,2390,1850,3150]. The beds have 80 mm separation; the sofa is 80 mm clear of the D-ROOM swing sector and the guest mattress 80 mm from the south wall. Physical kitchen and L-02 desk bodies remain clear. This is a geometric candidate, not an owner-approved exact position or FIT/PASS; CON-G20-003 remains open pending approval of the permanent sofa anchor and user-route review.",
+  "conclusion": "The owner approved the compact conceptual guest-night layout under DEC-G20-GUEST-004. Keep the folded Arctic 140 at [0,910,770,2310] mm, its open envelope at [0,910,2100,2310] mm, and the Bestway Single 1850x760 mm guest mattress at [0,2390,1850,3150] mm. Move the L-02 chair before unfolding; keep the desk in place. The owner accepted the 80 mm clearances for the current concept and allowed later adjustment. The final rectangles do not overlap the physical kitchen or desk bodies. CON-G20-003 is resolved. The actual intermediate Arctic mechanism path and the ergonomic adequacy of the 440 mm sofa-to-desk gap remain UNVERIFIED. This is conceptual layout approval only: no purchase, installation, or FIT/PASS is approved.",
   "workstation_configuration": {
     "sleep_test_desk_rect_local_mm": [
       0,
@@ -390,7 +390,7 @@
     },
     "decision_status": {
       "conflict_id": "CON-G20-003",
-      "conflict_status": "open",
+      "conflict_status": "resolved",
       "model_selected": false,
       "purchase_approved": false,
       "fit_pass_assigned": false,
@@ -398,7 +398,10 @@
       "apartment_yaml_changed": false,
       "geometry_changed": false,
       "h01_changed": false,
-      "csv_registers_changed": false
+      "csv_registers_changed": false,
+      "conflict_status_at_screen": "open",
+      "decision_id": "DEC-G20-GUEST-004",
+      "current_scope_note": "The market-screen snapshot was recorded before the owner approved the final conceptual layout. The market screen remains reference-only and did not select a product. The later owner decision resolves CON-G20-003 at concept-layout level only; model selection, purchase, installation and FIT/PASS remain unapproved."
     }
   },
   "sofa_bed_market_screen": [
@@ -1025,11 +1028,11 @@
       "unfolded_depth": 2100
     },
     "next_scope": [
-      "Keep Hovden Arctic 140 as the single primary sofa-bed reference.",
-      "One single inflatable mattress for one guest is the current approved guest requirement; it is stored deflated.",
-      "For night use, kitchen operation, sports activity and chair access may be suspended temporarily; the kitchen cabinet bodies, desk body and exit/door routes remain unobstructed.",
-      "The candidate fixed sofa anchor is [0,910,770,2310] mm, with the guest mattress [0,2390,1850,3150] mm at night. This is not an owner-approved exact placement.",
-      "Do not repeat broad product comparisons. Resolve the 80 mm door/bed margins and the 440 mm side passage before assigning FIT/PASS."
+      "Use the owner-approved Arctic 140 and Bestway Single night layout coordinates as the baseline for subsequent concept coordination; do not move the desk in the final night arrangement.",
+      "Move or stow the L-02 chair before unfolding Arctic. Cooking and exercise stop during the guest-night state; the mattress is deflated and stored after the night.",
+      "Keep the accepted 80 mm clearances as current conceptual allowances; they may be adjusted during later detailing.",
+      "At a later detailing stage, assess the actual intermediate/swept path of the Arctic mechanism and the usability of the 440 mm side gap. Do not infer either from final rectangles or assign FIT/PASS without adequate evidence.",
+      "Do not repeat broad sofa-bed or guest-mattress market comparisons unless a specific new issue requires it."
     ],
     "purchase_approved": false,
     "installation_approved": false,
