@@ -3,7 +3,7 @@
   "model": "E-01",
   "test_id": "VARIANT-C-UPS-LOAD-AND-RUNTIME-SCREENING-01",
   "date": "2026-12-06",
-  "status": "UPS_NOT_SELECTED_LOAD_SCENARIOS_AND_CANDIDATES_SCREENED",
+  "status": "COMPACT_15_MIN_UPS_SCREENING_ONLY_STAGE_B_CANCELLED",
   "owner_approved": false,
   "apartment_yaml_changed": false,
   "registers_changed": false,
@@ -13,10 +13,11 @@
       "TP-Link Archer AX55"
     ],
     "runtime_target_minutes": [
-      15,
-      120
+      15
     ],
-    "monitor_on_ups": "NOT_DECIDED"
+    "monitor_on_ups": "NOT_DECIDED",
+    "active_minimum_runtime_minutes": 15,
+    "purpose": "Save work and shut down the PC correctly; keep the router powered during the same shutdown interval."
   },
   "pc": {
     "model": "Lenovo LOQ Tower 26L 91DF0095MW",
@@ -72,7 +73,8 @@
       "router_proxy_w": 18,
       "total_screening_w": 218,
       "energy_15m_wh": 54.5,
-      "energy_120m_wh": 436
+      "energy_120m_wh": 436,
+      "energy_120m_wh_status": "HISTORICAL_ONLY_CANCELLED_STAGE_B"
     },
     {
       "id": "L2",
@@ -80,7 +82,8 @@
       "router_proxy_w": 18,
       "total_screening_w": 318,
       "energy_15m_wh": 79.5,
-      "energy_120m_wh": 636
+      "energy_120m_wh": 636,
+      "energy_120m_wh_status": "HISTORICAL_ONLY_CANCELLED_STAGE_B"
     },
     {
       "id": "L3",
@@ -88,7 +91,8 @@
       "router_proxy_w": 18,
       "total_screening_w": 418,
       "energy_15m_wh": 104.5,
-      "energy_120m_wh": 836
+      "energy_120m_wh": 836,
+      "energy_120m_wh_status": "HISTORICAL_ONLY_CANCELLED_STAGE_B"
     },
     {
       "id": "L4",
@@ -96,7 +100,8 @@
       "router_proxy_w": 18,
       "total_screening_w": 518,
       "energy_15m_wh": 129.5,
-      "energy_120m_wh": 1036
+      "energy_120m_wh": 1036,
+      "energy_120m_wh_status": "HISTORICAL_ONLY_CANCELLED_STAGE_B"
     }
   ],
   "energy_calculation": {
@@ -106,7 +111,9 @@
     "includes_inverter_losses": false,
     "includes_battery_rate_effects": false,
     "includes_age_reserve_temperature": false,
-    "status": "LOWER_BOUND_OUTPUT_ENERGY_ARITHMETIC_ONLY"
+    "status": "LOWER_BOUND_OUTPUT_ENERGY_ARITHMETIC_ONLY",
+    "historical_120m_scenarios_status": "RETAINED_FOR_AUDIT_ONLY_STAGE_B_CANCELLED",
+    "active_runtime_target_minutes": 15
   },
   "candidates": [
     {
@@ -137,7 +144,7 @@
         361.1,
         355
       ],
-      "assessment": "Compact and pure sine. 15min is not demonstrated at any scenario; the 500W manufacturer point is 9.7min. 2h is not demonstrated.",
+      "assessment": "Compact and pure sine. Manufacturer runtime 9.7min at 500W does not meet the active 15min minimum at that screening point. Values for lower load scenarios are not confirmed in the accessible manufacturer table. Do not assess 2h runtime.",
       "sources": [
         "https://www.cyberpower.com/eu/en/product/sku/cp1600epfclcd",
         "https://www.prisjakt.nu/produkt.php?p=18612818"
@@ -167,7 +174,7 @@
       "market_listing_runtime_half_load_min": 13,
       "market_listing_runtime_full_load_min": 4,
       "price_sek_snapshot": 10108,
-      "assessment": "Pure sine and 1100W, but expensive vs CP candidate, C13 outputs require correct router cabling, no external battery option. Target runtime not verified.",
+      "assessment": "Secondary comparison only. Runtime at a grounded project load is not confirmed to reach 15min. No external battery expansion requirement remains because Stage B was cancelled.",
       "sources": [
         "https://www.eaton.com/se/sv-se/skuPage.5P1550I.html",
         "https://www.prisjakt.nu/produkt.php?p=1880789"
@@ -175,7 +182,7 @@
     },
     {
       "model": "Eaton 9SX2000I",
-      "status": "EXTENDED_RUNTIME_ARCHITECTURE_ONLY_NOT_SELECTED",
+      "status": "HISTORICAL_STAGE_B_REFERENCE_ONLY_CANCELLED",
       "capacity_va": 2000,
       "max_output_w": 1800,
       "output_waveform": "Sine wave",
@@ -202,7 +209,7 @@
       "combined_ups_plus_one_ebm_mass_kg": 82,
       "exact_runtime_graph_values_extracted": false,
       "price_sek_snapshot": 20035,
-      "assessment": "Expandable online UPS, but UPS plus one EBM weighs 82kg before shelf/support. Not suitable for the current wall shelf concept.",
+      "assessment": "Retained only as historical context for the cancelled two-hour Stage B. Do not continue screening this extended battery architecture for the active compact 15-minute requirement.",
       "sources": [
         "https://www.eaton.com/se/sv-se/skuPage.9SX2000I.html",
         "https://www.eaton.com/se/sv-se/skuPage.9SXEBM96T.html",
@@ -220,7 +227,9 @@
     "wall_shelf_fit_confirmed": false,
     "ws_east_01_coordinates_assigned": false,
     "svc_a_selected": false,
-    "svc_b_selected": false
+    "svc_b_selected": false,
+    "two_hour_target_status": "CANCELLED_BY_OWNER_NOT_REQUIRED",
+    "two_hour_stage_cancelled": true
   },
   "shelf_screening": {
     "wall_candidate": "WS-EAST-01",
@@ -245,10 +254,18 @@
     "shelf_coordinates": null
   },
   "next_steps": [
-    "Keep UPS NOT_SELECTED.",
-    "Treat CP1600EPFCLCD as a further runtime-screening candidate, not as passed for 15 minutes.",
-    "Separate 15min shutdown-safe operation from 2h powered operation.",
-    "Do not size battery from PSU wattage alone.",
-    "Keep WS-EAST-01 unassigned and do not change apartment.yaml or CSV registers."
-  ]
+    "Do not screen two-hour UPS systems, EBM units or expanded battery configurations; Stage B was cancelled by the owner.",
+    "Continue screening compact UPS candidates for at least 15 minutes at a justified combined PC + router AC load.",
+    "Do not use PSU rated output as measured PC AC consumption; exact PSU option for Lenovo SKU 91DF0095MW remains unknown.",
+    "Verify manufacturer runtime curve/table, W/VA limits, output waveform, Active PFC compatibility, outlets/cables, size, mass and service access.",
+    "Keep WS-EAST-01 unassigned until a compact UPS is selected and its physical envelope and mass are known.",
+    "Do not change apartment.yaml or select SVC-A/SVC-B."
+  ],
+  "stage_b_two_hour_autonomy": {
+    "status": "CANCELLED_BY_OWNER",
+    "target_minutes": 120,
+    "owner_decision_date": "2026-12-06",
+    "instruction": "Do not select or continue screening a separate two-hour UPS / extended battery configuration.",
+    "historical_calculations_retained": true
+  }
 }

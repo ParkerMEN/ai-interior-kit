@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
 title: "UPS load and runtime screening for Lenovo LOQ and TP-Link Archer AX55"
-status: "ups-not-selected-load-scenarios-and-candidates-screened"
+status: "compact-15-minute-ups-screening-only-stage-b-cancelled"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "ups", "power", "runtime", "service-shelf"]
@@ -11,15 +11,19 @@ confidence: "medium"
 # GOSTINKA_20_2 — предварительный расчёт UPS для ПК и роутера
 
 **Идентификатор:** VARIANT-C-UPS-LOAD-AND-RUNTIME-SCREENING-01  
-**Статус:** LOAD_SCENARIOS_AND_PRODUCTS_SCREENED; UPS НЕ ВЫБРАН  
+**Статус:** ACTIVE_STAGE_A_COMPACT_UPS_15_MIN_ONLY; STAGE_B_2H_CANCELLED; UPS НЕ ВЫБРАН  
 **Изменение apartment.yaml:** нет  
-**Изменение CSV-реестров:** нет
+**Изменение CSV-реестров:** да — REQ-G20-UPS-001/DEC-G20-UPS-001 superseded; введены REQ-G20-UPS-002/DEC-G20-UPS-002.
 
 ## 1. Итог
 
-Владелец требует обеспечить UPS для Lenovo LOQ Tower 26L 91DF0095MW и TP-Link Archer AX55 с целевым временем от 15 минут до примерно 2 часов. Монитор автоматически в защищённую нагрузку не включается: этот вопрос не решён.
+**Объём актуальной задачи изменён владельцем 06.12.2026.** Этап B — отдельная UPS/батарейная конфигурация на 2 часа — отменён полностью. Не продолжать подбор внешних батарейных модулей, EBM или крупных систем ради двухчасового времени.
 
-UPS пока нельзя выбрать обоснованно. Фактическое потребление ПК не задано; точный вариант PSU установленного SKU не найден; фактическое AC-потребление роутера также неизвестно. Для рассмотренных кандидатов не подтверждены одновременно 15 минут на верхнем нагрузочном сценарии и 2 часа.
+Остаётся только **Этап A**: компактный UPS для Lenovo LOQ Tower 26L 91DF0095MW и TP-Link Archer AX55 с автономностью **не менее 15 минут**, достаточной для сохранения данных и корректного завершения работы компьютера. Монитор автоматически в защищённую нагрузку не включается; это отдельный вопрос, который владелец пока не решал.
+
+UPS по-прежнему нельзя выбрать обоснованно: фактическое AC-потребление ПК не задано, точный вариант PSU для SKU 91DF0095MW не подтверждён, фактическое AC-потребление роутера неизвестно. Для рассмотренных кандидатов не подтверждены 15 минут при обоснованной целевой нагрузке.
+
+Расчёты на 2 часа ниже сохранены только как историческая запись прежнего анализа. Они больше не являются требованием, критерием выбора или задачей для дальнейшего исследования.
 
 ## 2. Исходная нагрузка
 
@@ -57,7 +61,7 @@ E_out = P_total x time_hours
 | L3 | 400 W | 18 W | 418 W | 104.5 Wh | 836 Wh |
 | L4 | 500 W | 18 W | 518 W | 129.5 Wh | 1036 Wh |
 
-Это нижняя арифметическая оценка энергии, отдаваемой на выходе UPS при постоянной нагрузке. Она не включает инверторные потери, rate effect батареи, старение, температуру, резерв до отключения и пиковые нагрузки. Это не расчёт номинальной Wh ёмкости батареи.
+Для действующей цели 15 минут это нижняя арифметическая оценка энергии, отдаваемой на выходе UPS при постоянной нагрузке. Столбец 2 часа сохранён только как историческая арифметика прежнего Этапа B, который владелец отменил 06.12.2026; не использовать его для подбора. Оценка не включает инверторные потери, rate effect батареи, старение, температуру, резерв до отключения и пиковые нагрузки. Это не расчёт номинальной Wh ёмкости батареи.
 
 ## 4. Сравнение кандидатов
 
@@ -74,7 +78,7 @@ E_out = P_total x time_hours
 - runtime 9.7 min at 500 W; 2.6 min at 1000 W;
 - compatible EBM не указан в карточке производителя.
 
-Это самый компактный и ценовой ориентир из сравнения. Но 9.7 минут при 500 W не удовлетворяют требованию 15 минут на верхнем сценарии около 518 W; runtime на 218/318/418 W не подтверждён доступной таблицей. Цель 2 часа также не подтверждена. Статус: FURTHER_SCREENING_ONLY, не выбран.
+Это компактный ценовой ориентир, но опубликованные 9.7 минуты при 500 W не удовлетворяют действующей цели минимум 15 минут уже на контрольной точке 500 W. Для сценариев 218/318/418 W значения в доступной таблице производителя не подтверждены. Кандидат не проходит текущий 15-минутный screening по опубликованной точке 500 W; его можно сохранять только как контрольную точку сравнения. Двухчасовой runtime больше не оценивается. Статус: NOT_SELECTED.
 
 Источники:
 - https://www.cyberpower.com/eu/en/product/sku/cp1600epfclcd
@@ -91,7 +95,7 @@ E_out = P_total x time_hours
 - масса 15.6 kg;
 - контрольная цена Prisjakt около 10,108 SEK.
 
-Runtime graph доступен на сайте Eaton, но точные точки для наших сценариев не извлечены. C13 выходы не подключают напрямую Schuko-вилку адаптера роутера: потребуется совместимый кабель или distribution solution. Отсутствие EBM не подходит для расширения к двухчасовой цели. Статус: SECONDARY_COMPARISON, не выбран.
+Runtime graph доступен на сайте Eaton, но точные точки для наших сценариев не извлечены. C13 выходы не подключают напрямую Schuko-вилку адаптера роутера: потребуется совместимый кабель или distribution solution. Отсутствие EBM больше не является недостатком, поскольку Этап B отменён; однако runtime не подтверждён минимум на 15 минут при актуальной суммарной нагрузке. Статус: SECONDARY_COMPARISON_ONLY, не выбран.
 
 Источники:
 - https://www.eaton.com/se/sv-se/skuPage.5P1550I.html
@@ -113,7 +117,7 @@ Compatible 9SXEBM96T:
 - 48.7 kg;
 - 16 sealed lead-acid batteries, 12 V / 9 Ah.
 
-UPS plus one EBM weighs 82.0 kg before cabling/support. The product runtime curve is available but numerical values are not exposed in the text view. Do not copy runtime values from 9SX2000RT/RTN to 9SX2000I. This is a technically expandable infrastructure architecture, not a practical candidate for the current wall shelf. Status: EXTENDED_RUNTIME_ARCHITECTURE_ONLY, not selected.
+UPS plus one EBM weighs 82.0 kg before cabling/support. The product runtime curve is available but numerical values are not exposed in the text view. Do not copy runtime values from 9SX2000RT/RTN to 9SX2000I. This is a technically expandable infrastructure architecture retained as historical context for the cancelled two-hour Stage B. Do not continue screening it for the active compact UPS task. Status: HISTORICAL_STAGE_B_REFERENCE_ONLY.
 
 Sources:
 - https://www.eaton.com/se/sv-se/skuPage.9SX2000I.html
@@ -132,7 +136,7 @@ Sources:
 | UPS mass | 11 kg | 15.6 kg | 33.3 kg |
 | EBM mass | — | — | 48.7 kg |
 | 15 min at target scenarios | Not proven | Not proven | Needs runtime graph with EBM |
-| 2 hours | Not proven | No expansion path | Possible architecture, not sized |
+| 2 hours (cancelled Stage B) | Not a current criterion | Not a current criterion | Not a current criterion |
 | Status | Further screening only | Secondary | Infrastructure alternative |
 
 No candidate is selected.
@@ -158,12 +162,13 @@ WS-EAST-01 receives no coordinates, height, size, load rating or fixing.
 
 ## 7. Next steps and limits
 
-1. Keep UPS as NOT_SELECTED.
-2. Keep CP1600EPFCLCD only as a budget runtime-screening candidate; do not mark it as passing 15 minutes.
-3. Treat the 15-minute shutdown-safe case and the 2-hour powered-operation case as different capacity classes until runtime curves are available.
-4. Do not size the UPS from PSU wattage alone.
-5. Keep WS-EAST-01 unassigned until the UPS is selected and its battery configuration, physical envelope and service access are known.
-6. Do not edit apartment.yaml or CSV registers. Do not select SVC-A/SVC-B.
+1. **Не исследовать Этап B:** двухчасовая автономность, EBM и отдельные расширенные батарейные системы отменены владельцем.
+2. Продолжить screening только компактных UPS для ПК Lenovo LOQ и роутера TP-Link AX55 с требованием не менее 15 минут.
+3. Не считать 15 минут подтверждёнными, пока кривая/таблица производителя не показывает этот runtime при обоснованной суммарной нагрузке; фактический AC-load ПК и роутера остаётся неизвестным.
+4. Не использовать номинал PSU как реальное потребление ПК. Точный вариант PSU для SKU 91DF0095MW также не установлен.
+5. Сравнить W/VA, форму выходного сигнала и совместимость с БП ПК, выходные розетки/кабели, габариты, массу, батарейное обслуживание и доступ.
+6. WS-EAST-01 остаётся незакреплённой гипотезой до выбора конкретного компактного UPS и отдельной проверки полки. Не назначать координаты и не менять apartment.yaml.
+7. Не выбирать UPS и не утверждать SVC-A/SVC-B без подтверждения владельца.
 
 ## 8. Source list
 
