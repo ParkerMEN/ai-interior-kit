@@ -661,3 +661,24 @@ TooQ: глубина корпуса Lenovo 404,5 мм находится на 4,
 По арифметике нагрузки Lenovo ≈10,5 кг использует 42% рейтинга TooQ и 52,5% рейтинга Techly. Это не engineering safety factor. TooQ имеет выше номинальную нагрузку и два подтверждённых тормоза; Techly легче на 1,06 кг и имеет ременную фиксацию. Победитель не назначен.
 
 Для обеих моделей contact fit штатных ножек/днища, устойчивость, CoG, полный caster swivel envelope, вентиляция/обслуживание, ноги/колени и полный collision sweep FlexiSpot E7 на 650 мм UNVERIFIED. Полная высота Techly с колёсами не опубликована; третий размер TooQ 113 мм не имеет ясного vertical datum. Не делать FIT/PASS, не покупать/монтировать, не назначать координату SVC-A-F. Не запрашивать полевые измерения, дополнительные чертежи и письменные подтверждения производителей. Не менять apartment.yaml, геометрию, H-01 и CSV. UPS/ИБП полностью отменён.
+
+
+## 54. Плановая ориентация и сервисный доступ TooQ / Techly — 07 — 06.12.2026
+
+Прочитать:
+- VARIANT_C_FIXED_FLOOR_STAND_PLAN_SERVICE_ACCESS_07.md
+- drawings/variant_c_fixed_floor_stand_plan_service_access_07.json
+- VARIANT_C_FIXED_FLOOR_STAND_INTERFACE_COMPARISON_06.md
+- VARIANT_C_FIXED_FLOOR_STAND_SCOPE_RESET_05.md
+
+**Scope остаётся закрытым:** только TooQ UMCS0024-B и Techly ICA-CS61; новые модели не искать. FETRA и иные промышленные платформы закрыты.
+
+**TooQ plan-only:** на H-01 anchor (3642,5;2427,75) проверены adjustment-envelope proxy 300×510мм и повернутый 510×300мм. Ориентация A (глубина вдоль Y) имеет зоны-зазоры chair approach252,5мм, parked chair252,5мм, kitchen strip672,75мм, balcony-door bbox192,5мм, B-SOUTH347,25мм, восточная граница147,5мм. Ориентация B имеет147,5;147,5;777,75;≈134,6;452,25;42,5мм соответственно. Пересечений с прямоугольными контрольными зонами нет. Ориентация A предпочтительнее только по этим 2D-зазорам; это не итоговое место и не сервисный проход. Внешний caster sweep, knee/feet zone, реальная дуга двери и E7 650мм collision не проверены.
+
+**Techly:** floor drawing подписывает local dimensions360/280/40/25мм, но полного external footprint и caster swivel envelope с осями/datum официальная документация явно не декларирует. Полный плановый fit не вычислять. Floor manual устанавливает base pads в средней зоне верхней стороны корпуса и использует два ремня; подднищевые pads относятся к under-desk конфигурации. У Lenovo есть верхние USB-C/USB-A/audio ports; их возможное перекрытие pads не подтверждено и не исключено.
+
+**Lenovo service access:** PSREF перечисляет front/top/rear ports, rear RJ-45/power/video, side service panel and front/rear fans depending on config. Числовой minimum service clearance в PSREF не найден. Не выдумывать сервисный норматив; сохранять доступ к front/top/rear и не блокировать вентиляторные зоны.
+
+TooQ: 4 колеса, 2 тормоза; руководство предписывает блокировать тормоза перед установкой и проверять надёжность не реже раза в 3 месяца. Techly: 4 колеса; наличие тормозов в первичной документации не подтверждено.
+
+Не выбирать модель, не присваивать FIT/PASS, не покупать/монтировать, не назначать координату SVC-A-F. Не менять apartment.yaml, геометрию, H-01 или CSV. UPS/ИБП отменён.

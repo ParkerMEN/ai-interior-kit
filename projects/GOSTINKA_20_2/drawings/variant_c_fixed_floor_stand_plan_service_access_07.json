@@ -1,0 +1,263 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-FIXED-FLOOR-STAND-PLAN-SERVICE-ACCESS-07",
+  "date": "2026-12-06",
+  "status": "TOOQ_PLAN_ORIENTATION_SCREENED_TECHLY_FULL_FOOTPRINT_UNVERIFIED",
+  "scope": {
+    "active_candidates": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "additional_models_search": "NOT_IN_SCOPE_BY_OWNER",
+    "no_model_selected": true,
+    "no_svc_a_f_coordinate_assigned": true
+  },
+  "coordinate_system": {
+    "origin": "north-west inside corner of studio",
+    "x": "right",
+    "y": "down",
+    "unit": "mm",
+    "room_bounds_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ]
+  },
+  "reference_anchor": {
+    "source": "Existing H-01 body-only rectangle centre",
+    "centre_mm": [
+      3642.5,
+      2427.75
+    ],
+    "h01_body_rect_mm": [
+      3540,
+      2225.5,
+      3745,
+      2630
+    ],
+    "used_as_reference_only": true,
+    "floor_stand_coordinate_assigned": false
+  },
+  "pc": {
+    "model": "Lenovo LOQ Tower 26ADR10",
+    "selected_sku": "91DF0095MW",
+    "psref_dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "top_ports": [
+      "USB-C",
+      "2x USB-A",
+      "3.5mm combo audio"
+    ],
+    "rear_ports": [
+      "4x USB-A",
+      "HDMI",
+      "Ethernet RJ-45",
+      "3.5mm audio",
+      "power connector"
+    ],
+    "front_access": "Power button and front-facing I/O are shown in the PSREF overview.",
+    "cooling": "Front and rear system fans are listed depending on configuration.",
+    "published_minimum_service_clearance_mm": "NOT_FOUND_IN_REVIEWED_PSREF",
+    "exact_bottom_feet_geometry": "NOT_DIMENSIONED",
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+  },
+  "plan_zones": {
+    "chair_approach": [
+      2340,
+      1630,
+      3240,
+      3030
+    ],
+    "parked_chair_placeholder": [
+      2640,
+      1900,
+      3240,
+      2500
+    ],
+    "kitchen_operating_strip": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "balcony_door_bounding_box": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "B_SOUTH_remainder": [
+      3300,
+      3030,
+      3940,
+      3230
+    ],
+    "B_SOUTH_note": "640x200mm, not suitable for 205mm minimum PC side; 5mm numeric shortfall before any clearance."
+  },
+  "tooq_plan_orientation_screen": {
+    "basis": "Maximum published adjustable support envelope 300x510mm; proxy rectangle only, wheel swivel sweep not included.",
+    "orientation_A_depth_axis_Y": {
+      "description": "300mm width along X; 510mm depth along Y; case body follows H-01 orientation.",
+      "envelope_rect_mm": [
+        3492.5,
+        2172.75,
+        3792.5,
+        2682.75
+      ],
+      "gaps_mm": {
+        "chair_approach": 252.5,
+        "parked_chair_placeholder": 252.5,
+        "kitchen_operating_strip": 672.75,
+        "balcony_door_bounding_box": 192.5,
+        "B_SOUTH_remainder": 347.25,
+        "east_room_boundary": 147.5
+      },
+      "balcony_bbox_axis_gaps_mm": {
+        "x": 192.5,
+        "y": -2.75,
+        "interpretation": "Y intervals overlap by 2.75mm while X is separated by 192.5mm; no rectangle intersection."
+      },
+      "intersections_mm2": {
+        "chair_approach": 0,
+        "parked_chair_placeholder": 0,
+        "kitchen_operating_strip": 0,
+        "balcony_door_bounding_box": 0,
+        "B_SOUTH_remainder": 0
+      },
+      "inside_existing_desk_polygon": true,
+      "front_rear_faces_direction": "North/south (Y-axis)",
+      "service_access_assessment": "Larger plan clearances than orientation B; no service clearance standard, caster sweep, door leaf, knee volume or 3D clearance established."
+    },
+    "orientation_B_rotated_90": {
+      "description": "510mm depth along X; 300mm width along Y.",
+      "envelope_rect_mm": [
+        3387.5,
+        2277.75,
+        3897.5,
+        2577.75
+      ],
+      "gaps_mm": {
+        "chair_approach": 147.5,
+        "parked_chair_placeholder": 147.5,
+        "kitchen_operating_strip": 777.75,
+        "balcony_door_bounding_box_euclidean": 134.578,
+        "B_SOUTH_remainder": 452.25,
+        "east_room_boundary": 42.5
+      },
+      "balcony_bbox_axis_gaps_mm": {
+        "x": 87.5,
+        "y": 102.25
+      },
+      "intersections_mm2": {
+        "chair_approach": 0,
+        "parked_chair_placeholder": 0,
+        "kitchen_operating_strip": 0,
+        "balcony_door_bounding_box": 0,
+        "B_SOUTH_remainder": 0
+      },
+      "inside_existing_desk_polygon": true,
+      "front_rear_faces_direction": "West/east (X-axis)",
+      "service_access_assessment": "More constrained: 42.5mm from support-envelope proxy to east boundary; if front faces west toward chair zone, rear faces east toward boundary, and vice versa. No actual service-access judgement possible."
+    },
+    "preferred_plan_reference_orientation": "A",
+    "preference_basis": "Larger 2D separations to chair approach, balcony door bounding box and east boundary; not an installation or service-access pass.",
+    "no_actual_caster_envelope": true
+  },
+  "techly_plan_screen": {
+    "manual_floor_assembly_printed_local_dimensions_mm": [
+      360,
+      280,
+      40,
+      25
+    ],
+    "product_configuration": "Floor frame with two tracks, four casters, two straps and four base pads.",
+    "no_limit_case_depth": "Manufacturer says no length/depth limit.",
+    "full_external_footprint_including_wheels": "UNVERIFIED",
+    "wheel_swivel_envelope": "UNVERIFIED",
+    "axis_datum_for_local_manual_dimensions": "NOT_DECLARED_AS_COMPLETE_EXTERNAL_PRODUCT_ENVELOPE",
+    "accepted_plan_rect": false,
+    "reason": "The manual labels component/assembly dimensions but the reviewed official materials do not unambiguously state the complete outer footprint including wheel protrusion and caster rotation.",
+    "lenovo_body_only_rect_at_reference_mm": [
+      3540,
+      2225.5,
+      3745,
+      2630
+    ],
+    "body_only_clearance_not_a_holder_fit": true,
+    "floor_setup_base_pads_location": "Middle of PC top (CPU top); under-desk bottom-pad diagram is a separate configuration.",
+    "top_port_overlap": "UNVERIFIED",
+    "top_pad_to_top_ports_exact_coordinates": "NOT_PUBLISHED"
+  },
+  "service_and_maintenance": {
+    "tooq": {
+      "casters_total": 4,
+      "lockable_casters": 2,
+      "manual_requires_lock_before_pc_placement": true,
+      "maintenance_check_interval_months": 3,
+      "brake_access_after_installation": "UNVERIFIED"
+    },
+    "techly": {
+      "casters_total": 4,
+      "lockable_casters": "NOT_CONFIRMED_IN_REVIEWED_PRIMARY_SOURCES",
+      "maintenance_interval": "NOT_STATED_IN_REVIEWED_PRIMARY_SOURCES",
+      "floor_base_pads_on_cpu_top": true,
+      "strap_count": 2,
+      "top_ports_clearance": "UNVERIFIED"
+    },
+    "case_access_surfaces": [
+      "front",
+      "top",
+      "rear",
+      "side_service_panel"
+    ],
+    "required_access_clearance_mm": "NOT_SPECIFIED_IN_REVIEWED_LENOVO_PSREF",
+    "ventilation_openings": "Front and rear system fans in listed configurations; do not block these surfaces."
+  },
+  "unresolved": [
+    "Actual TooQ caster outer footprint and swivel sweep.",
+    "Actual TooQ pad coordinates relative to Lenovo feet and full contact area.",
+    "Techly complete external footprint including wheels and swivel envelope.",
+    "Techly top-pad coordinates relative to Lenovo top USB-C / USB-A / audio ports.",
+    "Minimum service clearances and any warranty/thermal constraints not specified in PSREF.",
+    "Physical access to front/rear/top ports, rear power and Ethernet after placement.",
+    "Knee/feet clearance and full 3D interaction with FlexiSpot E7 on 650mm motion.",
+    "Actual floor coordinate and final orientation."
+  ],
+  "decision": {
+    "active_shortlist": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "preferred_plan_reference_orientation_for_tooq": "A",
+    "preferred_product": null,
+    "selected_model": null,
+    "fit_pass": "NOT_GRANTED",
+    "purchase_approved": false,
+    "installation_approved": false,
+    "svc_a_f_coordinate_assigned": false,
+    "new_models_searched": false
+  },
+  "protected_files_unchanged": [
+    "projects/GOSTINKA_20_2/apartment.yaml",
+    "projects/GOSTINKA_20_2/drawings/geometry_check.json",
+    "projects/GOSTINKA_20_2/drawings/variant_c_moving_pc_holder_vertical_envelope_01.json",
+    "registers/requirements.csv",
+    "registers/decisions.csv",
+    "registers/conflicts.csv"
+  ],
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "sources": [
+    "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html",
+    "https://tooq.com/en/product/umcs0024-b/",
+    "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
+    "https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html",
+    "https://www.techly.com/amfilerating/file/download/file_id/10326/",
+    "https://www.techly.com/amfilerating/file/download/file_id/14880/"
+  ]
+}

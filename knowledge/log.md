@@ -405,3 +405,17 @@ confidence: "high"
 - Comparison: TooQ higher rated capacity and two confirmed wheel locks; Techly is 1,06 кг lighter and has documented two-strap restraint. No winner.
 - Contact fit of OEM PC feet, support-pad coordinates, stability, CoG, caster swivel envelope, Techly brakes, installed height, ventilation/service access, feet/knees and E7 650 мм collision remain UNVERIFIED.
 - No new models searched; no purchase, installation, FIT/PASS or SVC-A-F coordinate approval. apartment.yaml, geometry_check, H-01 and CSV registries unchanged. UPS/ИБП still cancelled.
+
+
+## 2026-12-06 · plan orientation / service access TooQ–Techly — 07
+
+- Созданы VARIANT_C_FIXED_FLOOR_STAND_PLAN_SERVICE_ACCESS_07.md и drawings/variant_c_fixed_floor_stand_plan_service_access_07.json.
+- Существующий H-01 body-only centre (3642,5;2427,75) использован только как reference. Для TooQ сравнили max adjustment-envelope proxy 300×510 и rotated 510×300.
+- Orientation A rectangle [3492,5;2172,75;3792,5;2682,75]: chair252,5мм; parked chair252,5мм; kitchen672,75мм; balcony bbox192,5мм; B-SOUTH347,25мм; east edge147,5мм. No intersections with the listed 2D zones.
+- Orientation B rectangle [3387,5;2277,75;3897,5;2577,75]: chair147,5мм; parked chair147,5мм; kitchen777,75мм; balcony bounding box diagonal gap≈134,6мм; B-SOUTH452,25мм; east edge42,5мм. No intersections with the listed 2D zones.
+- Orientation A is a 2D preference only (larger gaps to chair approach, balcony bbox and east boundary); no actual caster envelope, wheel swivel, door leaf/swing, knee volume, access standard or 3D clearance is verified.
+- Techly official floor manual drawing prints local dimensions360/280/40/25mm; exact full external footprint including wheels and caster rotation/axis datum is not established, so no full plan test is reported.
+- Techly floor pads are placed at the middle of CPU top; under-desk mounting uses a separate underside-pad orientation. Lenovo has top USB-C/USB-A/audio ports; pad overlap remains UNVERIFIED both ways.
+- Lenovo PSREF lists front/top/rear I/O and rear Ethernet/power/video; front/rear fans in listed configurations. The term clearance was not found in reviewed PSREF; do not invent a numeric service gap.
+- TooQ manual: 2 lockable wheels; lock brakes before placing PC; inspect stand security at least every 3 months. Techly: 4 wheels, brake locking not confirmed in primary documentation.
+- No model selected; no FIT/PASS, purchase, installation or SVC-A-F coordinate. apartment.yaml, geometry_check, H-01, CSV unchanged. UPS/ИБП cancelled.

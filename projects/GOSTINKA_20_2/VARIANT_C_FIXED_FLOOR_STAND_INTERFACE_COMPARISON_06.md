@@ -155,3 +155,8 @@ Lenovo LOQ Tower 26ADR10, выбранный SKU 91DF0095MW:
 - https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html
 - https://www.techly.com/amfilerating/file/download/file_id/10326/
 - https://www.techly.com/amfilerating/file/download/file_id/14880/
+
+
+## Дополнение 07 · плановая ориентация и сервисный доступ
+
+Плановая проверка двух TooQ-ориентаций и ограничений планового расчёта Techly оформлена в VARIANT_C_FIXED_FLOOR_STAND_PLAN_SERVICE_ACCESS_07.md и JSON. Результат не меняет равный статус кандидатов и не присваивает FIT/PASS.
