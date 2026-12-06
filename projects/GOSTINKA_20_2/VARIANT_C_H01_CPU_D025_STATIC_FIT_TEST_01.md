@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
 title: "Статический плановый тест монтажного каркаса H-01 / Neomounts CPU-D025BLACK"
-status: "plan-only-frame-envelope-fits-mechanical-fit-unverified"
+status: "superseded-as-case-fit-proof-corrected-by-compatibility-review-02"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "pc-holder", "h01", "plan-test"]
@@ -9,6 +9,8 @@ confidence: "medium"
 ---
 
 # GOSTINKA_20_2 — статический плановый тест H-01 / Neomounts CPU-D025BLACK — 01
+
+> **CORRECTION / SUPERSEDED:** This test treated the 360mm and 280mm local drawing dimensions as one full 360×280mm case-fit envelope and inferred a 44.5mm case overhang. That inference is withdrawn. Neomounts' official product sheet states adjustable width/depth and height ranges; use `VARIANT_C_H01_CPU_D025_COMPATIBILITY_REVIEW_02.md` as the current technical interpretation. Keep this file only as a historical audit record; its rectangular envelope is not a confirmed installation footprint.
 
 **Идентификатор:** VARIANT-C-H01-CPU-D025-STATIC-FIT-TEST-01  
 **Статус:** PLAN_ONLY · FRAME ENVELOPE INSIDE DESK POLYGON · MECHANICAL FIT UNVERIFIED  
