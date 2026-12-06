@@ -1,0 +1,158 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-FIXED-SERVICE-SHELF-CANDIDATES-02",
+  "date": "2026-12-06",
+  "status": "CONCEPT_LOCATION_SEARCH_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "fixed_shelf_requirement": {
+    "equipment": [
+      "UPS",
+      "TP-Link Archer AX55 router"
+    ],
+    "moving_with_desk": false,
+    "permanently_open": true,
+    "must_remain_accessible": true,
+    "ups_model": null,
+    "ups_dimensions_mm": null,
+    "ups_mass_kg": null,
+    "router_dimensions_mm": [
+      261.1,
+      134.5,
+      41
+    ],
+    "router_mass_kg": null,
+    "ups_protected_loads": [
+      "desktop PC",
+      "router"
+    ],
+    "monitor_on_ups": "NOT_DECIDED",
+    "target_runtime_minutes_range": [
+      15,
+      120
+    ]
+  },
+  "floor_candidate_screening": [
+    {
+      "id": "B_SOUTH_640x200",
+      "rect_mm": [
+        3300,
+        3030,
+        3940,
+        3230
+      ],
+      "status": "EXCLUDED_BY_OWNER_INSTRUCTION",
+      "reason": "Do not reuse B-SOUTH as the UPS/router shelf location."
+    },
+    {
+      "id": "CHAIR_APPROACH",
+      "rect_mm": [
+        2340,
+        1630,
+        3240,
+        3030
+      ],
+      "status": "DO_NOT_ASSIGN",
+      "reason": "Preserve open approach and user leg/knee volume."
+    },
+    {
+      "id": "KITCHEN_OPERATING_STRIP",
+      "rect_mm": [
+        1540,
+        600,
+        3940,
+        1500
+      ],
+      "status": "DO_NOT_ASSIGN",
+      "reason": "Keep the kitchen operating zone clear."
+    },
+    {
+      "id": "KITCHEN_DESK_GAP",
+      "rect_mm": [
+        1540,
+        1500,
+        3940,
+        1630
+      ],
+      "status": "NOT_A_SHELF_FOOTPRINT",
+      "reason": "Only 130mm deep modelled gap."
+    },
+    {
+      "id": "SOFA_OPEN_TEST",
+      "rect_mm": [
+        0,
+        1030,
+        1450,
+        3230
+      ],
+      "status": "DO_NOT_ASSIGN_WITHOUT_RETEST",
+      "reason": "Existing open sofa test envelope."
+    },
+    {
+      "id": "EXERCISE_PAD",
+      "rect_mm": [
+        1490,
+        1500,
+        2290,
+        3000
+      ],
+      "status": "DO_NOT_ASSIGN_WITHOUT_RETEST",
+      "reason": "Existing exercise test envelope."
+    },
+    {
+      "id": "NW_ENTRY_ZONE",
+      "rect_mm": null,
+      "status": "UNVERIFIED",
+      "reason": "No confirmed free footprint after door/circulation constraints."
+    }
+  ],
+  "wall_candidate": {
+    "id": "WS_EAST_01",
+    "wall_id": "W-EAST",
+    "type": "fixed_open_wall_shelf",
+    "status": "HYPOTHESIS_ONLY",
+    "x_mm": null,
+    "y_mm": null,
+    "z_mm": null,
+    "shelf_dimensions_mm": null,
+    "load_capacity_kg": null,
+    "wall_material": "UNKNOWN",
+    "wall_fixing_capacity": "UNKNOWN",
+    "monitor_and_desk_motion_clearance_verified": false,
+    "wall_mounting_confirmed": false,
+    "service_access_verified": false,
+    "reason": "Potentially avoids occupying floor area and does not reuse B-SOUTH; requires a vertical collision scan and wall-fixing assessment."
+  },
+  "electrical_and_network": {
+    "apartment_yaml_sockets_empty": true,
+    "socket_coordinates_known": false,
+    "ethernet_entry_coordinate_known": false,
+    "fixed_supply_point_known": false,
+    "svc_b_flexible_crossings": [
+      "UPS output to moving PC power",
+      "Router LAN to moving PC Ethernet"
+    ],
+    "cable_lengths_assigned": false,
+    "bend_radii_checked": false,
+    "pinch_protection_checked": false
+  },
+  "outcome": {
+    "independent_floor_shelf_location_confirmed": false,
+    "wall_shelf_location_confirmed": false,
+    "shelf_footprint_assigned": false,
+    "ups_selected": false,
+    "svc_a_selected": false,
+    "svc_b_selected": false,
+    "no_possible_location_claimed": true,
+    "owner_decision_added": false
+  },
+  "next_steps": [
+    "Combine the full vertical envelope of the monitor, monitor arm, desk and H-01 holder.",
+    "Check WS-EAST-01 outside the complete moving envelope.",
+    "Select an UPS only after load and runtime have been evaluated using manufacturer runtime data.",
+    "Recheck the shelf footprint, access, mass and wall-mount capacity once the UPS model is known.",
+    "Keep the worktop moving boundary and fixed UPS/router shelf separate."
+  ]
+}

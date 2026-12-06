@@ -1,0 +1,210 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-MOVING-PC-HOLDER-CONCEPT-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_HOLDER_ENVELOPE_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html",
+    "ventilation_note": "PSREF lists front 120mm and rear 120mm fans for relevant configurations. Keep front and rear surfaces open; required clearance values are not assigned."
+  },
+  "frame": {
+    "model": "FlexiSpot E7-Pro-EUV3",
+    "concept_baseline_only": true,
+    "published_frame_height_range_mm": [
+      635,
+      1285
+    ],
+    "published_lifting_load_kg": 180,
+    "compatibility_with_holder": false,
+    "moving_load_budget_calculable": false,
+    "note": "Frame height is not tabletop top height. Tabletop thickness, frame member positions, side-load allowance and holder attachment remain unresolved."
+  },
+  "concept_H01": {
+    "type": "open_under_desk_side_cradle",
+    "moving_with_desk": true,
+    "pc_remains_upright": true,
+    "yaw_rotation_in_plan_deg": 90,
+    "case_width_axis": "X desk depth",
+    "case_depth_axis": "Y desk length",
+    "front_panel_direction": "north_toward_room",
+    "rear_io_direction": "south_toward_B_SOUTH_service_strip",
+    "minimum_case_plan_rect_mm": [
+      3735,
+      2625.5,
+      3940,
+      3030
+    ],
+    "minimum_case_plan_size_mm": [
+      205,
+      404.5
+    ],
+    "case_plan_area_mm2": 82922.5,
+    "desk_polygon_mm": [
+      [
+        3240,
+        1630
+      ],
+      [
+        3940,
+        1630
+      ],
+      [
+        3940,
+        3030
+      ],
+      [
+        3300,
+        3030
+      ],
+      [
+        3300,
+        2680
+      ],
+      [
+        3240,
+        2680
+      ]
+    ],
+    "plan_checks": {
+      "desk_polygon_contains_case": true,
+      "chair_approach_rect_mm": [
+        2340,
+        1630,
+        3240,
+        3030
+      ],
+      "chair_approach_overlap_mm2": 0,
+      "kitchen_operating_strip_mm": [
+        1540,
+        600,
+        3940,
+        1500
+      ],
+      "kitchen_overlap_mm2": 0,
+      "balcony_door_swing_bbox_mm": [
+        2500,
+        2680,
+        3300,
+        3230
+      ],
+      "balcony_door_bbox_overlap_mm2": 0,
+      "B_SOUTH_rect_mm": [
+        3300,
+        3030,
+        3940,
+        3230
+      ],
+      "B_SOUTH_overlap_mm2": 0,
+      "distance_to_chair_zone_x_mm": 495,
+      "distance_to_balcony_door_bbox_x_mm": 435,
+      "south_service_strip_after_case_mm": 200,
+      "wall_clearance_included": false,
+      "user_knee_volume_checked": false
+    },
+    "exclusions_from_case_envelope": [
+      "holder mounting plate",
+      "holder rails and lower support tray",
+      "fasteners",
+      "cable connectors and bend radius",
+      "ventilation clearance",
+      "rear service clearance",
+      "side panel access",
+      "frame legs and crossbar",
+      "vertical travel collision volume",
+      "user knee and leg volume"
+    ],
+    "holder_concept_elements": [
+      "moving mounting plate or rails",
+      "open lower support tray",
+      "two adjustable side retainers with soft pads",
+      "anti-tip upper or side restraint",
+      "front and rear ventilation surfaces kept open"
+    ],
+    "mounting_interface": "UNRESOLVED; under-table moving-top attachment is a concept only; no frame or tabletop attachment is approved.",
+    "status": "PLAN_ENVELOPE_CANDIDATE_MECHANICAL_FIT_UNVERIFIED"
+  },
+  "holder_reference": {
+    "model": "ROLINE 17.03.1127",
+    "role": "market_dimension_reference_only_not_selected",
+    "adjustable_width_mm": [
+      134,
+      234
+    ],
+    "adjustable_height_mm": [
+      390,
+      540
+    ],
+    "rated_holder_load_kg": 30,
+    "external_dimensions_mm_wdh": [
+      339,
+      134,
+      540
+    ],
+    "mass_kg": 3.8035,
+    "fixing": "under desk",
+    "source": "https://www.secomp-international.com/media/pdf/xepim/en/374/1703/17031127_en_epim_data.pdf",
+    "comparisons": {
+      "pc_width_within_adjustment": true,
+      "pc_height_within_adjustment": true,
+      "pc_depth_covered_by_published_adjustment": false,
+      "tabletop_mount_compatibility": false,
+      "frame_mount_compatibility": false
+    }
+  },
+  "lower_spec_reference": {
+    "model": "VALUE 17.99.1501",
+    "max_adjustable_width_mm": 203,
+    "max_load_kg": 10,
+    "pc_width_mm": 205,
+    "pc_mass_kg_approx": 10.5,
+    "width_shortfall_mm": 2,
+    "load_shortfall_kg": 0.5,
+    "source": "https://www.secomp.nl/media/pdf/xepim/en/4/1799/17991501_en_epim_data.pdf",
+    "suitability": "FAILS_PUBLISHED_WIDTH_AND_LOAD_LIMITS"
+  },
+  "moving_mass": {
+    "svc_a_known_partial_kg": 9.51,
+    "svc_b_known_partial_including_pc_kg": 20.01,
+    "roline_reference_holder_mass_kg": 3.8035,
+    "svc_b_partial_with_roline_mass_reference_kg": 23.8135,
+    "incremental_pc_plus_reference_holder_kg": 14.3035,
+    "excludes": [
+      "tabletop",
+      "fasteners and any adapter plate",
+      "keyboard and mouse",
+      "other peripherals",
+      "cable management",
+      "unlisted moving accessories"
+    ],
+    "full_frame_capacity_check_performed": false
+  },
+  "conclusion": {
+    "H01_plan_candidate_exists": true,
+    "B_SOUTH_used_as_pc_floor_footprint": false,
+    "holder_selected": false,
+    "svc_b_selected": false,
+    "knee_clearance_verified": false,
+    "vertical_clearance_verified": false,
+    "ventilation_clearance_verified": false,
+    "off_centre_load_verified": false,
+    "cable_route_verified": false
+  },
+  "next_steps": [
+    "Build a side-section of H-01 over the full desk height range.",
+    "Check the moving tabletop/frame interface without inferring frame dimensions from schematic illustrations.",
+    "Check knee/leg volume, floor clearance and access to PC ports.",
+    "Recalculate moving mass after a real holder and fasteners are chosen.",
+    "Keep SVC-B unapproved until all remaining envelopes are checked."
+  ]
+}

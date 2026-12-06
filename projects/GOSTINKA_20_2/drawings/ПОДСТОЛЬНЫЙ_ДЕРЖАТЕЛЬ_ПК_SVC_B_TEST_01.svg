@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="860" viewBox="0 0 1360 860" role="img" aria-labelledby="title desc">
+  <title id="title">SVC-B H-01: плановая гипотеза открытого держателя ПК</title>
+  <desc id="desc">Схема комнаты E-01 с контуром стола R90-700N, зоной кресла, кухонной полосой, B-SOUTH и минимальным плановым контуром системного блока под столешницей. Крепёж и зазоры не показаны.</desc>
+  <defs>
+    <pattern id="southHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f3eee6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ad8d65" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1360" height="860" fill="#ffffff"/>
+  <text x="54" y="42" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#18212f">SVC-B / H-01 — плановый envelope корпуса под столешницей</text>
+  <text x="54" y="69" font-family="Arial, sans-serif" font-size="14" fill="#667085">E-01 · координаты комнаты, мм · плановая гипотеза, не чертёж держателя</text>
+  <g transform="translate(95 100) scale(0.19)">
+    <rect x="0" y="0" width="3940" height="3230" fill="#fbfbfa" stroke="#283342" stroke-width="10"/>
+    <rect x="1540" y="600" width="2400" height="900" fill="#e8f0df" stroke="#80946d" stroke-width="5"/>
+    <text x="1580" y="840" font-family="Arial, sans-serif" font-size="75" fill="#506345">Кухонная рабочая полоса</text>
+    <text x="1580" y="930" font-family="Arial, sans-serif" font-size="60" fill="#506345">зона сохраняется свободной</text>
+    <rect x="2340" y="1630" width="900" height="1400" fill="#e4edf7" fill-opacity="0.85" stroke="#6b8eb2" stroke-width="7" stroke-dasharray="30 18"/>
+    <text x="2400" y="1810" font-family="Arial, sans-serif" font-size="72" fill="#41617f">Подход / кресло</text>
+    <text x="2400" y="1900" font-family="Arial, sans-serif" font-size="55" fill="#41617f">900 × 1400</text>
+    <rect x="2500" y="2680" width="800" height="550" fill="#f7e6e5" fill-opacity="0.45" stroke="#b65c58" stroke-width="7" stroke-dasharray="24 18"/>
+    <text x="2530" y="2920" font-family="Arial, sans-serif" font-size="45" fill="#924c49">Bounding box двери</text>
+    <path d="M3240 1630 L3940 1630 L3940 3030 L3300 3030 L3300 2680 L3240 2680 Z" fill="#d9dde2" fill-opacity="0.9" stroke="#303b49" stroke-width="10"/>
+    <text x="3330" y="1750" font-family="Arial, sans-serif" font-size="65" fill="#303b49">R90-700N</text>
+    <text x="3330" y="1840" font-family="Arial, sans-serif" font-size="48" fill="#303b49">1400 × 700 мм</text>
+    <rect x="3735" y="2625.5" width="205" height="404.5" fill="#efb15b" fill-opacity="0.88" stroke="#a65c12" stroke-width="13" stroke-dasharray="34 18"/>
+    <text x="3650" y="2535" font-family="Arial, sans-serif" font-size="54" fill="#8a4c10">Корпус ПК</text>
+    <text x="3650" y="2598" font-family="Arial, sans-serif" font-size="44" fill="#8a4c10">205 × 404,5</text>
+    <rect x="3300" y="3030" width="640" height="200" fill="url(#southHatch)" stroke="#9b7c54" stroke-width="8"/>
+    <text x="3315" y="3160" font-family="Arial, sans-serif" font-size="48" fill="#785b39">B-SOUTH — свободно</text>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#253041">
+    <text x="930" y="130" font-size="18" font-weight="700">Обозначения</text>
+    <rect x="930" y="155" width="24" height="24" fill="#d9dde2" stroke="#303b49"/>
+    <text x="970" y="174" font-size="15">Контур столешницы R90-700N</text>
+    <rect x="930" y="197" width="24" height="24" fill="#efb15b" stroke="#a65c12" stroke-dasharray="4 3"/>
+    <text x="970" y="216" font-size="15">Минимальный контур корпуса ПК</text>
+    <rect x="930" y="239" width="24" height="24" fill="#e4edf7" stroke="#6b8eb2" stroke-dasharray="4 3"/>
+    <text x="970" y="258" font-size="15">Тестовый подход к креслу</text>
+    <rect x="930" y="281" width="24" height="24" fill="#e8f0df" stroke="#80946d"/>
+    <text x="970" y="300" font-size="15">Кухонная операционная полоса</text>
+    <rect x="930" y="323" width="24" height="24" fill="url(#southHatch)" stroke="#9b7c54"/>
+    <text x="970" y="342" font-size="15">B-SOUTH, не использовать под полку</text>
+    <text x="930" y="405" font-size="18" font-weight="700">Параметры H-01</text>
+    <text x="930" y="437" font-size="15">Корпус: 205 × 404,5 × 437,1 мм</text>
+    <text x="930" y="463" font-size="15">Масса: около 10,5 кг</text>
+    <text x="930" y="489" font-size="15">Поворот в плане: 90°, корпус вертикален</text>
+    <text x="930" y="515" font-size="15">Передняя панель условно на север</text>
+    <text x="930" y="541" font-size="15">Задние порты условно на юг</text>
+    <text x="930" y="600" font-size="18" font-weight="700">Не показано / не проверено</text>
+    <text x="930" y="632" font-size="15">• Держатель, крепёж и монтажная пластина</text>
+    <text x="930" y="658" font-size="15">• Зазор до стены и вентиляционные отступы</text>
+    <text x="930" y="684" font-size="15">• Коленная зона и вертикальное движение</text>
+    <text x="930" y="710" font-size="15">• Кабели, разъёмы и сервисный доступ</text>
+    <text x="54" y="795" font-size="15" font-weight="700" fill="#8a4c10">Важно:</text>
+    <text x="105" y="795" font-size="15">контур ПК помещён под проекцию стола; это не подтверждает, что держатель помещается или что крепление допустимо.</text>
+    <text x="54" y="822" font-size="13" fill="#667085">Источник геометрии: проектные контуры R90-700N и E-01. B-SOUTH остаётся отдельной свободной полосой 640×200 мм.</text>
+  </g>
+</svg>
