@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "test_id": "LAYOUT-TEST-01",
-  "status": "CONCEPT_TEST_ONLY",
+  "status": "SUPERSEDED_FOR_OPERATIONAL_LAYOUT",
   "date": "2026-12-06",
   "source_model_unchanged": true,
   "coordinate_system": {
@@ -229,5 +229,33 @@
     "The 800 x 1500 mm exercise pad is only a free-floor test rectangle; it does not certify the safe envelope for barbell, treadmill, pull-up bar or other specific equipment.",
     "No conclusion is made about construction feasibility, building rules, accessibility standards or engineering service routes."
   ],
-  "interim_conclusion": "Layout A is the stronger first prototype for preserving a small central exercise pad. In both tested layouts, a 1400 x 2000 mm guest mattress could not be placed on a 10 mm search grid while preserving the assumed kitchen and desk operating clearances. CON-G20-003 remains open. Layout C has not yet been coordinate-tested."
+  "interim_conclusion": "Original A/B conclusions are provisional and superseded for operational layout selection because L-01 omitted kitchen operational-clearance overlaps. See LAYOUT_TEST_02.md.",
+  "correction_2026_12_06": {
+    "issue": "Initial L-01 compared furniture footprints but failed to test their operational clearances against the kitchen.",
+    "kitchen_front_strip_local_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "original_desk_local_mm": [
+      3240,
+      900,
+      3940,
+      2300
+    ],
+    "original_desk_clearance_local_mm": [
+      2340,
+      900,
+      3240,
+      2300
+    ],
+    "intersections": {
+      "kitchen_front_strip_vs_desk_m2": 0.42,
+      "kitchen_front_strip_vs_desk_clearance_m2": 0.54,
+      "total_operational_conflict_m2": 0.96
+    },
+    "conclusion": "Original layout A does not pass the kitchen/workstation operational-clearance test. Original guest mattress result requires revalidation after the workstation position is corrected.",
+    "corrected_followup": "See LAYOUT_TEST_02.md and bath_layout_test_01.json."
+  }
 }
