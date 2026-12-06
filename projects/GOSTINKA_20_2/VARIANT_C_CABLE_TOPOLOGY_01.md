@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
 title: "Кабельная топология рабочего места SVC-A и SVC-B"
-status: "concept"
+status: "historical-ups-topology-superseded"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "service-zone", "cable-management", "network"]
@@ -12,6 +12,8 @@ sources:
   - "registers/requirements.csv"
 confidence: "high"
 ---
+
+**CURRENT REVISION 02 — NO UPS:** use `VARIANT_C_CABLE_TOPOLOGY_02_NO_UPS.md` and `drawings/variant_c_cable_topology_02_no_ups.json` as the current topology. This file is historical only.
 
 > **OWNER SCOPE UPDATE 2026-12-06 — UPS/ИБП CANCELLED.** Владелец полностью отказался от UPS/ИБП и резервной батарейной системы. Все упоминания UPS, защищённой нагрузки, времени автономности, UPS-кабелей и полки для UPS ниже — исторические допущения прежней конфигурации, не текущие требования и не задания. Роутер TP-Link Archer AX55 и отдельное требование Ethernet сохраняются; размещение роутера остаётся открытым. См. `VARIANT_C_UPS_SCOPE_CANCELLATION_01.md`.
 

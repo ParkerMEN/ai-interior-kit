@@ -23,7 +23,8 @@
 - `VARIANT_C_COMPONENT_SCREENING_01.md` — первый предварительный скрининг компонентов; разделы рам сохранены как историческая версия и уточнены отчётом 02.
 - `VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md` — проверка опубликованных характеристик FlexiSpot E7-Pro-EUV3 и EFG Izi Pro; дальнейшие размерные чертежи и подтверждения производителей по указанию владельца не запрашиваются.
 - `VARIANT_C_DESK_EQUIPMENT_ENVELOPE_01.md` — номинальная проверка ширины зоны монитора 27″ и тестового контура ноутбука на фронте R90-700N.
-- `VARIANT_C_OPEN_SERVICE_ZONE_01.md` — два концептуальных способа разместить ПК, UPS и роутер на открытых полках без фиксации неподтверждённого места.
+- `VARIANT_C_OPEN_SERVICE_ZONE_01.md` — историческая исходная версия сервисной зоны с UPS; актуальная ревизия без UPS — `VARIANT_C_OPEN_SERVICE_ZONE_02_NO_UPS.md` и `drawings/variant_c_open_service_zone_02_no_ups.json`.
+- `VARIANT_C_CABLE_TOPOLOGY_02_NO_UPS.md` и `drawings/variant_c_cable_topology_02_no_ups.json` — актуальная кабельная топология SVC-A/SVC-B после полного отказа от UPS/ИБП.
 - `VARIANT_C_MOVING_PC_SUPPORT_CLEARANCE_01.md` — проверка возможных сторон крепления подвижной опоры ПК относительно кресла, кухни и сектора балконной двери.
 - `VARIANT_C_MOVING_PC_HOLDER_CONCEPT_01.md` — плановый концепт открытой подстольной боковой люльки H-01 Rev.1 для Lenovo LOQ в SVC-B; механическая совместимость не подтверждена.
 - `VARIANT_C_MOVING_PC_HOLDER_VERTICAL_ENVELOPE_01.md` — параметрический вертикальный расчёт полного хода FlexiSpot 650 мм, корпуса ПК и нерешённого коридора фиксированной полки.
@@ -61,7 +62,8 @@
 - `drawings/variant_c_component_screening_01.json` — исторические машинные данные предварительного скрининга компонентов.
 - `drawings/variant_c_frame_geometry_screening_02.json` — машинные данные скрининга рам и принятой границы проверки.
 - `drawings/variant_c_desk_equipment_envelope_01.json` — машинные данные теста ширины рабочей поверхности.
-- `drawings/variant_c_open_service_zone_01.json` — машинные данные концептов SVC-A/SVC-B.
+- `drawings/variant_c_open_service_zone_01.json` — исторические машинные данные исходной сервисной зоны.
+- `drawings/variant_c_open_service_zone_02_no_ups.json` — актуальные машинные данные PC/router-only сервисной зоны без UPS.
 - `drawings/variant_c_moving_pc_support_clearance_01.json` — машинные данные проверки зон крепления подвижного держателя ПК.
 - `drawings/ПРОВЕРКА_ОПОРЫ_ПК_R90_TEST_01.svg` — плановая схема доступных и нежелательных направлений крепления, без габарита держателя.
 - `drawings/ОТКРЫТАЯ_СЕРВИСНАЯ_ЗОНА_R90_TEST_01.svg` — принципиальная схема двух вариантов открытой сервисной зоны, не в масштабе.
@@ -130,11 +132,11 @@ git push
 
 ## Проверка фиксированной полки UPS и роутера — 06.12.2026
 
-Созданы VARIANT_C_FIXED_SERVICE_SHELF_ZONING_01.md, drawings/variant_c_fixed_service_shelf_zoning_01.json и drawings/ФИКСИРОВАННАЯ_ОТКРЫТАЯ_ПОЛКА_UPS_ROUTER_TEST_01.svg. Подтверждённое место фиксированной открытой полки не найдено. Остаток 640×200 мм у юго-восточного торца не является подтверждённым footprint и совпадает с кандидатом B-SOUTH подвижного держателя ПК; двойной учёт этой области запрещён. Розетки и ввод Ethernet в модели не размещены. SVC-A/SVC-B не выбраны; геометрия и реестры не менялись.
+Созданы VARIANT_C_FIXED_SERVICE_SHELF_ZONING_01.md, drawings/variant_c_fixed_service_shelf_zoning_01.json и drawings/ФИКСИРОВАННАЯ_ОТКРЫТАЯ_ПОЛКА_UPS_ROUTER_TEST_01.svg как историческая проверка комбинированной полки UPS+роутер. После отказа от UPS эта схема больше не задаёт текущую компоновку. Самостоятельная открытая поверхность только под роутер рассматривается в `VARIANT_C_OPEN_SERVICE_ZONE_02_NO_UPS.md`; её координаты не назначены.
 
 ## Кабельная топология SVC-A/SVC-B — 06.12.2026
 
-Созданы VARIANT_C_CABLE_TOPOLOGY_01.md, drawings/variant_c_cable_topology_01.json и drawings/КАБЕЛЬНАЯ_ТОПОЛОГИЯ_SVC_A_SVC_B_TEST_01.svg. SVC-A: ПК, UPS и роутер неподвижны; видеосигнал к подвижному монитору должен пересекать границу движения, а проводная USB-периферия и питание монитора — при соответствующем подключении. SVC-B: ПК движется вместе со столом, поэтому видео и локальный USB остаются внутри подвижной сборки; питание UPS→ПК и Ethernet роутер→ПК требуют гибких участков. Питание монитора от фиксированного источника также требует гибкого участка в обоих вариантах. Маршруты и длины не назначены, SVC-A/SVC-B не выбраны.
+Первоначальная кабельная схема SVC-A/SVC-B — `VARIANT_C_CABLE_TOPOLOGY_01.md` и её JSON — сохранена как историческая версия с UPS. Действующая ревизия без UPS: `VARIANT_C_CABLE_TOPOLOGY_02_NO_UPS.md` и `drawings/variant_c_cable_topology_02_no_ups.json`. Физические маршруты, длины и радиусы изгиба не назначены; ни SVC-A, ни SVC-B не выбраны.
 
 ## Проверка интерфейсов и подвижной нагрузки — 06.12.2026
 
