@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120">
+<title>GOSTINKA_20_2 — кабельная топология SVC-A и SVC-B</title>
+<desc>Две принципиальные блок-схемы. В SVC-A компьютер, UPS и роутер неподвижны, поэтому видеосигнал и проводная периферия должны пересекать границу движения. В SVC-B компьютер движется со столом, поэтому питание и Ethernet пересекают границу движения, а видео и локальный USB остаются внутри подвижной сборки. Без размеров и реальных трасс.</desc>
+<defs>
+ <marker id="arrowFixed" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#62747b"/></marker>
+ <marker id="arrowMove" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b27842"/></marker>
+ <marker id="arrowLocal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#547d91"/></marker>
+ <style>
+  .head{font:700 29px Arial,sans-serif;fill:#25343d}
+  .sub{font:15px Arial,sans-serif;fill:#62727a}
+  .panel{fill:#fff;stroke:#cad2d5;stroke-width:2}
+  .panelhead{font:700 22px Arial,sans-serif;fill:#334b55}
+  .zoneFixed{fill:#f1eee8;stroke:#998d7c;stroke-width:1.6}
+  .zoneMoving{fill:#edf3f6;stroke:#7895a5;stroke-width:1.6}
+  .node{fill:#fff;stroke:#75868d;stroke-width:1.6}
+  .nodeFixed{fill:#eee8dd;stroke:#9a8668;stroke-width:1.8}
+  .nodeMoving{fill:#dce8ee;stroke:#628297;stroke-width:1.8}
+  .text{font:15px Arial,sans-serif;fill:#344850}
+  .small{font:13px Arial,sans-serif;fill:#607078}
+  .tiny{font:11.5px Arial,sans-serif;fill:#607078}
+  .lineFixed{stroke:#62747b;stroke-width:3;fill:none;marker-end:url(#arrowFixed)}
+  .lineMove{stroke:#b27842;stroke-width:4;stroke-dasharray:10 7;fill:none;marker-end:url(#arrowMove)}
+  .lineLocal{stroke:#547d91;stroke-width:3;fill:none;marker-end:url(#arrowLocal)}
+  .boundary{stroke:#b27842;stroke-width:2;stroke-dasharray:7 7}
+  .note{fill:#fbf1e7;stroke:#c08a5b;stroke-width:1.3}
+  .noteText{font:14px Arial,sans-serif;fill:#554638}
+ </style>
+</defs>
+<rect width="1500" height="1120" fill="#fafaf8"/>
+<text x="48" y="52" class="head">GOSTINKA_20_2 · КАБЕЛЬНАЯ ТОПОЛОГИЯ SVC-A / SVC-B</text>
+<text x="48" y="82" class="sub">ПРИНЦИПИАЛЬНАЯ СХЕМА · НЕ ПЛАН ТРАСС · НЕ В МАСШТАБЕ · РАЗМЕРЫ И ДЛИНЫ НЕ НАЗНАЧЕНЫ</text>
+
+<!-- SVC-A -->
+<rect x="36" y="115" width="700" height="760" rx="14" class="panel"/>
+<text x="64" y="154" class="panelhead">SVC-A · ПК НА НЕПОДВИЖНОЙ ОТКРЫТОЙ СТОЙКЕ</text>
+<rect x="62" y="184" width="260" height="610" rx="10" class="zoneFixed"/>
+<text x="82" y="216" class="text">НЕПОДВИЖНАЯ ЗОНА</text>
+<text x="82" y="237" class="small">стойка пока не размещена</text>
+
+<rect x="90" y="280" width="205" height="66" rx="8" class="nodeFixed"/>
+<text x="192" y="307" text-anchor="middle" class="text">Электросеть</text>
+<text x="192" y="328" text-anchor="middle" class="small">точка не указана</text>
+<rect x="90" y="385" width="205" height="66" rx="8" class="nodeFixed"/>
+<text x="192" y="412" text-anchor="middle" class="text">UPS</text>
+<text x="192" y="433" text-anchor="middle" class="small">фиксированный</text>
+<path d="M192 346 L192 385" class="lineFixed"/>
+<rect x="90" y="494" width="96" height="70" rx="8" class="nodeFixed"/>
+<text x="138" y="524" text-anchor="middle" class="text">ПК</text>
+<text x="138" y="546" text-anchor="middle" class="tiny">фиксированный</text>
+<rect x="199" y="494" width="96" height="70" rx="8" class="nodeFixed"/>
+<text x="247" y="524" text-anchor="middle" class="text">Роутер</text>
+<text x="247" y="546" text-anchor="middle" class="tiny">фиксированный</text>
+<path d="M145 451 L138 494" class="lineFixed"/>
+<path d="M240 451 L247 494" class="lineFixed"/>
+<rect x="90" y="626" width="205" height="58" rx="8" class="node"/>
+<text x="192" y="650" text-anchor="middle" class="small">Ввод сети / WAN</text>
+<text x="192" y="670" text-anchor="middle" class="tiny">координата неизвестна</text>
+<path d="M247 564 L247 626" class="lineFixed"/>
+<path d="M138 564 L138 590 L330 590" class="lineFixed"/>
+<text x="190" y="588" class="tiny">LAN</text>
+
+<line x1="370" y1="196" x2="370" y2="770" class="boundary"/>
+<text x="382" y="738" class="tiny" transform="rotate(-90 382 738)">граница движения</text>
+
+<rect x="402" y="184" width="305" height="610" rx="10" class="zoneMoving"/>
+<text x="422" y="216" class="text">ПОДВИЖНАЯ СБОРКА</text>
+<text x="422" y="237" class="small">столешница и устройства на ней</text>
+<rect x="432" y="300" width="245" height="76" rx="8" class="nodeMoving"/>
+<text x="555" y="331" text-anchor="middle" class="text">Монитор</text>
+<text x="555" y="353" text-anchor="middle" class="small">перемещается со столом</text>
+<rect x="432" y="432" width="245" height="76" rx="8" class="nodeMoving"/>
+<text x="555" y="463" text-anchor="middle" class="text">Проводная периферия</text>
+<text x="555" y="485" text-anchor="middle" class="small">если подключена к ПК кабелем</text>
+<path d="M186 530 C292 530 285 338 432 338" class="lineMove"/>
+<text x="305" y="397" class="tiny" transform="rotate(-45 305 397)">видео</text>
+<path d="M186 548 C300 548 292 470 432 470" class="lineMove"/>
+<text x="305" y="508" class="tiny">USB*</text>
+<rect x="432" y="575" width="245" height="68" rx="8" class="nodeMoving"/>
+<text x="555" y="602" text-anchor="middle" class="text">Питание монитора*</text>
+<text x="555" y="625" text-anchor="middle" class="small">от неподвижного источника</text>
+<path d="M295 420 C350 420 340 608 432 608" class="lineMove"/>
+<rect x="420" y="684" width="270" height="82" rx="8" class="note"/>
+<text x="437" y="712" class="noteText">* Условные линии:</text>
+<text x="437" y="734" class="noteText">USB — только для проводных устройств;</text>
+<text x="437" y="755" class="noteText">питание — источник не выбран.</text>
+
+<!-- SVC-B -->
+<rect x="764" y="115" width="700" height="760" rx="14" class="panel"/>
+<text x="792" y="154" class="panelhead">SVC-B · ПК НА ПОДВИЖНОЙ ОПОРЕ</text>
+<rect x="790" y="184" width="255" height="610" rx="10" class="zoneFixed"/>
+<text x="810" y="216" class="text">НЕПОДВИЖНАЯ ЗОНА</text>
+<text x="810" y="237" class="small">UPS и роутер · место не найдено</text>
+<rect x="818" y="280" width="205" height="66" rx="8" class="nodeFixed"/>
+<text x="920" y="307" text-anchor="middle" class="text">Электросеть</text>
+<text x="920" y="328" text-anchor="middle" class="small">точка не указана</text>
+<rect x="818" y="385" width="205" height="66" rx="8" class="nodeFixed"/>
+<text x="920" y="412" text-anchor="middle" class="text">UPS</text>
+<text x="920" y="433" text-anchor="middle" class="small">фиксированный</text>
+<path d="M920 346 L920 385" class="lineFixed"/>
+<rect x="818" y="502" width="205" height="68" rx="8" class="nodeFixed"/>
+<text x="920" y="531" text-anchor="middle" class="text">Роутер</text>
+<text x="920" y="552" text-anchor="middle" class="small">фиксированный</text>
+<path d="M920 451 L920 502" class="lineFixed"/>
+<rect x="818" y="626" width="205" height="58" rx="8" class="node"/>
+<text x="920" y="650" text-anchor="middle" class="small">Ввод сети / WAN</text>
+<text x="920" y="670" text-anchor="middle" class="tiny">координата неизвестна</text>
+<path d="M920 570 L920 626" class="lineFixed"/>
+
+<line x1="1082" y1="196" x2="1082" y2="770" class="boundary"/>
+<text x="1094" y="738" class="tiny" transform="rotate(-90 1094 738)">граница движения</text>
+
+<rect x="1114" y="184" width="325" height="610" rx="10" class="zoneMoving"/>
+<text x="1134" y="216" class="text">ПОДВИЖНАЯ СБОРКА</text>
+<text x="1134" y="237" class="small">стол, монитор и ПК на одной опоре</text>
+<rect x="1144" y="287" width="265" height="68" rx="8" class="nodeMoving"/>
+<text x="1276" y="316" text-anchor="middle" class="text">ПК на боковой опоре</text>
+<text x="1276" y="338" text-anchor="middle" class="small">движется со столом</text>
+<rect x="1144" y="405" width="265" height="68" rx="8" class="nodeMoving"/>
+<text x="1276" y="434" text-anchor="middle" class="text">Монитор</text>
+<text x="1276" y="456" text-anchor="middle" class="small">та же движущаяся сборка</text>
+<path d="M1276 355 L1276 405" class="lineLocal"/>
+<text x="1290" y="384" class="tiny">видео</text>
+<rect x="1144" y="522" width="265" height="68" rx="8" class="nodeMoving"/>
+<text x="1276" y="551" text-anchor="middle" class="text">Клавиатура / мышь</text>
+<text x="1276" y="573" text-anchor="middle" class="small">локальный USB при проводном варианте</text>
+<path d="M1276 355 L1276 522" class="lineLocal"/>
+<path d="M1023 418 C1082 418 1080 321 1144 321" class="lineMove"/>
+<text x="1083" y="348" class="tiny" transform="rotate(-60 1083 348)">питание</text>
+<path d="M1023 536 C1088 536 1085 334 1144 334" class="lineMove"/>
+<text x="1091" y="516" class="tiny" transform="rotate(-75 1091 516)">Ethernet</text>
+<rect x="1144" y="626" width="265" height="68" rx="8" class="nodeMoving"/>
+<text x="1276" y="653" text-anchor="middle" class="text">Питание монитора*</text>
+<text x="1276" y="676" text-anchor="middle" class="small">от неподвижного источника</text>
+<path d="M1023 420 C1100 420 1095 660 1144 660" class="lineMove"/>
+
+<!-- legend -->
+<rect x="36" y="900" width="1428" height="168" rx="12" class="panel"/>
+<text x="64" y="938" class="panelhead">ЛЕГЕНДА И ГРАНИЦЫ СХЕМЫ</text>
+<path d="M66 978 L160 978" class="lineFixed"/><text x="176" y="983" class="text">Неподвижное соединение</text>
+<path d="M430 978 L524 978" class="lineMove"/><text x="540" y="983" class="text">Гибкий участок через границу движения</text>
+<path d="M975 978 L1069 978" class="lineLocal"/><text x="1085" y="983" class="text">Локальная линия внутри подвижной сборки</text>
+<text x="64" y="1024" class="small">Монитор в UPS не включён автоматически. * Опция/условие, источник питания или проводное подключение не определены.</text>
+<text x="64" y="1048" class="small">Схема не показывает реальные точки, маршруты, длины или радиусы. Не использовать для монтажа или закупки кабелей.</text>
+</svg>
