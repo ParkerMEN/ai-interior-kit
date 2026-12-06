@@ -1,0 +1,142 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "SLEEP-LAYOUT-01",
+  "status": "CONCEPT_TEST_ONLY",
+  "date": "2026-12-06",
+  "source_model_changed": false,
+  "coordinate_system": {
+    "origin_owner_mm": [
+      0,
+      1710
+    ],
+    "x_local": "X_owner",
+    "y_local": "Y_owner - 1710",
+    "room_bounds_local_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ]
+  },
+  "assumptions": {
+    "kitchen_rect_local_mm": [
+      1540,
+      0,
+      3940,
+      600
+    ],
+    "kitchen_front_strip_local_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "primary_bed_rect_local_mm": [
+      0,
+      850,
+      2200,
+      2300
+    ],
+    "primary_bed_size_mm": [
+      2200,
+      1450
+    ],
+    "desk_rect_local_mm": [
+      0,
+      2300,
+      1400,
+      3000
+    ],
+    "desk_chair_zone_local_mm": [
+      0,
+      1400,
+      1400,
+      2300
+    ],
+    "path_screening_target_mm": 500,
+    "grid_step_mm": 10,
+    "note": "All furniture dimensions are test assumptions, not selected products. The 500 mm path target is a comparison threshold, not a norm. Folded sofa-bed envelope is unknown."
+  },
+  "scenarios": [
+    {
+      "id": "G1",
+      "guest_size_mm": [
+        1400,
+        2000
+      ],
+      "guest_rect_local_mm": [
+        2540,
+        600,
+        3940,
+        2600
+      ],
+      "shared_aisle_mm": 340,
+      "kitchen_front_overlap_m2": 1.26,
+      "kitchen_front_overlap_percent": 58.33,
+      "door_gap_mm": {
+        "room_door_from_primary_bed": 20,
+        "balcony_door_from_guest": 80
+      },
+      "status": "FOOTPRINT_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT"
+    },
+    {
+      "id": "G2",
+      "guest_size_mm": [
+        1300,
+        1900
+      ],
+      "guest_rect_local_mm": [
+        2640,
+        600,
+        3940,
+        2500
+      ],
+      "shared_aisle_mm": 440,
+      "kitchen_front_overlap_m2": 1.17,
+      "kitchen_front_overlap_percent": 54.17,
+      "door_gap_mm": {
+        "room_door_from_primary_bed": 20,
+        "balcony_door_from_guest": 180
+      },
+      "status": "FOOTPRINT_ONLY; TIGHT_AISLE; TWO_PERSON_SIZE_UNVERIFIED"
+    },
+    {
+      "id": "G3",
+      "guest_size_mm": [
+        1200,
+        1900
+      ],
+      "guest_rect_local_mm": [
+        2740,
+        600,
+        3940,
+        2500
+      ],
+      "shared_aisle_mm": 540,
+      "kitchen_front_overlap_m2": 1.08,
+      "kitchen_front_overlap_percent": 50,
+      "door_gap_mm": {
+        "room_door_from_primary_bed": 20,
+        "balcony_door_from_guest": 180
+      },
+      "status": "FOOTPRINT_ONLY; BETTER_AISLE; TWO_PERSON_SIZE_UNVERIFIED"
+    }
+  ],
+  "checks": {
+    "primary_sofa_vs_guest_mattress_overlap_m2": 0,
+    "desk_body_vs_guest_overlap_m2": 0,
+    "desk_body_vs_primary_bed_overlap_m2": 0,
+    "kitchen_body_vs_guest_overlap_m2": 0,
+    "desk_chair_zone_vs_open_primary_bed_overlap_m2": 1.26,
+    "door_sector_method": "90-degree sectors from E-01 hinge, door width and opening direction, clipped to room interior",
+    "all_guest_mattresses_avoid_exact_tested_door_sectors": true
+  },
+  "night_mode_effects": {
+    "kitchen": "Guest mattress blocks 50-58% of the assumed 2400x900 mm kitchen front-operating strip. Full cooking and sink access are restricted while inflated.",
+    "work": "Desk body does not overlap the beds, but its test chair zone overlaps the open primary bed by 1.26 m2. Desk use is unavailable while the bed is open; day-state depends on actual folded sofa dimensions.",
+    "sport": "Sports zone is not considered available during guest-night mode.",
+    "storage": "Mattress is assumed deflated and stored inside during daytime; storage location and volume not yet assigned."
+  },
+  "conclusion": "Raw footprints can fit for all three shown guest-night variants. G1 leaves only 340 mm between beds; G3 leaves 540 mm, but 1200x1900 mm suitability for two adults is unverified. All options block 50-58% of kitchen front access and disable the desk-chair zone while the primary bed is open. CON-G20-003 remains open."
+}
