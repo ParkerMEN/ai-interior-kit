@@ -163,13 +163,14 @@
     }
   ],
   "e7_pro_euv3_interface_gates": [
-    "Exact lifting-column outer section dimensions/profile are not established in accessible project material.",
+    "Exact E7-Pro-EUV3 column outer dimensions remain undocumented in its exact-item manual.",
+    "A separate official E7 Pro engineering report lists 70x70x1.5, 65x65x1.5 and 60x60x2.0 mm square column profiles, but does not identify E7-Pro-EUV3; do not attribute these dimensions to the project frame.",
+    "VIVO MOUNT-PCLC1 leg-thickness range is 10-85 mm; any overlap with the unassigned E7 Pro family profiles is conditional arithmetic only, not a fit result.",
     "Arozzi generic desk-leg clamp range/profile compatibility is not published.",
-    "VIVO PCLC1 requires desk-leg thickness 10-85mm; actual E7 column section measurement is unknown.",
     "The clamp location relative to telescoping column segments and whether it moves synchronously through the full 650mm travel is unverified.",
     "No verified full-height swept-volume clearance for PC+holder against beam, cable tray, leg, foot, floor or user's knee/leg zone.",
     "PC depth 404.5mm and holder support geometry/center-of-mass interaction are not verified for Arozzi/VIVO.",
-    "Moving mass subtotal and eccentric moment must be re-evaluated for each holder. Arozzi-only partial subtotal is approximately 23.01kg."
+    "Moving mass subtotal and eccentric moment must be re-evaluated for each holder."
   ],
   "owner_constraints": {
     "request_dimensioned_drawings": false,
@@ -218,5 +219,48 @@
     "result": "COLUMN_CLAMP_INTERFACE_REMAINS_UNVERIFIED",
     "source_note": "The manual identifies two lifting columns but does not state their usable outer section dimensions or a leg-clamp interface."
   },
-  "next_step": "Keep Arozzi Arena PC Mount as priority candidate and VIVO MOUNT-PCLC1 as reserve, both conditional. Reviewed official manual for exact E7-Pro-EUV3 model does not publish column cross-section or clamp-zone dimensions; do not infer them from diagrams or other regional model variants. Do not approve purchase or installation."
+  "next_step": "Keep Arozzi Arena PC Mount as priority candidate and VIVO MOUNT-PCLC1 as reserve, both conditional. Exact E7-Pro-EUV3 column dimensions remain unverified; generic E7 Pro profile figures must not be assigned to this exact item. Do not approve purchase or installation.",
+  "cross_variant_profile_reference": {
+    "product_family_label": "FlexiSpot E7 Pro",
+    "source": "https://flexispot.co.uk/blog/flexispot-e7-pro-stability-test",
+    "source_pdf": "https://s3.springbeetle.eu/prod-eu-s3/E7ProTestReport_20261029_waL56gLk.pdf",
+    "source_pdf_printed_page": 8,
+    "publication_date": "2026-10-28",
+    "published_profiles_mm": [
+      {
+        "outer_profile_mm": [
+          70,
+          70
+        ],
+        "wall_thickness_mm": 1.5
+      },
+      {
+        "outer_profile_mm": [
+          65,
+          65
+        ],
+        "wall_thickness_mm": 1.5
+      },
+      {
+        "outer_profile_mm": [
+          60,
+          60
+        ],
+        "wall_thickness_mm": 2
+      }
+    ],
+    "exact_item_no_identified": false,
+    "exact_e7_pro_euv3_applicability": "UNVERIFIED",
+    "e7_pro_euv3_exact_manual": "https://s3.springbeetle.eu/prod-eu-s3/E7-Pro-EUV3%28ET223%28IB%29-HD-ZX%29_20260810_0Mu2LdxE.pdf",
+    "exact_manual_documents_column_count": 2,
+    "exact_manual_documents_outer_column_dimensions": false,
+    "vivo_pclc1_leg_thickness_range_mm": [
+      10,
+      85
+    ],
+    "conditional_arithmetic_overlap_only": true,
+    "physical_fit_established": false,
+    "no_cross_variant_extrapolation": true,
+    "result": "ADDITIONAL_FAMILY_REFERENCE_FOUND_BUT_EXACT_EUV3_COLUMN_PROFILE_UNVERIFIED"
+  }
 }
