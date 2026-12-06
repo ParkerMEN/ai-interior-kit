@@ -255,10 +255,10 @@
     "why": "H-01 is the only existing body-only plan envelope for the selected PC; SVC-A has no confirmed separate PC footprint. This is prioritization for verification, not selection."
   },
   "next_steps": [
-    "Do not select a fixed router location until an existing fixed open horizontal surface is identified in the E-01 model.",
-    "Keep WS-EAST-01 as an unlocated unverified hypothesis only; compare it with the existing monitor/arm swept envelope before any further use.",
-    "Do not apply version-specific AX55 wall-mount details while the exact hardware revision is unknown.",
-    "After a router zone and the socket/WAN handoff are established, design cable paths, lengths, bend radii and strain relief."
+    "Keep AX55 location UNASSIGNED; no fixed open horizontal surface is identified in the current E-01 model.",
+    "Keep WS-EAST-01 as an unlocated unverified hypothesis; the corrected Dell panel-only sweep does not cover the ARCTIC X1-3D arm links or plan motion.",
+    "Do not assign shelf coordinates, height, footprint, fixing or equipment clearance from panel-only equations or schematic drawings.",
+    "Do not route or size cables until router location, WAN handoff and ordinary outlet positions are established."
   ],
   "sources": [
     {
@@ -354,7 +354,14 @@
         "shelf_dimensions_mm": null,
         "monitor_and_arm_swept_clearance": "UNVERIFIED",
         "wifi_placement_priority": "LOWER_THAN_CENTRAL_OPEN_SURFACE",
-        "reason": "Exterior-wall location is less aligned with TP-Link's central-placement guidance; this is a preference, not proof of unusable coverage."
+        "reason": "Exterior-wall location is less aligned with TP-Link's central-placement guidance; this is a preference, not proof of unusable coverage.",
+        "wall_line_x_mm": 3940,
+        "desk_y_frontage_mm": [
+          1630,
+          3030
+        ],
+        "shelf_y_range_mm": null,
+        "panel_only_sweep_clearance": "UNVERIFIED"
       }
     },
     "connectivity_and_service": {
@@ -366,7 +373,7 @@
       "plug_and_cable_bend_clearance_dimensioned": false,
       "actual_wifi_coverage_verified": false
     },
-    "result": "NO_FIXED_ROUTER_ONLY_LOCATION_CAN_BE_NOMINATED_FROM_CURRENT_E01_MODEL",
+    "result": "NO_FIXED_ROUTER_LOCATION_IDENTIFIED;_WS_EAST_01_REMAINS_UNVERIFIED",
     "selected": false,
     "owner_approved": false,
     "purchase_approved": false,
@@ -375,6 +382,21 @@
     "geometry_changed": false,
     "registries_changed": false,
     "ups_reintroduced": false,
-    "no_ups_shelf_dimensions_reused": true
+    "no_ups_shelf_dimensions_reused": true,
+    "monitor_arm_clearance": {
+      "corrected_monitor_report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md",
+      "panel_sweep_floor_formula_mm": [
+        "661.15+t",
+        "1985.13+t"
+      ],
+      "panel_upper_point_at_t20_mm": 2005.13,
+      "panel_upper_point_at_t55_mm": 2040.13,
+      "conditional_shelf_underside_formula_mm": "1985.13+t+C_panel",
+      "arm_link_swept_volume_included": false,
+      "clamp_axis_xy_known": false,
+      "monitor_plan_sweep_known": false,
+      "shelf_footprint_or_y_range_known": false,
+      "result": "PANEL_ONLY_CLEARANCE_CANNOT_CERTIFY_WS_EAST_01"
+    }
   }
 }
