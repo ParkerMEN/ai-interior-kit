@@ -443,3 +443,12 @@ confidence: "high"
 - TooQ rests under the PC; bottom vent and feet/pad alignment are unknown. Techly floor pads and straps act on top of PC; potential top ventilation overlap remains unverified. Both stands have front/rear airflow and cleaning/service access unverified.
 - Stage07 2D gaps are not airflow/service clearances. Open under-table location classification relative to Lenovo's “inside furniture” language is not established; closed cabinets/niches are excluded.
 - No model selected; no FIT/PASS, purchase, installation or SVC-A-F coordinate. No changes to apartment.yaml, geometry, H-01 or CSV. UPS cancelled.
+
+
+## 2026-12-06 · аудит VARIANT-файлов и единый индекс статусов
+
+- Проверено дерево ветки: 42 `VARIANT_C_*.md` и 42 соответствующих `drawings/variant_c_*.json`; отсутствующих и бесхозных пар нет.
+- Классификация: 14 основных действующих отчётов, 11 вспомогательных/отложенных, 17 исторических/superseded/закрытых.
+- Создан `DOCUMENT_STATUS_INDEX.md` со списком всех 42 пар и актуальных замен.
+- README и HANDOFF направляют агента сначала в этот индекс. Исторические файлы не перемещались и не удалялись, чтобы сохранить ссылки и аудит.
+- Shortlist TooQ UMCS0024-B / Techly ICA-CS61, отсутствие FIT/PASS и отмена UPS/ИБП сохранены. Геометрия, H-01 и CSV-реестры не менялись.
