@@ -18,7 +18,8 @@
     "Added a documentation-only planning_reservations block to apartment.yaml. Test envelopes: desk 1100×700 mm with 700×900 mm operator reserve; exercise clear floor 2400×1630 mm (3.912 m²); guest air mattress tested up to 1600×2000 mm at X=0–1600, Y=2740–4740 mm. These are assumptions, not owner-approved dimensions. The sofa-bed and guest-mattress footprints do not overlap; the guest mattress occupies 2.288 m² of the sports clear-floor reserve. CON-G20-001/002/003 remain open.",
     "Updated AV-01_PROJECTION_COORDINATION.svg to show the multi-function test envelopes. apartment.yaml furniture remains empty; planning_reservations is ignored by the Apartment loader.",
     "Clarified that the 2400×1630 mm sports clear-floor reserve is a separate daytime mode with the sofa folded. The 140 mm gap to the opened sofa-bed sleeping surface is not a passage; access to the balcony with the sofa open and sports equipment deployed is unverified. No exercise-equipment fit or clear passage is claimed.",
-    "On 2026-12-06, by owner request, a separate concept-only 3D preview was generated from current E-01 geometry. The canonical apartment.yaml and registers were not modified; furniture remains empty. GLB, self-contained interactive HTML, PNG views, README and generator were delivered in a ZIP attachment in chat; these generated binaries and generator are not tracked in Git at this revision. See 3d_preview/README.md."
+    "On 2026-12-06, by owner request, a separate concept-only 3D preview was generated from current E-01 geometry. The canonical apartment.yaml and registers were not modified; furniture remains empty. GLB, self-contained interactive HTML, PNG views, README and generator were delivered in a ZIP attachment in chat; these generated binaries and generator are not tracked in Git at this revision. See 3d_preview/README.md.",
+    "Clarified that the rebuild command uses the generator extracted from the delivered ZIP; the generator itself is not tracked in the repository at this revision."
   ],
   "github_files": [
     {
@@ -85,7 +86,7 @@
     },
     {
       "path": "3d_preview/README.md",
-      "git_blob": "0825b4b02f38b0ad276ce6dc73672d34d0b9a900",
+      "git_blob": "d003540f3e58a0641558b3790ebe8e03b0e597d4",
       "role": "scope and limitations for concept-only 3D preview"
     }
   ],
