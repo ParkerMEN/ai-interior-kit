@@ -253,5 +253,8 @@
     "Use Neomounts CPU-D025BLACK as first candidate in a static 1:1 fit/mock-up study; do not buy until all three case axes, strap routing and mounting points are resolved.",
     "Keep ROLINE 17.03.1127 and Neomounts CPU-D200BLACK as alternatives pending case-depth proof.",
     "Do not change H-01 coordinates or apartment.yaml until the full holder envelope is verified."
-  ]
+  ],
+  "static_plan_test_ref": "VARIANT_C_H01_CPU_D025_STATIC_FIT_TEST_01.md",
+  "static_plan_test_status": "MOUNT_FRAME_BBOX_INSIDE_DESK_POLYGON_ONLY",
+  "static_plan_test_caveat": "Does not confirm case-to-holder contact, screw positions, tabletop attachment, vertical clearance, knee clearance, frame interference or dynamic off-centre moment."
 }

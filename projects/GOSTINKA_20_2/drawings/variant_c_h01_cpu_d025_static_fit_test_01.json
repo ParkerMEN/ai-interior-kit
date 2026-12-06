@@ -1,0 +1,134 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-H01-CPU-D025-STATIC-FIT-TEST-01",
+  "date": "2026-12-06",
+  "status": "PLAN_ONLY_FRAME_ENVELOPE_INSIDE_DESK_POLYGON_MECHANICAL_FIT_UNVERIFIED",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_coordinates_changed": false,
+  "registries_changed": false,
+  "candidate_holder": {
+    "model": "Neomounts CPU-D025BLACK",
+    "product_drawing_frame_spans_mm": [
+      360,
+      280
+    ],
+    "frame_span_interpretation": "Nominal 2D bounding envelope from manufacturer's line drawing; not screw-hole coordinates or guaranteed case-support surface.",
+    "max_load_kg": 20,
+    "holder_mass_kg": "NOT_PUBLISHED_IN_ACCESSED_MANUFACTURER_SPEC",
+    "source": "https://www.neomounts.com/_clientfiles/PDF/Line%20drawings/CPU-D025BLACK_linedrawing.pdf"
+  },
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "body_plan_mm": [
+      205,
+      404.5
+    ],
+    "height_mm": 437.1,
+    "mass_kg_approx": 10.5
+  },
+  "h01_body": {
+    "rect_mm": [
+      3540,
+      2225.5,
+      3745,
+      2630
+    ],
+    "size_mm": [
+      205,
+      404.5
+    ],
+    "center_mm": [
+      3642.5,
+      2427.75
+    ]
+  },
+  "hypothetical_mount_frame": {
+    "orientation": "360mm long axis aligned with PC depth axis Y; 280mm cross axis aligned with PC width axis X",
+    "rect_mm": [
+      3502.5,
+      2247.75,
+      3782.5,
+      2607.75
+    ],
+    "size_mm": [
+      280,
+      360
+    ],
+    "placement_rule": "Centered on H-01 body rectangle for calculation only; not an assigned coordinate.",
+    "contained_in_desk_polygon": true,
+    "case_overhang_mm": {
+      "along_pc_depth_total": 44.5,
+      "per_end_if_centered": 22.25
+    },
+    "frame_excess_width_over_pc_mm": {
+      "total": 75,
+      "per_side_if_centered": 37.5
+    }
+  },
+  "plan_checks": {
+    "chair_approach_intersection_mm2": 0,
+    "distance_to_chair_approach_mm": 262.5,
+    "kitchen_operating_strip_intersection_mm2": 0,
+    "distance_to_kitchen_strip_mm": 747.75,
+    "balcony_door_bbox_intersection_mm2": 0,
+    "distance_to_balcony_door_bbox_mm": 215.003,
+    "b_south_intersection_mm2": 0,
+    "distance_to_b_south_mm": 422.25,
+    "east_table_edge_margin_mm": 157.5,
+    "south_table_edge_margin_mm": 422.25
+  },
+  "vertical_check": {
+    "frame_height_range_mm": [
+      635,
+      1285
+    ],
+    "full_travel_mm": 650,
+    "pc_height_mm": 437.1,
+    "idealized_holder_bottom_z_min_mm": "197.9 - a - b",
+    "idealized_case_bottom_z_min_mm": "197.9 - a",
+    "a_definition": "Gap/offset from frame reference plane to PC top",
+    "b_definition": "Holder/lower support projection below PC",
+    "a_unknown": true,
+    "b_unknown": true,
+    "floor_clearance_confirmed": false,
+    "knee_clearance_confirmed": false
+  },
+  "status_flags": {
+    "plan_frame_envelope_fit": true,
+    "pc_to_holder_contact_fit": false,
+    "fastener_pattern_fit": false,
+    "tabletop_attachment_verified": false,
+    "off_centre_moment_verified": false,
+    "full_3d_travel_verified": false,
+    "ventilation_verified": false,
+    "cable_paths_verified": false,
+    "candidate_selected": false,
+    "fit_pass_confirmed": false
+  },
+  "next_steps": [
+    "Map all three PC case axes to actual straps/support points and verify case overhang.",
+    "Map mounting hole pattern and all holder components before any coordinate assignment.",
+    "Determine total moving mass and center of gravity.",
+    "Check floor, knee, frame and crossbar collisions throughout the 650mm travel.",
+    "Check flexible ordinary AC power and Ethernet to the moving PC."
+  ],
+  "sources": [
+    {
+      "publisher": "Neomounts",
+      "title": "CPU-D025BLACK line drawing",
+      "url": "https://www.neomounts.com/_clientfiles/PDF/Line%20drawings/CPU-D025BLACK_linedrawing.pdf"
+    },
+    {
+      "publisher": "Neomounts",
+      "title": "CPU-D025BLACK manual",
+      "url": "https://www.neomounts.com/_clientfiles/PDF/Manuals/CPU-D025BLACK_Nmanual.pdf"
+    },
+    {
+      "publisher": "Lenovo",
+      "title": "LOQ Tower 26ADR10 PSREF",
+      "url": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+    }
+  ]
+}
