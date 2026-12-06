@@ -318,3 +318,12 @@ confidence: "high"
 - Mount-It! MI-7159 is an edge-clamp reserve with 15–60мм tabletop limit; actual R90-700N thickness and edge clearance unknown, manufacturer page showed out of stock.
 - VIVO MOUNT-PC01C excluded: width limit198,12mm and mass limit≈9,98kg are both below Lenovo 205mm /≈10,5kg.
 - HANDOFF section41 corrected and marked historical/superseded for the withdrawn 360×280mm /44,5mm interpretation. No purchase/installation approval; apartment.yaml, geometry, H-01 coordinates and CSV registries unchanged.
+
+
+## 2026-12-06 · проверка точного руководства FlexiSpot E7-Pro-EUV3 для зажимов
+
+- Дополнен VARIANT_C_H01_CLAMP_ALTERNATIVES_SCREENING_01.md (appendix 10) и JSON.
+- Официальное руководство с точным Item No E7-Pro-EUV3 указывает lifting columns ×2, height635–1285мм, width1100–1900мм; числового наружного сечения, профиля, толщины стенок или dimensioned clamp zone нет.
+- Arozzi remains priority conditional; VIVO MOUNT-PCLC1 reserve. Ни один не имеет доказанной совместимости с конкретной колонной/телескопическим ходом.
+- Геометрию не выводить по схеме или по другой региональной версии E7 Pro; новые размерные чертежи/письменные подтверждения не запрашивать.
+- Покупка/монтаж не утверждены; apartment.yaml, геометрия, H-01 координаты и CSV не менялись.
