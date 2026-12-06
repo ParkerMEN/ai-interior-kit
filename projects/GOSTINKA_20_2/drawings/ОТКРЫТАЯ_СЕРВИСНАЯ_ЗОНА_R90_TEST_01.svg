@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+<title>GOSTINKA_20_2 — открытая сервисная зона рабочего места R90-700N</title>
+<desc>Принципиальная схема двух вариантов: фиксированная открытая стойка для всей техники или подвижная боковая опора ПК и фиксированная открытая полка для UPS и роутера. Не в масштабе, место и размеры не назначены.</desc>
+<defs>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#466879"/></marker>
+ <style>
+  .h{font:700 28px Arial,sans-serif;fill:#25343d}
+  .sub{font:15px Arial,sans-serif;fill:#64737b}
+  .panel{fill:#fff;stroke:#cbd3d7;stroke-width:2}
+  .hdr{font:700 20px Arial,sans-serif;fill:#304650}
+  .txt{font:15px Arial,sans-serif;fill:#34464e}
+  .small{font:13px Arial,sans-serif;fill:#64737b}
+  .equipment{fill:#e3e9e9;stroke:#647c84;stroke-width:2}
+  .shelf{stroke:#8b7964;stroke-width:6}
+  .moving{fill:#d9e3e8;stroke:#52758a;stroke-width:2}
+  .fixed{fill:#eee7dc;stroke:#927d62;stroke-width:2}
+  .warning{fill:#fbf0e8;stroke:#ba7956;stroke-width:1.5}
+ </style>
+</defs>
+<rect width="1400" height="860" fill="#fafaf8"/>
+<text x="44" y="52" class="h">GOSTINKA_20_2 · ОТКРЫТАЯ СЕРВИСНАЯ ЗОНА · R90-700N</text>
+<text x="44" y="82" class="sub">ДВА ПРИНЦИПИАЛЬНЫХ ВАРИАНТА · НЕ В МАСШТАБЕ · НЕ ЯВЛЯЕТСЯ ПЛАНОМ РАССТАНОВКИ</text>
+
+<rect x="36" y="116" width="642" height="600" rx="12" class="panel"/>
+<text x="64" y="157" class="hdr">SVC-A · ВСЯ ТЕХНИКА НА ФИКСИРОВАННОЙ СТОЙКЕ</text>
+<text x="64" y="182" class="small">Стол движется; оборудование остаётся на открытых полках</text>
+<!-- moving desk -->
+<rect x="80" y="272" width="322" height="24" rx="4" class="moving"/>
+<rect x="106" y="296" width="18" height="220" fill="#8ca1ab"/>
+<rect x="356" y="296" width="18" height="220" fill="#8ca1ab"/>
+<rect x="150" y="215" width="110" height="58" rx="5" fill="#eaf0f2" stroke="#52758a" stroke-width="2"/>
+<text x="205" y="247" text-anchor="middle" class="txt">Монитор</text>
+<rect x="274" y="243" width="90" height="28" rx="3" fill="#f3f5f4" stroke="#75858b"/>
+<text x="319" y="262" text-anchor="middle" class="small">Ноутбук</text>
+<text x="238" y="553" text-anchor="middle" class="small">ПОДВИЖНЫЙ СТОЛ</text>
+<text x="238" y="575" text-anchor="middle" class="small">монитор + ноутбук + периферия</text>
+<!-- fixed rack -->
+<rect x="468" y="225" width="166" height="350" rx="6" class="fixed"/>
+<line x1="483" y1="320" x2="619" y2="320" class="shelf"/>
+<line x1="483" y1="425" x2="619" y2="425" class="shelf"/>
+<line x1="483" y1="520" x2="619" y2="520" class="shelf"/>
+<rect x="493" y="241" width="116" height="68" rx="5" class="equipment"/>
+<text x="551" y="281" text-anchor="middle" class="txt">Роутер</text>
+<rect x="493" y="339" width="116" height="72" rx="5" class="equipment"/>
+<text x="551" y="382" text-anchor="middle" class="txt">ПК</text>
+<rect x="493" y="443" width="116" height="64" rx="5" class="equipment"/>
+<text x="551" y="482" text-anchor="middle" class="txt">UPS</text>
+<text x="551" y="546" text-anchor="middle" class="small">ОТКРЫТЫЕ ПОЛКИ</text>
+<!-- dynamic cable -->
+<path d="M403 286 C428 286 414 335 436 350 C454 363 423 395 448 409" fill="none" stroke="#466879" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="425" y="455" class="small" text-anchor="middle" transform="rotate(-90 425 455)">гибкий участок</text>
+<rect x="76" y="615" width="562" height="70" rx="8" class="warning"/>
+<text x="94" y="643" class="txt">Плюс: нагрузка не добавляется к подъёмному столу.</text>
+<text x="94" y="666" class="small">Минус: место под всю стойку пока не найдено; кабель к монитору движется.</text>
+
+<rect x="722" y="116" width="642" height="600" rx="12" class="panel"/>
+<text x="750" y="157" class="hdr">SVC-B · ПК НА ПОДВИЖНОЙ БОКОВОЙ ОПОРЕ</text>
+<text x="750" y="182" class="small">ПК движется со столом; UPS и роутер остаются на фиксированной полке</text>
+<!-- moving desk + PC holder -->
+<rect x="765" y="272" width="320" height="24" rx="4" class="moving"/>
+<rect x="788" y="296" width="18" height="220" fill="#8ca1ab"/>
+<rect x="1060" y="296" width="18" height="220" fill="#8ca1ab"/>
+<rect x="835" y="215" width="105" height="58" rx="5" fill="#eaf0f2" stroke="#52758a" stroke-width="2"/>
+<text x="887" y="247" text-anchor="middle" class="txt">Монитор</text>
+<rect x="952" y="243" width="90" height="28" rx="3" fill="#f3f5f4" stroke="#75858b"/>
+<text x="997" y="262" text-anchor="middle" class="small">Ноутбук</text>
+<rect x="1092" y="321" width="126" height="145" rx="6" class="moving"/>
+<text x="1155" y="380" text-anchor="middle" class="txt">ПК</text>
+<text x="1155" y="402" text-anchor="middle" class="small">боковой</text>
+<text x="1155" y="420" text-anchor="middle" class="small">держатель</text>
+<path d="M1085 281 L1092 281 L1092 321" stroke="#52758a" stroke-width="3" fill="none"/>
+<text x="920" y="553" text-anchor="middle" class="small">ПОДВИЖНЫЙ СТОЛ + ПК</text>
+<text x="920" y="575" text-anchor="middle" class="small">совместное движение</text>
+<!-- fixed shelf UPS & router -->
+<rect x="1238" y="250" width="96" height="270" rx="6" class="fixed"/>
+<line x1="1248" y1="376" x2="1324" y2="376" class="shelf"/>
+<rect x="1250" y="270" width="72" height="86" rx="5" class="equipment"/>
+<text x="1286" y="319" text-anchor="middle" class="small">Роутер</text>
+<rect x="1250" y="397" width="72" height="100" rx="5" class="equipment"/>
+<text x="1286" y="454" text-anchor="middle" class="small">UPS</text>
+<path d="M1238 395 C1217 395 1229 445 1204 452" fill="none" stroke="#466879" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<text x="1188" y="484" class="small" text-anchor="end">питание / Ethernet</text>
+<rect x="758" y="615" width="562" height="70" rx="8" class="warning"/>
+<text x="776" y="643" class="txt">Плюс: ПК не занимает поверхность и движется с монитором.</text>
+<text x="776" y="666" class="small">Минус: масса ПК добавляется к раме; опора и зазоры не проверены.</text>
+
+<rect x="36" y="738" width="1328" height="88" rx="10" class="panel"/>
+<text x="62" y="770" class="hdr">ОБЩИЕ ПРАВИЛА</text>
+<text x="62" y="795" class="txt">Все полки открытые. Дверцы/фасады отсутствуют. Место и габариты стойки не назначены.</text>
+<text x="62" y="817" class="small">UPS питает ПК и роутер; питание монитора от UPS не решено. Схема кабелей условная; ход стола 430 мм — допущение.</text>
+</svg>
