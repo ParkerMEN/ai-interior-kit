@@ -1,0 +1,331 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "PROJECTOR-SCREEN-GEOMETRY-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_SCREENING_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "registers_changed": false,
+  "coordinate_system": {
+    "origin": "north-west inside corner of studio",
+    "x": "right",
+    "y": "down",
+    "unit": "mm",
+    "room_bounds": [
+      0,
+      0,
+      3940,
+      3230
+    ]
+  },
+  "requirements": [
+    "REQ-G20-PROJ-001",
+    "REQ-G20-LIGHT-002",
+    "REQ-G20-AUTO-001",
+    "REQ-G20-WORK-005"
+  ],
+  "sofa_reference": {
+    "decision_id": "DEC-G20-GUEST-004",
+    "folded_arctic_rect": [
+      0,
+      910,
+      770,
+      2310
+    ],
+    "open_arctic_rect": [
+      0,
+      910,
+      2100,
+      2310
+    ],
+    "guest_mattress_night_rect": [
+      0,
+      2390,
+      1850,
+      3150
+    ],
+    "conceptual_seating_reference_point": [
+      385,
+      1610
+    ],
+    "note": "Midpoint of folded sofa envelope only; not a measured eye point or verified seated position.",
+    "assumed_viewing_direction": "toward east wall"
+  },
+  "workstation_alternatives": {
+    "L02": {
+      "desk_rect": [
+        2540,
+        1630,
+        3940,
+        2330
+      ],
+      "wall_frontage_y": [
+        1630,
+        2330
+      ]
+    },
+    "R90_700N": {
+      "desk_bounding_rect": [
+        3240,
+        1630,
+        3940,
+        3030
+      ],
+      "wall_frontage_y": [
+        1630,
+        3030
+      ],
+      "polygon": [
+        [
+          3240,
+          1630
+        ],
+        [
+          3940,
+          1630
+        ],
+        [
+          3940,
+          3030
+        ],
+        [
+          3300,
+          3030
+        ],
+        [
+          3300,
+          2680
+        ],
+        [
+          3240,
+          2680
+        ]
+      ]
+    }
+  },
+  "primary_candidate": {
+    "wall": "W-EAST",
+    "plane_x": 3940,
+    "wall_clear_in_model": true,
+    "wall_has_opening_in_model": false,
+    "screen_envelope": {
+      "width_along_wall_mm": 1400,
+      "center_y_mm": 850,
+      "span_y_mm": [
+        150,
+        1550
+      ],
+      "illustrative_aspect_ratio": "16:9",
+      "illustrative_image_height_mm": 787.5,
+      "vertical_z_bottom_mm": null,
+      "vertical_z_top_mm": null,
+      "size_selected": false
+    },
+    "workstation_relationship": {
+      "L02_frontage_start_y_mm": 1630,
+      "R90_frontage_start_y_mm": 1630,
+      "screen_to_desk_plan_gap_mm": 80,
+      "overlaps_L02_wall_frontage_mm": 0,
+      "overlaps_R90_wall_frontage_mm": 0,
+      "interpretation": "Plan-only screen edge to desk-envelope gap; not an installation tolerance or clearance to monitor-arm swept volume."
+    },
+    "sofa_relationship": {
+      "seating_reference_point": [
+        385,
+        1610
+      ],
+      "screen_center_point": [
+        3940,
+        850
+      ],
+      "x_distance_mm": 3555,
+      "y_offset_mm": 760,
+      "center_view_angle_from_east_deg": 12.0672,
+      "north_edge_view_angle_deg": 22.3274,
+      "south_edge_view_angle_deg": 0.9669,
+      "off_axis_interpretation": "Viewer reference point sees the screen centre about 12.07 degrees north of straight-ahead. Comfort not validated."
+    },
+    "projector_axis": {
+      "normal_axis_y_mm": 850,
+      "direction": "parallel to +X toward W-EAST; perpendicular to screen plane",
+      "candidate_ceiling_axis_band_x_mm": [
+        1500,
+        2200
+      ],
+      "candidate_band_is_mount_point": false,
+      "projector_body_envelope_known": false,
+      "throw_distance_samples": [
+        {
+          "projector_x_mm": 1500,
+          "distance_to_screen_mm": 2440,
+          "throw_ratio_for_1400mm_image": 1.7429
+        },
+        {
+          "projector_x_mm": 2000,
+          "distance_to_screen_mm": 1940,
+          "throw_ratio_for_1400mm_image": 1.3857
+        },
+        {
+          "projector_x_mm": 2200,
+          "distance_to_screen_mm": 1740,
+          "throw_ratio_for_1400mm_image": 1.2429
+        }
+      ],
+      "projection_field_at_desk_front_samples": [
+        {
+          "projector_x_mm": 1500,
+          "at_L02_front_x2540": {
+            "y_span_mm": [
+              551.6,
+              1148.4
+            ],
+            "gap_to_desk_y1630_mm": 481.6
+          },
+          "at_R90_front_x3240": {
+            "y_span_mm": [
+              350.8,
+              1349.2
+            ],
+            "gap_to_desk_y1630_mm": 280.8
+          }
+        },
+        {
+          "projector_x_mm": 2000,
+          "at_L02_front_x2540": {
+            "y_span_mm": [
+              655.2,
+              1044.8
+            ],
+            "gap_to_desk_y1630_mm": 585.2
+          },
+          "at_R90_front_x3240": {
+            "y_span_mm": [
+              402.6,
+              1297.4
+            ],
+            "gap_to_desk_y1630_mm": 332.6
+          }
+        },
+        {
+          "projector_x_mm": 2200,
+          "at_L02_front_x2540": {
+            "y_span_mm": [
+              713.2,
+              986.8
+            ],
+            "gap_to_desk_y1630_mm": 643.2
+          },
+          "at_R90_front_x3240": {
+            "y_span_mm": [
+              431.6,
+              1268.4
+            ],
+            "gap_to_desk_y1630_mm": 361.6
+          }
+        }
+      ],
+      "interpretation": "For this idealized horizontal projection cone, the tested rays stay north of both desk footprints. This is not a 3D beam/collision or shadow analysis."
+    },
+    "alignment_alternative": {
+      "screen_center_y_mm": 1610,
+      "span_y_mm": [
+        910,
+        2310
+      ],
+      "width_mm": 1400,
+      "overlap_with_L02_wall_frontage_mm": 680,
+      "overlap_with_R90_wall_frontage_mm": 680,
+      "note": "Centres the screen on sofa reference point but places 680 mm of its wall frontage over either desk zone."
+    }
+  },
+  "alternatives": {
+    "north_wall": {
+      "wall": "W-NORTH",
+      "clear_segment_x_mm": [
+        1250,
+        3940
+      ],
+      "illustrative_screen_span_x_mm": [
+        1895,
+        3295
+      ],
+      "screen_width_mm": 1400,
+      "center_point": [
+        2595,
+        0
+      ],
+      "viewer_to_screen_center_distance_mm": 2734.2641,
+      "viewer_angle_from_east_deg": 36.0736,
+      "projection_incidence_from_wall_normal_deg": 53.9264,
+      "status": "GEOMETRICALLY_POSSIBLE_BUT_HIGHLY_OFF_AXIS"
+    },
+    "south_glazing": {
+      "wall": "W-SOUTH",
+      "openings": [
+        {
+          "id": "W-BALCONY",
+          "span_x_mm": [
+            1150,
+            2500
+          ],
+          "width_mm": 1350
+        },
+        {
+          "id": "D-BALCONY",
+          "span_x_mm": [
+            2500,
+            3300
+          ],
+          "width_mm": 800
+        }
+      ],
+      "solid_segments_mm": [
+        1150,
+        640
+      ],
+      "status": "NO_CONTINUOUS_1400MM_SOLID_WALL_ENVELOPE",
+      "note": "A suspended screen in front of glazing would require separate checks for balcony-door access, blackout and stored/deployed screen clearance."
+    },
+    "west_wall": {
+      "wall": "W-WEST",
+      "status": "BEHIND_CURRENT_SOFA_ANCHOR",
+      "note": "Not opposite the assumed sofa viewing direction."
+    }
+  },
+  "assumptions_and_unknowns": {
+    "room_ceiling_height_mm": 2700,
+    "ceiling_height_status": "concept input M07; not field verified",
+    "screen_mount_z": null,
+    "projector_mount_z": null,
+    "projector_model": null,
+    "projector_throw_ratio_spec": null,
+    "projector_lens_shift_and_keystone": null,
+    "screen_model_or_mechanism": null,
+    "wall_substrate_and_load_capacity": null,
+    "ceiling_substrate_and_load_capacity": null,
+    "monitor_arm_full_horizontal_sweep": null,
+    "monitor_height_and_actual_tabletop_thickness": null,
+    "eye_point_and_seated_ergonomics": null,
+    "power_and_signal_connection_coordinates": null,
+    "blackout_system": null
+  },
+  "next_checks": [
+    "Check vertical screen Z envelope against the corrected Dell S2725DC and ARCTIC X1-3D panel envelope, while keeping monitor-arm horizontal swept volume UNVERIFIED.",
+    "Check projector vertical mount/beam height and any ceiling-light conflicts using only existing project inputs; do not infer structure or mounting capacity.",
+    "Compare a future projector's published throw ratio to the parametric distance range only after a model is selected.",
+    "Do not change the approved Arctic anchor, choose L02/R90, select projector/screen, assign electrical coordinates, or claim FIT/PASS."
+  ],
+  "source_refs": [
+    "projects/GOSTINKA_20_2/apartment.yaml",
+    "projects/GOSTINKA_20_2/drawings/ЗОНЫ_ОТКРЫВАНИЯ_E01.svg",
+    "projects/GOSTINKA_20_2/VARIANT_C_DESK_ELEVATION_TEST_02.md",
+    "projects/GOSTINKA_20_2/drawings/variant_c_desk_elevation_test_02.json",
+    "projects/GOSTINKA_20_2/SLEEP_LAYOUT_TEST_01.md",
+    "projects/GOSTINKA_20_2/drawings/sleep_layout_test_01.json",
+    "registers/requirements.csv#REQ-G20-PROJ-001",
+    "registers/requirements.csv#REQ-G20-LIGHT-002",
+    "registers/requirements.csv#REQ-G20-AUTO-001"
+  ]
+}
