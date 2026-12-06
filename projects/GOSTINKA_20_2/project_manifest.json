@@ -4,12 +4,13 @@
   "status": "CONCEPT_ONLY",
   "generated_on": "2026-12-06",
   "notes": [
-    "Canonical apartment.yaml is committed to Git and is byte-for-byte identical to the full local E-01 YAML used for the final geometry check.",
+    "The tracked apartment.yaml preserves the checked E-01 room geometry and now adds a preliminary projection-coordinate block. The original verified local snapshot predates that AV extension; its archived contents and hashes remain unchanged.",
     "The tracked 2D builder script is a shorter/earlier revision than the complete local builder in the snapshot; the full local script is listed under local_snapshot_only_files.",
-    "The tracked technical card is concise; a fuller final technical-card revision is retained in the local complete snapshot.",
+    "The tracked technical card is concise and now includes the preliminary AV vertical-coordination section; the fuller technical-card revision in the local snapshot is historical and does not include this later section.",
     "Active PDF/DXF binaries, PNG preview, source WebP, workbooks and old binary artifacts are in the verified local snapshot, not in the Git tree. PDF/DXF can be regenerated using the tracked script, but exact audited binaries are local-only.",
     "The local full snapshot ZIP was checked: 26 members, clean ZIP test; all 25 manifest entries matched byte sizes and SHA-256 values.",
-    "A PowerShell one-time importer is committed for Windows. It validates the complete ZIP against project_manifest.json, extracts into the project directory and stages the files; user reviews and commits/pushes manually. The script was code-reviewed but not executed in a Windows PowerShell runtime here."
+    "A PowerShell one-time importer is committed for Windows. It validates the complete ZIP against project_manifest.json, extracts into the project directory and stages the files; user reviews and commits/pushes manually. The script was code-reviewed but not executed in a Windows PowerShell runtime here.",
+    "Preliminary projection coordination is stored in the tracked apartment.yaml and technical card: image center Z=1020 mm is proposed/adjustable; ceiling reference Z=2700 mm is a declared concept parameter; projector lens-center Z remains unresolved until model and mount geometry are selected."
   ],
   "github_files": [
     {
@@ -18,19 +19,19 @@
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "f56cb9ad3d3ca0c671ec143edc1de803eef5c259"
+      "git_blob": "8469d9e288e450e49b66a693011218c916c11938"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f"
+      "git_blob": "8dc61f54dbe38dafee593f59918d5e7289338f57"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "3a1246dc704f2362d51d2d909c165fb1dc69369c"
+      "git_blob": "4ba94a70a279bc3f82a1f659147aee56a414b03b"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "11674689ed7f9de3f7125f310d8f5cf64ab20eff"
+      "git_blob": "51553fedce3b0270641df0c8b691c08511416e87"
     },
     {
       "path": "scripts/build_e01_concept.py",

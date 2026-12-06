@@ -160,6 +160,38 @@ switches: []
 sockets: []
 water: []
 cameras: []
+# Предварительная AV-координация. Не является выбором оборудования или рабочей установкой.
+projection:
+  status: "PRELIMINARY_COORDINATION"
+  coordinate_system:
+    z_datum: "Условный уровень чистого пола комнаты-студии"
+    z_datum_mm: 0
+    positive_z: "up"
+    note: "Перепады пола и фактическая отметка подвесного потолка не заданы; 2700 мм — заявленная высота концепта."
+  image:
+    center_z_mm: 1020
+    center_z_status: "PROPOSED / ADJUSTABLE"
+    image_width_mm: null
+    image_height_mm: null
+    top_edge_z_mm: null
+    bottom_edge_z_mm: null
+    screen_plane_xy_mm: null
+    note: "1020 мм — предварительная отметка центра проекции по общему ориентиру около 40 дюймов для сидящего зрителя; уточнить после координации дивана и фактической высоты глаз. Не считать утверждённым решением владельца."
+  projector:
+    mounting_candidate: "ceiling-mounted"
+    ceiling_reference_z_mm: 2700
+    ceiling_reference_status: "DECLARED CONCEPT PARAMETER / NOT MEASURED"
+    ceiling_anchor_reference_z_mm: 2700
+    optical_lens_center_z_mm: null
+    lens_center_drop_below_ceiling_mm: null
+    model_selected: false
+    note: "Z=2700 мм — только отметка потолочной плоскости/резервной точки крепления. Координата оптического центра определяется как 2700 мм минус фактическое смещение от потолочной плоскости; смещение зависит от корпуса, кронштейна, положения линзы и оптического offset/lens shift выбранного устройства."
+  unresolved:
+    - "Горизонтальная привязка плоскости экрана и X/Y проектора: экран напротив дивана по REQ-G20-PROJ-001, но мебель и стена проекции ещё не размещены."
+    - "Размер изображения и верхняя/нижняя кромки: не заданы."
+    - "Throw distance, lens offset и диапазон lens shift: не определяются без модели проектора и установленной плоскости экрана."
+    - "Высота глаза зрителя от чистого пола: не определяется без высоты сиденья и положения тела на диване."
+
 
 # Допущения намеренно хранятся отдельно от существующей геометрии.
 assumptions:
