@@ -486,3 +486,11 @@ confidence: "high"
 - Для обеих моделей contact fit, caster sweep, installed height, ventilation/service clearance, ноги/колени и полный E7 650 мм collision sweep остаются UNVERIFIED.
 - Ни один кандидат не прошёл FIT/PASS, победитель не назначен. Следующий gate — решение владельца о сохранении обоих кандидатов или исключении одного из концепции; это не approval покупки/монтажа.
 - README, HANDOFF, knowledge/hot.md синхронизированы. CSV, apartment.yaml, геометрия и H-01 не менялись.
+
+
+## 2026-12-06 · решение владельца по shortlist TooQ / Techly
+
+- Владелец подтвердил сохранение TooQ UMCS0024-B и Techly ICA-CS61 как равноправных условных кандидатов; лидер не назначен, ни одна модель не исключена.
+- В `registers/decisions.csv` добавлена запись `DEC-G20-PC-STAND-001`; Markdown-проекция `knowledge/registers/Решения.md` пересобрана по данным CSV.
+- Решение закрывает owner gate матрицы 09.3, но не подтверждает физическую посадку, вентиляцию, сервисный доступ, caster sweep или совместимость с полным ходом E7. FIT/PASS, покупка, монтаж и координата SVC-A-F не одобрены.
+- Обновлены отчёт 09/JSON, HANDOFF, README и knowledge/hot.md. Требования, конфликты, apartment.yaml, geometry_check и H-01 не менялись.
