@@ -441,10 +441,10 @@
     "ceiling_light_fixture_geometry": "NOT_PRESENT_IN_E01_MODEL"
   },
   "next_checks": [
-    "Owner decision is still required on acceptable screen image width/diagonal range and on fixed, manual pull-down or motorized screen type; no candidate is selected by this comparison.",
-    "After the screen size/type gate, evaluate published screen products and housing/cassette dimensions against W-EAST; do not treat image-only height as full screen envelope.",
-    "After a projector candidate is chosen, use its published throw ratio, lens offset and lens shift to resolve lens position and beam geometry; do not assign a ceiling mount point in advance.",
-    "Coordinate the projector and screen with a future lighting plan; the current apartment.yaml has lights: [] and no fixture coordinates or dimensions.",
+    "Verify whether ADEO or VISIVO offers a motorized 16:9 model with an image width between 800 and 1400 mm and publishable overall case dimensions; distinguish image width from total casing/frame width.",
+    "For any compact motorized model, verify its external control interface (dry contact, relay, RF gateway or other published method) against REQ-G20-AUTO-001; a handheld IR remote alone is not proof of smart-home compatibility.",
+    "If no such motorized 16:9 model exists in the size range, return the screen-type trade-off to the owner: manual wall-hung 16:9, motorized 4:3 with confirmed case fit, or a bespoke fixed/manual surface. Do not select a product without this gate.",
+    "After screen model/size is fixed, coordinate complete casing and deployment envelope in X/Y/Z against W-EAST, monitor arm sweep, lighting and projector beam.",
     "Do not change the approved Arctic anchor, choose L02/R90, assign electrical coordinates, or claim FIT/PASS."
   ],
   "source_refs": [
@@ -594,5 +594,175 @@
         }
       }
     ]
+  },
+  "screen_product_market_screening": {
+    "checked_on": "2026-12-06",
+    "status": "INITIAL_CATALOGUE_SCREENING_NOT_PRODUCT_SELECTION",
+    "target_image_width_mm": [
+      800,
+      1400
+    ],
+    "target_wall_screen_candidate": "W-EAST",
+    "target_plan_gap_to_desk_mm": 80,
+    "source_scope_note": "Selected accessible manufacturer and dealer catalogues only; not exhaustive market coverage. Product specifications are not installation approval.",
+    "compact_wall_mounted": [
+      {
+        "brand": "Duronic",
+        "model": "BPS50 / 169",
+        "type": "manual roll-up bar screen",
+        "aspect_ratio": "16:9",
+        "stated_screen_dimensions_mm": [
+          1110,
+          620
+        ],
+        "diagonal_in": 50.06,
+        "mass_kg": 1.84,
+        "wall_mount": true,
+        "retracts_into_protective_cassette": false,
+        "storage_method": "manual rolling and fastening straps",
+        "full_outer_width_mm": null,
+        "motorized": false,
+        "automation_interface_verified": false,
+        "plan_example_if_south_edge_y1550": {
+          "screen_y_span_mm": [
+            440,
+            1550
+          ],
+          "center_y_mm": 995,
+          "plan_gap_to_desk_mm": 80,
+          "center_off_axis_from_east_deg": 9.81,
+          "angular_image_span_deg": 17.25,
+          "note": "Uses stated 1110 mm screen width only; upper/lower bars and final mounting envelope not dimensioned separately."
+        },
+        "fit_status": "SIZE_PLAUSIBLE_BUT_NOT_FULL_ENVELOPE_OR_AUTOMATION_VERIFIED",
+        "source_url": "https://duronic.com/products/duronic-roll-up-projector-screen-bps50-black-16-9-ratio-50-wall-projection-screen-ceiling-mountable-matt-white-1-gain-67-x-111cm-ideal-for-home-cinema-school-office"
+      },
+      {
+        "brand": "Duronic",
+        "model": "EPS60 / 43",
+        "type": "motorized roll-down screen",
+        "aspect_ratio": "4:3",
+        "stated_screen_dimensions_mm": [
+          1220,
+          910
+        ],
+        "diagonal_in": 60,
+        "wall_or_ceiling_mount": true,
+        "control": "integrated wired switch; optional IR remote sold separately",
+        "housing_adds_width": true,
+        "full_outer_width_mm": null,
+        "smart_home_control_interface_verified": false,
+        "fit_status": "NOT_CONFIRMED_HOUSING_WIDTH_AND_ASPECT_RATIO",
+        "source_url": "https://duronic.com/products/duronic-projector-screen-eps60-43-hd-electric-projection-screen-school-theatre-home-cinema-matte-white-screen-size-122cmw-x-91cmh-motorised-switch-control-4k-8k-ultra-hdr-3d-ready-4-3"
+      }
+    ],
+    "portable_small_format": [
+      {
+        "brand": "reflecta",
+        "model": "Table Screen Ultra Portable 40767",
+        "aspect_ratio": "16:9",
+        "diagonal_in": 40,
+        "image_area_mm": [
+          886,
+          498
+        ],
+        "overall_screen_mm": [
+          926,
+          600
+        ],
+        "mass_kg": 1.5,
+        "stand_type": "fold-out tabletop stand",
+        "wall_mount_verified": false,
+        "source_url": "https://reflecta.de/en/table-screen/661-reflecta-table-screen-ultra-portable-92x60-cm-88x49-cm-40-format-169-incl-hand-bag.html"
+      },
+      {
+        "brand": "celexon",
+        "model": "Professional Mini 50 inch",
+        "aspect_ratio": "16:9",
+        "diagonal_in": 50,
+        "image_area_mm": [
+          1110,
+          620
+        ],
+        "body_mm": [
+          1260,
+          35,
+          65
+        ],
+        "mass_kg": 2.35,
+        "stand_type": "integrated feet / tabletop",
+        "wall_mount_verified": false,
+        "availability_at_checked_page": "unavailable",
+        "source_type": "dealer product page",
+        "source_url": "https://personalprojector.co.uk/collections/portable-screens/products/celexon-table-top-professional-mini-screen"
+      }
+    ],
+    "larger_wall_or_ceiling_reference_series": [
+      {
+        "brand": "Projecta",
+        "model": "Compact Electrol",
+        "type": "motorized",
+        "minimum_advertised_width_mm": 1600,
+        "casing_cross_section_mm": [
+          88,
+          88
+        ],
+        "source_url": "https://www.legrandav.com/-/media/files/projecta/resources/spec_data_sheets/spec_data_sheet_compact_electrol_en.ashx?la=en",
+        "fit_status": "OUTSIDE_1400MM_TARGET_BAND"
+      },
+      {
+        "brand": "celexon",
+        "model": "HomeCinema Tension MWHT",
+        "type": "motorized tensioned",
+        "diagonal_in": 80,
+        "image_area_mm": [
+          1800,
+          1020
+        ],
+        "body_mm": [
+          2172,
+          97,
+          121
+        ],
+        "wall_or_ceiling_mount": true,
+        "source_url": "https://celexon.com/it-it/products/celexon-homecinema-tension-schermo-motorizzato-tensionato-mwht",
+        "fit_status": "OUTSIDE_1400MM_TARGET_BAND"
+      },
+      {
+        "brand": "Elite Screens",
+        "model": "Manual HT 16:9",
+        "type": "manual pull-down",
+        "diagonal_in": 92,
+        "image_area_mm": [
+          2037,
+          1146
+        ],
+        "mass_kg": 10.28,
+        "source_url": "https://elitescreens.eu/products/manual-ht-16-9-premium-rollo-leinwand-2",
+        "fit_status": "OUTSIDE_1400MM_TARGET_BAND"
+      }
+    ],
+    "made_to_measure_routes": [
+      {
+        "provider": "ADEO Screen / Personal Screen System",
+        "custom_image_size_possible": true,
+        "per_model_size_limits_apply": true,
+        "overall_case_or_frame_larger_than_image": true,
+        "minimum_for_relevant_model_verified_below_1400mm": false,
+        "source_url": "https://ekrany-projekcyjne-adeo.pl/en/poradnik-ekran-na-wymiar-zamowienie-i-czas-realizacji.html"
+      },
+      {
+        "provider": "VISIVO",
+        "custom_size_configurator_advertised": true,
+        "minimum_for_relevant_model_verified_below_1400mm": false,
+        "source_url": "https://www.visivo.de/en/Projection-Screens/"
+      }
+    ],
+    "requirement_relationship": {
+      "REQ-G20-PROJ-001": "Screen opposite sofa remains mandatory; no size/model approved.",
+      "REQ-G20-AUTO-001": "Smart control of screen is a should-level requirement; manual BPS50 does not motorize, and EPS60 smart-home interface is unverified.",
+      "REQ-G20-LIGHT-002": "No product result changes blackout or lighting coordination requirements."
+    },
+    "conclusion": "No checked product is verified simultaneously for image width 800-1400 mm, 16:9, complete case envelope, suitable deployment mechanism and smart-home control. Custom motorized 16:9 with overall case width ≤1400 mm remains the most relevant unresolved product research route."
   }
 }
