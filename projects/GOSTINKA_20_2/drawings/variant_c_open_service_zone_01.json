@@ -158,5 +158,15 @@
     "Keep UPS/router on an accessible open shelf concept without assigning dimensions or a room coordinate.",
     "Keep the UPS protected load to PC and router unless the owner later decides to include the monitor.",
     "Do not change apartment.yaml or CSV registers."
-  ]
+  ],
+  "follow_up_clearance_study": {
+    "report": "VARIANT_C_MOVING_PC_SUPPORT_CLEARANCE_01.md",
+    "json": "drawings/variant_c_moving_pc_support_clearance_01.json",
+    "svg": "drawings/ПРОВЕРКА_ОПОРЫ_ПК_R90_TEST_01.svg",
+    "south_short_end_candidate_only": true,
+    "owner_selected": false,
+    "actual_pc_holder_fit_confirmed": false,
+    "knee_clearance_confirmed": false,
+    "moving_load_verified": false
+  }
 }
