@@ -8,16 +8,17 @@
     "The tracked 2D builder script is a shorter/earlier revision than the complete local builder in the snapshot; the full local script is listed under local_snapshot_only_files.",
     "The tracked technical card is concise; a fuller final technical-card revision is retained in the local complete snapshot.",
     "Active PDF/DXF binaries, PNG preview, source WebP, workbooks and old binary artifacts are in the verified local snapshot, not in the Git tree. PDF/DXF can be regenerated using the tracked script, but exact audited binaries are local-only.",
-    "The local full snapshot ZIP was checked: 26 members, clean ZIP test; all 25 manifest entries matched byte sizes and SHA-256 values."
+    "The local full snapshot ZIP was checked: 26 members, clean ZIP test; all 25 manifest entries matched byte sizes and SHA-256 values.",
+    "A PowerShell one-time importer is committed for Windows. It validates the complete ZIP against project_manifest.json, extracts into the project directory and stages the files; user reviews and commits/pushes manually. The script was code-reviewed but not executed in a Windows PowerShell runtime here."
   ],
   "github_files": [
     {
       "path": "README.md",
-      "git_blob": "9f069e6cb7b49f20c8337f3a0ca1e15bf9aa7270"
+      "git_blob": "c1998ec1bfbbbbb8045c5418e52d130ee7683f4c"
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "2557e3931027e8faf73004150b4e13b0ffbe0b49"
+      "git_blob": "89b6065821088e3243fa267de7659aaea61b2f1c"
     },
     {
       "path": "apartment.yaml",
@@ -58,6 +59,11 @@
     {
       "path": "archive/superseded_interim_outputs/README.md",
       "git_blob": "cf7f448fd8f0420d6c2997068b3b9793173525f4"
+    },
+    {
+      "path": "scripts/IMPORT_COMPLETE_SNAPSHOT.ps1",
+      "git_blob": "406c73327305cbdefb28ddf454ce6d1ca61fd0d6",
+      "role": "Windows one-time importer; verifies snapshot manifest hashes, extracts, stages files; no automatic commit/push"
     }
   ],
   "local_snapshot_only_files": [
