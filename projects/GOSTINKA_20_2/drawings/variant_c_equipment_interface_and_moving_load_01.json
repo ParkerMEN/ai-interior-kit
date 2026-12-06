@@ -1,0 +1,233 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-EQUIPMENT-INTERFACE-AND-MOVING-LOAD-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_COMPARISON_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registries_changed": false,
+  "selected_device_models": {
+    "pc": null,
+    "monitor": null,
+    "laptop": null,
+    "ups": null,
+    "router": null,
+    "monitor_mount": null,
+    "lift_frame": null
+  },
+  "owner_requirements": {
+    "work_hours_per_day": [
+      12,
+      18
+    ],
+    "work_days_per_week": [
+      5,
+      7
+    ],
+    "workstation_open_access": true,
+    "monitor_diagonal_in": 27,
+    "laptop_used_simultaneously": true,
+    "ups_protected_loads": [
+      "system_unit",
+      "router"
+    ],
+    "ups_runtime_target_minutes": [
+      15,
+      120
+    ],
+    "monitor_on_ups": "NOT_DECIDED",
+    "stationary_pc_ethernet": true,
+    "laptop_mobile_wifi": true
+  },
+  "interface_matrix": [
+    {
+      "link": "PC_to_monitor",
+      "must_match": "PC display output and monitor input",
+      "check": [
+        "interface type/version",
+        "supported resolution and refresh",
+        "available monitor inputs"
+      ],
+      "status": "UNVERIFIED"
+    },
+    {
+      "link": "Laptop_to_monitor",
+      "must_match": "Laptop video output and monitor input or compatible dock",
+      "check": [
+        "second input or switching",
+        "video capability",
+        "USB-C power delivery only if needed"
+      ],
+      "status": "UNVERIFIED"
+    },
+    {
+      "link": "PC_to_router",
+      "must_match": "Ethernet NIC and router LAN port",
+      "check": [
+        "port present",
+        "supported link speed",
+        "available router LAN port"
+      ],
+      "status": "OWNER_REQUIREMENT_CONFIRMED_MODELS_UNKNOWN"
+    },
+    {
+      "link": "Provider_handoff_to_router",
+      "must_match": "Provider handoff and router WAN input",
+      "check": [
+        "incoming handoff type",
+        "ONT/modem requirement only if applicable"
+      ],
+      "status": "UNVERIFIED"
+    },
+    {
+      "link": "Mains_to_UPS",
+      "must_match": "Mains supply and UPS input",
+      "check": [
+        "plug and input cable",
+        "rated voltage/frequency",
+        "socket location"
+      ],
+      "status": "UNVERIFIED"
+    },
+    {
+      "link": "UPS_to_PC",
+      "must_match": "UPS outlet and PC PSU input",
+      "check": [
+        "outlet/plug compatibility",
+        "PC input power",
+        "UPS W/VA rating and runtime table"
+      ],
+      "status": "UNVERIFIED"
+    },
+    {
+      "link": "UPS_to_router",
+      "must_match": "UPS outlet and router power adapter",
+      "check": [
+        "outlet/adapter compatibility",
+        "router power demand"
+      ],
+      "status": "UNVERIFIED"
+    },
+    {
+      "link": "UPS_to_monitor",
+      "must_match": "Optional UPS outlet and monitor power input",
+      "check": [
+        "only after owner decision",
+        "additional load and runtime"
+      ],
+      "status": "NOT_DECIDED"
+    },
+    {
+      "link": "PC_to_peripherals",
+      "must_match": "Available USB or selected wireless interfaces",
+      "check": [
+        "port count and types",
+        "wired/wireless choice"
+      ],
+      "status": "UNVERIFIED"
+    },
+    {
+      "link": "Laptop_to_network",
+      "must_match": "Wi-Fi support",
+      "check": [
+        "compatible Wi-Fi capabilities",
+        "coverage not assessed"
+      ],
+      "status": "OWNER_REQUIREMENT_CONFIRMED_MODELS_UNKNOWN"
+    }
+  ],
+  "moving_mass_model_kg": {
+    "symbols": {
+      "m_T": "worktop",
+      "m_M": "monitor",
+      "m_MS": "monitor stand/arm",
+      "m_L": "laptop",
+      "m_P": "keyboard, mouse and peripherals carried by desktop",
+      "m_C": "moving cable management elements carried by moving assembly",
+      "m_PC": "system unit",
+      "m_H": "PC holder",
+      "m_F": "holder fasteners and attached moving hardware"
+    },
+    "svc_a_formula": "M_A = m_T + m_M + m_MS + m_L + m_P + m_C",
+    "svc_b_formula": "M_B = M_A + m_PC + m_H + m_F",
+    "incremental_svc_b_load": "Delta M = m_PC + m_H + m_F",
+    "fixed_items_excluded_from_moving_mass": [
+      "UPS",
+      "router",
+      "stationary rack/shelf"
+    ],
+    "all_component_masses_known": false,
+    "rated_load_scope_must_follow_exact_frame_manual": true,
+    "frame_self_mass_inclusion": "Do not include or exclude by assumption; use exact manufacturer's definition of rated payload."
+  },
+  "candidate_frames_existing_evidence": [
+    {
+      "id": "FlexiSpot_E7-Pro-EUV3",
+      "published_lifting_capacity_kg": 180,
+      "source_document": "Existing exact EU E7-Pro-EUV3 manual in VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md",
+      "selected": false,
+      "available_margin_calculable": false,
+      "notch_60x350_compatibility": "UNVERIFIED",
+      "off_centre_allowance": "NOT_VERIFIED"
+    },
+    {
+      "id": "EFG_Izi_Pro_standard",
+      "product_sheet_load_kg": 80,
+      "older_manual_load_kg": 100,
+      "current_sku_load": "UNRESOLVED",
+      "selected": false,
+      "available_margin_calculable": false,
+      "notch_60x350_compatibility": "UNVERIFIED",
+      "off_centre_allowance": "NOT_VERIFIED"
+    }
+  ],
+  "svc_comparison": {
+    "SVC_A": {
+      "pc_stationary": true,
+      "pc_added_to_moving_load": false,
+      "dynamic_boundary_connections": [
+        "display_signal_PC_to_moving_monitor",
+        "wired_USB_if_used",
+        "monitor_power_if_stationary_source"
+      ],
+      "ups_pc_connection": "FIXED",
+      "ethernet_router_to_pc": "FIXED"
+    },
+    "SVC_B": {
+      "pc_stationary": false,
+      "pc_added_to_moving_load": true,
+      "incremental_mass_formula": "m_PC + m_H + m_F",
+      "dynamic_boundary_connections": [
+        "UPS_power_to_moving_PC",
+        "router_Ethernet_to_moving_PC",
+        "monitor_power_if_stationary_source"
+      ],
+      "local_video_and_USB_within_moving_assembly": true,
+      "off_centre_load_requires_check": true
+    }
+  },
+  "unresolved": {
+    "actual_port_types": false,
+    "actual_component_masses": false,
+    "pc_holder_mass_and_position": false,
+    "frame_payload_scope_for_selected_sku": false,
+    "off_centre_load_limit": false,
+    "usable_load_margin": false,
+    "ups_runtime_at_actual_load": false,
+    "monitor_ups_decision": false
+  },
+  "owner_scope_instruction": {
+    "additional_dimensioned_manufacturer_drawings_requested": false,
+    "schematic_illustrations_to_be_dimensioned": false,
+    "written_manufacturer_confirmations_requested": false,
+    "existing_documents_only": true
+  },
+  "outcome": {
+    "SVC_A_selected": false,
+    "SVC_B_selected": false,
+    "quantitative_moving_load_check_performed": false,
+    "interface_compatibility_verified": false,
+    "purchase_specification_created": false
+  }
+}
