@@ -142,7 +142,9 @@
     "https://www.techly.com/amfilerating/file/download/file_id/14880/",
     "https://tooq.com/en/product/umcs0024-b/",
     "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
-    "https://cdn.flatironnetworks.com/pim/pdf/20258/Safety_Information.pdf#page=10"
+    "https://cdn.flatironnetworks.com/pim/pdf/20258/Safety_Information.pdf#page=10",
+    "https://www.elkjop.no/product/pc-datautstyr-og-kontor/pc/stasjonar-pc/lenovo-loq-tower-26l-r7-8745hx161tb5060ti-stasjonar-gaming-pc/1043557",
+    "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/parts/display/compatible"
   ],
   "manufacturer_document_review": {
     "checked_on": "2026-12-06",
@@ -173,16 +175,20 @@
       "pdf_pages": 7,
       "visible_footer_dates_by_page": {
         "1": "2026-06-03",
+        "2": "2026-04-17",
+        "3": "2026-04-17",
         "4": "2026-04-17",
         "5": "2026-11-25",
-        "6": "2026-06-03"
+        "6": "2026-06-03",
+        "7": "2026-11-25"
       },
       "single_uniform_revision_date": false,
       "temperature_value_page": 5,
       "family_fan_options_page": 4,
       "project_sku_91DF0095MW_found_in_family_psref": false,
       "exact_project_sku_fan_configuration": "UNVERIFIED",
-      "note": "Use page-specific footer dates; do not describe the complete PDF as a uniform 2026-11-25 revision."
+      "note": "Use page-specific footer dates; do not describe the complete PDF as a uniform 2026-11-25 revision.",
+      "visible_footer_dates_checked_all_pages": true
     },
     "stand_maintenance": {
       "TooQ_UMCS0024_B": {
@@ -210,7 +216,37 @@
     "result": {
       "new_numeric_clearance_found": false,
       "ventilation_service_fit": "UNVERIFIED_FOR_BOTH",
-      "fit_pass": "NOT_GRANTED"
+      "fit_pass": "NOT_GRANTED",
+      "exact_sku_identity_confirmed_by_secondary_listing": true,
+      "exact_chassis_airflow_verified": false
+    },
+    "exact_sku_public_listing": {
+      "source": "Elkjøp retail product listing",
+      "source_class": "SECONDARY_RETAILER_SOURCE_NOT_LENOVO_PRIMARY_SPEC",
+      "model": "Lenovo LOQ Tower 26ADR10",
+      "machine_type": "91DF",
+      "mtm": "91DF0095MW",
+      "ean": "0199275274664",
+      "retailer_configuration": "Ryzen 7 8745HX / GeForce RTX 5060 Ti / 16 GB RAM / 1 TB SSD",
+      "cooling_field": "CPU air cooling (fan)",
+      "chassis_fan_count_and_layout": "NOT_SPECIFIED",
+      "bottom_vent_openings": "NOT_SPECIFIED",
+      "can_confirm_project_sku_identity": true,
+      "can_confirm_exact_chassis_airflow": false,
+      "url": "https://www.elkjop.no/product/pc-datautstyr-og-kontor/pc/stasjonar-pc/lenovo-loq-tower-26l-r7-8745hx161tb5060ti-stasjonar-gaming-pc/1043557"
+    },
+    "lenovo_parts_lookup": {
+      "page": "LOQ Tower 26ADR10 — Type 91DF",
+      "source_class": "LENOVO_OFFICIAL",
+      "configurations": {
+        "as_built": "Specific parts installed in a particular unit",
+        "model": "Standard list of parts for a model",
+        "machine_type": "General compatible parts for a machine type"
+      },
+      "serial_number_search": "Returns the specific installed parts list",
+      "public_type_91df_page_proves_specific_91DF0095MW_as_built_configuration": false,
+      "exact_chassis_fan_configuration": "UNVERIFIED",
+      "url": "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/parts/display/compatible"
     }
   }
 }

@@ -470,3 +470,11 @@ confidence: "high"
 - Выявлена неоднородность дат в визуальных колонтитулах страниц PSREF; точный SKU 91DF0095MW в семейном документе не найден, точная конфигурация вентиляторов остаётся UNVERIFIED.
 - Новый числовой вентиляционный/сервисный clearance не найден. Отчёт 09 и его JSON дополнены; новый VARIANT-файл не создавался.
 - CSV-реестры, apartment.yaml, геометрия, H-01 не менялись. No candidate selected; no FIT/PASS; UPS cancelled.
+
+## 2026-12-06 · дополнение 09.2 — идентификация точного Lenovo SKU
+
+- Розничная карточка Elkjøp публично связывает LOQ Tower 26ADR10 MTM 91DF0095MW с EAN 0199275274664 и конфигурацией Ryzen 7 8745HX / RTX 5060 Ti / 16 GB / 1 TB. Карточка вторичная; её поле охлаждения указывает только CPU air cooling, число корпусных вентиляторов не раскрывает.
+- Lenovo Parts Lookup для Type 91DF разделяет As-Built / Model / Machine Type; точный список установленных компонентов связан с конкретным экземпляром/серийным номером. Текущая общая Type91DF страница не доказывает fan BOM точного MTM. Серийный номер не запрашивается для концептуального проекта.
+- Проверены визуальные колонтитулы всех страниц PSREF: стр.1 June03; стр.2–4 April17; стр.5 November25; стр.6 June03; стр.7 November25 2026. Фан-варианты на стр.4 — семейные; exact SKU fan layout остаётся UNVERIFIED.
+- Отчёт 09/JSON дополнены; README/HANDOFF/hot синхронизированы. Новый VARIANT-файл, изменения CSV, apartment.yaml, геометрии и H-01 не создавались/не выполнялись.
+- No numeric airflow/service clearance found. TooQ/Techly shortlist unchanged; no FIT/PASS, no selection, no purchase/install approval; UPS cancelled.
