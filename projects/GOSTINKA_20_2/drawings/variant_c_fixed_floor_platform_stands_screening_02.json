@@ -1,0 +1,136 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-FIXED-FLOOR-PLATFORM-STANDS-SCREENING-02",
+  "date": "2026-12-06",
+  "status": "NO_QUALIFIED_COMPACT_PLATFORM_CANDIDATE",
+  "owner_approved": false,
+  "purchase_approved": false,
+  "installation_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "h01_coordinates_changed": false,
+  "registries_changed": false,
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "bottom_contact_footprint": "NOT_PUBLISHED_IN_DIMENSIONED_FORM",
+    "bottom_support_points": "UNKNOWN",
+    "center_of_gravity_location": "UNKNOWN",
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+  },
+  "candidates": [
+    {
+      "model": "PUTORSEN Computer Tower Stand with Rolling Caster Wheels",
+      "manufacturer_page": "https://www.putorsen.com/products/putorsen-computer-tower-stand-under-desk-pc-stand-for-floor-with-rolling-caster-wheels",
+      "panel": "PERFORATED_BOTTOM_PANEL_STATED",
+      "fit_adjustment_width_mm": [
+        159.8,
+        299.97
+      ],
+      "fit_adjustment_length_mm": [
+        400.05,
+        509.99
+      ],
+      "max_load_lb": 55,
+      "wheels": 4,
+      "lockable_wheels": 2,
+      "usable_panel_dimensions": "NOT_PUBLISHED_SEPARATELY",
+      "installed_top_height_mm": "UNKNOWN",
+      "caster_outer_sweep": "UNKNOWN",
+      "availability_on_manufacturer_page": "SOLD_OUT",
+      "pc_external_depth_margin_at_min_adjustment_mm": 4.45,
+      "status": "UNVERIFIED_NOT_SELECTED"
+    },
+    {
+      "model": "DURABLE SYSTEM 75 VH 372010",
+      "manufacturer_page": "https://www.durable.se/sv_SE/datorbord-system-75-vh/3720",
+      "datasheet": "https://assets.durable.eu/dam/media/31/310276/372010_PDS_DURABLE_.pdf",
+      "bottom_shelf_dimensions_mm_wd": [
+        610,
+        464
+      ],
+      "overall_footprint_mm_wd": [
+        750,
+        534
+      ],
+      "overall_height_mm_reported_range": [
+        950,
+        1150
+      ],
+      "alternate_manufacturer_web_height_mm": [
+        950,
+        1220
+      ],
+      "lower_shelf_height_from_floor_mm": "UNKNOWN",
+      "lower_shelf_load_kg": "NOT_PUBLISHED",
+      "status": "NOT_SUITABLE_FOR_COMPACT_UNDER_DESK_SCREENING"
+    },
+    {
+      "model": "Maclean / NanoRS RS430",
+      "seller_source": "https://pigu.lt/ru/mebel-i-domashniy-interjer/mebelnye-aksessuary/drugie-prinadlezhnosti-dlya-mebeli/nanors?id=114076435",
+      "claimed_height_adjustment_mm": [
+        550,
+        850
+      ],
+      "claimed_wheels": 4,
+      "main_platform_dimensions": "NOT_CONFIRMED",
+      "source_level": "RETAILER_LISTINGS",
+      "status": "NOT_QUALIFIED"
+    },
+    {
+      "model": "Spacetronik SPC115B",
+      "source": "https://spacetronik.store/en/products/desk-accessories/desk-mounts/computer-holders/mobile-computer-stand-trolley-spc115b-21106.html",
+      "width_adjustment_mm": [
+        160,
+        300
+      ],
+      "max_load_kg": 25,
+      "full_platform": "NOT_CONFIRMED",
+      "installed_height_mm": "UNKNOWN",
+      "status": "EXCLUDED_FROM_PLATFORM_SHORTLIST"
+    },
+    {
+      "model": "StarTech CPUMOBILESTND",
+      "source": "https://shop.cancom.de/en/Displays/Displays-Accessories/StarTech-Computer-Tower-Cart-Rolling-Mobile-CPU-Caddy-on-Wheels-Casters-Max-Load-46-3lb-21kg-Adjustable-PC-Case-Mount-Desktop-Floor-Stand-Steel-Dolly-TAA/p/799997",
+      "width_adjustment_mm": [
+        132,
+        220
+      ],
+      "depth_mm": 257,
+      "max_load_kg": 21,
+      "pc_depth_deficit_mm": 147.5,
+      "full_platform": "NO",
+      "status": "EXCLUDED"
+    }
+  ],
+  "conclusion": {
+    "fit_pass_assigned": false,
+    "qualified_compact_platform_candidate_found": false,
+    "svc_a_f": "UNVERIFIED_NO_QUALIFIED_STAND",
+    "svc_b_h01": "SEPARATE_UNRESOLVED_ALTERNATIVE",
+    "next_search_filter": [
+      "low-profile floor platform",
+      "dimensioned usable top surface",
+      "installed top height from floor",
+      "external caster/base envelope",
+      "rated load for support surface"
+    ],
+    "no_field_measurements_or_manufacturer_confirmation_requests": true
+  },
+  "sources": [
+    "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html",
+    "https://www.putorsen.com/products/putorsen-computer-tower-stand-under-desk-pc-stand-for-floor-with-rolling-caster-wheels",
+    "https://www.durable.se/sv_SE/datorbord-system-75-vh/3720",
+    "https://assets.durable.eu/dam/media/31/310276/372010_PDS_DURABLE_.pdf",
+    "https://pigu.lt/ru/mebel-i-domashniy-interjer/mebelnye-aksessuary/drugie-prinadlezhnosti-dlya-mebeli/nanors?id=114076435",
+    "https://spacetronik.store/en/products/desk-accessories/desk-mounts/computer-holders/mobile-computer-stand-trolley-spc115b-21106.html",
+    "https://shop.cancom.de/en/Displays/Displays-Accessories/StarTech-Computer-Tower-Cart-Rolling-Mobile-CPU-Caddy-on-Wheels-Casters-Max-Load-46-3lb-21kg-Adjustable-PC-Case-Mount-Desktop-Floor-Stand-Steel-Dolly-TAA/p/799997"
+  ]
+}
