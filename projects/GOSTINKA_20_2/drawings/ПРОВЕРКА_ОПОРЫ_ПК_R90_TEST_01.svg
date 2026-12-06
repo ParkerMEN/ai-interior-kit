@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="980" viewBox="0 0 1460 980">
+<title>GOSTINKA_20_2 — проверка зоны боковой опоры ПК на R90-700N</title>
+<desc>Плановая схема по существующим координатам комнаты, стола, кресельной зоны, кухонной полосы, ограничителя сектора балконной двери и южного остатка 640 на 200 мм. Размер ПК и держателя не показан.</desc>
+<defs><pattern id="chair" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 L12 0" stroke="#477c9a" stroke-width="1" opacity=".4"/></pattern><pattern id="kitchen" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 L12 0" stroke="#ad812c" stroke-width="1" opacity=".35"/></pattern><pattern id="door" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0 L12 12" stroke="#b65c4a" stroke-width="1" opacity=".35"/></pattern></defs>
+<rect width="1460" height="980" fill="#fbfbfa"/>
+<g font-family="Arial,sans-serif" fill="#25343d"><text x="42" y="46" font-size="27" font-weight="700">GOSTINKA_20_2 · SVC-B · ПРОВЕРКА ПОЛОЖЕНИЯ ОПОРЫ ПК</text><text x="42" y="77" font-size="14" fill="#66747c">План по существующим координатам · комната 3940×3230 мм · не чертёж держателя</text></g>
+<!-- exact existing plan: scale 0.19 px/mm, origin 100,150 -->
+<g transform="translate(100 150) scale(0.19)">
+<rect x="0" y="0" width="3940" height="3230" fill="#f8f8f5" stroke="#273640" stroke-width="22"/>
+<rect x="1540" y="600" width="2400" height="900" fill="url(#kitchen)" stroke="#a77c2d" stroke-width="8" stroke-dasharray="32 20"/>
+<rect x="1540" y="0" width="2400" height="600" fill="#d7c4a5" stroke="#725f44" stroke-width="10"/>
+<text x="2740" y="330" font-size="100" text-anchor="middle" fill="#4a4134">КУХНЯ</text>
+<rect x="2340" y="1630" width="900" height="1400" fill="url(#chair)" stroke="#477c9a" stroke-width="10" stroke-dasharray="34 22"/>
+<text x="2790" y="2200" font-size="95" text-anchor="middle" fill="#355b6f">ЗОНА КРЕСЛА</text>
+<text x="2790" y="2320" font-size="70" text-anchor="middle" fill="#355b6f">900×1400</text>
+<rect x="2500" y="2680" width="800" height="550" fill="url(#door)" stroke="#b65c4a" stroke-width="10" stroke-dasharray="30 20"/>
+<text x="2900" y="2980" font-size="60" text-anchor="middle" fill="#9b5142">ОГРАНИЧИТЕЛЬ</text>
+<text x="2900" y="3050" font-size="60" text-anchor="middle" fill="#9b5142">СЕКТОРА ДВЕРИ</text>
+<path d="M3240 1630 L3940 1630 L3940 3030 L3300 3030 L3300 2680 L3240 2680 Z" fill="#829dab" stroke="#415d6b" stroke-width="14"/>
+<text x="3590" y="2140" font-size="90" text-anchor="middle" fill="#1f3340" font-weight="700">СТОЛ</text>
+<text x="3590" y="2250" font-size="72" text-anchor="middle" fill="#1f3340">R90-700N</text>
+<rect x="3300" y="3030" width="640" height="200" fill="#e1c28d" stroke="#a97832" stroke-width="10" stroke-dasharray="30 18"/>
+<text x="3620" y="3110" font-size="62" text-anchor="middle" fill="#654a24" font-weight="700">B-SOUTH</text>
+<text x="3620" y="3180" font-size="48" text-anchor="middle" fill="#654a24">640×200 мм</text>
+<path d="M3250 2800 L3250 3000" stroke="#b64d3e" stroke-width="28" stroke-dasharray="20 18"/>
+<text x="3190" y="2920" font-size="48" text-anchor="end" fill="#9e4538">B-WEST</text>
+<path d="M3440 1630 L3800 1630" stroke="#b64d3e" stroke-width="24" stroke-dasharray="22 16"/>
+<text x="3620" y="1560" font-size="50" text-anchor="middle" fill="#9e4538">B-NORTH · НЕ РАЗМЕЩАТЬ БЕЗ ПРОВЕРКИ</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#34424b">
+<text x="870" y="170" font-size="21" font-weight="700">ПРОВЕРКА ПОЛОЖЕНИЙ</text>
+<rect x="870" y="195" width="540" height="124" rx="8" fill="#fbf0e8" stroke="#ba7956"/>
+<text x="894" y="231" font-size="17" font-weight="700" fill="#8a4938">B-WEST · сторона пользователя</text><text x="894" y="260" font-size="14">Вынос попадает в зону кресла/подхода.</text><text x="894" y="285" font-size="14">Под столом также неизвестен объём для коленей.</text>
+<rect x="870" y="337" width="540" height="112" rx="8" fill="#fbf0e8" stroke="#ba7956"/>
+<text x="894" y="372" font-size="17" font-weight="700" fill="#8a4938">B-NORTH · сторона кухни</text><text x="894" y="400" font-size="14">До кухонной рабочей полосы остаётся 130 мм.</text><text x="894" y="425" font-size="14">Не занимать этот разрыв без размеров держателя.</text>
+<rect x="870" y="467" width="540" height="150" rx="8" fill="#f5ead5" stroke="#a97832" stroke-width="2"/>
+<text x="894" y="503" font-size="17" font-weight="700" fill="#76531f">B-SOUTH · единственный кандидат по плану</text><text x="894" y="532" font-size="14">640×200 мм — геометрический остаток, не изделие.</text><text x="894" y="557" font-size="14">Касается ограничителя двери и южной стены.</text><text x="894" y="582" font-size="14">Footprint ПК/держателя и зазоры неизвестны.</text>
+<rect x="870" y="635" width="540" height="112" rx="8" fill="#eef1f1" stroke="#7c8b91"/>
+<text x="894" y="670" font-size="17" font-weight="700">B-UNDER · внутри проекции стола</text><text x="894" y="699" font-size="14">Внешний footprint не растёт, но объём для коленей</text><text x="894" y="724" font-size="14">и конфликт с ногами рамы не проверены.</text>
+<rect x="870" y="766" width="540" height="142" rx="8" fill="#f4f5f3" stroke="#cbd3d7"/>
+<text x="894" y="801" font-size="17" font-weight="700">ВАЖНО</text><text x="894" y="830" font-size="14">SVC-B добавляет массу ПК к подвижной раме.</text><text x="894" y="855" font-size="14">Нагрузка, вертикальные столкновения и кабельная</text><text x="894" y="880" font-size="14">петля не проверены. Место держателя не назначено.</text>
+<text x="42" y="945" font-size="13" fill="#66747c">Схема использует только существующие прямоугольники и координаты проекта. Габариты и положение оборудования не добавлены.</text>
+</g></svg>
