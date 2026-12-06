@@ -1,0 +1,131 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-MONITOR-VERTICAL-ENVELOPE-01",
+  "date": "2026-12-06",
+  "status": "NOMINAL_LANDSCAPE_VERTICAL_ENVELOPE_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "monitor": {
+    "model": "Dell S2725DC",
+    "panel_dimensions_mm": {
+      "width": 611.34,
+      "height": 355.98,
+      "depth": 58.87
+    },
+    "mass_without_stand_kg": 4.62,
+    "vesa_mm": [
+      100,
+      100
+    ],
+    "vesa_center_to_top_edge_mm": 175.13,
+    "vesa_center_to_bottom_edge_derived_mm": 180.85,
+    "bottom_offset_calculation": "355.98 - 175.13 = 180.85",
+    "source_product_specs": "https://www.dell.com/sv-se/shop/monitors/apd/dell-s-27-qhd-skrm-med-usb-c-s2725dc/s2725dc/-",
+    "source_outline_dimension_pdf": "https://dl.dell.com/content/manual6301688-dell-27-plus-qhd-usb-c-monitor-s2725dc-outline-dimension.pdf?language=en-us",
+    "source_outline_dimension_is_nominal_not_to_scale": true
+  },
+  "arm": {
+    "model": "ARCTIC X1-3D",
+    "weight_kg": 3.55,
+    "monitor_max_mass_kg": 10,
+    "vesa_standards_mm": [
+      [
+        75,
+        75
+      ],
+      [
+        100,
+        100
+      ]
+    ],
+    "vesa_match": true,
+    "vesa_head_height_above_tabletop_mm": [
+      207,
+      525
+    ],
+    "height_reference": "Distance between tabletop and VESA head per ARCTIC spec sheet",
+    "clamp_tabletop_thickness_mm": [
+      20,
+      55
+    ],
+    "manual_tabletop_recommendation_mm": ">20",
+    "manual_hollow_top_reinforcement_note": true,
+    "source_spec_sheet": "https://www.arctic.de/media/17/92/dd/1690892615/Spec_Sheet_X1-3D_DE.pdf",
+    "source_manual": "https://support.arctic.de/en/x1-3d",
+    "clamp_location_xy_mm": null,
+    "clamp_location_relative_to_notch_verified": false,
+    "clamp_location_relative_to_frame_verified": false
+  },
+  "frame": {
+    "model": "FlexiSpot E7-Pro-EUV3",
+    "frame_reference_height_mm": [
+      635,
+      1285
+    ],
+    "full_stroke_mm": 650,
+    "tabletop_thickness_symbol": "t",
+    "actual_tabletop_thickness_mm": null,
+    "tabletop_top_height_formula_mm": [
+      "635+t",
+      "1285+t"
+    ]
+  },
+  "derived_landscape_neutral_tilt": {
+    "screen_top_above_tabletop_mm": [
+      31.87,
+      349.87
+    ],
+    "screen_bottom_above_tabletop_mm": [
+      387.85,
+      705.85
+    ],
+    "calculation": {
+      "top_min": "207 - 175.13 = 31.87",
+      "top_max": "525 - 175.13 = 349.87",
+      "bottom_min": "207 + 180.85 = 387.85",
+      "bottom_max": "525 + 180.85 = 705.85"
+    },
+    "top_edge_absolute_z_floor_formula_mm": [
+      "666.87+t",
+      "1634.87+t"
+    ],
+    "bottom_edge_absolute_z_floor_formula_mm": [
+      "1022.85+t",
+      "1990.85+t"
+    ],
+    "complete_panel_vertical_sweep_formula_mm": [
+      "666.87+t",
+      "1990.85+t"
+    ],
+    "t20_example_full_sweep_z_mm": [
+      686.87,
+      2010.85
+    ],
+    "t55_example_full_sweep_z_mm": [
+      721.87,
+      2045.85
+    ],
+    "monitor_orientation": "landscape",
+    "tilt_assumption": "neutral; +/-15deg not included",
+    "portrait_rotation_included": false
+  },
+  "outcome": {
+    "monitor_arm_pair_vesa": "PASS",
+    "monitor_arm_pair_weight": "PASS",
+    "tabletop_clamp_thickness": "UNVERIFIED",
+    "monitor_clamp_plan_position": "UNASSIGNED",
+    "full_3d_swept_volume": "UNVERIFIED",
+    "wall_shelf_ws_east_01_position_found": false,
+    "SVC_A_selected": false,
+    "SVC_B_selected": false
+  },
+  "next_steps": [
+    "Check existing known tabletop thickness only; do not request new measurements or supplier confirmations.",
+    "Screen an indicative clamp point only against the existing tabletop edge/notch and frame concepts.",
+    "Do not infer frame dimensions from schematic illustrations.",
+    "Check horizontal arm/screen swept envelope after clamp point exists.",
+    "Keep WS-EAST-01 and UPS model unassigned until their physical envelopes can be tested."
+  ]
+}

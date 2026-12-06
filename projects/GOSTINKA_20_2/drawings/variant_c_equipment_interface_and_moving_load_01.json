@@ -3,7 +3,7 @@
   "model": "E-01",
   "test_id": "VARIANT-C-EQUIPMENT-INTERFACE-AND-MOVING-LOAD-01",
   "date": "2026-12-06",
-  "status": "CONCEPT_COMPARISON_ONLY",
+  "status": "HISTORICAL_PRESELECTION_SNAPSHOT",
   "owner_approved": false,
   "apartment_yaml_changed": false,
   "registries_changed": false,
@@ -239,5 +239,11 @@
   },
   "model_selection_status": "ASSISTANT_SELECTED_FOR_CONCEPT_BASELINE",
   "current_model_matrix": "VARIANT_C_EQUIPMENT_MODEL_MATRIX_01.md",
-  "selection_note": "Models were selected by the assistant on explicit owner instruction after this original interface study. Purchase approval and geometric compatibility are not implied."
+  "selection_note": "Models were selected by the assistant on explicit owner instruction after this original interface study. Purchase approval and geometric compatibility are not implied.",
+  "superseded_by": [
+    "VARIANT_C_EQUIPMENT_MODEL_MATRIX_01.md",
+    "VARIANT_C_SELECTED_EQUIPMENT_ENVELOPE_01.md",
+    "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md"
+  ],
+  "superseded_note": "Its pre-selection statement that no exact monitor/laptop/PC/router models were chosen is historical. Selected model data and the Dell/ARCTIC vertical envelope are in the linked newer project reports."
 }

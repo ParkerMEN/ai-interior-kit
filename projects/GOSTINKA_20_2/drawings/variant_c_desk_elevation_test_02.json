@@ -140,7 +140,9 @@
     "monitor_top_z_max_mm": 1816,
     "monitor_top_clearance_to_ceiling_at_max_mm": 884,
     "display_support_requirement": "Display support must move with adjustable desktop; exact arm/stand type and attachment are not selected.",
-    "upper_storage_over_workstation": "NONE_PROPOSED_IN_THIS_TEST"
+    "upper_storage_over_workstation": "NONE_PROPOSED_IN_THIS_TEST",
+    "historical_status": "SUPERSEDED_FOR_SELECTED_FRAME_AND_MONITOR_ARM",
+    "superseded_by": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md"
   },
   "open_access_rule": {
     "requirement_id": "REQ-G20-WORK-005",
@@ -237,6 +239,47 @@
     "Maintain open access to PC, UPS and router; do not introduce a closable cabinet or facade.",
     "Maintain UPS protected load as PC and router; monitor-on-UPS remains undecided.",
     "Do not assign cable lengths, bend radii, fixing points or routes before equipment selection and connection coordinates are available.",
-    "Do not change apartment.yaml or CSV registers."
-  ]
+    "Do not change apartment.yaml or CSV registers.",
+    "Use the selected Dell S2725DC plus ARCTIC X1-3D envelope from VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md; do not reuse historical 1386-1816mm monitor top values.",
+    "Confirm only from an already-known tabletop specification whether thickness falls within the X1-3D 20-55mm clamp range; do not assume t.",
+    "Keep monitor clamp coordinates and the wall shelf unassigned until plan-level clearance from the notch and frame can be screened."
+  ],
+  "monitor_arm_vertical_envelope": {
+    "report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md",
+    "monitor_model": "Dell S2725DC",
+    "arm_model": "ARCTIC X1-3D",
+    "arm_vesa_head_height_above_tabletop_mm": [
+      207,
+      525
+    ],
+    "frame_reference_height_mm": [
+      635,
+      1285
+    ],
+    "frame_stroke_mm": 650,
+    "tabletop_thickness_symbol": "t",
+    "tabletop_thickness_actual_mm": null,
+    "display_orientation": "landscape",
+    "tilt_assumption": "neutral",
+    "vesa_center_to_top_edge_mm": 175.13,
+    "vesa_center_to_bottom_edge_derived_mm": 180.85,
+    "panel_top_edge_above_tabletop_mm": [
+      31.87,
+      349.87
+    ],
+    "panel_bottom_edge_above_tabletop_mm": [
+      387.85,
+      705.85
+    ],
+    "panel_swept_interval_above_floor_formula_mm": [
+      "666.87 + t",
+      "1990.85 + t"
+    ],
+    "horizontal_clamp_location_known": false,
+    "arm_reach_swept_volume_verified": false,
+    "tabletop_thickness_clamp_fit_verified": false,
+    "notch_and_frame_clearance_verified": false,
+    "portrait_rotation_included": false,
+    "tilt_range_included": false
+  }
 }

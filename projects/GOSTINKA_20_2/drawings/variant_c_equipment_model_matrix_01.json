@@ -34,13 +34,18 @@
           58.87
         ],
         "mass_kg_without_stand": 4.62,
-        "mass_kg_with_stand": 6.48
+        "mass_kg_with_stand": 6.48,
+        "vesa_center_to_top_edge_mm": 175.13,
+        "vesa_center_to_bottom_edge_derived_mm": 180.85,
+        "vesa_center_offset_source": "Dell S2725DC Outline Dimension drawing, nominal dimension from top edge to VESA centre reference"
       },
       "observed_price_sek": 3225,
       "sources": [
         "https://www.dell.com/sv-se/shop/monitors/apd/dell-s-27-qhd-skrm-med-usb-c-s2725dc/s2725dc/-"
       ],
-      "role": "Shared screen: desktop PC by DisplayPort, laptop by USB-C with up to 65W charging, PS5 by HDMI."
+      "role": "Shared screen: desktop PC by DisplayPort, laptop by USB-C with up to 65W charging, PS5 by HDMI.",
+      "vertical_envelope_report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md",
+      "vertical_envelope_json": "drawings/variant_c_monitor_vertical_envelope_01.json"
     },
     "laptop": {
       "model": "Lenovo ThinkPad E14 Gen 7 21U2004TMX",
@@ -199,13 +204,29 @@
         "arm_mass_kg": 3.55,
         "tilt_deg": 15,
         "swivel_deg": 180,
-        "rotation_deg": 360
+        "rotation_deg": 360,
+        "height_from_tabletop_to_vesa_head_mm": [
+          207,
+          525
+        ],
+        "height_reference": "ARCTIC datasheet footnote: distance between tabletop and VESA head",
+        "landscape_nominal_display_edge_offsets_from_tabletop_mm": {
+          "top_edge": [
+            31.87,
+            349.87
+          ],
+          "bottom_edge": [
+            387.85,
+            705.85
+          ]
+        },
+        "installation_thickness_note": "Technical sheet: 20–55 mm clamp thickness. ARCTIC manual recommends tabletop thickness >20 mm; hollow/honeycomb tabletops may need reinforcement."
       },
       "observed_price_sek": 394,
       "sources": [
         "https://www.arctic.de/en/X1-3D"
       ],
-      "caveat": "The Dell monitor is within the 10kg and VESA limits. R90-700N tabletop thickness is not established, so clamp fit is conditional and not approved."
+      "caveat": "Dell S2725DC passes arm VESA and weight limits. Actual R90-700N thickness and clamp location relative to notch/frame are unknown; installation remains unverified."
     },
     "chair": {
       "model": "RH Mereo 300",
@@ -437,5 +458,6 @@
     "keep_open_workspace": true,
     "svc_a_svc_b_selected": false,
     "purchases_approved": false
-  }
+  },
+  "vertical_coordinate_status": "PARAMETRIC_LANDSCAPE_ONLY"
 }

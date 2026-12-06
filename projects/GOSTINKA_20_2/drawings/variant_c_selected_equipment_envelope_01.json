@@ -35,7 +35,16 @@
       55
     ],
     "actual_tabletop_thickness": "UNKNOWN",
-    "clamp_fit_confirmed": false
+    "clamp_fit_confirmed": false,
+    "height_from_tabletop_to_vesa_head_mm": [
+      207,
+      525
+    ],
+    "height_reference": "ARCTIC specification: distance between tabletop and VESA head",
+    "tabletop_clamp_manual_recommendation_mm": ">20",
+    "tabletop_thickness_condition": "TECH_SHEET_20_TO_55_MM; ACTUAL_R90_THICKNESS_UNKNOWN",
+    "clamp_location_relative_to_notch_and_frame": "UNKNOWN",
+    "height_envelope_report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md"
   },
   "pc_service_location": {
     "model": "Lenovo LOQ Tower 26L 91DF0095MW",
@@ -178,5 +187,54 @@
     "fridge_niche_fit_confirmed": false,
     "kitchen_appliance_layout_confirmed": false,
     "appliance_coordinates_assigned": false
+  },
+  "monitor_vertical_envelope": {
+    "monitor_model": "Dell S2725DC",
+    "orientation": "landscape",
+    "tilt_assumption": "neutral tilt; +/-15deg arm tilt not included",
+    "panel_dimensions_mm": [
+      611.34,
+      355.98,
+      58.87
+    ],
+    "mass_without_stand_kg": 4.62,
+    "vesa_pattern_mm": [
+      100,
+      100
+    ],
+    "vesa_center_to_top_edge_mm": 175.13,
+    "vesa_center_to_bottom_edge_derived_mm": 180.85,
+    "arm_vesa_head_height_above_tabletop_mm": [
+      207,
+      525
+    ],
+    "panel_top_edge_above_tabletop_mm": [
+      31.87,
+      349.87
+    ],
+    "panel_bottom_edge_above_tabletop_mm": [
+      387.85,
+      705.85
+    ],
+    "frame_height_reference_mm": [
+      635,
+      1285
+    ],
+    "frame_stroke_mm": 650,
+    "tabletop_thickness_symbol": "t",
+    "tabletop_thickness_actual_mm": null,
+    "overall_panel_swept_interval_above_floor_formula_mm": [
+      "666.87 + t",
+      "1990.85 + t"
+    ],
+    "global_possible_interval_for_t20_to55_mm": [
+      686.87,
+      2045.85
+    ],
+    "full_plan_sweep_calculable": false,
+    "vesa_horizontal_location_assigned": false,
+    "arm_clamp_location_assigned": false,
+    "portrait_rotation_included": false,
+    "tilt_range_included": false
   }
 }

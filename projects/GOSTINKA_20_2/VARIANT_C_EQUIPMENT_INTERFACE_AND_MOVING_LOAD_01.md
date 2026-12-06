@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
 title: "Интерфейсы оборудования и подвижная нагрузка SVC-A/SVC-B"
-status: "concept"
+status: "historical-preselection-snapshot"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "equipment", "interfaces", "lifting-frame"]
@@ -18,6 +18,7 @@ confidence: "high"
 
 **Дата:** 06.12.2026  
 **Идентификатор:** VARIANT-C-EQUIPMENT-INTERFACE-AND-MOVING-LOAD-01  
+**Статус после выбора моделей:** HISTORICAL_PRESELECTION_SNAPSHOT — исходное состояние ниже сохраняется для истории; актуальные выбранные модели и частичные массы находятся в VARIANT_C_EQUIPMENT_MODEL_MATRIX_01.md и VARIANT_C_SELECTED_EQUIPMENT_ENVELOPE_01.md.  
 **Статус:** CONCEPT_COMPARISON_ONLY · модели оборудования не выбраны  
 **База:** R90-700N / SVC-A / SVC-B  
 **Изменение apartment.yaml:** нет  
@@ -25,7 +26,7 @@ confidence: "high"
 
 ## 1. Результат в двух строках
 
-По имеющимся файлам **ни одна конкретная модель компьютера, монитора, ноутбука, роутера или UPS не выбрана**. Поэтому фактическая совместимость разъёмов, мощности и массы комплекта не может быть подтверждена.
+В момент подготовки этой ранней матрицы **модели компьютера, монитора, ноутбука и роутера ещё не были выбраны**. Это утверждение историческое и superseded выбором моделей 06.12.2026; актуальная совместимость по весу/VESA и частичные суммы приведены в VARIANT_C_EQUIPMENT_MODEL_MATRIX_01.md и VARIANT_C_SELECTED_EQUIPMENT_ENVELOPE_01.md. UPS по-прежнему не выбран.
 
 Разница SVC-A/SVC-B по подвижной нагрузке определена формулой: в SVC-B к массе движущегося комплекта добавляются системный блок, держатель и крепёж. Фактическое значение в килограммах неизвестно.
 

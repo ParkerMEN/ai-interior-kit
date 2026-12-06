@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">Dell S2725DC on ARCTIC X1-3D — vertical envelope</title>
+  <desc id="desc">Nominal landscape monitor vertical limits relative to the moving FlexiSpot tabletop. The diagram shows lower and upper desk positions and the resulting screen panel envelope. Tabletop thickness remains a parameter.</desc>
+  <rect width="1600" height="980" fill="#ffffff"/>
+  <text x="60" y="52" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#18212f">Dell S2725DC + ARCTIC X1-3D — вертикальная оболочка</text>
+  <text x="60" y="84" font-family="Arial,sans-serif" font-size="16" fill="#667085">E-01 · параметрический разрез · альбомная ориентация · нейтральный наклон · не монтажный чертёж</text>
+
+  <line x1="70" y1="780" x2="1530" y2="780" stroke="#344054" stroke-width="4"/>
+  <text x="70" y="812" font-family="Arial,sans-serif" font-size="15" fill="#667085">Пол z=0</text>
+
+  <g font-family="Arial,sans-serif">
+    <text x="130" y="150" font-size="22" font-weight="700" fill="#253041">НИЖНЕЕ ПОЛОЖЕНИЕ СТОЛА</text>
+    <text x="130" y="179" font-size="16" fill="#667085">Рама z=635 мм · столешница z=635+t</text>
+    <line x1="125" y1="598" x2="630" y2="598" stroke="#475467" stroke-width="8"/>
+    <text x="130" y="574" font-size="15" fill="#475467">Верх столешницы (пример t=20): z=655 мм</text>
+    <rect x="250" y="508" width="230" height="90" fill="#dbeafe" stroke="#4778a8" stroke-width="4"/>
+    <text x="365" y="545" text-anchor="middle" font-size="17" font-weight="700" fill="#25476a">Панель</text>
+    <text x="365" y="569" text-anchor="middle" font-size="14" fill="#25476a">355,98 мм</text>
+    <line x1="365" y1="540" x2="365" y2="443" stroke="#8a5a18" stroke-width="4"/>
+    <circle cx="365" cy="443" r="8" fill="#8a5a18"/>
+    <text x="380" y="435" font-size="14" fill="#8a5a18">VESA-head</text>
+    <text x="380" y="456" font-size="13" fill="#8a5a18">h=207 мм</text>
+    <line x1="505" y1="598" x2="505" y2="508" stroke="#4778a8" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="520" y="552" font-size="14" fill="#4778a8">31,87 мм</text>
+    <text x="520" y="575" font-size="14" fill="#4778a8">над столом</text>
+    <text x="130" y="660" font-size="15" fill="#344054">Z верхней кромки = 666,87+t</text>
+    <text x="130" y="685" font-size="15" fill="#344054">Z нижней кромки = 1022,85+t</text>
+
+    <text x="850" y="150" font-size="22" font-weight="700" fill="#253041">ВЕРХНЕЕ ПОЛОЖЕНИЕ СТОЛА</text>
+    <text x="850" y="179" font-size="16" fill="#667085">Рама z=1285 мм · столешница z=1285+t</text>
+    <line x1="835" y1="418" x2="1340" y2="418" stroke="#475467" stroke-width="8"/>
+    <text x="840" y="393" font-size="15" fill="#475467">Верх столешницы (пример t=20): z=1305 мм</text>
+    <rect x="960" y="236" width="230" height="90" fill="#dbeafe" stroke="#4778a8" stroke-width="4"/>
+    <text x="1075" y="273" text-anchor="middle" font-size="17" font-weight="700" fill="#25476a">Панель</text>
+    <text x="1075" y="297" text-anchor="middle" font-size="14" fill="#25476a">355,98 мм</text>
+    <line x1="1075" y1="281" x2="1075" y2="178" stroke="#8a5a18" stroke-width="4"/>
+    <circle cx="1075" cy="178" r="8" fill="#8a5a18"/>
+    <text x="1092" y="170" font-size="14" fill="#8a5a18">VESA-head</text>
+    <text x="1092" y="191" font-size="13" fill="#8a5a18">h=525 мм</text>
+    <text x="840" y="470" font-size="15" fill="#344054">Z верхней кромки = 1634,87+t</text>
+    <text x="840" y="495" font-size="15" fill="#344054">Z нижней кромки = 1990,85+t</text>
+  </g>
+
+  <rect x="70" y="855" width="1460" height="1" fill="#d0d5dd"/>
+  <g font-family="Arial,sans-serif" fill="#344054">
+    <text x="70" y="886" font-size="17" font-weight="700">Сводный вертикальный интервал панели</text>
+    <text x="70" y="916" font-size="16">Z = [666,87+t ; 1990,85+t] мм от пола, t — неизвестная фактическая толщина столешницы.</text>
+    <text x="70" y="944" font-size="14">Пример на схеме: t=20 мм только для визуального масштаба, не назначенная толщина. Не включены наклон ±15°, портретный разворот, горизонтальный вылет и arm-link sweep.</text>
+    <text x="70" y="968" font-size="14">Зажим X1-3D: 20–55 мм по спецификации; руководство рекомендует столешницу толщиной более 20 мм. Координата зажима не задана.</text>
+  </g>
+</svg>
