@@ -1603,8 +1603,8 @@
       "exercise_pad_overlap_m2": 0.7503,
       "L02_desk_body_overlap_m2": 0
     },
-    "status": "OWNER_ACCEPTS_SINGLE_GUEST_MATTRESS; PLACEMENT_UNRESOLVED",
-    "owner_approved_exact_position": false,
+    "status": "OWNER_ACCEPTS_SINGLE_GUEST_MATTRESS; CONCEPT_LAYOUT_OWNER_APPROVED; TECHNICAL_DETAILS_UNVERIFIED",
+    "owner_approved_exact_position": true,
     "source_model_changed": false,
     "purchase_approved": false,
     "installation_approved": false,
@@ -1651,7 +1651,7 @@
       "decision_id": "DEC-G20-GUEST-003"
     },
     "night_mode_layout_candidate": {
-      "status": "GEOMETRIC_NIGHT_MODE_CANDIDATE_OWNER_APPROVAL_PENDING",
+      "status": "OWNER_APPROVED_CONCEPT_LAYOUT",
       "fixed_folded_arctic_rect_local_mm": [
         0,
         910,
@@ -1727,7 +1727,7 @@
         "note": "Based on provisional BATH-02 fixture envelopes and entry reserve, not actual selected sanitary products."
       },
       "sofa_anchor_shift_from_previous_day_reference_mm": 420,
-      "owner_approved_exact_position": false,
+      "owner_approved_exact_position": true,
       "source_model_changed": false,
       "purchase_approved": false,
       "installation_approved": false,
@@ -1738,11 +1738,46 @@
         "chair_overlap_is_accepted_temporary_operation": true,
         "L02_desk_body_overlap_m2": 0,
         "open_sofa_to_L02_desk_horizontal_gap_mm": 440,
-        "gap_interpretation": "FINAL_RECTANGLE_GAP_ONLY; NOT_VERIFIED_AS_WALKWAY_OR_ERGONOMIC_WORKSPACE_ACCESS",
+        "gap_interpretation": "OWNER_ACCEPTED_AS_COMPACT_FINAL_RECTANGLE_GAP; NOT_A_VALIDATED_WALKWAY_OR_ERGONOMIC_WORKSPACE_ACCESS",
         "Arctic_mechanism_swept_path": "UNVERIFIED",
         "desk_reposition_required_by_final_rectangles": false,
-        "exact_anchor_approval_pending": true
+        "exact_anchor_approval_pending": false,
+        "owner_accepted_compact_gap_mm": 440
+      },
+      "exact_anchor_approval_pending": false,
+      "owner_approval": {
+        "decision_id": "DEC-G20-GUEST-004",
+        "date": "2026-12-06",
+        "scope": "Conceptual layout coordinates and compact night-mode arrangement",
+        "approved_folded_arctic_rect_local_mm": [
+          0,
+          910,
+          770,
+          2310
+        ],
+        "approved_open_arctic_rect_local_mm": [
+          0,
+          910,
+          2100,
+          2310
+        ],
+        "approved_guest_mattress_rect_local_mm": [
+          0,
+          2390,
+          1850,
+          3150
+        ],
+        "accepted_80mm_clearances": [
+          "between_open_sofa_and_guest_mattress",
+          "open_sofa_to_D_ROOM_swing_sector",
+          "guest_mattress_to_south_wall"
+        ],
+        "later_adjustments_allowed": true,
+        "chair_moved_before_unfolding": true,
+        "desk_reposition_required": false,
+        "owner_note": "The compact arrangement is acceptable; 80 mm clearances are sufficient at this stage and may be adjusted later."
       }
-    }
+    },
+    "owner_approval_decision_id": "DEC-G20-GUEST-004"
   }
 }
