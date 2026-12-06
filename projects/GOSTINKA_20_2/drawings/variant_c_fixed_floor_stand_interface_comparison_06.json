@@ -43,7 +43,7 @@
         510
       ],
       "third_axis_product_dimension_mm": 113,
-      "third_axis_datum": "NOT_EXPLICITLY_DEFINED_IN_OFFICIAL_PRODUCT_CARD",
+      "third_axis_datum": "NOT_EXPLAINED_BY_MANUFACTURER; do not treat 66 or 113 as confirmed floor-to-case installed height",
       "load_limit_kg": 25,
       "product_mass_kg": 2.32,
       "wheel_count": 4,
@@ -64,7 +64,11 @@
       "caster_swivel_envelope": "UNVERIFIED",
       "full_installed_height": "UNVERIFIED",
       "purchase_approved": false,
-      "installation_approved": false
+      "installation_approved": false,
+      "official_specification_pdf": "https://www.tooq.com/product_pdf.php?id=1764",
+      "official_presentation_pdf": "https://tooq.com/repository/products_drivers/UMCS0024-B_PRESENTACION_PDF-ES.pdf",
+      "published_third_axis_without_wheels_mm": 113,
+      "published_third_axis_with_wheels_mm": 66
     },
     {
       "model": "Techly ICA-CS61",
@@ -117,7 +121,8 @@
       "full_installed_height": "UNVERIFIED",
       "purchase_approved": false,
       "installation_approved": false,
-      "top_surface_port_clearance": "UNVERIFIED: Lenovo PSREF lists top USB-A, USB-C and audio ports; pad coordinates and dimensions are not published, so no overlap can be confirmed or ruled out."
+      "top_surface_port_clearance": "UNVERIFIED: Lenovo PSREF lists top USB-A, USB-C and audio ports; pad coordinates and dimensions are not published, so no overlap can be confirmed or ruled out.",
+      "width_documentation_conflict_id": "CON-G20-007"
     }
   ],
   "comparative_summary": {
@@ -142,7 +147,8 @@
     "flexispot_e7_full_650mm_collision": "UNVERIFIED",
     "techly_floor_pad_contact_on_pc_top": "UNVERIFIED",
     "techly_pad_clearance_from_lenovo_top_ports": "UNVERIFIED",
-    "techly_under_desk_bottom_pad_instructions": "SEPARATE_CONFIGURATION_NOT_APPLICABLE_TO_SVC_A_F_FLOOR_SETUP"
+    "techly_under_desk_bottom_pad_instructions": "SEPARATE_CONFIGURATION_NOT_APPLICABLE_TO_SVC_A_F_FLOOR_SETUP",
+    "techly_width_documentation_conflict": "OPEN_CONFLICT_CON-G20-007; 205mm PC fits both stated ranges, 7mm margin to manual-cover upper limit"
   },
   "decision": {
     "shortlist": [
@@ -154,15 +160,16 @@
     "purchase_approved": false,
     "installation_approved": false,
     "svc_a_f_coordinate_assigned": false,
-    "next_step": "Keep two candidates at equal status; do not extend search or claim physical fit without evidence."
+    "next_step": "Continue technical gate review with both equal candidates; do not claim physical FIT/PASS without evidence.",
+    "owner_decision_id": "DEC-G20-PC-STAND-001",
+    "owner_disposition": "RETAIN_BOTH_EQUAL_CONDITIONAL"
   },
   "protected_files_unchanged": [
     "projects/GOSTINKA_20_2/apartment.yaml",
     "projects/GOSTINKA_20_2/drawings/geometry_check.json",
     "projects/GOSTINKA_20_2/drawings/variant_c_moving_pc_holder_vertical_envelope_01.json",
     "registers/requirements.csv",
-    "registers/decisions.csv",
-    "registers/conflicts.csv"
+    "registers/decisions.csv"
   ],
   "ups_scope_status": "CANCELLED_BY_OWNER",
   "sources": [
@@ -171,6 +178,8 @@
     "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
     "https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html",
     "https://www.techly.com/amfilerating/file/download/file_id/10326/",
-    "https://www.techly.com/amfilerating/file/download/file_id/14880/"
+    "https://www.techly.com/amfilerating/file/download/file_id/14880/",
+    "https://www.tooq.com/product_pdf.php?id=1764",
+    "https://tooq.com/repository/products_drivers/UMCS0024-B_PRESENTACION_PDF-ES.pdf"
   ]
 }
