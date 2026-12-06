@@ -42,12 +42,19 @@
     "horizontal_or_vertical_installation": true,
     "under_desk": true,
     "fixing_method": "8 screws to underside of tabletop; 4 protective strips; adjustable straps/chain tensioners",
-    "holder_mass_kg": "NOT_PUBLISHED_IN_ACCESSED_PRODUCT_SHEET",
+    "holder_mass_kg": "NOT_PUBLISHED_IN_MANUFACTURER_PRODUCT_SHEET",
     "warranty_years": 5,
     "sources": [
       "https://www.neomounts.com/_clientfiles/productsheets/en/CPU-D025BLACK.pdf",
       "https://www.neomounts.com/_clientfiles/PDF/Manuals/CPU-D025BLACK_Nmanual.pdf",
       "https://www.neomounts.com/_clientfiles/PDF/Line%20drawings/CPU-D025BLACK_linedrawing.pdf"
+    ],
+    "holder_mass_kg_secondary_retailer_catalogs": 1.07,
+    "holder_mass_secondary_source_class": "SECONDARY_RETAILER_DATA_NOT_MANUFACTURER_SPECIFICATION",
+    "holder_mass_secondary_sources": [
+      "https://www.fuse.systems/product/detail/CPU-D025BLACK",
+      "https://www.ox.ee/en/product/1718299",
+      "https://cdon.se/produkt/neomounts-cpu-d025black-cpu-hallare-bordsmonterad-cpu-hallare-svart-2317b72b984c524f/"
     ]
   },
   "numeric_screen": {
@@ -158,7 +165,14 @@
     "full_moving_mass_calculated": false,
     "center_of_mass_calculated": false,
     "off_centre_moment_calculated": false,
-    "dynamic_lift_check": false
+    "dynamic_lift_check": false,
+    "holder_mass_secondary_retailer_catalog_kg": 1.07,
+    "svc_b_known_partial_mass_with_retailer_holder_kg_approx": 21.08,
+    "mass_total_excludes": [
+      "holder fasteners",
+      "cable mass and cable drag",
+      "unlisted moving peripherals and accessories"
+    ]
   },
   "status_flags": {
     "published_dimension_ranges_numeric_screen": "PASS_PRELIMINARY_ONLY",
