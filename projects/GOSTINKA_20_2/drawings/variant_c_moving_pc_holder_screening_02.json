@@ -63,10 +63,26 @@
           404.5,
           437.1
         ],
-        "range_axes_mapping": "NOT_FULLY_MAPPED_TO_THE_THREE_CASE_AXES",
-        "dimensional_fit": "POTENTIAL_ONLY_NOT_CONFIRMED"
+        "range_axes_mapping": "Manufacturer says width and depth are adjustable and publishes 80-700mm width-range; height is 30-600mm. Exact case contact and axis mapping still require a physical static mock-up.",
+        "dimensional_fit": "NUMERIC_RANGE_SCREEN_PASS_ONLY_NOT_PHYSICAL_FIT",
+        "pc_width_mm": 205,
+        "pc_depth_mm": 404.5,
+        "pc_height_mm": 437.1,
+        "width_and_depth_adjustment_range_mm": [
+          80,
+          700
+        ],
+        "height_adjustment_range_mm": [
+          30,
+          600
+        ],
+        "width_inside_numeric_range": true,
+        "depth_inside_numeric_range": true,
+        "height_inside_numeric_range": true,
+        "nominal_load_utilization_percent": 52.5,
+        "nominal_difference_to_max_load_kg": 9.5
       },
-      "role": "FIRST_PRIORITY_FOR_STATIC_FIT_SCREENING_ONLY",
+      "role": "FIRST_PRIORITY_CANDIDATE_NUMERICALLY_SCREENED_INSTALL_AND_DYNAMIC_FIT_UNVERIFIED",
       "sources": [
         "https://www.neomounts.com/sectors/gaming/pc-mounts/neomounts-cpu-d025black-cpu-holder-max-20-kg-universal/",
         "https://www.neomounts.com/_clientfiles/productsheets/EN/CPU-D025BLACK.pdf",
@@ -256,5 +272,8 @@
   ],
   "static_plan_test_ref": "VARIANT_C_H01_CPU_D025_STATIC_FIT_TEST_01.md",
   "static_plan_test_status": "MOUNT_FRAME_BBOX_INSIDE_DESK_POLYGON_ONLY",
-  "static_plan_test_caveat": "Does not confirm case-to-holder contact, screw positions, tabletop attachment, vertical clearance, knee clearance, frame interference or dynamic off-centre moment."
+  "static_plan_test_caveat": "Does not confirm case-to-holder contact, screw positions, tabletop attachment, vertical clearance, knee clearance, frame interference or dynamic off-centre moment.",
+  "corrected_review_ref": "VARIANT_C_H01_CPU_D025_COMPATIBILITY_REVIEW_02.md",
+  "old_static_plan_test_ref_status": "SUPERSEDED_AS_PROOF_OF_CASE_FIT",
+  "old_static_plan_test_correction": "Do not use the former 44.5mm overhang inference derived by comparing case depth 404.5mm to local 360mm frame-member dimension."
 }
