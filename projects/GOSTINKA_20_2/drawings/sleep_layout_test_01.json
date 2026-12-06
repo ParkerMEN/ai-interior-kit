@@ -144,7 +144,7 @@
     "sport": "Sports zone is not considered available during guest-night mode.",
     "storage": "Mattress is assumed deflated and stored inside during daytime; storage location and volume not yet assigned."
   },
-  "conclusion": "The original SLEEP-01 G1-G3 guest-only kitchen overlap figures undercount total obstruction because the main open sofa also overlaps 0.429 m2 of the kitchen operating strip. Combined sleeping surfaces block 69.86-78.19% of that strip. Manufacturer-backed guest airbed dimensions are 1910x1370, 1980x1370 and 2030x1520 mm. Hovden Arctic 140 is the most compact verified daytime sofa envelope (1400x770) with a 1400x2000 pocket-spring mattress and 2100 mm unfolded depth. Its folded day envelope can fit a west-wall position alongside L-02, but 10 mm grid search finds no simultaneous night placement with a real double airbed while L-02 remains fixed. In the alternate SLEEP-01 desk location a night pair exists with 470 mm aisle, but combined kitchen-strip blockage is 72.03% and the fixed chair zone is blocked even with the sofa folded. CON-G20-003 remains open; no sofa or guest mattress is selected.",
+  "conclusion": "The owner identifies Hovden Arctic 140 as the preferred dimensional reference for further layout coordination, primarily because of its compact folded footprint (1400x770 mm). Its sleeping surface is 1400x2000 mm and unfolded depth is 2100 mm. This is not purchase or installation approval and no FIT/PASS is assigned. Existing searches show no simultaneous night placement with a real double airbed while L-02 remains fixed. CON-G20-003 remains open.",
   "workstation_configuration": {
     "sleep_test_desk_rect_local_mm": [
       0,
@@ -702,7 +702,7 @@
         "sources": [
           "https://hovdenmobel.no/produkt/arctic-140-liten-sovesofa-med-stor-seng/"
         ],
-        "status": "REFERENCE_ONLY_NOT_SELECTED"
+        "status": "OWNER_PREFERRED_REFERENCE_FOR_LAYOUT"
       },
       {
         "id": "KARUP_ROOTS_140",
@@ -837,7 +837,9 @@
       "INNOVATION_CUBED_140_WOOD": 30.96,
       "HOVDEN_BEDINSIDE_140_TACKSKIVA": 23.23
     },
-    "core_observation": "Arctic's 1400x770 mm day footprint is substantially smaller, but its 1400x2100 mm unfolded envelope is 2.94 m2, about 1.07% larger than Juby's 2.9088 m2. The benefit is daytime floor recovery, not a smaller night footprint."
+    "core_observation": "Arctic's 1400x770 mm day footprint is substantially smaller, but its 1400x2100 mm unfolded envelope is 2.94 m2, about 1.07% larger than Juby's 2.9088 m2. The benefit is daytime floor recovery, not a smaller night footprint.",
+    "owner_preferred_model": "HOVDEN_ARCTIC_140",
+    "further_broad_comparison_requested": false
   },
   "l02_arctic_day_position": {
     "status": "DAY_FOOTPRINT_SCREEN_ONLY",
@@ -1005,5 +1007,31 @@
     "juby_combined_bestway_67002_overlap_m2": 1.5039,
     "juby_combined_bestway_67002_overlap_percent": 69.63,
     "status": "CORRECTED_IN_THIS_REVISION"
+  },
+  "owner_focus": {
+    "checked_on": "2026-12-06",
+    "preferred_layout_reference_model": "HOVDEN_ARCTIC_140",
+    "owner_direction": "Главный критерий — небольшой занимаемый footprint в собранном виде; не углубляться в сравнительное изучение конструкции и большого числа диванов.",
+    "planning_dimensions_mm": {
+      "folded_outer_envelope": [
+        1400,
+        770
+      ],
+      "sleeping_surface": [
+        1400,
+        2000
+      ],
+      "unfolded_depth": 2100
+    },
+    "next_scope": [
+      "Use Arctic 140 as the single working sofa-bed reference for further layout coordination.",
+      "Check the folded 1400x770 mm footprint and its relation to the fixed L-02 workspace.",
+      "Use the 1400x2000 mm sleeping surface and 2100 mm unfolded depth only as needed for guest-night coordination.",
+      "Do not continue broad sofa-market comparison or deep mechanism/material research unless a concrete layout issue requires it."
+    ],
+    "purchase_approved": false,
+    "installation_approved": false,
+    "fit_pass_assigned": false,
+    "owner_preferred_for_layout": true
   }
 }
