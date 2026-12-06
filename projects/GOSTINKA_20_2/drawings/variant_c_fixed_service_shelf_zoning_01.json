@@ -178,8 +178,15 @@
     "no_possible_location_claimed": false
   },
   "next_steps": [
-    "Create a location-neutral cable topology diagram for SVC-A and SVC-B; distinguish fixed and moving cable segments.",
-    "Do not assign cable lengths, bend radii, or shelf coordinates without selected equipment dimensions and connection coordinates.",
+    "Use the cable topology report to compare SVC-A and SVC-B without assuming a winner.",
+    "Do not assign a fixed shelf or cable route until equipment dimensions and connection coordinates are available.",
     "Do not count the 640x200 mm south-end remainder twice for a PC holder and fixed service shelf."
-  ]
+  ],
+  "follow_up_cable_topology": {
+    "report": "VARIANT_C_CABLE_TOPOLOGY_01.md",
+    "json": "drawings/variant_c_cable_topology_01.json",
+    "svg": "drawings/КАБЕЛЬНАЯ_ТОПОЛОГИЯ_SVC_A_SVC_B_TEST_01.svg",
+    "fixed_shelf_location_assigned": false,
+    "cable_routes_assigned": false
+  }
 }
