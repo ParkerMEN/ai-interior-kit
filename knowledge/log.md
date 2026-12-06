@@ -307,3 +307,14 @@ confidence: "high"
 - Общая зона взаимодействия подтверждена, но конкретные пересечения крепежа и профилей не доказаны; координатная карта совместного монтажа отсутствует.
 - Материал/толщина R90-700N, длина винтов, отверстия относительно профилей/выреза/кабельного канала остаются UNVERIFIED. Новые размерные чертежи и письменные подтверждения не запрашивались.
 - CPU-D025BLACK остаётся только числовым кандидатом; покупка, сверление, монтаж и SVC-B/H-01 не утверждены. apartment.yaml, геометрия, координаты и CSV-реестры не менялись.
+
+
+## 2026-12-06 · альтернативные зажимные держатели ПК для H-01
+
+- Созданы VARIANT_C_H01_CLAMP_ALTERNATIVES_SCREENING_01.md и drawings/variant_c_h01_clamp_alternatives_screening_01.json.
+- Arozzi Arena PC Mount — приоритетный conditional candidate: корпус Lenovo проходит опубликованные диапазоны ширины 110–285мм, высоты 345–555мм и массы до30кг; сам держатель весит3кг. PC clamp attaches directly to desk leg, but E7-Pro-EUV3 column fit, contact profile, telescope segment and 650mm travel remain UNVERIFIED.
+- Partial moving SVC-B mass arithmetic with Arozzi mount: 20,01+3,00=23,01кг, still excluding fasteners/cables and not a total-load or moment calculation.
+- VIVO MOUNT-PCLC1 is retained as reserve; manual desk-leg range10–85мм and alternate side-bracket widths include205мм. Earlier page-only 6,88мм width margin is clarified, not a disqualifier. Actual E7 leg section and Swedish supply unknown.
+- Mount-It! MI-7159 is an edge-clamp reserve with 15–60мм tabletop limit; actual R90-700N thickness and edge clearance unknown, manufacturer page showed out of stock.
+- VIVO MOUNT-PC01C excluded: width limit198,12mm and mass limit≈9,98kg are both below Lenovo 205mm /≈10,5kg.
+- HANDOFF section41 corrected and marked historical/superseded for the withdrawn 360×280mm /44,5mm interpretation. No purchase/installation approval; apartment.yaml, geometry, H-01 coordinates and CSV registries unchanged.
