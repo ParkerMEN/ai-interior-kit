@@ -441,10 +441,10 @@
     "ceiling_light_fixture_geometry": "NOT_PRESENT_IN_E01_MODEL"
   },
   "next_checks": [
-    "For ESMART EXM 45, use only existing public material to see whether mounting bracket projection or bracket spacing beyond the 1370-mm casing is documented; if not, keep body-only fit as conditional and do not request new manufacturer drawings or written confirmation.",
-    "Establish the exact horizontal datum of the 1000-mm image relative to the 1370-mm casing from the public product drawing/manual if visible; otherwise leave image Y span explicitly unassigned and keep centred placement illustrative only.",
-    "Check whether the intended projector model (not yet selected) keeps its USB output powered in the required standby/active states and supports EST-230 trigger behavior; do not assume.",
-    "Separate projector-on/off screen synchronization via EST-230 from independent app/smart-home scene control required by REQ-G20-AUTO-001; verify whether any published compatible ESMART gateway/API exists before treating that requirement as met.",
+    "Public EXM product/manual materials checked in this review do not publish bracket projection, bracket spacing, or exact horizontal image-to-casing datum; keep the 1370-mm housing result as conditional body-only geometry and mounting envelope UNVERIFIED. Do not request additional drawings or manufacturer letters.",
+    "For EST-230, check USB power/standby behaviour only against the manual of a future selected projector; no projector model is currently selected and no universal USB standby assumption is allowed.",
+    "Treat Home Assistant + Broadlink RF as a plausible but unvalidated app/scene route: the ESMART RC103-RF is listed at 433.92 MHz and HA documents RF learning/transmission for RM4 Pro, but actual EXM codes, reliable replay and end-to-end automation remain untested.",
+    "Keep RM5 Plus distinct from RM plus/RM4 Pro: one forum user reported EXM control via RM5 Plus, but HA's published RF-transmitter model list does not include RM5 Plus.",
     "Treat EXM product stock as unknown due contradictory availability labels; no purchase decision.",
     "Do not change approved Arctic anchor, choose L02/R90, assign mounting or electrical coordinates, or claim FIT/PASS."
   ],
@@ -761,7 +761,7 @@
     ],
     "requirement_relationship": {
       "REQ-G20-PROJ-001": "Screen opposite sofa remains mandatory; no size/model approved.",
-      "REQ-G20-AUTO-001": "Smart control of screen is a should-level requirement; manual BPS50 does not motorize, and EPS60 smart-home interface is unverified.",
+      "REQ-G20-AUTO-001": "Smart screen control remains open. EST-230 provides projector USB power-state synchronization only. A possible app/scene path via ESMART RC103-RF (433.92 MHz) + Home Assistant Broadlink RF on RM4 Pro (431-438 MHz) was identified, but exact EXM RF code learning/replay and stable automation have not been tested; no model selected.",
       "REQ-G20-LIGHT-002": "No product result changes blackout or lighting coordination requirements."
     },
     "conclusion": "ESMART Economy EXM 45-inch 16:9 (1000x560 mm image, 1370x88x88 mm casing) is the clearest currently documented small motorized candidate by casing width: the 1370-mm body leaves 180 mm in the 1550-mm W-EAST body-only band. It is not a mounting FIT: bracket projection, wall substrate and image-to-case datum remain unknown. EST-230 synchronizes the EXM screen with projector USB power but does not prove direct app or smart-home scene control. Macada Compact Home Cinema has a 1600-mm minimum 16:9 image and about 1730-1790-mm casing, so it is too wide for W-EAST. SPACE Standard remains unresolved because its total casing length is not published.",
@@ -991,7 +991,10 @@
         "projector_trigger_out_required": false,
         "direct_smartphone_or_home_automation_api_verified": false,
         "smart_home_control_status": "PROJECTOR_POWER_SYNCHRONIZATION_ONLY; APP_OR_SCENE_CONTROL_NOT_VERIFIED",
-        "source_url": "https://esmart.de/products/esmart_est-230_professional_leinwand-funktrigger_fur_esmart_mimoto_-_tatenso_-_xts_-_exm_leinwand"
+        "source_url": "https://esmart.de/products/esmart_est-230_professional_leinwand-funktrigger_fur_esmart_mimoto_-_tatenso_-_xts_-_exm_leinwand",
+        "projector_model_selected": false,
+        "projector_usb_standby_power_behavior_verified": false,
+        "note": "EST-230 performs projector USB-power-state synchronization. Compatibility with the future projector's USB standby/on behaviour is not verified because no projector model is selected."
       },
       "availability_status": "UNVERIFIED_CONFLICTING_PAGE_LABELS",
       "availability_note": "The manufacturer product page simultaneously displayed Ausverkauft and Sofort versandfertig / 1–3 Tage; current stock not established.",
@@ -999,7 +1002,47 @@
       "manufacturer_product_url": "https://esmart.de/products/esmart-economy-exm-motor-leinwand",
       "manual_page_6_url": "https://www.manualslib.de/manual/1398252/Esmart-Economy-Exm.html?page=6",
       "manual_page_7_url": "https://www.manualslib.de/manual/1398252/Esmart-Economy-Exm.html?page=7",
-      "sources_note": "Manufacturer product page and manufacturer-described EST-230 accessory; manual accessed via ManualsLib mirror."
+      "sources_note": "Manufacturer product page and manufacturer-described EST-230 accessory; manual accessed via ManualsLib mirror.",
+      "smart_home_rf_control": {
+        "manufacturer_remote": {
+          "model": "ESMART RC103-RF",
+          "frequency_mhz": 433.92,
+          "compatible_with": "ESMART Economy EXM",
+          "manufacturer_source_url": "https://esmart.de/products/esmart_economy_exm_fernbedienung_rc103-rf_funk"
+        },
+        "home_assistant_broadlink": {
+          "official_integration_url": "https://www.home-assistant.io/integrations/broadlink/",
+          "rf_transmitter_models_listed": [
+            "RM pro",
+            "RM pro+",
+            "RM plus",
+            "RM4 pro",
+            "RM4C pro"
+          ],
+          "rm4_pro_rf_band_mhz": [
+            431,
+            438
+          ],
+          "exm_remote_frequency_within_rm4_pro_band": true,
+          "rf_learn_command_documented": true,
+          "rf_send_command_documented": true,
+          "exact_exm_rf_codes_learned_or_replayed_in_this_review": false,
+          "stable_end_to_end_automation_tested": false
+        },
+        "model_distinction": {
+          "rm5_plus": "Mentioned in the Home Assistant Broadlink integration's device list but not in its published RF-transmitter-capable model list. Do not equate it with RM plus or RM4 pro.",
+          "rm5_plus_community_report": "A single EXM owner report says their screen was controlled via Broadlink RM5 Plus; anecdotal only and not a manufacturer compatibility statement."
+        },
+        "community_report": {
+          "date": "2025-05-26",
+          "source_url": "https://community.home-assistant.io/t/finding-correct-rf-signal-to-transmit/894883",
+          "product_named": "ESMART Economy EXM",
+          "report": "User reported control via Broadlink RM5 Plus and difficulty obtaining stable RF codes through ESPHome.",
+          "evidence_level": "SINGLE_USER_REPORT_NOT_INDEPENDENTLY_REPRODUCED"
+        },
+        "status": "TECHNICALLY_PLAUSIBLE_REQUIRES_MODEL_AND_RF_CODE_VALIDATION",
+        "conclusion": "A Home Assistant + RF-capable Broadlink route is plausible because the manufacturer's EXM remote is 433.92 MHz and Home Assistant documents RF learning/transmission on RM4 Pro with a 431-438 MHz band. Frequency overlap does not establish protocol/code compatibility or reliable replay. No native ESMART Home Assistant integration, proprietary app gateway/API, or actual end-to-end automation was verified."
+      }
     },
     "esmart_size_comparison": [
       {
