@@ -219,5 +219,15 @@
     "schematic_diagrams_to_be_scaled_or_dimensioned": false,
     "compatibility_with_60x350_notch_confirmed": false,
     "note": "The remaining evidence limitation is accepted for this concept stage. This does not imply compatibility or incompatibility."
+  },
+  "follow_up_interface_and_moving_load": {
+    "report": "VARIANT_C_EQUIPMENT_INTERFACE_AND_MOVING_LOAD_01.md",
+    "json": "drawings/variant_c_equipment_interface_and_moving_load_01.json",
+    "svg": "drawings/ИНТЕРФЕЙСЫ_И_ПОДВИЖНАЯ_НАГРУЗКА_SVC_TEST_01.svg",
+    "exact_device_models_selected": false,
+    "actual_moving_load_calculated": false,
+    "off_centre_svc_b_load_verified": false,
+    "additional_dimensioned_drawings_requested": false,
+    "written_manufacturer_confirmation_requested": false
   }
 }
