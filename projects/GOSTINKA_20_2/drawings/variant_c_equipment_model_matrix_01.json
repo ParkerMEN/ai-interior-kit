@@ -401,7 +401,7 @@
     "ups": {
       "model": null,
       "status": "NOT_SELECTED",
-      "reason": "No candidate currently confirms both the 15 minute minimum and 2 hour upper target at an established PC + router load.",
+      "reason": "No UPS selected: workload scenarios and candidate runtime evidence are documented, but actual PC/router AC load and the exact PSU option for SKU 91DF0095MW are not established. Continue screening against a grounded operating-load profile and exact manufacturer runtime curve.",
       "screening_report": "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
       "screening_json": "drawings/variant_c_ups_load_and_runtime_screening_01.json",
       "candidate_status": "NO_MODEL_SELECTED",
@@ -411,7 +411,10 @@
           "status": "FURTHER_SCREENING_ONLY",
           "output_w": 1000,
           "half_load_runtime_min": 9.7,
-          "full_load_runtime_min": 2.6
+          "full_load_runtime_min": 2.6,
+          "compatible_ebm_listed": "NOT_STATED_ON_MANUFACTURER_PRODUCT_PAGE",
+          "runtime_half_load_min": 9.7,
+          "runtime_full_load_min": 2.6
         },
         {
           "model": "Eaton 5P1550I",
