@@ -195,7 +195,8 @@
       "risks": [
         "130mm kitchen gap outside edge",
         "clamp body and adjustment access projection unknown"
-      ]
+      ],
+      "priority": "RESERVE_CANDIDATE"
     },
     {
       "id": "P-W1",
@@ -213,7 +214,8 @@
       "risks": [
         "chair approach zone touches edge",
         "clamp/handle/knee and seat clearance unverified"
-      ]
+      ],
+      "priority": "PRIORITY_FOR_NEXT_CHECK_NOT_APPROVED"
     },
     {
       "id": "P-S1",
@@ -231,7 +233,8 @@
       "risks": [
         "B-SOUTH begins at edge",
         "balcony door swing and arm overhang unverified"
-      ]
+      ],
+      "priority": "RESERVE_CANDIDATE"
     }
   ],
   "excluded_edges": [
@@ -295,18 +298,39 @@
     "approved_mount_point": null,
     "ws_east_01_position_found": false,
     "svc_a_selected": false,
-    "svc_b_selected": false
+    "svc_b_selected": false,
+    "preferred_candidate_for_next_check": "P-W1"
   },
   "next_steps": [
-    "Compare candidate points using only known adjacent zones and existing project geometry.",
-    "Do not infer clamp footprint or exact reach from schematic drawings.",
-    "Keep any clamp axis offset from the edge unknown.",
-    "Do not assign mounting coordinates in apartment.yaml.",
-    "Do not request new measurements, dimensioned CAD drawings, or written manufacturer confirmation."
+    "Continue conceptual orientation check with P-W1 as priority; no mount is approved.",
+    "Keep P-N1 and P-S1 as reserve candidates until reach and collision evidence exists.",
+    "Do not infer clamp axis or full reach from schematic drawings.",
+    "Do not change apartment.yaml or CSV registers."
   ],
   "sources": [
     "projects/GOSTINKA_20_2/VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md",
     "projects/GOSTINKA_20_2/VARIANT_C_DESK_ELEVATION_TEST_02.md",
     "projects/GOSTINKA_20_2/VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md"
-  ]
+  ],
+  "frontage_alignment": {
+    "y_frontage_range_mm": [
+      1630,
+      3030
+    ],
+    "y_midline_mm": 2330,
+    "candidate_abs_y_offsets_from_midline_mm": {
+      "P_N1": 700,
+      "P_W1": 175,
+      "P_S1": 700
+    },
+    "monitor_width_mm": 611.34,
+    "assumed_monitor_center_y_mm": 2330,
+    "monitor_width_only_y_span_mm": [
+      2024.33,
+      2635.67
+    ],
+    "monitor_center_x_mm": null,
+    "note": "Frontage alignment only; not reach, clamp fit, or full monitor position."
+  },
+  "preferred_candidate_for_next_check": "P-W1"
 }

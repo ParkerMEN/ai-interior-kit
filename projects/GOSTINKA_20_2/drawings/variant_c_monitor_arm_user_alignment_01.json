@@ -1,0 +1,171 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-MONITOR-ARM-USER-ALIGNMENT-01",
+  "date": "2026-12-06",
+  "status": "FUNCTIONAL_ALIGNMENT_SCREENING_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "coordinate_system": {
+    "origin": "north-west inside corner of studio",
+    "x": "right",
+    "y": "down",
+    "unit": "mm"
+  },
+  "basis": {
+    "tabletop_id": "R90-700N",
+    "polygon_local_mm": [
+      [
+        3240,
+        1630
+      ],
+      [
+        3940,
+        1630
+      ],
+      [
+        3940,
+        3030
+      ],
+      [
+        3300,
+        3030
+      ],
+      [
+        3300,
+        2680
+      ],
+      [
+        3240,
+        2680
+      ]
+    ],
+    "y_frontage_range_mm": [
+      1630,
+      3030
+    ],
+    "y_frontage_midline_mm": 2330,
+    "west_user_access_zone_xyxy_mm": [
+      2340,
+      1630,
+      3240,
+      3030
+    ],
+    "monitor": {
+      "model": "Dell S2725DC",
+      "width_mm": 611.34,
+      "orientation_assumption": "landscape; screen face west; width axis parallel to Y"
+    },
+    "arm": {
+      "model": "ARCTIC X1-3D",
+      "published_base_swivel_deg": 180,
+      "vesa_rotation_deg": 360,
+      "tilt_deg": [
+        -15,
+        15
+      ],
+      "horizontal_sweep_in_room_coordinates_verified": false
+    }
+  },
+  "candidates": [
+    {
+      "id": "P-N1",
+      "xy_mm": [
+        3590,
+        1630
+      ],
+      "edge": "NORTH",
+      "abs_y_offset_from_midline_mm": 700,
+      "role": "reserve",
+      "qualitative_observations": [
+        "north short edge",
+        "130mm kitchen operating strip gap outside edge",
+        "requires large Y offset to align screen centre to worktop midpoint"
+      ],
+      "status": "CANDIDATE_NOT_VERIFIED"
+    },
+    {
+      "id": "P-W1",
+      "xy_mm": [
+        3240,
+        2155
+      ],
+      "edge": "WEST",
+      "abs_y_offset_from_midline_mm": 175,
+      "role": "priority_for_next_check",
+      "qualitative_observations": [
+        "west user-facing edge adjacent to chair approach zone",
+        "closest of candidates to frontage midline Y=2330",
+        "natural screen-facing direction assumed west"
+      ],
+      "status": "PRIORITY_NOT_MOUNT_APPROVED"
+    },
+    {
+      "id": "P-S1",
+      "xy_mm": [
+        3620,
+        3030
+      ],
+      "edge": "SOUTH",
+      "abs_y_offset_from_midline_mm": 700,
+      "role": "reserve",
+      "qualitative_observations": [
+        "south short edge",
+        "B-SOUTH immediately outside edge",
+        "balcony door swept path for arm not checked",
+        "requires large Y offset to align screen centre to worktop midpoint"
+      ],
+      "status": "CANDIDATE_NOT_VERIFIED"
+    }
+  ],
+  "nominal_monitor_frontage_check": {
+    "worktop_frontage_length_mm": 1400,
+    "monitor_width_mm": 611.34,
+    "monitor_half_width_mm": 305.67,
+    "assumed_monitor_center_y_mm": 2330,
+    "derived_monitor_span_y_mm": [
+      2024.33,
+      2635.67
+    ],
+    "end_margin_to_frontage_mm": [
+      394.33,
+      394.33
+    ],
+    "monitor_x_coordinate": null,
+    "note": "Width-only frontage arithmetic; not a 3D fit or arm-reach check."
+  },
+  "outcome": {
+    "preferred_candidate_for_next_check": "P-W1",
+    "selected_mount_point": null,
+    "clamp_axis_coordinate_xy_mm": null,
+    "monitor_center_coordinate_xy_mm": null,
+    "clamp_thickness_fit_verified": false,
+    "clamp_footprint_verified": false,
+    "horizontal_reach_verified": false,
+    "full_swept_volume_verified": false,
+    "frame_clearance_verified": false,
+    "chair_collision_verified": false,
+    "door_collision_verified": false,
+    "WS_EAST_01_position_found": false,
+    "SVC_A_selected": false,
+    "SVC_B_selected": false
+  },
+  "limitations": [
+    "Do not infer clamp axis offsets or arm-link lengths from schematic drawings.",
+    "No extra dimensioned CAD drawings or manufacturer confirmations are to be obtained.",
+    "Actual tabletop thickness unknown; 40mm remains an old assumption, not a fact.",
+    "No screen center X coordinate exists in evidence."
+  ],
+  "next_steps": [
+    "Continue using P-W1 as priority for conceptual orientation only.",
+    "Check whether existing manufacturer data gives a usable clamp-axis-to-VESA-head datum; if not, retain UNVERIFIED.",
+    "Do not change apartment.yaml or CSV registers."
+  ],
+  "sources": [
+    "https://www.arctic.de/en/X1-3D",
+    "https://support.arctic.de/en/x1-3d",
+    "projects/GOSTINKA_20_2/VARIANT_C_MONITOR_ARM_CLAMP_POINT_SCREENING_01.md",
+    "projects/GOSTINKA_20_2/VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md"
+  ]
+}

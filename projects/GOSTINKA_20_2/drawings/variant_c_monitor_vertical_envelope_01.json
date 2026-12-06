@@ -87,7 +87,10 @@
         "edge": "SOUTH",
         "status": "CANDIDATE_REFERENCE_ONLY"
       }
-    ]
+    ],
+    "preferred_clamp_candidate_for_next_check": "P-W1",
+    "preferred_clamp_candidate_status": "PRIORITY_FOR_CONCEPTUAL_ALIGNMENT_ONLY_NOT_MOUNT_APPROVED",
+    "user_alignment_report": "VARIANT_C_MONITOR_ARM_USER_ALIGNMENT_01.md"
   },
   "frame": {
     "model": "FlexiSpot E7-Pro-EUV3",
@@ -152,7 +155,9 @@
     "SVC_A_selected": false,
     "SVC_B_selected": false,
     "clamp_candidate_screening": "THREE_EDGE_MIDPOINTS_MAPPED_NONE_APPROVED",
-    "actual_tabletop_thickness_known": false
+    "actual_tabletop_thickness_known": false,
+    "preferred_candidate_for_next_check": "P-W1",
+    "mount_point_approved": false
   },
   "next_steps": [
     "Check existing known tabletop thickness only; do not request new measurements or supplier confirmations.",
