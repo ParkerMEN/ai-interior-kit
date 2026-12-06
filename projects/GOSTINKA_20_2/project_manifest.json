@@ -6,7 +6,8 @@
   "notes": [
     "GitHub stores the current working text set and an SVG concept drawing. PDF/DXF are reproducible via the committed script but the binaries are not committed.",
     "The complete local snapshot contains the exact PDF, DXF, preview, original WebP plan, Excel workbook and historical artifacts. It was verified as a valid ZIP in this session.",
-    "The local full apartment.yaml and build script are slightly larger revisions than the concise YAML and script versions currently present in Git. Their room, balcony, opening and assumption geometry was checked for semantic agreement; SHA-256 values are listed separately."
+    "The local full apartment.yaml and build script are slightly larger revisions than the concise YAML and script versions currently present in Git. Their room, balcony, opening and assumption geometry was checked for semantic agreement; SHA-256 values are listed separately.",
+    "Final local rebuild and archive integrity test completed 2026-12-06: ZIP 613,111 bytes, 26 members, clean test, all 25 manifest entries match SHA-256 and byte count. PDF/DXF/XLSX/WebP remain local snapshot-only."
   ],
   "github_files": [
     {
@@ -27,7 +28,7 @@
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "bf85a2283f9da1ff471a815c81826f570683754c"
+      "git_blob": "11674689ed7f9de3f7125f310d8f5cf64ab20eff"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -76,23 +77,23 @@
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.pdf",
-      "bytes": 81355,
-      "sha256": "e4bd2e61d7d9a40ba4f9f022e40e319f68c812dd9143adf68cb10b849bb71b9f"
+      "bytes": 56390,
+      "sha256": "567a7fcba02dff2fe4305a384dc2553839842ef7e7b13d3cc971ac4c297154b2"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.dxf",
-      "bytes": 65759,
-      "sha256": "7e241fc7b7f3953502ee8ab34b600d05d7b7824a1588ba7c35efbceac8612b52"
+      "bytes": 65761,
+      "sha256": "1991ed81d8aa4b9e7c24aa84e8df6fe08bb4258733586e5faf28ce053038cbf1"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT_preview.png",
-      "bytes": 115120,
-      "sha256": "0d22b676f8c3d525987d0860b1e5e647850dc566c191a60d1ba74fc178a51a95"
+      "bytes": 208132,
+      "sha256": "ab5bca99a7b626174e4dea7fea7c60ee63058869d73a21545371004731609dc7"
     },
     {
       "path": "references/Исходная_схема_из_объявления.webp",
       "bytes": 14828,
-      "sha256": "f0d200ce67ece2f5d621416849a1cecfa19a56e26425bbc80fe56a3db4c7aa30"
+      "sha256": "f0d200ce67ece2f5d621416849a1cecfa19a56e26425fe56a3db4c7aa30"
     },
     {
       "path": "archive/field_measurement_templates_NOT_APPLICABLE/Журнал_обмера_M01-M07_NOT_APPLICABLE.xlsx",
@@ -141,8 +142,18 @@
     },
     {
       "path": "archive/GOSTINKA_20_2_E01_COMPLETE_SNAPSHOT.zip",
-      "bytes": 544128,
-      "sha256": "1f1b72341807d4893babc3c7ef3a9acf6ca92fdda4bf7633672c121e27db21b3"
+      "bytes": 613111,
+      "sha256": "ec54abe3ffd04851b38607cd749863c5132043b4dc89cc2e21728c5d33441176"
+    },
+    {
+      "path": "apartment.yaml (full canonical local revision)",
+      "bytes": 16263,
+      "sha256": "5549a9f61a0d7ae052e8cc6d0959c8b0b28817b78274da5821696d058a223710"
+    },
+    {
+      "path": "QA_REPORT.md (full canonical local report)",
+      "bytes": 11956,
+      "sha256": "976b26d4545427ab30a40e891a93eacc4595207f248d6bb47285c0dfa5c6074b"
     }
   ],
   "audit_summary": {
