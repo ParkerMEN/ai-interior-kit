@@ -1,0 +1,209 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-COMPONENT-SCREENING-01",
+  "source_access_date": "2026-12-06",
+  "status": "RESEARCH_CONCEPT_TEST_ONLY",
+  "owner_approved": false,
+  "decisions_registry_changed": false,
+  "requirements_registry_changed": false,
+  "apartment_yaml_changed": false,
+  "workstation_reference": {
+    "id": "R90-700N",
+    "frontage_mm": 1400,
+    "depth_mm": 700,
+    "notch_mm": [
+      60,
+      350
+    ],
+    "area_m2": 0.959
+  },
+  "frame_candidates": [
+    {
+      "id": "FLEXISPOT_E7_PRO",
+      "manufacturer": "FlexiSpot",
+      "source_url": "https://flexispot.co.uk/e7-series",
+      "source_manual_url": "https://s3.springbeetle.eu/dev-de-s3-flexispot/commodity/item/E7-2026-UK-MANUAL_20260120_ysK7Ucfr.pdf",
+      "published_specs": {
+        "desktop_length_mm": [
+          1200,
+          2000
+        ],
+        "desktop_depth_mm": [
+          600,
+          800
+        ],
+        "height_range_mm": [
+          635,
+          1285
+        ],
+        "max_load_kg": 160,
+        "motors": 2,
+        "speed_mm_s": 40,
+        "warranty_years": 10
+      },
+      "fit_check": {
+        "top_size_1400x700_within_range": true,
+        "assumed_height_720_1150_within_range": true,
+        "notch_60x350_approved_by_manufacturer": false,
+        "foot_and_mounting_plate_geometry_verified": false,
+        "load_case_for_notched_top_verified": false
+      },
+      "caveats": [
+        "Official product page is UK regional page; Swedish stock, local warranty terms and exact SKU not checked.",
+        "Height datum is not sufficiently explicit on the comparison page to reconcile with top surface height.",
+        "Manual item E7-UKV6 must not automatically be treated as the E7 PRO manual without SKU confirmation."
+      ],
+      "status": "SIZE_RANGE_MATCH_NOTCH_AND_FRAME_GEOMETRY_UNVERIFIED"
+    },
+    {
+      "id": "EFG_IZI_PRO_RECTANGULAR",
+      "manufacturer": "EFG",
+      "source_url": "https://www.efg.se/en/product/izi-pro-desk-frame-sit-stand/",
+      "published_specs": {
+        "desktop_length_mm": [
+          1200,
+          2200
+        ],
+        "desktop_depth_mm": [
+          700,
+          1000
+        ],
+        "height_range_including_22mm_top_mm": [
+          640,
+          1290
+        ],
+        "stroke_mm": 650,
+        "adjustable_beams_mm": [
+          1000,
+          1950
+        ],
+        "feet_count": 2,
+        "feet_length_mm": 700,
+        "warranty_years": 5,
+        "anti_collision": true,
+        "tested_standards": [
+          "EN 527-1-2",
+          "EN 1730",
+          "ISO 21016"
+        ]
+      },
+      "max_load_kg": null,
+      "fit_check": {
+        "top_size_1400x700_within_range": true,
+        "depth_at_minimum_published_value": true,
+        "assumed_height_720_1150_within_range": true,
+        "notch_60x350_approved_by_manufacturer": false,
+        "feet_and_mounting_plate_geometry_verified": false,
+        "load_capacity_numeric_verified": false
+      },
+      "caveats": [
+        "Manufacturer page states a maximum load capacity but does not publish its numeric value in the accessible web specification.",
+        "Two 700 mm feet make exact overlay with the notched top essential.",
+        "The 700 mm desktop depth is the lower boundary of the published rectangular-top range."
+      ],
+      "status": "SIZE_RANGE_MATCH_NOTCH_LOAD_AND_FRAME_GEOMETRY_UNVERIFIED"
+    }
+  ],
+  "equipment_gaps": {
+    "monitor": {
+      "known_diagonal_inches": 27,
+      "model": null,
+      "external_width_mm": null,
+      "depth_with_stand_mm": null,
+      "weight_kg": null,
+      "vesa": null
+    },
+    "laptop": {
+      "model": null,
+      "width_mm": null,
+      "depth_mm": null,
+      "weight_kg": null
+    },
+    "system_unit": {
+      "model": null,
+      "width_mm": null,
+      "depth_mm": null,
+      "height_mm": null,
+      "weight_kg": null,
+      "typical_power_w": null,
+      "peak_power_w": null
+    },
+    "ups": {
+      "model": null,
+      "width_mm": null,
+      "depth_mm": null,
+      "height_mm": null,
+      "weight_kg": null,
+      "load_capacity_w": null,
+      "required_runtime_minutes": [
+        15,
+        120
+      ]
+    },
+    "router": {
+      "model": null,
+      "dimensions_mm": null,
+      "power_w": null
+    },
+    "monitor_on_ups": "NOT_DECIDED_IN_CURRENT_OWNER_REQUIREMENT",
+    "chair": {
+      "model": null,
+      "base_width_mm": null,
+      "base_depth_mm": null,
+      "overall_width_mm": null,
+      "overall_depth_mm": null
+    },
+    "lift_frame": {
+      "selected": false
+    }
+  },
+  "derived_checks": {
+    "monitor_visible_width_27in_16_9_mm": 597.7,
+    "laptop_assumed_width_mm": 330,
+    "combined_nominal_width_mm": 927.7,
+    "nominal_front_residual_mm": 472.3,
+    "widths_are_assumptions_or_visible_area_not_product_dimensions": true,
+    "chair_movement_zone_door_overlap_m2": 0.14170498,
+    "conditional_parked_chair_rect_mm": [
+      2640,
+      1900,
+      3240,
+      2500
+    ]
+  },
+  "ups_guidance": {
+    "source_url": "https://www.se.com/us/en/work/products/tools/ups-selector/",
+    "generic_vendor_estimate_desktop_pc_w": [
+      200,
+      500
+    ],
+    "generic_vendor_estimate_router_switch_w": [
+      10,
+      30
+    ],
+    "actual_owner_load_verified": false,
+    "calculation_ready": false,
+    "required_inputs": [
+      "actual PC draw at typical and peak work load",
+      "router and modem/ONT load",
+      "whether monitor must also be on UPS",
+      "target runtime within 15–120 min"
+    ],
+    "selection_method": "Use the selected UPS manufacturer's runtime curve/calculator at the measured protected load; do not select by VA rating alone."
+  },
+  "next_steps": [
+    "Obtain manufacturer dimensional drawings for candidate lift-frame SKU, including feet, columns, crossbeam and mounting plates.",
+    "Check support/foot interference with the 60x350 mm corner relief and obtain written manufacturer acceptance for a custom notched top.",
+    "Fix exact monitor and laptop envelope, VESA/stand, keyboard and mouse layout on the 1400x700 mm top.",
+    "Get system-unit dimensions, mass and power draw; determine open ventilated shelf footprint.",
+    "Select UPS after actual load and monitor-on-UPS scope are known; then allocate an open service-shelf envelope.",
+    "Check the actual chair against the balcony-door swing."
+  ],
+  "source_urls": [
+    "https://flexispot.co.uk/e7-series",
+    "https://s3.springbeetle.eu/dev-de-s3-flexispot/commodity/item/E7-2026-UK-MANUAL_20260120_ysK7Ucfr.pdf",
+    "https://www.efg.se/en/product/izi-pro-desk-frame-sit-stand/",
+    "https://www.se.com/us/en/work/products/tools/ups-selector/"
+  ]
+}
