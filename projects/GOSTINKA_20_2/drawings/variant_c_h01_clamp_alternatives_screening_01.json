@@ -219,7 +219,7 @@
     "result": "COLUMN_CLAMP_INTERFACE_REMAINS_UNVERIFIED",
     "source_note": "The manual identifies two lifting columns but does not state their usable outer section dimensions or a leg-clamp interface."
   },
-  "next_step": "Keep Arozzi Arena PC Mount as priority candidate and VIVO MOUNT-PCLC1 as reserve, both conditional. Exact E7-Pro-EUV3 column dimensions remain unverified; generic E7 Pro profile figures must not be assigned to this exact item. Do not approve purchase or installation.",
+  "next_step": "The exact-item official-manual review is complete at the published-data boundary. Keep Arozzi Arena PC Mount as priority conditional candidate and VIVO MOUNT-PCLC1 as reserve conditional candidate; exact column clamp interface and cable-component swept clearance remain UNVERIFIED. Proceed to the independent fixed router-only placement review; do not approve purchase or installation.",
   "cross_variant_profile_reference": {
     "product_family_label": "FlexiSpot E7 Pro",
     "source": "https://flexispot.co.uk/blog/flexispot-e7-pro-stability-test",
@@ -262,5 +262,57 @@
     "physical_fit_established": false,
     "no_cross_variant_extrapolation": true,
     "result": "ADDITIONAL_FAMILY_REFERENCE_FOUND_BUT_EXACT_EUV3_COLUMN_PROFILE_UNVERIFIED"
+  },
+  "exact_manual_assembly_review": {
+    "exact_item_no": "E7-Pro-EUV3",
+    "official_manual_url": "https://s3.springbeetle.eu/prod-eu-s3/E7-Pro-EUV3%28ET223%28IB%29-HD-ZX%29_20260810_0Mu2LdxE.pdf",
+    "reviewed_printed_pages": [
+      1,
+      2,
+      5,
+      6,
+      7
+    ],
+    "published_components": [
+      "support beam x1",
+      "lifting column x2",
+      "left side support x1",
+      "right side support x1",
+      "cable channel x1",
+      "cable holder x1",
+      "cable tray x1"
+    ],
+    "published_frame_adjustment": {
+      "adjustable_width_mm": [
+        1100,
+        1900
+      ],
+      "crossbar_length_adjustable": true
+    },
+    "cable_management_assembly": {
+      "cable_holder_is_separate_component": true,
+      "cable_holder_installed_to_frame_assembly": true,
+      "cable_channel_is_separate_component": true,
+      "cable_channel_edges_magnetic": true,
+      "manual_says_channel_edges_attach_to_sides_of_crossbar": true,
+      "cable_channel_is_not_a_published_leg_clamp_interface": true
+    },
+    "h01_clearance_implications": [
+      "Cable holder, cable channel and cable tray are components of the moving desk-frame assembly and must be included in a future collision-envelope checklist.",
+      "The manual does not publish dimensions or offsets for these components relative to the lifting columns.",
+      "The existence of magnetic cable-channel attachment does not establish a safe or intended external clamp interface on a lifting column."
+    ],
+    "not_documented": [
+      "outer lifting-column cross-section and wall thickness",
+      "dimensions of telescoping column stages",
+      "dimensioned vertical clampable zone",
+      "coordinates or envelope dimensions for cable holder, cable channel or cable tray",
+      "clearance between cable-management components and lifting columns",
+      "permitted external clamping load or moment on a lifting column"
+    ],
+    "no_dimensions_inferred_from_diagrams": true,
+    "column_clamp_interface": "UNVERIFIED",
+    "cable_component_swept_clearance": "UNVERIFIED",
+    "result": "ADDITIONAL_MOVING_FRAME_COMPONENTS_CONFIRMED_NO_DIMENSIONED_CLAMP_OR_CLEARANCE_INTERFACE"
   }
 }
