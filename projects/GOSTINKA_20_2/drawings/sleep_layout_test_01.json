@@ -144,7 +144,7 @@
     "sport": "Sports zone is not considered available during guest-night mode.",
     "storage": "Mattress is assumed deflated and stored inside during daytime; storage location and volume not yet assigned."
   },
-  "conclusion": "The owner updated the guest requirement on 2026-12-06: one single inflatable mattress for one guest is sufficient if a double mattress does not fit; it is stored deflated. Hovden Arctic 140 remains the sole primary sofa-bed planning reference. With the daytime anchor opened to [0,1330,2100,2730], the standard single Bestway 1850x760 mm has no placement on a 10 mm grid while preserving the kitchen body, L-02 desk body and door bounding boxes, even when the kitchen operating strip and sports pad may be occupied. A very narrow 1880x580x40 mm camping mat can only be placed in the kitchen working strip and overlaps the front access envelopes for the refrigerator and hob. A permissive search that allowed the sofa to move still found no pair with all three appliance-front envelopes clear. CON-G20-003 remains open; no purchase, installation or FIT/PASS is approved.",
+  "conclusion": "The owner clarified that the guest mattress is used only at night; the kitchen work strip, sports pad and chair-approach zone may be temporarily occupied because cooking and exercise stop and the chair/equipment are stowed. A night-compatible fixed sofa anchor is found by moving the folded Arctic 140 420 mm north along the west wall: folded [0,910,770,2310], open [0,910,2100,2310], with the Bestway single airbed 1850x760 at [0,2390,1850,3150]. The beds have 80 mm separation; the sofa is 80 mm clear of the D-ROOM swing sector and the guest mattress 80 mm from the south wall. Physical kitchen and L-02 desk bodies remain clear. This is a geometric candidate, not an owner-approved exact position or FIT/PASS; CON-G20-003 remains open pending approval of the permanent sofa anchor and user-route review.",
   "workstation_configuration": {
     "sleep_test_desk_rect_local_mm": [
       0,
@@ -1026,10 +1026,10 @@
     },
     "next_scope": [
       "Keep Hovden Arctic 140 as the single primary sofa-bed reference.",
-      "Guest requirement is now one single inflatable mattress for one guest, stored deflated, per DEC-G20-GUEST-002.",
-      "Do not treat the standard 1850x760 mm single airbed as fitting at the current open Arctic anchor; the 10 mm grid found no position.",
-      "Do not treat the narrow 1880x580x40 mm camping mat as a confirmed solution: it overlaps the refrigerator and hob access-front test envelopes.",
-      "CON-G20-003 remains open. Any further search requires a change to a fixed layout assumption or acceptance of a specific temporary access compromise."
+      "One single inflatable mattress for one guest is the current approved guest requirement; it is stored deflated.",
+      "For night use, kitchen operation, sports activity and chair access may be suspended temporarily; the kitchen cabinet bodies, desk body and exit/door routes remain unobstructed.",
+      "The candidate fixed sofa anchor is [0,910,770,2310] mm, with the guest mattress [0,2390,1850,3150] mm at night. This is not an owner-approved exact placement.",
+      "Do not repeat broad product comparisons. Resolve the 80 mm door/bed margins and the 440 mm side passage before assigning FIT/PASS."
     ],
     "purchase_approved": false,
     "installation_approved": false,
@@ -1608,6 +1608,129 @@
     "source_model_changed": false,
     "purchase_approved": false,
     "installation_approved": false,
-    "fit_pass_assigned": false
+    "fit_pass_assigned": false,
+    "night_mode_owner_clarification": {
+      "checked_on": "2026-12-06",
+      "owner_direction": "Guest mattress is used only at night, then deflated and stored. No cooking or exercise is planned during that night state; sports equipment and chair can be stowed. Temporary overlap with the kitchen operating strip and sports pad is allowed.",
+      "temporary_soft_zones": [
+        {
+          "id": "kitchen_operating_strip",
+          "rect_local_mm": [
+            1540,
+            600,
+            3940,
+            1500
+          ]
+        },
+        {
+          "id": "L02_chair_approach",
+          "rect_local_mm": [
+            1640,
+            1630,
+            2540,
+            2330
+          ]
+        },
+        {
+          "id": "exercise_pad",
+          "rect_local_mm": [
+            1490,
+            1500,
+            2290,
+            3000
+          ]
+        }
+      ],
+      "remain_hard": [
+        "physical kitchen body",
+        "physical L-02 desk body",
+        "open Arctic 140 envelope",
+        "D-ROOM and D-BALCONY door swing sectors",
+        "room boundary / exit route"
+      ],
+      "decision_id": "DEC-G20-GUEST-003"
+    },
+    "night_mode_layout_candidate": {
+      "status": "GEOMETRIC_NIGHT_MODE_CANDIDATE_OWNER_APPROVAL_PENDING",
+      "fixed_folded_arctic_rect_local_mm": [
+        0,
+        910,
+        770,
+        2310
+      ],
+      "open_arctic_rect_local_mm": [
+        0,
+        910,
+        2100,
+        2310
+      ],
+      "guest_mattress_rect_local_mm": [
+        0,
+        2390,
+        1850,
+        3150
+      ],
+      "mattress_model": "Bestway Single Air Mattress 67000_26",
+      "mattress_inflated_size_mm": [
+        1850,
+        760,
+        220
+      ],
+      "grid_step_mm": 10,
+      "clearances_mm": {
+        "folded_arctic_to_D_ROOM_bbox": 80,
+        "open_arctic_to_D_ROOM_true_swing_sector": 80,
+        "sofa_to_guest_mattress": 80,
+        "guest_mattress_to_south_wall": 80,
+        "guest_mattress_to_D_BALCONY_bbox": 650,
+        "guest_mattress_to_L02_desk_euclidean": 693,
+        "open_sofa_to_L02_desk_horizontal": 440
+      },
+      "night_overlaps_m2": {
+        "sofa_kitchen_operating_strip": 0.3304,
+        "guest_kitchen_operating_strip": 0,
+        "sofa_sports_pad": 0.4941,
+        "guest_sports_pad": 0.2196,
+        "combined_sports_pad": 0.7137,
+        "sofa_L02_chair_approach": 0.3128,
+        "guest_L02_chair_approach": 0,
+        "kitchen_body": 0,
+        "L02_desk_body": 0,
+        "D_ROOM_bbox": 0,
+        "D_BALCONY_bbox": 0
+      },
+      "night_mode_assumptions": [
+        "Kitchen is not used for cooking while guest mattress is inflated.",
+        "Sports equipment is stowed for the night.",
+        "Desk remains physically in place; chair is stowed and work is not performed during this night state.",
+        "Arctic 140 uses the same fixed position by day and night; it is not moved every evening."
+      ],
+      "corridor_screen": {
+        "hall_bounds_mm": [
+          1800,
+          1570
+        ],
+        "mattress_size_mm": [
+          1850,
+          760
+        ],
+        "fits_at_any_axis_aligned_orientation": false,
+        "angular_fit_scan_step_degrees": 0.01,
+        "no_fit_across_full_0_to_90_degree_range": true,
+        "note": "The mattress cannot be fully contained in the hall; extending it across the 900 mm D-ROOM doorway would obstruct the room/corridor route."
+      },
+      "bathroom_screen": {
+        "source": "BATH_LAYOUT_TEST_02.md",
+        "candidate_A": "NO_MATTRESS_POSITION_WITH_FIXTURE_FOOTPRINTS_AND_ENTRY_RESERVE",
+        "candidate_B": "NO_MATTRESS_POSITION_WITH_FIXTURE_FOOTPRINTS_AND_ENTRY_RESERVE",
+        "note": "Based on provisional BATH-02 fixture envelopes and entry reserve, not actual selected sanitary products."
+      },
+      "sofa_anchor_shift_from_previous_day_reference_mm": 420,
+      "owner_approved_exact_position": false,
+      "source_model_changed": false,
+      "purchase_approved": false,
+      "installation_approved": false,
+      "fit_pass_assigned": false
+    }
   }
 }
