@@ -397,7 +397,7 @@ confidence: "high"
 
 - Созданы VARIANT_C_FIXED_FLOOR_STAND_INTERFACE_COMPARISON_06.md и drawings/variant_c_fixed_floor_stand_interface_comparison_06.json.
 - TooQ official product page: 160–300 × 400–510 × 113 мм, 25 кг, net 2,32 кг, 4 swivel wheels / 2 lockable. Manual shows two adjustable base elements, four round pads/caps, body placed on base and brakes locked before installation.
-- Techly official page/datasheet: width 80–700 мм, height 30–650 мм, length/depth no limit, 2×(width+height)≤1460 мм, 20 кг, net 1,26 кг, 4 swivel wheels, 2 straps. Manual floor assembly shows four base pads under the PC bottom and two straps tightened around the case.
+- Techly official page/datasheet: width 80–700 мм, height 30–650 мм, length/depth no limit, 2×(width+height)≤1460 мм, 20 кг, net 1,26 кг, 4 swivel wheels, 2 straps. Manual floor assembly shows four base pads on the PC top face and two straps tightened around the case; the bottom-pad instruction belongs to the separate under-desk configuration.
 - Lenovo PSREF family reference: 205×404,5×437,1 мм, approximately 10,5 кг; notes dimensions may vary by configuration and weight is approximate; stock-foot layout and CoG not dimensioned.
 - TooQ Lenovo numeric margins: width 45 мм from min / 95 мм to max; depth margin only 4,5 мм from min. Rated-load arithmetic 10,5/25=42%; PC+stand ≈12,82 кг.
 - Techly: width 205 мм falls inside both official page/datasheet/floor diagram 80–700 and manual-cover 120–212 (7 мм to cover max); height 437,1 inside 30–650; strap envelope 2×(205+437,1)=1284,2 мм vs 1460 мм limit. Rated-load arithmetic 10,5/20=52,5%; PC+stand ≈11,76 кг.

@@ -73,7 +73,7 @@
       "manual": "https://www.techly.com/amfilerating/file/download/file_id/14880/",
       "structure": "Floor frame with two support rails, 4 base pads/blocks and two adjustable webbing straps",
       "pads_count": 4,
-      "pads_location": "Manual describes base pads under the PC bottom; exact coordinates and dimensions not published",
+      "pads_location": "For floor-standing configuration, manual places base pads at the middle of the PC top (CPU top). Under-desk configuration separately places pads at PC bottom; that instruction is not transferable to floor configuration.",
       "straps_count": 2,
       "width_range_mm_page_datasheet_floor_diagram": [
         80,
@@ -116,7 +116,8 @@
       "caster_swivel_envelope": "UNVERIFIED",
       "full_installed_height": "UNVERIFIED",
       "purchase_approved": false,
-      "installation_approved": false
+      "installation_approved": false,
+      "top_surface_port_clearance": "UNVERIFIED: Lenovo PSREF lists top USB-A, USB-C and audio ports; pad coordinates and dimensions are not published, so no overlap can be confirmed or ruled out."
     }
   ],
   "comparative_summary": {
@@ -138,7 +139,10 @@
     "ventilation_and_service_access": "UNVERIFIED",
     "floor_position_and_knee_clearance": "UNVERIFIED",
     "cable_routing": "UNVERIFIED",
-    "flexispot_e7_full_650mm_collision": "UNVERIFIED"
+    "flexispot_e7_full_650mm_collision": "UNVERIFIED",
+    "techly_floor_pad_contact_on_pc_top": "UNVERIFIED",
+    "techly_pad_clearance_from_lenovo_top_ports": "UNVERIFIED",
+    "techly_under_desk_bottom_pad_instructions": "SEPARATE_CONFIGURATION_NOT_APPLICABLE_TO_SVC_A_F_FLOOR_SETUP"
   },
   "decision": {
     "shortlist": [
