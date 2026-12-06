@@ -441,12 +441,12 @@
     "ceiling_light_fixture_geometry": "NOT_PRESENT_IN_E01_MODEL"
   },
   "next_checks": [
-    "Continue public-document research for SPACE Standard and Macada Compact Home Cinema: verify complete casing length along the wall for approximately 1000 mm 16:9 image width, not just casing cross-section.",
-    "For SPACE, determine whether the optional Somfy radio control has a documented gateway/interface that can satisfy REQ-G20-AUTO-001; radio handset alone is insufficient proof.",
-    "For Macada, establish whether a published control option exists beyond the included wall switch; do not infer smart control from motorization.",
-    "Keep Screenint as an alternate only if a documented bespoke 16:9 width below 1400 mm can be supported with its RF/12V/low-voltage/RS485 interfaces.",
-    "After a full casing width and control interface are verified, test the actual image and housing Y/X/Z envelope against W-EAST, desk gap, monitor arm, lights and projector beam.",
-    "Do not change the approved Arctic anchor, choose L02/R90, assign electrical coordinates, or claim FIT/PASS."
+    "For ESMART EXM 45, use only existing public material to see whether mounting bracket projection or bracket spacing beyond the 1370-mm casing is documented; if not, keep body-only fit as conditional and do not request new manufacturer drawings or written confirmation.",
+    "Establish the exact horizontal datum of the 1000-mm image relative to the 1370-mm casing from the public product drawing/manual if visible; otherwise leave image Y span explicitly unassigned and keep centred placement illustrative only.",
+    "Check whether the intended projector model (not yet selected) keeps its USB output powered in the required standby/active states and supports EST-230 trigger behavior; do not assume.",
+    "Separate projector-on/off screen synchronization via EST-230 from independent app/smart-home scene control required by REQ-G20-AUTO-001; verify whether any published compatible ESMART gateway/API exists before treating that requirement as met.",
+    "Treat EXM product stock as unknown due contradictory availability labels; no purchase decision.",
+    "Do not change approved Arctic anchor, choose L02/R90, assign mounting or electrical coordinates, or claim FIT/PASS."
   ],
   "source_refs": [
     "projects/GOSTINKA_20_2/apartment.yaml",
@@ -764,7 +764,7 @@
       "REQ-G20-AUTO-001": "Smart control of screen is a should-level requirement; manual BPS50 does not motorize, and EPS60 smart-home interface is unverified.",
       "REQ-G20-LIGHT-002": "No product result changes blackout or lighting coordination requirements."
     },
-    "conclusion": "No individual product SKU is verified simultaneously for image size in the 800–1400 mm band, 16:9, complete casing dimensions, and smart-home control. Two promising custom motorized lines now exist (SPACE Standard and Macada Compact Home Cinema), but their full casing lengths and external automation interfaces are not established. Screenint has stronger published external interfaces but standard widths start at 1600 mm; ADEO Rugby PRO starts at 1580 mm.",
+    "conclusion": "ESMART Economy EXM 45-inch 16:9 (1000x560 mm image, 1370x88x88 mm casing) is the clearest currently documented small motorized candidate by casing width: the 1370-mm body leaves 180 mm in the 1550-mm W-EAST body-only band. It is not a mounting FIT: bracket projection, wall substrate and image-to-case datum remain unknown. EST-230 synchronizes the EXM screen with projector USB power but does not prove direct app or smart-home scene control. Macada Compact Home Cinema has a 1600-mm minimum 16:9 image and about 1730-1790-mm casing, so it is too wide for W-EAST. SPACE Standard remains unresolved because its total casing length is not published.",
     "additional_compact_motorized_lines": [
       {
         "brand": "SPACE / Blanch Sistemas de Proyección",
@@ -819,20 +819,46 @@
         "type": "custom electric roll-down",
         "aspect_ratio": "16:9 supported",
         "made_to_measure": true,
-        "minimum_image_width_mm": null,
+        "minimum_image_width_mm": 1600,
         "casing_cross_section_mm": [
           94,
           112
         ],
         "casing_overall_length_mm": null,
-        "motor_spec": "230V AC / 50Hz / 6 Nm / 17rpm",
+        "motor_spec": "230V AC / 50Hz / 6 Nm / 17rpm / 137W",
         "black_side_and_bottom_border_mm": 50,
         "top_black_drop_mm": 300,
         "wall_ceiling_brackets_included": true,
         "switch_included": true,
         "smart_home_control_interface_verified": false,
-        "fit_status": "PROMISING_CUSTOM_LINE_MINIMUM_WIDTH_CASING_LENGTH_AND_SMART_INTERFACE_UNVERIFIED",
-        "source_url": "https://www.macada-innovision.nl/uk/projection-screens/standard-projection-screens/compact-home-cinema"
+        "fit_status": "OUTSIDE_W_EAST_1550MM_BODY_STRIP_MINIMUM_EXCEEDS_BY_180_TO_240MM",
+        "source_url": "https://www.macada-innovision.nl/uk/projection-screens/standard-projection-screens/compact-home-cinema",
+        "standard_range_image_width_mm": [
+          1600,
+          3000
+        ],
+        "minimum_16_9_image_dimensions_mm": [
+          1600,
+          900
+        ],
+        "casing_overall_length_range_mm": [
+          1730,
+          1790
+        ],
+        "casing_length_dimensions_note": "Public data sheet lists B/C overall dimension variants 179/173 cm depending on mounting orientation; used as approximate outer-length range.",
+        "approximate_net_mass_kg": 15,
+        "included_mounting_brackets": [
+          "two universal wall/ceiling brackets",
+          "on/off switch"
+        ],
+        "optional_control_interfaces": [
+          "12V interface switch",
+          "low voltage contact interface",
+          "RF receiver kit"
+        ],
+        "source_catalogue_url": "https://www.macada-innovision.nl/wp-content/uploads/2024/12/Macada_Basic_catalogus__2021-2022.pdf#page=33",
+        "source_dimensions_url": "https://tremtec-av.at/media/COMPACT_HC_16_9_180X101/Datenblatt.pdf#page=1",
+        "source_controls_url": "https://www.macada-innovision.nl/wp-content/uploads/2024/12/Macada_Basic_catalogus__2021-2022.pdf#page=70"
       },
       {
         "brand": "Screenint",
@@ -871,6 +897,140 @@
         "fit_status": "MINIMUM_IMAGE_WIDTH_EXCEEDS_1400MM_BY_180MM",
         "manufacturer_source_url": "https://adeoscreen.com/en/product/rugby-pro/",
         "dealer_source_url": "https://ekrany-projekcyjne-adeo.pl/en/ekran-adeo-rugby-pro.html"
+      }
+    ],
+    "esmart_exm_45": {
+      "brand": "ESMART Germany",
+      "model": "Economy EXM",
+      "variant": "45 inch / 16:9",
+      "type": "motorized roll-down screen",
+      "image_area_mm": [
+        1000,
+        560
+      ],
+      "manufacturer_diagonal_in": 45,
+      "casing_outer_dimensions_mm": [
+        1370,
+        88,
+        88
+      ],
+      "casing_dimensions_order": [
+        "width_along_wall",
+        "height",
+        "depth"
+      ],
+      "counterweight_bar_width_mm": 1110,
+      "black_top_drop_max_mm": 300,
+      "contrast_border_mm": {
+        "left": 40,
+        "right": 40,
+        "bottom": 40
+      },
+      "housing_shape": "Tetragon",
+      "mounting_supported": [
+        "wall",
+        "ceiling"
+      ],
+      "motor_noise_claim": "<50 dB (manufacturer claim)",
+      "control_included": [
+        "433.92 MHz RF remote",
+        "wall controller"
+      ],
+      "remote_frequency_mhz": 433.92,
+      "gain_factor": 1.1,
+      "manufacturer_viewing_angle_deg": 150,
+      "cable_segments_mm": [
+        1400,
+        400
+      ],
+      "cable_is_interrupted_by_wall_controller": true,
+      "cable_exit_side_when_viewed_from_front": "right",
+      "wall_mount_hardware_included_for": [
+        "masonry wall",
+        "wood wall"
+      ],
+      "wall_mount_hardware_note": "Manual says included wall plugs and coarse-thread screws are for stone or wood wall mounting.",
+      "ceiling_mount_hardware_included": false,
+      "ceiling_mount_hardware_note": "Manual states ceiling mounting requires different fixing material which is not included.",
+      "mounting_bracket_offset_or_projection_mm": null,
+      "mounting_bracket_spacing_mm": null,
+      "full_mounting_envelope_verified": false,
+      "case_only_w_east_screening": {
+        "available_body_strip_mm": 1550,
+        "reason": "Desk frontage begins at Y=1630 mm; retained plan-only gap is 80 mm.",
+        "selected_body_y_span_mm": [
+          180,
+          1550
+        ],
+        "north_margin_mm": 180,
+        "gap_to_desk_frontage_mm": 80,
+        "leftover_body_strip_mm": 180,
+        "status": "BODY_ONLY_GEOMETRIC_ENVELOPE_CONDITIONAL",
+        "mounting_brackets_included_in_geometry": false,
+        "wall_substrate_and_load_capacity_verified": false,
+        "mounting_point_selected": false
+      },
+      "image_position_within_casing": {
+        "measured_horizontal_offset_mm": null,
+        "assumed_centered_for_visual_only": true,
+        "illustrative_image_y_span_mm_if_centered": [
+          365,
+          1365
+        ],
+        "illustrative_image_center_y_mm_if_centered": 865,
+        "illustrative_center_offset_from_east_deg": 11.84,
+        "illustrative_horizontal_view_angle_deg": 15.36,
+        "note": "Illustrative only: manufacturer table provides image width and case width but does not publish an explicit horizontal datum between visible image and casing."
+      },
+      "control_accessory": {
+        "model": "EST-230 Professional screen radio trigger",
+        "usb_connected_to_projector": true,
+        "radio_frequency_mhz": 433.92,
+        "compatible_with_exm": true,
+        "behavior": "screen deploys when projector turns on and retracts when projector turns off",
+        "projector_trigger_out_required": false,
+        "direct_smartphone_or_home_automation_api_verified": false,
+        "smart_home_control_status": "PROJECTOR_POWER_SYNCHRONIZATION_ONLY; APP_OR_SCENE_CONTROL_NOT_VERIFIED",
+        "source_url": "https://esmart.de/products/esmart_est-230_professional_leinwand-funktrigger_fur_esmart_mimoto_-_tatenso_-_xts_-_exm_leinwand"
+      },
+      "availability_status": "UNVERIFIED_CONFLICTING_PAGE_LABELS",
+      "availability_note": "The manufacturer product page simultaneously displayed Ausverkauft and Sofort versandfertig / 1–3 Tage; current stock not established.",
+      "fit_status": "PROMISING_CASE_BODY_ONLY_FIT; MOUNTING_ENVELOPE_AND_FULL_AUTO_INTEGRATION_UNVERIFIED",
+      "manufacturer_product_url": "https://esmart.de/products/esmart-economy-exm-motor-leinwand",
+      "manual_page_6_url": "https://www.manualslib.de/manual/1398252/Esmart-Economy-Exm.html?page=6",
+      "manual_page_7_url": "https://www.manualslib.de/manual/1398252/Esmart-Economy-Exm.html?page=7",
+      "sources_note": "Manufacturer product page and manufacturer-described EST-230 accessory; manual accessed via ManualsLib mirror."
+    },
+    "esmart_size_comparison": [
+      {
+        "diagonal_in": 45,
+        "image_mm": [
+          1000,
+          560
+        ],
+        "housing_width_mm": 1370,
+        "body_only_margin_in_1550mm_strip_mm": 180,
+        "fit_status": "BODY_ONLY_FITS"
+      },
+      {
+        "diagonal_in": 54,
+        "image_mm": [
+          1200,
+          680
+        ],
+        "housing_width_mm": 1570,
+        "body_only_excess_over_1550mm_strip_mm": 20,
+        "fit_status": "BODY_TOO_WIDE"
+      },
+      {
+        "diagonal_in": 63,
+        "image_mm": [
+          1400,
+          790
+        ],
+        "housing_width_mm": 1770,
+        "body_only_excess_over_1550mm_strip_mm": 220,
+        "fit_status": "BODY_TOO_WIDE"
       }
     ]
   }
