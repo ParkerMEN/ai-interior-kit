@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700">
+<title>GOSTINKA E-01 — геометрия проекционной плоскости W-EAST</title>
+<desc>Плановый концептуальный screening экрана шириной 1400 мм на северном участке восточной стены, ось проекции Y=850 и рабочие альтернативы L-02/R90-700N.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#17212b}.title{font-size:20px;font-weight:bold}.sub{font-size:12px;fill:#53616d}.head{font-size:15px;font-weight:bold}.lab{font-size:11px}.tiny{font-size:10px;fill:#52616b}.room{fill:#fff;stroke:#263746;stroke-width:2}.door{fill:#e2e8f0;fill-opacity:.6;stroke:#64748b;stroke-width:1.5;stroke-dasharray:5 3}.sofa{fill:#fb923c;fill-opacity:.75;stroke:#9a3412;stroke-width:2}.deskL{fill:#f59e0b;fill-opacity:.12;stroke:#b45309;stroke-width:2;stroke-dasharray:6 4}.deskR{fill:#6366f1;fill-opacity:.12;stroke:#3730a3;stroke-width:2;stroke-dasharray:3 3}.screen{stroke:#dc2626;stroke-width:8;stroke-linecap:round}.axis{stroke:#2563eb;stroke-width:2.5;stroke-dasharray:9 5}.view{stroke:#15803d;stroke-width:2;stroke-dasharray:5 5}.beam{fill:#60a5fa;fill-opacity:.13;stroke:#2563eb;stroke-width:1;stroke-dasharray:5 4}.mount{stroke:#2563eb;stroke-width:8;stroke-linecap:round;stroke-dasharray:3 5}.legend{font-size:12px}
+</style>
+<text x="34" y="34" class="title">GOSTINKA_20_2 · E-01 · проекционная плоскость W-EAST</text>
+<text x="34" y="56" class="sub">Схема локальных координат, мм. Концептуальные envelopes; не чертёж монтажа и не выбор оборудования.</text>
+
+<g transform="translate(60 110) scale(.12)">
+  <rect x="0" y="0" width="3940" height="3230" class="room"/>
+  <rect x="350" y="0" width="900" height="830" class="door"/>
+  <rect x="2500" y="2680" width="800" height="550" class="door"/>
+  <rect x="0" y="910" width="770" height="1400" class="sofa"/>
+  <text x="385" y="1600" text-anchor="middle" font-size="90" font-weight="bold">ARCTIC</text>
+  <path d="M2540 1630 H3940 V2330 H2540 Z" class="deskL"/>
+  <path d="M3240 1630 H3940 V3030 H3300 V2680 H3240 Z" class="deskR"/>
+  <polygon points="2000,850 3940,150 3940,1550" class="beam"/>
+  <line x1="1500" y1="850" x2="3940" y2="850" class="axis"/>
+  <line x1="1500" y1="850" x2="2200" y2="850" class="mount"/>
+  <line x1="385" y1="1610" x2="3940" y2="850" class="view"/>
+  <line x1="3940" y1="150" x2="3940" y2="1550" class="screen"/>
+  <circle cx="385" cy="1610" r="42" fill="#15803d" stroke="#fff" stroke-width="8"/>
+  <circle cx="2000" cy="850" r="35" fill="#2563eb" stroke="#fff" stroke-width="8" opacity=".8"/>
+  <text x="4000" y="880" font-size="100" fill="#dc2626" font-weight="bold">SCREEN</text>
+  <text x="2800" y="760" font-size="90" fill="#2563eb">AXIS Y=850</text>
+  <text x="1800" y="1520" font-size="75" fill="#15803d">VIEW REFERENCE</text>
+  <text x="2700" y="2110" font-size="65" fill="#b45309">L-02</text>
+  <text x="3480" y="2700" font-size="65" fill="#3730a3">R90-700N</text>
+  <text x="700" y="690" font-size="75" fill="#64748b">D-ROOM bbox</text>
+  <text x="2740" y="3120" font-size="65" fill="#64748b">D-BALCONY bbox</text>
+  <text x="30" y="2570" font-size="65" fill="#9a3412">folded Arctic [0,910,770,2310]</text>
+</g>
+
+<text x="575" y="116" class="head">Основной кандидат</text>
+<text x="575" y="143" class="lab">W-EAST: X=3940; экран Y=150…1550; ширина 1400 мм</text>
+<text x="575" y="166" class="lab">Оба стола начинаются при Y=1630 → плановый зазор 80 мм</text>
+<text x="575" y="189" class="lab">Центр экрана Y=850; центр сложенного Arctic Y=1610</text>
+<text x="575" y="212" class="lab">Смещение взгляда: 760 мм / 3555 мм → 12,07°</text>
+
+<text x="575" y="258" class="head">Параметрический throw ratio</text>
+<text x="575" y="283" class="lab">Линза X=1500 → D=2440 мм → TR≈1,74</text>
+<text x="575" y="306" class="lab">Линза X=2000 → D=1940 мм → TR≈1,39</text>
+<text x="575" y="329" class="lab">Линза X=2200 → D=1740 мм → TR≈1,24</text>
+<text x="575" y="352" class="tiny">Положения линзы — только расчётные станции, не места монтажа.</text>
+
+<text x="575" y="397" class="head">Альтернативы</text>
+<text x="575" y="422" class="lab">Экран по центру дивана: Y=910…2310; overlap со столом 680 мм.</text>
+<text x="575" y="445" class="lab">Северная стена: угол просмотра ≈36,07° от направления дивана.</text>
+<text x="575" y="468" class="lab">Южная сторона занята окном и балконной дверью.</text>
+
+<text x="575" y="514" class="head">Легенда</text>
+<line x1="578" y1="540" x2="610" y2="540" class="screen"/><text x="620" y="544" class="legend">Проверочный экран</text>
+<line x1="578" y1="565" x2="610" y2="565" class="axis"/><text x="620" y="569" class="legend">Ось, перпендикулярная экрану</text>
+<line x1="578" y1="590" x2="610" y2="590" class="view"/><text x="620" y="594" class="legend">Направление от reference-point дивана</text>
+<line x1="578" y1="615" x2="610" y2="615" class="mount"/><text x="620" y="619" class="legend">Потенциальный осевой коридор потолка</text>
+<text x="34" y="656" class="sub">Оговорки: размер экрана и Z не утверждены; высота/конструкция стен и потолка неизвестны; не проверены 3D-луч, тени, светильники и крепления.</text>
+<text x="34" y="678" class="sub">R90-700N не утверждён; ни проектор, ни экран, ни питание/кабели не выбраны. FIT/PASS, покупка и монтаж не одобрены.</text>
+</svg>
