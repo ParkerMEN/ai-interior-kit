@@ -40,10 +40,10 @@
     "front_panel_direction": "north_toward_room",
     "rear_io_direction": "south_toward_B_SOUTH_service_strip",
     "minimum_case_plan_rect_mm": [
-      3735,
-      2625.5,
-      3940,
-      3030
+      3540,
+      2225.5,
+      3745,
+      2630
     ],
     "minimum_case_plan_size_mm": [
       205,
@@ -85,6 +85,7 @@
         3030
       ],
       "chair_approach_overlap_mm2": 0,
+      "distance_to_chair_approach_mm": 300,
       "kitchen_operating_strip_mm": [
         1540,
         600,
@@ -92,6 +93,7 @@
         1500
       ],
       "kitchen_overlap_mm2": 0,
+      "distance_to_kitchen_operating_strip_mm": 725.5,
       "balcony_door_swing_bbox_mm": [
         2500,
         2680,
@@ -99,6 +101,7 @@
         3230
       ],
       "balcony_door_bbox_overlap_mm2": 0,
+      "distance_to_balcony_door_bbox_mm": 245.153,
       "B_SOUTH_rect_mm": [
         3300,
         3030,
@@ -106,10 +109,9 @@
         3230
       ],
       "B_SOUTH_overlap_mm2": 0,
-      "distance_to_chair_zone_x_mm": 495,
-      "distance_to_balcony_door_bbox_x_mm": 435,
-      "south_service_strip_after_case_mm": 200,
-      "wall_clearance_included": false,
+      "distance_to_B_SOUTH_mm": 400,
+      "east_table_edge_and_wall_clearance_mm": 195,
+      "south_table_edge_clearance_mm": 400,
       "user_knee_volume_checked": false
     },
     "exclusions_from_case_envelope": [
@@ -132,7 +134,24 @@
       "front and rear ventilation surfaces kept open"
     ],
     "mounting_interface": "UNRESOLVED; under-table moving-top attachment is a concept only; no frame or tabletop attachment is approved.",
-    "status": "PLAN_ENVELOPE_CANDIDATE_MECHANICAL_FIT_UNVERIFIED"
+    "status": "PLAN_ENVELOPE_CANDIDATE_MECHANICAL_FIT_UNVERIFIED",
+    "plan_revision": {
+      "revision": "H-01 Rev.1",
+      "previous_rect_mm": [
+        3735,
+        2625.5,
+        3940,
+        3030
+      ],
+      "new_rect_mm": [
+        3540,
+        2225.5,
+        3745,
+        2630
+      ],
+      "previous_issue": "Previous body-only rectangle touched the east tabletop/wall edge and the south tabletop edge.",
+      "clearances_are_not_ventilation_or_normative_clearances": true
+    }
   },
   "holder_reference": {
     "model": "ROLINE 17.03.1127",
@@ -159,8 +178,11 @@
       "pc_height_within_adjustment": true,
       "pc_depth_covered_by_published_adjustment": false,
       "tabletop_mount_compatibility": false,
-      "frame_mount_compatibility": false
-    }
+      "frame_mount_compatibility": false,
+      "pc_depth_max_published": false,
+      "external_holder_depth_134mm_is_not_pc_depth_limit": true
+    },
+    "note": "ROLINE/SECOMP lists overall holder depth 134mm but does not state a maximum supported PC case depth. Do not compare 134mm directly with PC case depth to infer fit/fail."
   },
   "lower_spec_reference": {
     "model": "VALUE 17.99.1501",
@@ -206,5 +228,6 @@
     "Check knee/leg volume, floor clearance and access to PC ports.",
     "Recalculate moving mass after a real holder and fasteners are chosen.",
     "Keep SVC-B unapproved until all remaining envelopes are checked."
-  ]
+  ],
+  "vertical_follow_up": "VARIANT_C_MOVING_PC_HOLDER_VERTICAL_ENVELOPE_01.md"
 }

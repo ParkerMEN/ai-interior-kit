@@ -1,0 +1,170 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-MOVING-PC-HOLDER-VERTICAL-ENVELOPE-01",
+  "date": "2026-12-06",
+  "status": "PARAMETRIC_CLEARANCE_CHECK_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "frame": {
+    "model": "FlexiSpot E7-Pro-EUV3",
+    "concept_baseline_only": true,
+    "published_frame_height_range_mm": [
+      635,
+      1285
+    ],
+    "stroke_mm": 650,
+    "rated_lifting_capacity_kg": 180,
+    "speed_mm_s": 50,
+    "tabletop_compatible_size_mm": {
+      "length": [
+        1200,
+        2000
+      ],
+      "depth": [
+        600,
+        800
+      ],
+      "minimum_thickness": 18
+    },
+    "tabletop_thickness_actual_mm": null,
+    "tabletop_top_height_formula_mm": [
+      "635 + t",
+      "1285 + t"
+    ],
+    "tabletop_top_height_example_at_t18_mm": [
+      653,
+      1303
+    ],
+    "old_concept_height_range_mm": [
+      720,
+      1150
+    ],
+    "old_concept_stroke_mm": 430,
+    "old_assumption_status": "SUPERSEDED_FOR_E7_PRO_EUV3_FRAME_SPECIFIC_CHECK"
+  },
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "height_mm": 437.1
+  },
+  "plan_revision": {
+    "id": "H-01 Rev.1",
+    "previous_rect_mm": [
+      3735,
+      2625.5,
+      3940,
+      3030
+    ],
+    "new_rect_mm": [
+      3540,
+      2225.5,
+      3745,
+      2630
+    ],
+    "size_mm": [
+      205,
+      404.5
+    ],
+    "desk_polygon_contains_case": true,
+    "clearances_mm": {
+      "east_table_edge_and_wall": 195,
+      "south_table_edge": 400,
+      "chair_approach_boundary": 300,
+      "B_SOUTH": 400,
+      "balcony_door_swing_bbox": 245.153
+    },
+    "intersections_mm2": {
+      "chair_approach": 0,
+      "kitchen_operating_strip": 0,
+      "balcony_door_swing_bbox": 0,
+      "B_SOUTH": 0
+    },
+    "clearances_are_not_ventilation_or_normative_clearances": true
+  },
+  "vertical_case_envelope": {
+    "pc_height_mm": 437.1,
+    "mount_gap_symbol": "a",
+    "lower_holder_projection_symbol": "b",
+    "min_case_bottom_formula_mm": "197.9 - a",
+    "min_holder_bottom_formula_mm": "197.9 - a - b",
+    "max_holder_bottom_formula_mm": "847.9 - a - b",
+    "idealized_max_floor_clearance_min_position_mm": 197.9,
+    "actual_floor_clearance_confirmed": false,
+    "full_vertical_travel_mm": 650
+  },
+  "monitor_vertical_envelope": {
+    "model": "Dell S2725DC",
+    "display_body_height_without_stand_mm": 355.98,
+    "arm": "ARCTIC X1-3D",
+    "mounting_coordinates_assigned": false,
+    "monitor_top_z_sweep_calculable": false
+  },
+  "holder_reference": {
+    "model": "ROLINE 17.03.1127",
+    "selected": false,
+    "adjustable_width_mm": [
+      134,
+      234
+    ],
+    "adjustable_height_mm": [
+      390,
+      540
+    ],
+    "rated_load_kg": 30,
+    "overall_dimensions_mm": [
+      339,
+      134,
+      540
+    ],
+    "mass_kg": 3.8035,
+    "overall_holder_depth_is_not_case_depth_limit": true,
+    "maximum_supported_pc_case_depth_published": false,
+    "mounting_to_R90_and_E7_verified": false
+  },
+  "rotatable_holder_alternative": {
+    "model": "ROLINE 17.03.1129",
+    "selected": false,
+    "rotation_deg": 90,
+    "mass_kg": 5.9896,
+    "svc_b_known_partial_with_reference_holder_kg": 25.9996
+  },
+  "fixed_shelf": {
+    "candidate": "WS-EAST-01",
+    "status": "HYPOTHESIS_ONLY",
+    "x_mm": null,
+    "y_mm": null,
+    "z_mm": null,
+    "fixed_shelf_footprint_assigned": false,
+    "desk_swept_height_range_without_top_mm": [
+      635,
+      1285
+    ],
+    "tabletop_top_swept_formula_mm": [
+      "635+t",
+      "1285+t"
+    ],
+    "monitor_and_arm_swept_envelope_known": false,
+    "fixed_shelf_clearance_verified": false,
+    "wall_material_and_fixing_capacity_known": false,
+    "ups_model_dimensions_mass_known": false
+  },
+  "checks": {
+    "arithmetic_frame_stroke": true,
+    "frame_height_includes_tabletop": false,
+    "case_plan_envelope_inside_desk": true,
+    "three_d_knee_clearance_verified": false,
+    "frame_leg_crossbar_collision_verified": false,
+    "floor_clearance_verified": false,
+    "mounting_interface_verified": false,
+    "monitor_sweep_verified": false,
+    "wall_shelf_height_found": false,
+    "SVC_B_selected": false
+  }
+}

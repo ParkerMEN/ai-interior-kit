@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
+  <title id="title">H-01: параметрический вертикальный разрез для FlexiSpot E7-Pro-EUV3</title>
+  <desc id="desc">Нижнее и верхнее положения. Рама перемещается от 635 до 1285 мм без столешницы. Размеры держателя и крепления условны и не подтверждены.</desc>
+  <rect width="1600" height="960" fill="#ffffff"/>
+  <text x="60" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#18212f">H-01 — вертикальный envelope E7-Pro-EUV3</text>
+  <text x="60" y="80" font-family="Arial,sans-serif" font-size="16" fill="#667085">Параметрическая схема · размеры рамы из руководства · не монтажный разрез</text>
+  <line x1="60" y1="805" x2="1540" y2="805" stroke="#303b49" stroke-width="4"/>
+  <text x="62" y="838" font-family="Arial,sans-serif" font-size="15" fill="#667085">Чистый пол z=0</text>
+  <g font-family="Arial,sans-serif">
+    <text x="150" y="135" font-size="22" font-weight="700" fill="#253041">НИЖНЕЕ ПОЛОЖЕНИЕ</text>
+    <text x="150" y="164" font-size="15" fill="#667085">reference plane рамы z=635 мм</text>
+    <line x1="140" y1="563" x2="690" y2="563" stroke="#485767" stroke-width="7"/>
+    <rect x="140" y="549" width="550" height="14" fill="#aeb6bf" stroke="#485767" stroke-width="2"/>
+    <text x="150" y="535" font-size="15" fill="#485767">Столешница: t неизвестна, t≥18 мм</text>
+    <line x1="200" y1="805" x2="200" y2="563" stroke="#64748b" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="220" y="690" font-size="16" fill="#485767">635 мм</text>
+    <rect x="300" y="563" width="230" height="166" fill="#efb15b" stroke="#a65c12" stroke-width="5"/>
+    <text x="415" y="625" text-anchor="middle" font-size="18" font-weight="700" fill="#6d3e0b">ПК</text>
+    <text x="415" y="650" text-anchor="middle" font-size="16" fill="#6d3e0b">437,1 мм</text>
+    <text x="415" y="675" text-anchor="middle" font-size="14" fill="#6d3e0b">a=0, b=0</text>
+    <line x1="565" y1="563" x2="565" y2="729" stroke="#a65c12" stroke-width="3" stroke-dasharray="7 7"/>
+    <text x="580" y="638" font-size="16" fill="#8a4c10">437,1 мм</text>
+    <line x1="545" y1="729" x2="545" y2="805" stroke="#8a4c10" stroke-width="3"/>
+    <text x="565" y="780" font-size="16" fill="#8a4c10">197,9 мм*</text>
+    <text x="845" y="135" font-size="22" font-weight="700" fill="#253041">ВЕРХНЕЕ ПОЛОЖЕНИЕ</text>
+    <text x="845" y="164" font-size="15" fill="#667085">reference plane рамы z=1285 мм</text>
+    <line x1="825" y1="317" x2="1375" y2="317" stroke="#485767" stroke-width="7"/>
+    <rect x="825" y="303" width="550" height="14" fill="#aeb6bf" stroke="#485767" stroke-width="2"/>
+    <text x="835" y="289" font-size="15" fill="#485767">Столешница: t неизвестна, t≥18 мм</text>
+    <line x1="885" y1="805" x2="885" y2="317" stroke="#64748b" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="905" y="563" font-size="16" fill="#485767">1285 мм</text>
+    <rect x="985" y="317" width="230" height="166" fill="#efb15b" stroke="#a65c12" stroke-width="5"/>
+    <text x="1100" y="379" text-anchor="middle" font-size="18" font-weight="700" fill="#6d3e0b">ПК</text>
+    <text x="1100" y="404" text-anchor="middle" font-size="16" fill="#6d3e0b">437,1 мм</text>
+    <text x="1100" y="429" text-anchor="middle" font-size="14" fill="#6d3e0b">a=0, b=0</text>
+    <line x1="1245" y1="483" x2="1245" y2="805" stroke="#8a4c10" stroke-width="3"/>
+    <text x="1265" y="653" font-size="16" fill="#8a4c10">847,9 мм*</text>
+    <line x1="695" y1="563" x2="795" y2="317" stroke="#64748b" stroke-width="3" stroke-dasharray="8 8"/>
+    <text x="690" y="260" font-size="16" fill="#64748b">Ход = 650 мм</text>
+  </g>
+  <line x1="60" y1="870" x2="1540" y2="870" stroke="#d0d5dd" stroke-width="1"/>
+  <g font-family="Arial,sans-serif" fill="#344054">
+    <text x="60" y="900" font-size="16">* Идеализированный зазор до пола при a=b=0. Фактический зазор: 197,9−a−b мм внизу; a и b неизвестны.</text>
+    <text x="60" y="927" font-size="15">Верхняя поверхность стола: 635+t…1285+t; t фактически не установлена. Monitor arm sweep, колени, ноги рамы и крепёж не показаны.</text>
+  </g>
+</svg>

@@ -149,10 +149,28 @@
     "owner_decision_added": false
   },
   "next_steps": [
-    "Combine the full vertical envelope of the monitor, monitor arm, desk and H-01 holder.",
-    "Check WS-EAST-01 outside the complete moving envelope.",
+    "Do not use 430mm as the selected E7-Pro-EUV3 travel; use 650mm.",
+    "Combine the full monitor and arm swept envelope with the tabletop travel before assigning WS-EAST-01.",
     "Select an UPS only after load and runtime have been evaluated using manufacturer runtime data.",
-    "Recheck the shelf footprint, access, mass and wall-mount capacity once the UPS model is known.",
+    "Recheck the shelf footprint, service access, mass and wall-mount capacity once the UPS model is known.",
     "Keep the worktop moving boundary and fixed UPS/router shelf separate."
-  ]
+  ],
+  "vertical_sweep_check": {
+    "report": "VARIANT_C_MOVING_PC_HOLDER_VERTICAL_ENVELOPE_01.md",
+    "frame_model": "FlexiSpot E7-Pro-EUV3",
+    "frame_height_range_without_tabletop_mm": [
+      635,
+      1285
+    ],
+    "full_stroke_mm": 650,
+    "tabletop_top_height_formula_mm": [
+      "635+t",
+      "1285+t"
+    ],
+    "tabletop_thickness_mm": null,
+    "monitor_arm_vertical_sweep_known": false,
+    "WS_EAST_01_height_assigned": false,
+    "WS_EAST_01_clearance_verified": false,
+    "fixed_shelf_footprint_assigned": false
+  }
 }
