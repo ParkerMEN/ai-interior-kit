@@ -169,7 +169,7 @@
       "notch_area_m2": 0.021,
       "wall_frontage_mm": 1400,
       "perpendicular_depth_mm": 700,
-      "worktop_area_m2": 0.95905,
+      "worktop_area_m2": 0.959,
       "worktop_area_loss_percent": 2.14,
       "kitchen_gap_mm": 130,
       "exercise_to_chair_zone_gap_mm": 50,
@@ -277,5 +277,16 @@
     "owner_choice_recorded": false,
     "next_test": "Rebuild vertical workstation elevation and section around 1400mm frontage, 700mm depth with 60x350mm corner relief; show monitor/laptop side by side, lift range, facade states, PC/UPS service shelf and cable movement."
   },
-  "registers_unchanged": true
+  "registers_unchanged": true,
+  "area_calculation_audit": {
+    "method": "bounding rectangle area minus the exact rectangular notch",
+    "full_rectangle_mm2": 980000,
+    "notch_mm2": 21000,
+    "net_polygon_mm2": 959000,
+    "corrected_net_polygon_m2": 0.959,
+    "previous_reported_m2": 0.95905,
+    "difference_mm2": 50,
+    "area_loss_percent": 2.142857142857143,
+    "note": "Coordinates and polygon are unchanged. The earlier area value did not match the recorded polygon."
+  }
 }

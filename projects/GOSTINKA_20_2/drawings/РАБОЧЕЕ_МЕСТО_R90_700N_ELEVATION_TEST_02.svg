@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180">
+<title>GOSTINKA_20_2 — R90-700N open workstation vertical test 02</title>
+<desc>Concept-only front elevation, side section and plan inset for a permanently open and accessible sit-stand workstation. No enclosing cabinet or closing facade. All vertical dimensions and equipment envelopes remain assumptions until products are selected.</desc>
+<defs>
+ <marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#52616b"/></marker>
+ <pattern id="move" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#527b91" stroke-width="1" opacity=".55"/></pattern>
+</defs>
+<rect width="1600" height="1180" fill="#fbfbfa"/>
+<g font-family="Arial,sans-serif" fill="#25343d">
+ <text x="48" y="46" font-size="29" font-weight="700">GOSTINKA_20_2 · R90-700N · ВЕРТИКАЛЬНАЯ ПРОВЕРКА 02</text>
+ <text x="48" y="76" font-size="15" fill="#65737b">ОТКРЫТОЕ РАБОЧЕЕ МЕСТО · постоянный прямой доступ · CONCEPT_TEST_ONLY · E-01 / apartment.yaml не менялись</text>
+ <text x="48" y="111" font-size="14" font-weight="700" fill="#9a4f38">ЗАКРЫВАЕМЫЙ ШКАФ ИЛИ ФАСАДЫ, КОТОРЫЕ НУЖНО ОТКРЫВАТЬ ПЕРЕД РАБОТОЙ, НЕ ПРЕДУСМОТРЕНЫ</text>
+</g>
+
+<rect x="38" y="140" width="860" height="790" rx="8" fill="#ffffff" stroke="#d7dddf"/>
+<g font-family="Arial,sans-serif" fill="#25343d">
+ <text x="62" y="178" font-size="21" font-weight="700">A · ФРОНТАЛЬНАЯ РАЗВЁРТКА</text>
+ <text x="62" y="202" font-size="12" fill="#66747c">Фронт вдоль восточной стены — 1400 мм · заявленная высота помещения — 2700 мм</text>
+</g>
+<!-- front elevation: uniform drawing scale 0.28 px/mm -->
+<line x1="140" y1="144" x2="532" y2="144" stroke="#a9b2b6" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="140" y="132" font-size="11" fill="#66747c" font-family="Arial">ПОТОЛОК +2700 мм</text>
+<line x1="124" y1="900" x2="552" y2="900" stroke="#293b44" stroke-width="3"/>
+<text x="542" y="921" font-size="11" fill="#66747c" text-anchor="end" font-family="Arial">чистый пол, z=0</text>
+<line x1="140" y1="144" x2="140" y2="900" stroke="#9ba7ad" stroke-width="2"/>
+<line x1="532" y1="144" x2="532" y2="900" stroke="#9ba7ad" stroke-width="2"/>
+<!-- vertical range arrows -->
+<line x1="101" y1="578" x2="101" y2="698" stroke="#52616b" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="86" y="641" font-size="10" text-anchor="middle" fill="#52616b" font-family="Arial" transform="rotate(-90 86 641)">ход 430 мм</text>
+<text x="126" y="705" font-size="10" text-anchor="end" fill="#52616b" font-family="Arial">720</text>
+<text x="126" y="584" font-size="10" text-anchor="end" fill="#52616b" font-family="Arial">1150</text>
+<!-- desktop low and high -->
+<rect x="140" y="698" width="392" height="11" fill="#b9a58b" stroke="#665748" stroke-width="2"/>
+<text x="336" y="733" font-size="10" fill="#665748" text-anchor="middle" font-family="Arial">нижнее положение · верх 720 мм</text>
+<rect x="140" y="578" width="392" height="11" fill="url(#move)" stroke="#527b91" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="336" y="568" font-size="10" fill="#527b91" text-anchor="middle" font-family="Arial">верхнее положение · 1150 мм (пунктир)</text>
+<!-- screen at low position: visible area 598x336 -->
+<rect x="190" y="512" width="167" height="94" fill="#eaf0f1" stroke="#45636f" stroke-width="2"/>
+<text x="273.5" y="550" font-size="12" font-weight="700" text-anchor="middle" fill="#304e58" font-family="Arial">МОНИТОР 27″</text>
+<text x="273.5" y="567" font-size="9" text-anchor="middle" fill="#526c76" font-family="Arial">≈598 × 336 мм</text>
+<!-- screen at max position, same dimensions -->
+<rect x="190" y="391" width="167" height="94" fill="none" stroke="#527b91" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="273.5" y="427" font-size="9" text-anchor="middle" fill="#527b91" font-family="Arial">ЭКРАН В ВЕРХНЕМ</text>
+<text x="273.5" y="441" font-size="9" text-anchor="middle" fill="#527b91" font-family="Arial">ПОЛОЖЕНИИ</text>
+<!-- display arm/support schematic -->
+<path d="M273 698 L273 668 L292 646 L292 606" fill="none" stroke="#647982" stroke-width="3"/>
+<circle cx="273" cy="698" r="4" fill="#647982"/>
+<!-- laptop nominal front envelope -->
+<path d="M379 698 L471 698 L478 704 L371 704 Z" fill="#d9e0e2" stroke="#65757c" stroke-width="1.5"/>
+<path d="M382 694 L382 653 L468 653 L468 694" fill="#edf1f2" stroke="#65757c" stroke-width="1.5"/>
+<text x="425" y="670" font-size="9" text-anchor="middle" fill="#43555e" font-family="Arial">НОУТБУК</text>
+<text x="425" y="682" font-size="8" text-anchor="middle" fill="#64737a" font-family="Arial">330 мм*</text>
+<!-- keyboard and mouse schematic -->
+<rect x="221" y="690" width="95" height="4" rx="2" fill="#e8e9e7" stroke="#89969b"/>
+<ellipse cx="328" cy="691" rx="4" ry="5" fill="#e8e9e7" stroke="#89969b"/>
+<text x="270" y="747" font-size="9" fill="#64737a" text-anchor="middle" font-family="Arial">клавиатура / мышь — схематично</text>
+<!-- open space and assumed lift supports, dashed -->
+<path d="M159 709 L159 842 M513 709 L513 842" stroke="#74858c" stroke-width="5" stroke-dasharray="8 5" fill="none"/>
+<path d="M159 842 L180 842 M513 842 L492 842" stroke="#74858c" stroke-width="5" stroke-dasharray="7 5"/>
+<text x="336" y="801" font-size="10" fill="#66747c" text-anchor="middle" font-family="Arial">ПОДСТОЛЬЕ / ОПОРЫ НЕ ВЫБРАНЫ</text>
+<text x="336" y="817" font-size="9" fill="#66747c" text-anchor="middle" font-family="Arial">позиции опор и геометрия ножек условны</text>
+<text x="336" y="861" font-size="10" fill="#527b91" text-anchor="middle" font-family="Arial">ОТКРЫТАЯ ЗОНА ДЛЯ НОГ · БЕЗ НИЖНЕГО ШКАФА</text>
+<line x1="140" y1="883" x2="532" y2="883" stroke="#52616b" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<line x1="140" y1="870" x2="140" y2="891" stroke="#52616b"/>
+<line x1="532" y1="870" x2="532" y2="891" stroke="#52616b"/>
+<text x="336" y="875" font-size="11" text-anchor="middle" fill="#52616b" font-family="Arial">1400 мм · фронт по стене</text>
+
+<!-- separate equipment support concept panel, not assigned to plan -->
+<rect x="704" y="225" width="168" height="570" rx="6" fill="#f7f8f6" stroke="#cbd3d5" stroke-dasharray="6 4"/>
+<text x="788" y="254" font-size="13" text-anchor="middle" font-weight="700" fill="#344850" font-family="Arial">ТЕХНИКА</text>
+<text x="788" y="272" font-size="10" text-anchor="middle" fill="#6a777e" font-family="Arial">не в масштабе</text>
+<!-- open shelves -->
+<rect x="732" y="328" width="112" height="4" fill="#78909a"/>
+<rect x="732" y="475" width="112" height="4" fill="#78909a"/>
+<rect x="732" y="628" width="112" height="4" fill="#78909a"/>
+<rect x="754" y="354" width="68" height="91" rx="4" fill="#dce4e6" stroke="#647981"/>
+<text x="788" y="394" text-anchor="middle" font-size="11" fill="#344b55" font-family="Arial">ПК</text>
+<text x="788" y="412" text-anchor="middle" font-size="9" fill="#64757c" font-family="Arial">корпус</text>
+<rect x="758" y="506" width="60" height="92" rx="4" fill="#e7dfd1" stroke="#8a7a61"/>
+<text x="788" y="548" text-anchor="middle" font-size="11" fill="#594f40" font-family="Arial">UPS</text>
+<text x="788" y="564" text-anchor="middle" font-size="9" fill="#776d5d" font-family="Arial">резерв</text>
+<path d="M729 360 l-10 -8 M847 360 l10 -8 M729 430 l-10 8 M847 430 l10 8 M729 510 l-10 -8 M847 510 l10 -8 M729 585 l-10 8 M847 585 l10 8" stroke="#69918a" stroke-width="2" fill="none"/>
+<text x="788" y="663" font-size="10" text-anchor="middle" fill="#4a706a" font-family="Arial">ОТКРЫТАЯ</text>
+<text x="788" y="678" font-size="10" text-anchor="middle" fill="#4a706a" font-family="Arial">ВЕНТИЛИРУЕМАЯ</text>
+<text x="788" y="693" font-size="10" text-anchor="middle" fill="#4a706a" font-family="Arial">ПОЛКА / СТОЙКА</text>
+<text x="788" y="725" font-size="9" text-anchor="middle" fill="#6a777e" font-family="Arial">Положение и габариты</text>
+<text x="788" y="739" font-size="9" text-anchor="middle" fill="#6a777e" font-family="Arial">не назначены.</text>
+<text x="788" y="761" font-size="9" text-anchor="middle" fill="#9a4f38" font-family="Arial">Не закрывать</text>
+<text x="788" y="775" font-size="9" text-anchor="middle" fill="#9a4f38" font-family="Arial">глухим фасадом.</text>
+
+<!-- right section and plan panel -->
+<rect x="920" y="140" width="642" height="790" rx="8" fill="#ffffff" stroke="#d7dddf"/>
+<g font-family="Arial,sans-serif" fill="#25343d">
+ <text x="945" y="178" font-size="21" font-weight="700">B · БОКОВОЙ РАЗРЕЗ И ПЛАН</text>
+ <text x="945" y="202" font-size="12" fill="#66747c">Глубина от стены в комнату — 700 мм (до выреза)</text>
+</g>
+<g transform="translate(196 0)">
+<text x="949" y="245" font-size="13" font-weight="700" fill="#344850" font-family="Arial">Разрез по полной глубине столешницы</text>
+<line x1="1018" y1="275" x2="1018" y2="850" stroke="#9ba7ad" stroke-width="3"/>
+<text x="1018" y="263" font-size="10" fill="#66747c" text-anchor="middle" font-family="Arial">стена</text>
+<line x1="990" y1="900" x2="1260" y2="900" stroke="#293b44" stroke-width="3"/>
+<!-- side section at same .28 scale -->
+<rect x="822" y="698" width="196" height="11" fill="#b9a58b" stroke="#665748" stroke-width="1.5"/>
+<rect x="822" y="578" width="196" height="11" fill="url(#move)" stroke="#527b91" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="825" y="512" width="9" height="94" fill="#eaf0f1" stroke="#45636f" stroke-width="1.5"/>
+<rect x="825" y="391" width="9" height="94" fill="none" stroke="#527b91" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M829 698 L856 670 L856 606" stroke="#647982" stroke-width="2.5" fill="none"/>
+<path d="M871 705 C900 726 854 751 883 777 C906 797 868 819 888 838" fill="none" stroke="#527b91" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="891" y="751" font-size="9" fill="#527b91" font-family="Arial">гибкий кабельный</text>
+<text x="891" y="764" font-size="9" fill="#527b91" font-family="Arial">участок — схема</text>
+<line x1="822" y1="883" x2="1018" y2="883" stroke="#52616b" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="920" y="875" font-size="10" text-anchor="middle" fill="#52616b" font-family="Arial">700 мм</text>
+<text x="920" y="856" font-size="9" text-anchor="middle" fill="#66747c" font-family="Arial">зона ног открыта</text>
+
+</g>
+<!-- plan inset -->
+<text x="1220" y="245" font-size="13" font-weight="700" fill="#344850" font-family="Arial">План столешницы</text>
+<text x="1220" y="263" font-size="10" fill="#66747c" font-family="Arial">R90-700N · схема контура</text>
+<path d="M1245 310 L1357 310 L1357 534 L1254.6 534 L1254.6 478 L1245 478 Z" fill="#d8c8b3" stroke="#665748" stroke-width="2.2"/>
+<line x1="1357" y1="292" x2="1357" y2="550" stroke="#7b888e" stroke-width="4"/>
+<text x="1371" y="405" font-size="10" fill="#66747c" font-family="Arial" transform="rotate(90 1371 405)">ВОСТОЧНАЯ СТЕНА</text>
+<line x1="1245" y1="289" x2="1357" y2="289" stroke="#52616b" stroke-width="1.1" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="1301" y="282" font-size="10" text-anchor="middle" fill="#52616b" font-family="Arial">700 мм</text>
+<line x1="1401" y1="310" x2="1401" y2="534" stroke="#52616b" stroke-width="1.1" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="1415" y="420" font-size="10" fill="#52616b" font-family="Arial" transform="rotate(90 1415 420)">1400 мм</text>
+<text x="1220" y="575" font-size="10" fill="#9a4f38" font-family="Arial">Угловой вырез 60×350 мм</text>
+<text x="1220" y="592" font-size="10" fill="#66747c" font-family="Arial">на комнатной стороне контура</text>
+<text x="1220" y="622" font-size="10" fill="#66747c" font-family="Arial">Площадь по координатам:</text>
+<text x="1220" y="641" font-size="13" font-weight="700" fill="#344850" font-family="Arial">0,95900 м²</text>
+
+<!-- bottom note panel -->
+<rect x="38" y="950" width="1524" height="192" rx="8" fill="#f5f6f4" stroke="#d7dddf"/>
+<g font-family="Arial,sans-serif" fill="#344850">
+ <text x="62" y="982" font-size="16" font-weight="700">ОГРАНИЧЕНИЯ И СЛЕДУЮЩИЕ ПРОВЕРКИ</text>
+ <text x="62" y="1008" font-size="12">• 720–1150 мм, ход 430 мм, монитор и конструкция подстолья — унаследованные допущения; механизм подъёма не выбран.</text>
+ <text x="62" y="1030" font-size="12">• Монитор ≈598×336 мм — только видимая область; ноутбук 330×230 мм — тестовый envelope. Корпус, подставка и эргономика не проверены.</text>
+ <text x="62" y="1052" font-size="12">• ПК и UPS показаны как отдельная открытая стойка без заданного положения/размеров; охлаждение, нагрузка и сервисный доступ не проверены.</text>
+ <text x="62" y="1074" font-size="12">• Полоса 700 мм по глубине и реальное размещение клавиатуры/мыши нужно проверить с выбранными устройствами и мониторным креплением.</text>
+ <text x="62" y="1096" font-size="12">• Гибкий кабельный участок должен обслуживать весь условный ход 430 мм; питание, Ethernet, трассы и радиусы изгиба не назначены.</text>
+ <text x="62" y="1118" font-size="12" font-weight="700" fill="#9a4f38">• Это концептуальная схема, не заказной чертёж, не выбранная мебель и не подтверждение норм/эргономики.</text>
+</g>
+</svg>

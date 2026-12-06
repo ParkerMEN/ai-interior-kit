@@ -1,0 +1,206 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-DESK-ELEVATION-02",
+  "date": "2026-12-06",
+  "status": "CONCEPT_TEST_ONLY",
+  "owner_approved": false,
+  "source_model_changed": false,
+  "source_refs": [
+    "projects/GOSTINKA_20_2/VARIANT_C_DESK_ORIENTATION_TEST_01.md",
+    "projects/GOSTINKA_20_2/drawings/variant_c_desk_orientation_test_01.json",
+    "projects/GOSTINKA_20_2/apartment.yaml",
+    "registers/requirements.csv#REQ-G20-WORK-005",
+    "registers/decisions.csv#DEC-G20-WORK-002"
+  ],
+  "coordinate_system": {
+    "origin": "north-west inside corner of STUDIO",
+    "x": "right",
+    "y": "down",
+    "z": "up from floor",
+    "unit": "mm",
+    "room_bounds_xy": [
+      0,
+      0,
+      3940,
+      3230
+    ],
+    "room_height_z": 2700,
+    "room_height_status": "OWNER_STATED_CONCEPT_PARAMETER_NOT_SURVEYED"
+  },
+  "workstation_plan": {
+    "id": "R90-700N",
+    "bounding_rect_local_mm": [
+      3240,
+      1630,
+      3940,
+      3030
+    ],
+    "polygon_local_mm": [
+      [
+        3240,
+        1630
+      ],
+      [
+        3940,
+        1630
+      ],
+      [
+        3940,
+        3030
+      ],
+      [
+        3300,
+        3030
+      ],
+      [
+        3300,
+        2680
+      ],
+      [
+        3240,
+        2680
+      ]
+    ],
+    "wall_frontage_mm": 1400,
+    "maximum_depth_mm": 700,
+    "notch": {
+      "rect_local_mm": [
+        3240,
+        2680,
+        3300,
+        3030
+      ],
+      "size_mm": [
+        60,
+        350
+      ],
+      "area_mm2": 21000,
+      "position": "room-facing corner at one end of the 1400mm frontage"
+    },
+    "arithmetic_audit": {
+      "full_rectangle_area_mm2": 980000,
+      "full_rectangle_area_m2": 0.98,
+      "notch_area_mm2": 21000,
+      "net_polygon_area_mm2": 959000,
+      "net_polygon_area_m2": 0.959,
+      "area_loss_percent": 2.142857142857143,
+      "prior_reported_area_m2": 0.95905,
+      "prior_reported_area_difference_mm2": 50,
+      "correction": "700x1400 rectangle minus 60x350 rectangular notch equals 0.95900 m2. Prior 0.95905 m2 did not match the recorded polygon."
+    },
+    "kitchen_gap_mm": 130,
+    "chair_approach_rect_mm": [
+      2340,
+      1630,
+      3240,
+      3030
+    ],
+    "parked_chair_rect_mm": [
+      2640,
+      1900,
+      3240,
+      2500
+    ],
+    "chair_zone_door_sector_overlap_m2": 0.14170498,
+    "parked_chair_door_sector_overlap_m2": 0
+  },
+  "front_equipment_test": {
+    "monitor": {
+      "diagonal_inches": 27,
+      "aspect_ratio": "16:9",
+      "nominal_visible_width_mm": 597.7,
+      "nominal_visible_height_mm": 336,
+      "status": "DERIVED_VISIBLE_IMAGE_ONLY",
+      "outer_housing_included": false,
+      "stand_or_arm_included": false
+    },
+    "laptop": {
+      "assumed_envelope_mm": [
+        330,
+        230
+      ],
+      "status": "ASSUMPTION_NOT_SELECTED_DEVICE"
+    },
+    "nominal_combined_frontage_mm": 927.7,
+    "nominal_remaining_frontage_mm": 472.3,
+    "side_by_side_nominal_width_fit": true,
+    "qualification": "Width-envelope only. Monitor housing, stand/arm, actual laptop body, keyboard, mouse, cable exits and ergonomic spacing are not verified. 700 mm depth is not validated against real stands and device placement."
+  },
+  "vertical_adjustment": {
+    "desktop_top_z_min_mm": 720,
+    "desktop_top_z_max_mm": 1150,
+    "assumed_travel_mm": 430,
+    "assumed_desktop_thickness_mm": 40,
+    "status": "INHERITED_CONCEPT_ASSUMPTION_NOT_SELECTED_LIFT_FRAME",
+    "monitor_bottom_offset_above_desktop_mm": 330,
+    "monitor_top_z_min_mm": 1386,
+    "monitor_top_z_max_mm": 1816,
+    "monitor_top_clearance_to_ceiling_at_max_mm": 884,
+    "display_support_requirement": "Display support must move with adjustable desktop; exact arm/stand type and attachment are not selected.",
+    "upper_storage_over_workstation": "NONE_PROPOSED_IN_THIS_TEST"
+  },
+  "open_access_rule": {
+    "requirement_id": "REQ-G20-WORK-005",
+    "decision_id": "DEC-G20-WORK-002",
+    "must_remain_open": true,
+    "directly_accessible_without_opening_facades": true,
+    "no_closable_wardrobe_or_cabinet_around_workstation": true,
+    "no_daily_unfolding_or_deployment_required": true,
+    "no_front_doors_or_foldable_closing_panels": true,
+    "sit_stand_adjustment_retained": true
+  },
+  "pc_ups_services": {
+    "computer": "Open ventilated support required for system unit; model, dimensions, weight and position unknown.",
+    "ups": "Open ventilated support required for UPS; model, dimensions, weight, battery service access and thermal clearances unknown.",
+    "router": "Position and clearances not assigned.",
+    "support_concept": "Separate open service shelf/stand, independent of moving tabletop and without closed equipment compartment.",
+    "location_assigned": false,
+    "dimensions_assigned": false,
+    "ventilation_verified": false,
+    "maintenance_access_verified": false,
+    "support_load_verified": false
+  },
+  "cables": {
+    "required_services": [
+      "power",
+      "Ethernet_to_system_unit"
+    ],
+    "moving_loop_required": true,
+    "desk_travel_to_accommodate_mm": 430,
+    "separate_power_and_data_routing_to_be_checked": true,
+    "exact_route_assigned": false,
+    "bend_radius_and_strain_relief_verified": false
+  },
+  "lift_frame": {
+    "selected_product": false,
+    "column_positions_assigned": false,
+    "foot_geometry_verified": false,
+    "compatibility_with_60x350_notch_verified": false,
+    "knee_clearance_verified": false,
+    "note": "Do not infer frame dimensions or leg positions from schematic. Check selected frame footprint against notched polygon and chair/knee envelope."
+  },
+  "verification": {
+    "geometry_reused_from_C02": true,
+    "apartment_yaml_changed": false,
+    "floor_plan_recalculated": false,
+    "front_width_nominally_sufficient_for_monitor_and_laptop": true,
+    "actual_device_fit_verified": false,
+    "depth_functional_fit_verified": false,
+    "vertical_lift_product_verified": false,
+    "ergonomic_height_verified": false,
+    "pc_ups_fit_verified": false,
+    "ventilation_verified": false,
+    "cable_route_verified": false,
+    "permanent_open_access_compliant_in_schematic": true,
+    "owner_approved": false
+  },
+  "next_checks": [
+    "Select actual 27-inch monitor and laptop dimensions including housings, stands and connectors.",
+    "Select sit-stand frame and verify columns, feet, minimum/maximum heights and compatibility with the 60x350 mm notch.",
+    "Verify 700 mm depth for monitor support, laptop, keyboard and mouse in a real device layout.",
+    "Choose system unit and UPS models; calculate open equipment support footprint, load, ventilation and maintenance access without enclosing either device.",
+    "Route mains power and Ethernet with a flexible service loop that accommodates the complete 430 mm assumed travel.",
+    "Verify parked chair position and clearance to balcony-door swing using an actual chair envelope."
+  ]
+}
