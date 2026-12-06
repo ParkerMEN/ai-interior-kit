@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "test_id": "BATH-LAYOUT-01",
-  "status": "CONCEPT_TEST_ONLY",
+  "status": "SUPERSEDED_FALSE_NEGATIVE",
   "date": "2026-12-06",
   "coordinate_system": {
     "origin_owner_mm": [
@@ -220,5 +220,19 @@
       "Actual shaft B location and access requirements are unverified."
     ]
   },
-  "interim_conclusion": "Under this first compact fixture family, shaft candidate A permits one tight footprint/access-band arrangement; candidate B does not yield a complete packing. Candidate A is not approved: clearances are deliberately tight and technical/service access remains untested."
+  "interim_conclusion": "Superseded: the old negative result for shaft candidate B was caused by a 25 mm grid-resolution false negative. BATH_LAYOUT_TEST_02 finds a complete provisional packing for both A and B.",
+  "correction_2026_12_06": {
+    "error": "The 25 mm search grid excluded the exact x=1180 mm shower placement needed against the east wall.",
+    "old_result_candidate_B": "NO_COMPLETE_PACKING_FOUND",
+    "observed_25mm_search": {
+      "shower_candidate_count": 0,
+      "search_nodes": 1
+    },
+    "corrected_10mm_search": {
+      "shower_candidate_count": 1,
+      "complete_fixture_packing_found": true
+    },
+    "corrected_report": "BATH_LAYOUT_TEST_02.md",
+    "instruction": "Do not use the old candidate B no-fit statement."
+  }
 }
