@@ -80,7 +80,11 @@
       "factory_foot_pad_alignment": "UNVERIFIED",
       "front_rear_airflow_clearance": "UNVERIFIED",
       "service_cleaning_access": "UNVERIFIED",
-      "ventilation_service_fit": "UNVERIFIED"
+      "ventilation_service_fit": "UNVERIFIED",
+      "published_dimension_without_wheels_mm": 113,
+      "published_dimension_with_wheels_mm": 66,
+      "vertical_dimension_datum": "NOT_EXPLAINED_IN_OFFICIAL_PDF; DO NOT INTERPRET AS FLOOR_TO_CASE_CONTACT_HEIGHT",
+      "installed_height": "UNVERIFIED"
     },
     "Techly_ICA_CS61": {
       "floor_setup_support_side": "TOP",
@@ -147,7 +151,10 @@
     "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
     "https://cdn.flatironnetworks.com/pim/pdf/20258/Safety_Information.pdf#page=10",
     "https://www.elkjop.no/product/pc-datautstyr-og-kontor/pc/stasjonar-pc/lenovo-loq-tower-26l-r7-8745hx161tb5060ti-stasjonar-gaming-pc/1043557",
-    "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/parts/display/compatible"
+    "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/parts/display/compatible",
+    "https://www.tooq.com/product_pdf.php?id=1764",
+    "https://tooq.com/repository/products_drivers/UMCS0024-B_PRESENTACION_PDF-ES.pdf",
+    "https://www.techly.com/universal-support-for-pc-case-tower-with-wheels.html"
   ],
   "manufacturer_document_review": {
     "checked_on": "2026-12-06",
@@ -250,6 +257,53 @@
       "public_type_91df_page_proves_specific_91DF0095MW_as_built_configuration": false,
       "exact_chassis_fan_configuration": "UNVERIFIED",
       "url": "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/parts/display/compatible"
+    },
+    "tooq_official_dimension_recheck": {
+      "checked_on": "2026-12-06",
+      "official_product_page": "https://tooq.com/en/product/umcs0024-b/",
+      "official_product_specification_pdf": "https://www.tooq.com/product_pdf.php?id=1764",
+      "official_product_presentation_pdf": "https://tooq.com/repository/products_drivers/UMCS0024-B_PRESENTACION_PDF-ES.pdf",
+      "published_dimensions": {
+        "without_wheels_mm": [
+          160,
+          300,
+          400,
+          510,
+          113
+        ],
+        "with_wheels_mm": [
+          160,
+          300,
+          400,
+          510,
+          66
+        ]
+      },
+      "vertical_datum_or_measurement_reference": "NOT_EXPLAINED",
+      "installed_floor_to_case_height": "UNVERIFIED",
+      "note": "Both third-axis figures are officially published; do not infer an installed vertical envelope or clearance from them."
+    },
+    "techly_width_documentation_conflict": {
+      "conflict_id": "CON-G20-007",
+      "official_product_page_width_mm": [
+        80,
+        700
+      ],
+      "official_english_datasheet_width_mm": [
+        80,
+        700
+      ],
+      "official_manual_cover_width_mm": [
+        120,
+        212
+      ],
+      "pc_width_mm": 205,
+      "margin_to_narrow_manual_upper_mm": 7,
+      "status": "OPEN",
+      "conservative_numeric_screen_range_mm": [
+        120,
+        212
+      ]
     }
   },
   "decision_readiness_matrix": {
@@ -290,11 +344,13 @@
         "support_interface": "FOUR_BOTTOM_PADS; PAD_COORDINATES_AND_ALIGNMENT_WITH_LENOVO_FEET_UNVERIFIED",
         "wheel_brakes": "TWO_LOCKABLE_WHEELS_DOCUMENTED",
         "maintenance": "STAND_SECURITY_INSPECTION_AT_LEAST_EVERY_3_MONTHS_PER_TOOQ_MANUAL",
-        "installed_height": "113_MM_THIRD_AXIS_HAS_AMBIGUOUS_VERTICAL_DATUM",
+        "installed_height": "OFFICIAL_PDF_STATES_113_MM_WITHOUT_WHEELS_AND_66_MM_WITH_WHEELS; DATUM_UNEXPLAINED; FULL_INSTALLED_HEIGHT_UNVERIFIED",
         "airflow": "BOTTOM_VENT_AND_FRONT_REAR_AIRFLOW_CLEARANCE_UNVERIFIED",
         "caster_envelope": "FULL_SWIVEL_ENVELOPE_UNVERIFIED",
         "e7_collision": "FULL_650_MM_SWEEP_UNVERIFIED",
-        "overall": "NO_FIT_PASS"
+        "overall": "NO_FIT_PASS",
+        "published_third_axis_without_wheels_mm": 113,
+        "published_third_axis_with_wheels_mm": 66
       },
       "Techly ICA-CS61": {
         "dimensional_screen": {
@@ -333,7 +389,8 @@
         "airflow": "TOP_VENT_OVERLAP_AND_FRONT_REAR_AIRFLOW_CLEARANCE_UNVERIFIED",
         "caster_envelope": "FULL_EXTERNAL_FOOTPRINT_AND_SWIVEL_ENVELOPE_UNVERIFIED",
         "e7_collision": "FULL_650_MM_SWEEP_UNVERIFIED",
-        "overall": "NO_FIT_PASS"
+        "overall": "NO_FIT_PASS",
+        "width_documentation_conflict_id": "CON-G20-007"
       }
     },
     "common_blockers": [
@@ -342,7 +399,9 @@
       "Factory case support-foot geometry and stand contact coordinates not documented",
       "Full caster envelope and swivel sweep not available for both assembled stands",
       "Full installed height not confirmed for either stand",
-      "Final floor coordinate, feet/knee clearance and full FlexiSpot E7 650 mm collision sweep not established"
+      "Final floor coordinate, feet/knee clearance and full FlexiSpot E7 650 mm collision sweep not established",
+      "TooQ third-axis values 113 mm without wheels / 66 mm with wheels are officially published, but vertical datum is unexplained",
+      "Techly official-width discrepancy remains open as CON-G20-007"
     ],
     "decision": {
       "selected_model": null,
@@ -355,6 +414,9 @@
       "note": "This is a technical evidence matrix, not an owner decision or safety assessment.",
       "owner_decision_id": "DEC-G20-PC-STAND-001"
     },
-    "next_action": "CONTINUE_CONCEPT_COORDINATION_WITH_BOTH_EQUAL_CONDITIONAL_CANDIDATES; FIT_PASS_AND_INSTALLATION_GATES_REMAIN_OPEN"
+    "next_action": "CONTINUE_CONCEPT_COORDINATION_WITH_BOTH_EQUAL_CONDITIONAL_CANDIDATES; FIT_PASS_AND_INSTALLATION_GATES_REMAIN_OPEN",
+    "open_technical_conflict_ids": [
+      "CON-G20-007"
+    ]
   }
 }
