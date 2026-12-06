@@ -400,12 +400,30 @@
     },
     "ups": {
       "model": null,
-      "status": "NOT_SELECTED",
-      "reason": "No UPS selected. Stage A only: continue compact UPS screening for >=15 minutes. Eaton 5P1550IRT2UG2-L and CyberPower PR1500ELCD remain candidates for exact runtime verification at 518W; neither is proven PASS. Stage B two-hour system cancelled by owner.",
+      "status": "NOT_REQUIRED_CANCELLED_BY_OWNER",
+      "reason": "Owner decision 2026-12-06: all UPS/ИБП and reserve battery systems are out of project scope. Do not select or screen UPS products.",
       "screening_report": "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
       "screening_json": "drawings/variant_c_ups_load_and_runtime_screening_01.json",
-      "candidate_status": "NO_MODEL_SELECTED_NO_15_MIN_PASS",
-      "preliminary_candidates": [
+      "candidate_status": "OUT_OF_SCOPE",
+      "active_runtime_target_minutes": null,
+      "active_purpose": null,
+      "stage_b_two_hour_autonomy": {
+        "status": "CANCELLED_BY_OWNER",
+        "owner_decision_date": "2026-12-06",
+        "target_minutes": 120,
+        "instruction": "Do not pursue a separate two-hour UPS or external battery configuration."
+      },
+      "stage_a_screening_report": "VARIANT_C_UPS_STAGE_A_COMPACT_SCREENING_01.md",
+      "stage_a_screening_json": "drawings/variant_c_ups_stage_a_compact_screening_01.json",
+      "pass_confirmed": null,
+      "scope_decision_ref": "DEC-G20-UPS-003",
+      "scope_requirement_ref": "REQ-G20-UPS-003",
+      "historical_screening_only": true,
+      "historical_reports": [
+        "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
+        "VARIANT_C_UPS_STAGE_A_COMPACT_SCREENING_01.md"
+      ],
+      "historical_candidates": [
         {
           "model": "CyberPower CP1600EPFCLCD",
           "status": "FURTHER_SCREENING_ONLY_15_MIN_TARGET_NOT_MET_AT_500W",
@@ -480,18 +498,7 @@
           "runtime_variation_percent": 15,
           "conservative_runtime_min": 14.45
         }
-      ],
-      "active_runtime_target_minutes": 15,
-      "active_purpose": "Save work and shut down the PC correctly; protect PC and router during the shutdown interval.",
-      "stage_b_two_hour_autonomy": {
-        "status": "CANCELLED_BY_OWNER",
-        "owner_decision_date": "2026-12-06",
-        "target_minutes": 120,
-        "instruction": "Do not pursue a separate two-hour UPS or external battery configuration."
-      },
-      "stage_a_screening_report": "VARIANT_C_UPS_STAGE_A_COMPACT_SCREENING_01.md",
-      "stage_a_screening_json": "drawings/variant_c_ups_stage_a_compact_screening_01.json",
-      "pass_confirmed": false
+      ]
     }
   },
   "connection_plan": {

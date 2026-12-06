@@ -102,9 +102,9 @@ Dell S2725DC выбран как общий дисплей для трёх ис�
 
 ## 7. Что пока не выбрано и не подтверждено
 
-- **UPS:** модель не выбрана. Актуальная цель — компактный UPS для ПК и роутера минимум на 15 минут для сохранения данных и корректного завершения работы. Этап B (отдельная двухчасовая система/расширенная батарея) отменён владельцем 06.12.2026; не продолжать его подбор.
+- **UPS/ИБП:** полностью исключены владельцем 06.12.2026. Не подбирать и не включать резервную батарейную систему; см. VARIANT_C_UPS_SCOPE_CANCELLATION_01.md.
 - **SVC-A/SVC-B:** ни один вариант не утверждён.
-- **Расположение ПК, UPS и роутера:** открытая сервисная зона ещё не найдена.
+- **Расположение ПК и роутера:** открытая сервисная зона ещё не найдена. UPS в конфигурации нет.
 - **Толщина столешницы:** не установлена, зажим кронштейна не подтверждён.
 - **Расположение холодильника и необходимая вентиляция:** не проверены.
 - **Расположение PS5 и её вентиляционные зазоры:** не проверены.
@@ -159,23 +159,8 @@ Dell S2725DC выбран как общий дисплей для трёх ис�
 WS-EAST-01 нельзя назначать только по этому вертикальному интервалу: сначала нужна плановая точка зажима X1-3D и её swept envelope относительно восточной стены. Никакие координаты монитора, кронштейна или полки в apartment.yaml не назначены.
 
 
-## 12. UPS screening — 06.12.2026
+## 12. UPS/ИБП — полностью исключены владельцем 06.12.2026
 
-UPS remains NOT_SELECTED. Only the compact Stage A target remains: at least 15 minutes for the PC and router to save work and shut down cleanly. The separate two-hour Stage B was cancelled by the owner on 2026-12-06; do not screen EBM or extended-battery architectures. Scenario calculations and candidates are in VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md.
+Ранее выполненные скрининги и расчёты сохранены только как исторические данные. UPS не является невыбранным кандидатом: вся категория резервного питания удалена из текущего объёма проекта. Не продолжать сравнение моделей, проверку runtime при 518 W, расчёты 15 минут/2 часа, проверку C13 для UPS или подбор полки под комбинированный UPS/роутер.
 
-The exact PSU option fitted to Lenovo 91DF0095MW is UNKNOWN. Lenovo PSREF for the LOQ Tower 26ADR10 family lists 500W/88% and 850W/90% options. PSU output rating is not actual PC wall draw. TP-Link AX55 adapter is rated 12V×1.5A =18W DC output; actual AC wall draw is not measured. The 18W is a screening proxy only.
-
-CyberPower CP1600EPFCLCD remains only a comparison reference: its published 9.7 min at 500W is below the active 15-minute minimum at that test point. Eaton 5P1550I has no confirmed runtime at a grounded project load. Eaton 9SX2000I + 9SXEBM96T is retained only as historical context for the cancelled two-hour Stage B; do not continue screening it. No UPS selection recorded.
-
-
-### Stage A — дополнительный скрининг компактных UPS — 06.12.2026
-
-Подробный отчёт и машинные данные: `VARIANT_C_UPS_STAGE_A_COMPACT_SCREENING_01.md` / `drawings/variant_c_ups_stage_a_compact_screening_01.json`.
-
-- Eaton 5P Gen2 Li-ion 5P1550IRT2UG2-L: 1550VA/1350W, 13,3kg, 8×C13, 11,8min @675W, без EBM. Оставить для проверки runtime при 518W; PASS не подтверждён.
-- CyberPower PR1500ELCD: 1500VA/1350W, 25,1kg, 8×C13, 17min @675W. Оставить для проверки runtime при 518W; PASS не подтверждён.
-- Eaton 5P1150IRT2UG2-L: типовые 17,1min @460W; после допуска Eaton -15% нижняя оценка 14,535min, поэтому не проходит консервативный сценарий 518W.
-- CP1600EPFCLCD: 9,7min @500W — ниже цели.
-- Eaton 5PX1000IRT2UG2: 17min @500W; после -15% =14,45min — не консервативный PASS.
-
-UPS remains NOT_SELECTED. No product meets a fully verified 15-minute project runtime yet. Stage B remains cancelled.
+Подробная запись решения: `VARIANT_C_UPS_SCOPE_CANCELLATION_01.md`. Старые отчёты `VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md` и `VARIANT_C_UPS_STAGE_A_COMPACT_SCREENING_01.md` читать только как историю. Роутер AX55 и Ethernet к ПК сохраняются отдельно; их место и обычная схема питания не утверждены.

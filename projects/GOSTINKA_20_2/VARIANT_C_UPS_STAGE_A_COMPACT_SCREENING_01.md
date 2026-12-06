@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
-title: "Stage A compact UPS screening for Lenovo LOQ and TP-Link Archer AX55"
-status: "ups-not-selected-runtime-evidence-incomplete"
+title: "Historical Stage A compact UPS screening — cancelled by owner"
+status: "cancelled-by-owner-no-ups-scope"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "ups", "power", "runtime", "stage-a"]
@@ -10,13 +10,18 @@ confidence: "medium"
 
 # GOSTINKA_20_2 — Stage A: скрининг компактного UPS минимум на 15 минут
 
+> **OWNER SCOPE UPDATE 2026-12-06 — UPS/ИБП CANCELLED.** Владелец полностью отказался от UPS/ИБП и резервной батарейной системы. Все упоминания UPS, защищённой нагрузки, времени автономности, UPS-кабелей и полки для UPS ниже — исторические допущения прежней конфигурации, не текущие требования и не задания. Роутер TP-Link Archer AX55 и отдельное требование Ethernet сохраняются; размещение роутера остаётся открытым. См. `VARIANT_C_UPS_SCOPE_CANCELLATION_01.md`.
+
+**Исторический отчёт.** Вся задача Stage A отменена; разделы о нагрузке, кандидатах, критерии PASS и следующие шаги ниже не являются действующими.
+
+
 **Идентификатор:** VARIANT-C-UPS-STAGE-A-COMPACT-SCREENING-01  
-**Статус:** SCREENING_ONLY · UPS НЕ ВЫБРАН · PASS НЕ ПОДТВЕРЖДЁН  
+**Статус:** HISTORICAL_ONLY · CANCELLED_BY_OWNER · НЕ ИСПОЛЬЗОВАТЬ КАК ТЕКУЩЕЕ ЗАДАНИЕ  
 **Дата проверки источников:** 06.12.2026  
 **Изменение apartment.yaml:** нет  
 **Изменение CSV-реестров:** нет — требование и решение уже записаны как REQ-G20-UPS-002 / DEC-G20-UPS-002.
 
-## 1. Действующая граница задачи
+## 1. Историческая граница задачи на момент скрининга (отменена)
 
 Владелец отменил Этап B — отдельную двухчасовую UPS/батарейную конфигурацию. Не подбирать внешние батарейные модули, EBM и большие системы ради 2 часов.
 

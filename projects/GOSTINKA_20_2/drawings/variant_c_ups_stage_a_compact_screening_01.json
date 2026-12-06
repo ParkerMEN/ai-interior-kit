@@ -3,19 +3,17 @@
   "model": "E-01",
   "artifact_id": "VARIANT-C-UPS-STAGE-A-COMPACT-SCREENING-01",
   "date": "2026-12-06",
-  "status": "UPS_NOT_SELECTED_NO_RUNTIME_PASS",
+  "status": "CANCELLED_BY_OWNER_NO_UPS_SCOPE",
   "scope": {
-    "active_stage": "A",
+    "active_stage": null,
     "cancelled_stage": "B",
     "stage_b_status": "CANCELLED_BY_OWNER",
-    "active_target_minutes": 15,
-    "protected_devices": [
-      "Lenovo LOQ Tower 26L 91DF0095MW",
-      "TP-Link Archer AX55"
-    ],
-    "purpose": "Save data and shut down the PC correctly while keeping the router powered.",
+    "active_target_minutes": null,
+    "protected_devices": [],
+    "purpose": "No UPS or battery-backup system is included in the project.",
     "monitor_included": false,
-    "external_battery_modules_to_be_screened": false
+    "external_battery_modules_to_be_screened": false,
+    "stage_a_status": "CANCELLED_BY_OWNER"
   },
   "load_scenarios": [
     {
@@ -158,14 +156,13 @@
     "pass_confirmed": false,
     "installation_location": "WS-EAST-01 remains a hypothesis; no coordinates, wall support or shelf capacity are verified.",
     "apartment_yaml_changed": false,
-    "registers_changed": false
+    "registers_changed": false,
+    "current_scope_cancelled": true
   },
   "next_steps": [
-    "Obtain numerical manufacturer runtime values for Eaton 5P1550IRT2UG2-L and CyberPower PR1500ELCD at 518W or at a better-grounded combined load.",
-    "Check the conservative 15-minute lower estimate, not the typical half-load figure alone.",
-    "Verify IEC C13 output distribution and the router power adapter plug/interface.",
-    "Only after runtime PASS compare physical footprint, mass, service access and the WS-EAST-01 hypothesis.",
-    "Do not investigate two-hour UPS systems, EBM or external battery modules."
+    "No further UPS product search, runtime calculation or battery-system screening is required.",
+    "Treat all candidate and runtime values in this file as historical only.",
+    "Keep router and Ethernet requirements independent of UPS; router placement remains unresolved."
   ],
   "sources": [
     {
@@ -208,5 +205,7 @@
       "title": "Archer AX55 specifications",
       "url": "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/"
     }
-  ]
+  ],
+  "owner_decision_ref": "DEC-G20-UPS-003",
+  "active_requirement_ref": "REQ-G20-UPS-003"
 }

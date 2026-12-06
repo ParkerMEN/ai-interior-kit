@@ -1,0 +1,41 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-UPS-SCOPE-CANCELLATION-01",
+  "date": "2026-12-06",
+  "status": "OWNER_DECISION_CLOSED_NO_UPS",
+  "owner_decision_ref": "DEC-G20-UPS-003",
+  "active_requirement_ref": "REQ-G20-UPS-003",
+  "superseded_requirement_ref": "REQ-G20-UPS-002",
+  "superseded_decision_ref": "DEC-G20-UPS-002",
+  "scope": {
+    "ups_included": false,
+    "ibp_included": false,
+    "external_battery_modules": false,
+    "runtime_target_minutes": null,
+    "protected_loads": [],
+    "pc_ups_shutdown_requirement": false,
+    "router_remains_in_project": true,
+    "ethernet_requirement_unchanged": true,
+    "router_placement": "UNRESOLVED"
+  },
+  "affected_artifacts": [
+    "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
+    "VARIANT_C_UPS_STAGE_A_COMPACT_SCREENING_01.md",
+    "VARIANT_C_OPEN_SERVICE_ZONE_01.md",
+    "VARIANT_C_CABLE_TOPOLOGY_01.md",
+    "VARIANT_C_EQUIPMENT_INTERFACE_AND_MOVING_LOAD_01.md",
+    "VARIANT_C_FIXED_SERVICE_SHELF_CANDIDATES_02.md",
+    "VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md",
+    "VARIANT_C_FIXED_SERVICE_SHELF_ZONING_01.md",
+    "VARIANT_C_SELECTED_EQUIPMENT_ENVELOPE_01.md"
+  ],
+  "geometry_changed": false,
+  "apartment_yaml_changed": false,
+  "procurement_authorized": false,
+  "next_actions": [
+    "Do not continue UPS/ИБП product searches, runtime calculations or battery-system screening.",
+    "Treat all UPS-specific cable paths, loads and combined UPS/router shelf dimensions as historical.",
+    "Keep router and Ethernet requirements independent of UPS; router placement remains unresolved."
+  ]
+}
