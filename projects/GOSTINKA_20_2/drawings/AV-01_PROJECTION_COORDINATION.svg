@@ -1,84 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="820" viewBox="0 0 1120 820">
-<title>GOSTINKA_20_2 — AV-01 projection and sofa-bed coordination</title>
-<desc>Conceptual plan of studio 3940 by 3230 mm. Candidate: screen on owner X=0, sofa bed open sleeping surface at X=2540 to 3940 and Y=1850 to 3850. Seat-eye reference at X=3100, Y=2850. Dimensions are preliminary and not owner-approved.</desc>
-<rect width="1120" height="760" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="850" viewBox="0 0 1240 850">
+<title>GOSTINKA_20_2 — AV-01 multi-function coordination</title>
+<desc>Conceptual overlay of projector image, open sofa-bed sleeping surface, a test desk and operator envelope, a sports clear-floor reservation, and a guest air mattress envelope. The desk and mattress sizes are assumptions, not selected furniture.</desc>
+<rect width="1240" height="850" fill="#ffffff"/>
 <g font-family="DejaVu Sans, Arial, sans-serif" fill="#23313b">
-  <text x="44" y="42" font-size="24" font-weight="bold">GOSTINKA_20_2 · AV-01</text>
-  <text x="44" y="68" font-size="13" fill="#64717a">Кандидатное расположение проекционного изображения и дивана-кровати · CONCEPT ONLY</text>
+  <text x="42" y="42" font-size="25" font-weight="bold">GOSTINKA_20_2 · AV-01</text>
+  <text x="42" y="69" font-size="13" fill="#64717a">СОВМЕЩЕНИЕ КИНОЗОНЫ, РАБОТЫ, СПОРТА И ГОСТЕВОГО СПАЛЬНОГО МЕСТА · CONCEPT ONLY</text>
 </g>
-<g transform="translate(78 112)">
-  <text x="0" y="-18" font-family="DejaVu Sans, Arial" font-size="15" font-weight="bold" fill="#23313b">ПЛАН · СИСТЕМА ВЛАДЕЛЬЦА · X вправо, Y вниз</text>
-  <rect x="0" y="0" width="591" height="484.5" fill="#f7f7f4" stroke="#394852" stroke-width="4"/>
-  <line x1="52.5" y1="0" x2="187.5" y2="0" stroke="#ffffff" stroke-width="7"/>
-  <line x1="52.5" y1="0" x2="52.5" y2="135" stroke="#687780" stroke-width="1.8"/>
-  <path d="M187.5 0 A135 135 0 0 1 52.5 135" fill="none" stroke="#bd7a35" stroke-width="1.6" stroke-dasharray="5 4"/>
-  <text x="120" y="152" font-family="DejaVu Sans, Arial" font-size="10" fill="#925b26" text-anchor="middle">Сектор D-ROOM</text>
-  <line x1="375" y1="484.5" x2="495" y2="484.5" stroke="#ffffff" stroke-width="8"/>
-  <line x1="495" y1="484.5" x2="495" y2="364.5" stroke="#687780" stroke-width="1.8"/>
-  <path d="M375 484.5 A120 120 0 0 0 495 364.5" fill="none" stroke="#bd7a35" stroke-width="1.6" stroke-dasharray="5 4"/>
-  <text x="432" y="348" font-family="DejaVu Sans, Arial" font-size="10" fill="#925b26" text-anchor="middle">Сектор D-BALCONY</text>
-  <line x1="1.5" y1="21" x2="1.5" y2="321" stroke="#247b8c" stroke-width="9" stroke-linecap="round"/>
-  <text x="-9" y="12" font-family="DejaVu Sans, Arial" font-size="11" fill="#247b8c" text-anchor="end" font-weight="bold">ЭКРАН X=0</text>
-  <circle cx="2" cy="171" r="4" fill="#247b8c"/>
-  <text x="16" y="165" font-family="DejaVu Sans, Arial" font-size="10" fill="#247b8c">центр Y=2850</text>
-  <rect x="381" y="21" width="210" height="300" fill="#87a9bf" fill-opacity="0.28" stroke="#517b96" stroke-width="2.3"/>
-  <text x="486" y="154" font-family="DejaVu Sans, Arial" font-size="12" fill="#355b73" text-anchor="middle" font-weight="bold">ДИВАН-КРОВАТЬ</text>
-  <text x="486" y="172" font-family="DejaVu Sans, Arial" font-size="11" fill="#355b73" text-anchor="middle">спальное место</text>
-  <text x="486" y="190" font-family="DejaVu Sans, Arial" font-size="12" fill="#355b73" text-anchor="middle" font-weight="bold">1400 × 2000</text>
-  <text x="486" y="206" font-family="DejaVu Sans, Arial" font-size="9" fill="#355b73" text-anchor="middle">разложенное состояние</text>
-  <line x1="2" y1="171" x2="465" y2="171" stroke="#657f46" stroke-width="1.8" stroke-dasharray="7 5"/>
-  <circle cx="465" cy="171" r="6" fill="#657f46" stroke="#ffffff" stroke-width="2"/>
-  <text x="464" y="153" font-family="DejaVu Sans, Arial" font-size="10" fill="#526b35" text-anchor="middle">точка глаз (3100; 2850)</text>
-  <text x="255" y="190" font-family="DejaVu Sans, Arial" font-size="10" fill="#526b35" text-anchor="middle">D = 3100 мм · угол ≈ 35,8°</text>
-  <line x1="2" y1="344" x2="381" y2="344" stroke="#8a9399" stroke-width="1"/>
-  <line x1="2" y1="338" x2="2" y2="350" stroke="#8a9399" stroke-width="1"/>
-  <line x1="381" y1="338" x2="381" y2="350" stroke="#8a9399" stroke-width="1"/>
-  <text x="191" y="360" font-family="DejaVu Sans, Arial" font-size="10" fill="#606d75" text-anchor="middle">2540 мм между экранной стеной и кроватью</text>
-  <text x="0" y="510" font-family="DejaVu Sans, Arial" font-size="11" fill="#4a5962">Комната: X=0…3940; Y=1710…4940 мм</text>
-  <text x="0" y="528" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Экран: Y=1850…3850; Z=457,5…1582,5 мм</text>
-  <text x="0" y="546" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Кровать открыта: X=2540…3940; Y=1850…3850 мм</text>
-  <text x="0" y="564" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Зазор до расчётной зоны открывания балконной двери: 290 мм</text>
-  <text x="0" y="582" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Внешние габариты дивана и посадочная глубина пока неизвестны</text>
-  <path d="M535 430 L575 430 M568 424 L575 430 L568 436" fill="none" stroke="#23313b" stroke-width="1.5"/>
-  <text x="580" y="434" font-family="DejaVu Sans, Arial" font-size="10" fill="#23313b">X</text>
-  <path d="M535 430 L535 470 M529 463 L535 470 L541 463" fill="none" stroke="#23313b" stroke-width="1.5"/>
-  <text x="546" y="476" font-family="DejaVu Sans, Arial" font-size="10" fill="#23313b">Y</text>
+<g transform="translate(82 126)">
+  <text x="0" y="-20" font-family="DejaVu Sans, Arial" font-size="15" font-weight="bold" fill="#23313b">ПЛАН · СИСТЕМА ВЛАДЕЛЬЦА · X →, Y ↓</text>
+  <rect x="0" y="0" width="551.6" height="452.2" fill="#fafaf8" stroke="#394852" stroke-width="3.5"/>
+  <rect x="49" y="0" width="126" height="126" fill="#c18a4a" fill-opacity="0.08" stroke="#b57b35" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="112" y="119" font-family="DejaVu Sans, Arial" font-size="9" fill="#925b26" text-anchor="middle">D-ROOM</text>
+  <rect x="350" y="340.2" width="112" height="112" fill="#c18a4a" fill-opacity="0.08" stroke="#b57b35" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="406" y="354" font-family="DejaVu Sans, Arial" font-size="9" fill="#925b26" text-anchor="middle">D-BALCONY</text>
+  <rect x="0" y="224" width="336" height="228.2" fill="#78a06a" fill-opacity="0.17" stroke="#5d8654" stroke-width="1.7" stroke-dasharray="7 4"/>
+  <text x="168" y="440" font-family="DejaVu Sans, Arial" font-size="11" fill="#426d3f" text-anchor="middle" font-weight="bold">СПОРТЗОНА · 2400×1630</text>
+  <line x1="1.5" y1="19.6" x2="1.5" y2="299.6" stroke="#247b8c" stroke-width="8" stroke-linecap="round"/>
+  <text x="-9" y="14" font-family="DejaVu Sans, Arial" font-size="10" fill="#247b8c" text-anchor="end" font-weight="bold">ЭКРАН X=0</text>
+  <circle cx="2" cy="159.6" r="4" fill="#247b8c"/>
+  <text x="13" y="154" font-family="DejaVu Sans, Arial" font-size="9" fill="#247b8c">Y=2850</text>
+  <rect x="355.6" y="19.6" width="196" height="280" fill="#87a9bf" fill-opacity="0.28" stroke="#517b96" stroke-width="2.2"/>
+  <text x="453.6" y="144" font-family="DejaVu Sans, Arial" font-size="11" fill="#355b73" text-anchor="middle" font-weight="bold">ОСНОВНОЕ</text>
+  <text x="453.6" y="160" font-family="DejaVu Sans, Arial" font-size="11" fill="#355b73" text-anchor="middle" font-weight="bold">СПАЛЬНОЕ МЕСТО</text>
+  <text x="453.6" y="178" font-family="DejaVu Sans, Arial" font-size="10" fill="#355b73" text-anchor="middle">1400×2000</text>
+  <rect x="182" y="0" width="154" height="98" fill="#8d7aa6" fill-opacity="0.22" stroke="#75618f" stroke-width="2"/>
+  <text x="259" y="38" font-family="DejaVu Sans, Arial" font-size="10" fill="#5b4b73" text-anchor="middle" font-weight="bold">СТОЛ</text>
+  <text x="259" y="54" font-family="DejaVu Sans, Arial" font-size="9" fill="#5b4b73" text-anchor="middle">1100×700</text>
+  <text x="259" y="69" font-family="DejaVu Sans, Arial" font-size="8" fill="#5b4b73" text-anchor="middle">гипотеза</text>
+  <rect x="231" y="98" width="98" height="126" fill="#8d7aa6" fill-opacity="0.08" stroke="#75618f" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="280" y="148" font-family="DejaVu Sans, Arial" font-size="9" fill="#5b4b73" text-anchor="middle">ЗОНА</text>
+  <text x="280" y="161" font-family="DejaVu Sans, Arial" font-size="9" fill="#5b4b73" text-anchor="middle">РАБОТЫ</text>
+  <text x="280" y="175" font-family="DejaVu Sans, Arial" font-size="8" fill="#5b4b73" text-anchor="middle">700×900</text>
+  <rect x="0" y="144.2" width="224" height="280" fill="#d58a70" fill-opacity="0.19" stroke="#b5684a" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="112" y="285" font-family="DejaVu Sans, Arial" font-size="10" fill="#985138" text-anchor="middle" font-weight="bold">ГОСТЕВОЙ</text>
+  <text x="112" y="300" font-family="DejaVu Sans, Arial" font-size="10" fill="#985138" text-anchor="middle" font-weight="bold">МАТРАС</text>
+  <text x="112" y="317" font-family="DejaVu Sans, Arial" font-size="10" fill="#985138" text-anchor="middle">1600×2000</text>
+  <text x="0" y="478" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Комната: 3940×3230 мм · Y=1710…4940</text>
+  <text x="0" y="495" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Матрас ↔ основное спальное место: 940 мм по X</text>
+  <text x="0" y="512" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Матрас ↔ D-ROOM: 130 мм до консервативного бокса</text>
+  <text x="0" y="529" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Матрас ↔ D-BALCONY: 900 мм по X</text>
+  <text x="0" y="546" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Спортзона пересекается с гостевым матрасом: 2,288 м²</text>
 </g>
-<g transform="translate(735 116)" font-family="DejaVu Sans, Arial" fill="#23313b">
-  <text x="0" y="0" font-size="15" font-weight="bold">ПРЕДПОЧТИТЕЛЬНЫЙ КАНДИДАТ</text>
-  <text x="0" y="25" font-size="12">Экран — owner X=0</text>
-  <text x="0" y="45" font-size="12">Диван-кровать — напротив, owner X=3940</text>
-  <text x="0" y="65" font-size="12">Центр изображения: Z=1020 мм</text>
-  <text x="0" y="85" font-size="12">Формат: 16:9 · 2000×1125 мм · 90,3″</text>
-  <line x1="0" y1="105" x2="332" y2="105" stroke="#d2d7da"/>
-  <text x="0" y="132" font-size="14" font-weight="bold">ПРОВЕРКА ПО ПРОЁМАМ</text>
-  <text x="0" y="157" font-size="11">D-ROOM: нет пересечения — диван расположен</text>
-  <text x="0" y="174" font-size="11">на противоположной стороне комнаты.</text>
-  <text x="0" y="199" font-size="11">D-BALCONY: открытая кровать заканчивается</text>
-  <text x="0" y="216" font-size="11">на Y=3850; сектор двери начинается с Y≈4140.</text>
-  <text x="0" y="233" font-size="11">Геометрический зазор по Y — 290 мм.</text>
-  <line x1="0" y1="256" x2="332" y2="256" stroke="#d2d7da"/>
-  <text x="0" y="283" font-size="14" font-weight="bold">ЗЕРКАЛЬНЫЙ КАНДИДАТ</text>
-  <text x="0" y="308" font-size="11">Экран X=3940, открытая кровать X=0…1400</text>
-  <text x="0" y="325" font-size="11">При том же Y возникает пересечение с</text>
-  <text x="0" y="342" font-size="11">сектором двери D-ROOM: X=350…1250,</text>
-  <text x="0" y="359" font-size="11">Y=1710…2610. Требуется смещение сценария.</text>
-  <line x1="0" y1="382" x2="332" y2="382" stroke="#d2d7da"/>
-  <text x="0" y="409" font-size="14" font-weight="bold">СТАТУС</text>
-  <text x="0" y="434" font-size="11">Это резерв планировки, а не утверждённое</text>
-  <text x="0" y="451" font-size="11">решение владельца и не точные габариты дивана.</text>
-  <text x="0" y="476" font-size="11">Стены и крепёж: конструкция не подтверждена.</text>
-  <text x="0" y="501" font-size="11">X проектора и центр линзы остаются TBD.</text>
+<g transform="translate(710 122)" font-family="DejaVu Sans, Arial, sans-serif" fill="#23313b">
+  <text x="0" y="0" font-size="16" font-weight="bold">ПРЕДВАРИТЕЛЬНЫЕ РЕЗЕРВЫ</text>
+  <text x="0" y="25" font-size="12" font-weight="bold" fill="#5b4b73">РАБОЧЕЕ МЕСТО · ДОПУЩЕНИЕ</text>
+  <text x="0" y="45" font-size="11">Стол 1100×700 мм: X=1300…2400, Y=1710…2410.</text>
+  <text x="0" y="62" font-size="11">Зона оператора 700×900 мм: X=1650…2350,</text>
+  <text x="0" y="79" font-size="11">Y=2410…3310. До дивана остаётся 190 мм.</text>
+  <text x="0" y="96" font-size="11">При столе шириной 1200 мм зазор к спальному</text>
+  <text x="0" y="113" font-size="11">месту падает до 40 мм. Скрытие и sit-stand не доказаны.</text>
+  <line x1="0" y1="131" x2="450" y2="131" stroke="#d3d8db"/>
+  <text x="0" y="157" font-size="12" font-weight="bold" fill="#426d3f">СПОРТ · СВОБОДНЫЙ ПОЛ</text>
+  <text x="0" y="177" font-size="11">Зона 2400×1630 мм = 3,912 м², X=0…2400,</text>
+  <text x="0" y="194" font-size="11">Y=3310…4940. Оборудование и безопасные</text>
+  <text x="0" y="211" font-size="11">отступы не проверены. При гостевом матрасе часть</text>
+  <text x="0" y="228" font-size="11">площадки занята; спорт и ночёвка — разные режимы.</text>
+  <line x1="0" y1="246" x2="450" y2="246" stroke="#d3d8db"/>
+  <text x="0" y="272" font-size="12" font-weight="bold" fill="#985138">ГОСТЕВОЙ МАТРАС · ТЕСТОВЫЙ ГАБАРИТ</text>
+  <text x="0" y="292" font-size="11">Проверены 1400×2000 и 1600×2000 мм.</text>
+  <text x="0" y="309" font-size="11">На схеме показан больший: X=0…1600,</text>
+  <text x="0" y="326" font-size="11">Y=2740…4740. Это не размер выбранной модели.</text>
+  <text x="0" y="343" font-size="11">Матрас касается экранной стены X=0; высота матраса</text>
+  <text x="0" y="360" font-size="11">и развёртывание экрана/проекция в этом режиме TBD.</text>
+  <line x1="0" y1="378" x2="450" y2="378" stroke="#d3d8db"/>
+  <text x="0" y="404" font-size="12" font-weight="bold">РЕЗУЛЬТАТ ПО РЕЖИМАМ</text>
+  <text x="0" y="424" font-size="11">Обычный день: стол и открытая спортплощадка</text>
+  <text x="0" y="441" font-size="11">могут сосуществовать в рамках тестовых габаритов.</text>
+  <text x="0" y="458" font-size="11">Сон владельца: резерв 1400×2000 мм для дивана.</text>
+  <text x="0" y="475" font-size="11">Гости: две спальные поверхности не пересекаются;</text>
+  <text x="0" y="492" font-size="11">спортивная зона частично занята гостевым матрасом.</text>
+  <text x="0" y="509" font-size="11">Рабочее место при гостях: геометрически не пересекается,</text>
+  <text x="0" y="526" font-size="11">но эргономика доступа и движения стула не подтверждена.</text>
+  <line x1="0" y1="546" x2="450" y2="546" stroke="#d3d8db"/>
+  <text x="0" y="571" font-size="11" fill="#8b4b1d">CON-G20-001 / 002 / 003 остаются OPEN.</text>
+  <text x="0" y="590" font-size="10" fill="#8b4b1d">Размеры рабочего места и матраса — допущения для проверки.</text>
 </g>
-<g transform="translate(735 680)" font-family="DejaVu Sans, Arial" fill="#23313b">
-  <text x="0" y="-18" font-size="12" font-weight="bold">ВЕРТИКАЛЬНОЕ ИЗОБРАЖЕНИЕ</text>
-  <rect x="0" y="0" width="210" height="118" fill="#6688a0" fill-opacity="0.13" stroke="#6688a0" stroke-width="1.5"/>
-  <line x1="105" y1="0" x2="105" y2="118" stroke="#6688a0" stroke-dasharray="4 4"/>
-  <line x1="0" y1="59" x2="210" y2="59" stroke="#6688a0" stroke-dasharray="4 4"/>
-  <circle cx="105" cy="59" r="3" fill="#6688a0"/>
-  <text x="105" y="54" text-anchor="middle" font-size="9">центр Z=1020</text>
-  <text x="220" y="8" font-size="10">верх 1582,5</text>
-  <text x="220" y="117" font-size="10">низ 457,5</text>
-</g>
-<text x="44" y="738" font-family="DejaVu Sans, Arial" font-size="10" fill="#8b4b1d">CONCEPT ONLY · геометрические допущения для планировки; не использовать для заказа, монтажа или строительства.</text>
+<text x="42" y="830" font-family="DejaVu Sans, Arial" font-size="10" fill="#7b5a36">CONCEPT ONLY · не утверждённая планировка; реальные габариты дивана, стола, матраса и спортинвентаря не выбраны.</text>
 </svg>
