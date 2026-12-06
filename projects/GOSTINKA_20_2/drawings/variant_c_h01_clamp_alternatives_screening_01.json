@@ -179,5 +179,44 @@
   },
   "priority_for_next_check": "Arozzi Arena PC Mount",
   "fallback_for_next_check": "VIVO MOUNT-PCLC1",
-  "no_candidate_selected_or_purchase_approved": true
+  "no_candidate_selected_or_purchase_approved": true,
+  "e7_pro_euv3_official_manual_check": {
+    "exact_item_no": "E7-Pro-EUV3",
+    "official_manual_url": "https://s3.springbeetle.eu/prod-eu-s3/E7-Pro-EUV3%28ET223%28IB%29-HD-ZX%29_20260810_0Mu2LdxE.pdf",
+    "documented": {
+      "max_load_kg": 180,
+      "height_range_mm": [
+        635,
+        1285
+      ],
+      "adjustable_width_mm": [
+        1100,
+        1900
+      ],
+      "tabletop_size_mm": {
+        "length": [
+          1200,
+          2000
+        ],
+        "depth": [
+          600,
+          800
+        ],
+        "thickness_min": 18
+      },
+      "lifting_columns_count": 2
+    },
+    "not_documented_in_reviewed_manual": [
+      "outer lifting-column cross-section width and depth",
+      "lifting-column profile shape and wall thickness",
+      "individual telescoping section dimensions",
+      "dimensioned clampable vertical segment",
+      "third-party leg-clamp mounting interface"
+    ],
+    "no_dimensions_inferred_from_diagrams": true,
+    "no_cross_variant_extrapolation": true,
+    "result": "COLUMN_CLAMP_INTERFACE_REMAINS_UNVERIFIED",
+    "source_note": "The manual identifies two lifting columns but does not state their usable outer section dimensions or a leg-clamp interface."
+  },
+  "next_step": "Keep Arozzi Arena PC Mount as priority candidate and VIVO MOUNT-PCLC1 as reserve, both conditional. Reviewed official manual for exact E7-Pro-EUV3 model does not publish column cross-section or clamp-zone dimensions; do not infer them from diagrams or other regional model variants. Do not approve purchase or installation."
 }
