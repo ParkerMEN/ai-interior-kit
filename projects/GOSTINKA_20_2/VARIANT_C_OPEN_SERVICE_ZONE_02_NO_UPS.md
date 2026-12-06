@@ -211,3 +211,20 @@ SVC-B получает **приоритет следующей проверки*
 - TP-Link Nordic — [Archer AX55 support/downloads](https://www.tp-link.com/nordic/support/download/archer-ax55/) (hardware versions V1/V2/V4; regional availability disclaimer).
 - TP-Link — [Router Antenna Position and Placement Guide](https://www.tp-link.com/us/support/faq/455/?app=t) (central/open location, moderate height, antenna orientation, outside-wall penalty, obstructions, fixed-antenna wall-mount caveat).
 
+
+
+## 7.7. Сверка WS-EAST-01 с уже имеющейся оболочкой монитора
+
+Повторно сверены существующие документы `VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md` и `VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md`.
+
+Исправленный документ задаёт **только вертикальную оболочку панели Dell S2725DC** на ARCTIC X1-3D:
+- полный panel-only интервал от пола: `[661,15+t; 1985,13+t] мм`;
+- при условных t=20…55 мм верхняя точка панели составляет 2005,13…2040,13 мм;
+- если полка пересекается с плановой оболочкой панели, нижняя поверхность полки должна быть выше `1985,13+t+C_panel`.
+
+Эти значения не описывают полную пространственную траекторию кронштейна. Горизонтальные координаты clamp axis, положение экрана по X/Y, движение звеньев ARCTIC X1-3D, габариты полки и её плановый диапазон Y остаются неизвестными. В отчёте прямо исключены arm-link swept volume и полная проверка столкновений с WS-EAST-01.
+
+В текущей модели восточная стеновая линия W-EAST имеет X=3940 мм, а фронт стола R90-700N простирается по Y=1630…3030 мм. Это само по себе не доказывает пересечение или отсутствие пересечения: footprint и диапазон Y полки не назначены, горизонтальная оболочка монитора не рассчитана.
+
+**Результат:** panel-only формула не даёт безопасной высоты WS-EAST-01, а отсутствие плановых координат не позволяет доказать, что полка находится вне подвижной зоны. Полный monitor-arm clearance остаётся `UNVERIFIED`; никаких X/Y/Z, размеров полки или анкеров не назначать.
+
