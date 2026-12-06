@@ -441,10 +441,11 @@
     "ceiling_light_fixture_geometry": "NOT_PRESENT_IN_E01_MODEL"
   },
   "next_checks": [
-    "Verify whether ADEO or VISIVO offers a motorized 16:9 model with an image width between 800 and 1400 mm and publishable overall case dimensions; distinguish image width from total casing/frame width.",
-    "For any compact motorized model, verify its external control interface (dry contact, relay, RF gateway or other published method) against REQ-G20-AUTO-001; a handheld IR remote alone is not proof of smart-home compatibility.",
-    "If no such motorized 16:9 model exists in the size range, return the screen-type trade-off to the owner: manual wall-hung 16:9, motorized 4:3 with confirmed case fit, or a bespoke fixed/manual surface. Do not select a product without this gate.",
-    "After screen model/size is fixed, coordinate complete casing and deployment envelope in X/Y/Z against W-EAST, monitor arm sweep, lighting and projector beam.",
+    "Continue public-document research for SPACE Standard and Macada Compact Home Cinema: verify complete casing length along the wall for approximately 1000 mm 16:9 image width, not just casing cross-section.",
+    "For SPACE, determine whether the optional Somfy radio control has a documented gateway/interface that can satisfy REQ-G20-AUTO-001; radio handset alone is insufficient proof.",
+    "For Macada, establish whether a published control option exists beyond the included wall switch; do not infer smart control from motorization.",
+    "Keep Screenint as an alternate only if a documented bespoke 16:9 width below 1400 mm can be supported with its RF/12V/low-voltage/RS485 interfaces.",
+    "After a full casing width and control interface are verified, test the actual image and housing Y/X/Z envelope against W-EAST, desk gap, monitor arm, lights and projector beam.",
     "Do not change the approved Arctic anchor, choose L02/R90, assign electrical coordinates, or claim FIT/PASS."
   ],
   "source_refs": [
@@ -763,6 +764,114 @@
       "REQ-G20-AUTO-001": "Smart control of screen is a should-level requirement; manual BPS50 does not motorize, and EPS60 smart-home interface is unverified.",
       "REQ-G20-LIGHT-002": "No product result changes blackout or lighting coordination requirements."
     },
-    "conclusion": "No checked product is verified simultaneously for image width 800-1400 mm, 16:9, complete case envelope, suitable deployment mechanism and smart-home control. Custom motorized 16:9 with overall case width ≤1400 mm remains the most relevant unresolved product research route."
+    "conclusion": "No individual product SKU is verified simultaneously for image size in the 800–1400 mm band, 16:9, complete casing dimensions, and smart-home control. Two promising custom motorized lines now exist (SPACE Standard and Macada Compact Home Cinema), but their full casing lengths and external automation interfaces are not established. Screenint has stronger published external interfaces but standard widths start at 1600 mm; ADEO Rugby PRO starts at 1580 mm.",
+    "additional_compact_motorized_lines": [
+      {
+        "brand": "SPACE / Blanch Sistemas de Proyección",
+        "series": "Standard electric",
+        "type": "custom electric roll-down",
+        "aspect_ratio": "16:9 supported",
+        "indicative_small_16_9_image_mm": [
+          1000,
+          560
+        ],
+        "indicative_sizes_not_guaranteed_minimum": true,
+        "casing_cross_section_options_mm": [
+          [
+            110,
+            110
+          ],
+          [
+            140,
+            140
+          ]
+        ],
+        "casing_overall_length_mm": null,
+        "motor_options": [
+          "standard tubular 230V AC / 50Hz / 17rpm",
+          "silent Somfy 230V AC / 50Hz / 28rpm"
+        ],
+        "control_options": [
+          "wall/recessed switch",
+          "radio remote",
+          "infrared remote"
+        ],
+        "smart_home_control_protocol_verified": false,
+        "mounting": "wall or ceiling",
+        "image_width_1000mm_candidate_plan_reference": {
+          "source_size_is_approximate": true,
+          "reference_geometry_from_prior_1000mm_16_9_sweep": true,
+          "screen_y_span_mm": [
+            550,
+            1550
+          ],
+          "center_y_mm": 1050,
+          "plan_gap_to_desk_frontage_mm": 80,
+          "center_off_axis_from_east_deg": 8.95,
+          "full_case_length_verified": false
+        },
+        "fit_status": "PROMISING_CUSTOM_LINE_FULL_CASING_LENGTH_AND_SMART_INTERFACE_UNVERIFIED",
+        "source_url": "https://www.space-screen.com/en/screens/electric/standard/"
+      },
+      {
+        "brand": "Macada Innovision",
+        "series": "Compact Home Cinema",
+        "type": "custom electric roll-down",
+        "aspect_ratio": "16:9 supported",
+        "made_to_measure": true,
+        "minimum_image_width_mm": null,
+        "casing_cross_section_mm": [
+          94,
+          112
+        ],
+        "casing_overall_length_mm": null,
+        "motor_spec": "230V AC / 50Hz / 6 Nm / 17rpm",
+        "black_side_and_bottom_border_mm": 50,
+        "top_black_drop_mm": 300,
+        "wall_ceiling_brackets_included": true,
+        "switch_included": true,
+        "smart_home_control_interface_verified": false,
+        "fit_status": "PROMISING_CUSTOM_LINE_MINIMUM_WIDTH_CASING_LENGTH_AND_SMART_INTERFACE_UNVERIFIED",
+        "source_url": "https://www.macada-innovision.nl/uk/projection-screens/standard-projection-screens/compact-home-cinema"
+      },
+      {
+        "brand": "Screenint",
+        "series": "Compact / Compact Home Cinema / Compact Tensioned",
+        "type": "custom electric screen",
+        "aspect_ratio": "16:9 supported",
+        "standard_16_9_minimum_image_width_mm": 1600,
+        "bespoke_sizes_available": true,
+        "minimum_bespoke_width_mm": null,
+        "external_control_options": [
+          "RF receiver",
+          "12V interface",
+          "low-voltage contact interface",
+          "RS485"
+        ],
+        "smart_home_compatibility_protocols_exposed": true,
+        "full_casing_length_mm": null,
+        "fit_status": "STANDARD_TOO_WIDE_BESPOKE_BELOW_1400MM_UNVERIFIED",
+        "source_url": "https://www.screenint.com/all-products/compact-2/"
+      },
+      {
+        "brand": "ADEO Screen",
+        "series": "Rugby PRO",
+        "type": "custom motorized roll-down",
+        "aspect_ratio": "16:9 supported",
+        "dealer_published_minimum_image_width_mm": 1580,
+        "casing_cross_section_mm": [
+          100,
+          120
+        ],
+        "optional_rf_receiver": true,
+        "domotic_room_control_via": [
+          "RS232",
+          "12V trigger"
+        ],
+        "fit_status": "MINIMUM_IMAGE_WIDTH_EXCEEDS_1400MM_BY_180MM",
+        "manufacturer_source_url": "https://adeoscreen.com/en/product/rugby-pro/",
+        "dealer_source_url": "https://ekrany-projekcyjne-adeo.pl/en/ekran-adeo-rugby-pro.html"
+      }
+    ]
   }
 }
