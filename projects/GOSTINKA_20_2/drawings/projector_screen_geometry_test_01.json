@@ -441,11 +441,11 @@
     "ceiling_light_fixture_geometry": "NOT_PRESENT_IN_E01_MODEL"
   },
   "next_checks": [
-    "Keep W-EAST north screen band as a plan candidate only; do not claim monitor clearance until its panel center/orientation and full horizontal arm sweep are independently known.",
-    "Before a product-level screen test, fix an image size/aspect ratio and screen mechanism; 1400 mm remains illustrative and is not selected.",
+    "Owner decision is still required on acceptable screen image width/diagonal range and on fixed, manual pull-down or motorized screen type; no candidate is selected by this comparison.",
+    "After the screen size/type gate, evaluate published screen products and housing/cassette dimensions against W-EAST; do not treat image-only height as full screen envelope.",
     "After a projector candidate is chosen, use its published throw ratio, lens offset and lens shift to resolve lens position and beam geometry; do not assign a ceiling mount point in advance.",
     "Coordinate the projector and screen with a future lighting plan; the current apartment.yaml has lights: [] and no fixture coordinates or dimensions.",
-    "Do not change the approved Arctic anchor, choose L02/R90, select projector/screen, assign electrical coordinates, or claim FIT/PASS."
+    "Do not change the approved Arctic anchor, choose L02/R90, assign electrical coordinates, or claim FIT/PASS."
   ],
   "source_refs": [
     "projects/GOSTINKA_20_2/apartment.yaml",
@@ -460,5 +460,139 @@
     "projects/GOSTINKA_20_2/VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md",
     "projects/GOSTINKA_20_2/apartment.yaml#ceiling_h,M07,lights",
     "registers/requirements.csv#REQ-G20-LIGHT-001"
-  ]
+  ],
+  "screen_size_sweep": {
+    "status": "PARAMETRIC_SCREEN_SIZE_SCREENING_ONLY",
+    "wall": "W-EAST",
+    "screen_plane_x_mm": 3940,
+    "room_y_bounds_mm": [
+      0,
+      3230
+    ],
+    "preserved_south_edge_y_mm": 1550,
+    "desk_frontage_start_y_mm": 1630,
+    "preserved_plan_gap_to_desk_mm": 80,
+    "placement_rule": "For each width, keep the south image edge at Y=1550 to preserve the existing 80 mm plan gap; move the north edge and center south as width decreases. This is the closest-to-sofa placement within the retained no-overlap boundary.",
+    "retained_north_margin_for_1400mm_candidate_mm": 150,
+    "retained_north_margin_note": "150 mm is inherited from the earlier illustrative envelope, not a required installation clearance.",
+    "viewer_reference_point_xy_mm": [
+      385,
+      1610
+    ],
+    "viewer_reference_note": "Geometric midpoint of folded Arctic envelope only; not a measured eye point or seated ergonomic position.",
+    "options": [
+      {
+        "image_width_along_wall_mm": 800,
+        "image_height_16_9_mm": 450,
+        "image_diagonal_mm": 917.88,
+        "image_diagonal_in": 36.1,
+        "screen_y_span_mm": [
+          750,
+          1550
+        ],
+        "screen_center_y_mm": 1150,
+        "north_wall_margin_mm": 750,
+        "plan_gap_to_desk_frontage_mm": 80,
+        "sofa_reference_to_screen_center_distance_mm": 3584.6,
+        "center_off_axis_from_east_deg": 7.37,
+        "angle_to_north_edge_from_east_deg": 13.6,
+        "angle_to_south_edge_from_east_deg": 0.97,
+        "horizontal_angular_image_span_deg": 12.63,
+        "throw_ratio_by_lens_x_mm": {
+          "1500": 3.05,
+          "2000": 2.425,
+          "2200": 2.175
+        },
+        "conditional_vertical_clearance_if_plan_projections_overlap": {
+          "remaining_above_monitor_panel_mm": 209.87,
+          "remaining_below_monitor_panel_mm": 231.15,
+          "housing_mount_and_clearance_included": false
+        }
+      },
+      {
+        "image_width_along_wall_mm": 1000,
+        "image_height_16_9_mm": 562.5,
+        "image_diagonal_mm": 1147.35,
+        "image_diagonal_in": 45.2,
+        "screen_y_span_mm": [
+          550,
+          1550
+        ],
+        "screen_center_y_mm": 1050,
+        "north_wall_margin_mm": 550,
+        "plan_gap_to_desk_frontage_mm": 80,
+        "sofa_reference_to_screen_center_distance_mm": 3598.8,
+        "center_off_axis_from_east_deg": 8.95,
+        "angle_to_north_edge_from_east_deg": 16.6,
+        "angle_to_south_edge_from_east_deg": 0.97,
+        "horizontal_angular_image_span_deg": 15.64,
+        "throw_ratio_by_lens_x_mm": {
+          "1500": 2.44,
+          "2000": 1.94,
+          "2200": 1.74
+        },
+        "conditional_vertical_clearance_if_plan_projections_overlap": {
+          "remaining_above_monitor_panel_mm": 97.37,
+          "remaining_below_monitor_panel_mm": 118.65,
+          "housing_mount_and_clearance_included": false
+        }
+      },
+      {
+        "image_width_along_wall_mm": 1200,
+        "image_height_16_9_mm": 675,
+        "image_diagonal_mm": 1376.82,
+        "image_diagonal_in": 54.2,
+        "screen_y_span_mm": [
+          350,
+          1550
+        ],
+        "screen_center_y_mm": 950,
+        "north_wall_margin_mm": 350,
+        "plan_gap_to_desk_frontage_mm": 80,
+        "sofa_reference_to_screen_center_distance_mm": 3615.7,
+        "center_off_axis_from_east_deg": 10.52,
+        "angle_to_north_edge_from_east_deg": 19.52,
+        "angle_to_south_edge_from_east_deg": 0.97,
+        "horizontal_angular_image_span_deg": 18.55,
+        "throw_ratio_by_lens_x_mm": {
+          "1500": 2.033,
+          "2000": 1.617,
+          "2200": 1.45
+        },
+        "conditional_vertical_clearance_if_plan_projections_overlap": {
+          "remaining_above_monitor_panel_mm": -15.13,
+          "remaining_below_monitor_panel_mm": 6.15,
+          "housing_mount_and_clearance_included": false
+        }
+      },
+      {
+        "image_width_along_wall_mm": 1400,
+        "image_height_16_9_mm": 787.5,
+        "image_diagonal_mm": 1606.29,
+        "image_diagonal_in": 63.2,
+        "screen_y_span_mm": [
+          150,
+          1550
+        ],
+        "screen_center_y_mm": 850,
+        "north_wall_margin_mm": 150,
+        "plan_gap_to_desk_frontage_mm": 80,
+        "sofa_reference_to_screen_center_distance_mm": 3635.3,
+        "center_off_axis_from_east_deg": 12.07,
+        "angle_to_north_edge_from_east_deg": 22.33,
+        "angle_to_south_edge_from_east_deg": 0.97,
+        "horizontal_angular_image_span_deg": 21.36,
+        "throw_ratio_by_lens_x_mm": {
+          "1500": 1.743,
+          "2000": 1.386,
+          "2200": 1.243
+        },
+        "conditional_vertical_clearance_if_plan_projections_overlap": {
+          "remaining_above_monitor_panel_mm": -127.63,
+          "remaining_below_monitor_panel_mm": -106.35,
+          "housing_mount_and_clearance_included": false
+        }
+      }
+    ]
+  }
 }
