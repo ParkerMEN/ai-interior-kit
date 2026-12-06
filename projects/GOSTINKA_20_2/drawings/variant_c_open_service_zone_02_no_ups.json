@@ -235,7 +235,18 @@
     "wan_entry_coordinate": "UNKNOWN",
     "ordinary_power_socket_coordinate": "UNKNOWN",
     "old_ws_east_01_ups_shelf_dimensions": "HISTORICAL_DO_NOT_REUSE",
-    "wall_mount_hardware_revision_check_required": true
+    "wall_mount_hardware_revision_check_required": true,
+    "preferred_form": "fixed_open_horizontal_surface",
+    "exact_hardware_revision": "UNKNOWN",
+    "hardware_versions_listed_by_tp_link_nordic": [
+      "V1",
+      "V2",
+      "V4"
+    ],
+    "version_specific_wall_mount_dimensions_used": false,
+    "WS_EAST_01": "UNVERIFIED_HISTORICAL_HYPOTHESIS_ONLY",
+    "fixed_horizontal_surface_identified": false,
+    "router_only_location_selected": false
   },
   "comparison": {
     "svc_a_selected": false,
@@ -244,10 +255,10 @@
     "why": "H-01 is the only existing body-only plan envelope for the selected PC; SVC-A has no confirmed separate PC footprint. This is prioritization for verification, not selection."
   },
   "next_steps": [
-    "Verify the H-01 mount, off-centre moment, frame member interference, knee/leg volume, floor clearance, ventilation and service access through full 650mm travel.",
-    "Evaluate an independent router-only open shelf/desktop or wall-mount point; do not reuse UPS+router shelf dimensions.",
-    "Identify the exact Archer AX55 hardware revision before using model-specific wall mounting dimensions.",
-    "Only after positions and socket/WAN entry coordinates are established, design cable paths, lengths, bend radii and strain relief."
+    "Do not select a fixed router location until an existing fixed open horizontal surface is identified in the E-01 model.",
+    "Keep WS-EAST-01 as an unlocated unverified hypothesis only; compare it with the existing monitor/arm swept envelope before any further use.",
+    "Do not apply version-specific AX55 wall-mount details while the exact hardware revision is unknown.",
+    "After a router zone and the socket/WAN handoff are established, design cable paths, lengths, bend radii and strain relief."
   ],
   "sources": [
     {
@@ -265,5 +276,105 @@
       "title": "LOQ Tower 26ADR10 PSREF",
       "url": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
     }
-  ]
+  ],
+  "router_only_placement_review": {
+    "checked_on": "2026-12-06",
+    "device": {
+      "model": "TP-Link Archer AX55",
+      "body_dimensions_mm_wdh": [
+        261.1,
+        134.5,
+        41
+      ],
+      "body_only_plan_area_mm2": 35117.95,
+      "antennas": {
+        "count": 4,
+        "type": "fixed external",
+        "horizontal_surface_single_floor_orientation": "vertical"
+      },
+      "ethernet_ports": {
+        "wan_gigabit": 1,
+        "lan_gigabit": 4
+      },
+      "dc_input_v_a": [
+        12,
+        1.5
+      ],
+      "accessible_controls": [
+        "Wi-Fi/WPS",
+        "Power On/Off",
+        "Reset"
+      ],
+      "hardware_revision": "UNKNOWN_IN_PROJECT",
+      "official_product_page": "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/"
+    },
+    "hardware_revision_review": {
+      "official_support_page": "https://www.tp-link.com/nordic/support/download/archer-ax55/",
+      "listed_hardware_versions": [
+        "V1",
+        "V2",
+        "V4"
+      ],
+      "regional_availability_varies": true,
+      "exact_project_unit_revision": "UNKNOWN",
+      "version_specific_wall_mount_geometry_transfer_allowed": false,
+      "result": "DO_NOT_APPLY_VERSION_SPECIFIC_MOUNTING_DETAILS_WITHOUT_REVISION"
+    },
+    "placement_guidance": {
+      "source": "https://www.tp-link.com/us/support/faq/455/?app=t",
+      "preferred_form": "fixed_open_horizontal_surface",
+      "target_surface_height_guideline_mm_approx": [
+        305,
+        457
+      ],
+      "height_guideline_is_hard_requirement": false,
+      "router_body_orientation": "HORIZONTAL",
+      "antennas_single_floor": "VERTICAL",
+      "prefer_central_location": true,
+      "avoid_cabinets_and_obstructions": true,
+      "avoid_high_power_appliances_and_metal": true,
+      "avoid_heat_and_direct_sunlight": true,
+      "wall_mount_of_router_body_recommended_for_fixed_antennas": false,
+      "note": "General TP-Link placement guidance; not a dimensioned AX55 mounting specification or guaranteed room coverage result."
+    },
+    "model_space_review": {
+      "existing_fixed_horizontal_open_surface_in_apartment_yaml": "NOT_IDENTIFIED",
+      "apartment_yaml_furniture_items": 0,
+      "desk_R90_700N_is_moving": true,
+      "use_moving_desk_as_fixed_router_location": false,
+      "B_SOUTH_640x200": "EXCLUDED_BY_OWNER",
+      "chair_approach_and_kitchen_strip": "KEEP_CLEAR",
+      "WS_EAST_01": {
+        "status": "UNVERIFIED_HISTORICAL_HYPOTHESIS_ONLY",
+        "fixed_open_wall_shelf_hypothesis": true,
+        "outer_wall": true,
+        "wall_material": "UNKNOWN",
+        "fixing_capacity": "UNKNOWN",
+        "x_y_z": null,
+        "shelf_dimensions_mm": null,
+        "monitor_and_arm_swept_clearance": "UNVERIFIED",
+        "wifi_placement_priority": "LOWER_THAN_CENTRAL_OPEN_SURFACE",
+        "reason": "Exterior-wall location is less aligned with TP-Link's central-placement guidance; this is a preference, not proof of unusable coverage."
+      }
+    },
+    "connectivity_and_service": {
+      "ordinary_socket_coordinate": "UNKNOWN",
+      "wan_ethernet_handoff_coordinate": "UNKNOWN",
+      "router_to_pc_cable_route": "UNASSIGNED",
+      "antenna_envelope_dimensioned": false,
+      "port_access_clearance_dimensioned": false,
+      "plug_and_cable_bend_clearance_dimensioned": false,
+      "actual_wifi_coverage_verified": false
+    },
+    "result": "NO_FIXED_ROUTER_ONLY_LOCATION_CAN_BE_NOMINATED_FROM_CURRENT_E01_MODEL",
+    "selected": false,
+    "owner_approved": false,
+    "purchase_approved": false,
+    "installation_approved": false,
+    "apartment_yaml_changed": false,
+    "geometry_changed": false,
+    "registries_changed": false,
+    "ups_reintroduced": false,
+    "no_ups_shelf_dimensions_reused": true
+  }
 }
