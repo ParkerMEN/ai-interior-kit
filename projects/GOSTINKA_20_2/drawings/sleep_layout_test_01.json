@@ -1160,5 +1160,215 @@
     "purchase_approved": false,
     "installation_approved": false,
     "fit_pass_assigned": false
+  },
+  "l02_removed_upper_bound_search": {
+    "status": "DIAGNOSTIC_UPPER_BOUND_ONLY_NOT_A_LAYOUT",
+    "date": "2026-12-06",
+    "search_step_mm": 10,
+    "room_bounds_local_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ],
+    "primary_bed_envelopes_mm": [
+      [
+        1400,
+        2100
+      ],
+      [
+        2100,
+        1400
+      ]
+    ],
+    "confirmed_guest_mattress": {
+      "model": "Bestway Double Air Bed 67002_26",
+      "size_mm": [
+        1910,
+        1370
+      ],
+      "orientations_checked_mm": [
+        [
+          1910,
+          1370
+        ],
+        [
+          1370,
+          1910
+        ]
+      ],
+      "manufacturer_two_person_claim_recorded_in_report": true
+    },
+    "deliberately_removed_from_test": [
+      "L-02 desk body",
+      "L-02 chair/approach zone",
+      "exercise pad"
+    ],
+    "hard_obstacles": [
+      {
+        "id": "kitchen_body",
+        "rect_local_mm": [
+          1540,
+          0,
+          3940,
+          600
+        ]
+      },
+      {
+        "id": "D_ROOM_conservative_bbox",
+        "rect_local_mm": [
+          350,
+          0,
+          1250,
+          830
+        ]
+      },
+      {
+        "id": "D_BALCONY_conservative_bbox",
+        "rect_local_mm": [
+          2500,
+          2680,
+          3300,
+          3230
+        ]
+      }
+    ],
+    "kitchen_operating_strip_test_envelope_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "kitchen_operating_strip_area_m2": 2.16,
+    "mode_A_keep_full_kitchen_strip_clear": {
+      "result": "NO_PAIRED_PLACEMENT_FOUND",
+      "applies_to_confirmed_mattress_all_orientations": true,
+      "hypothetical_smaller_mattresses_mm": [
+        [
+          1200,
+          1900
+        ],
+        [
+          1300,
+          1900
+        ],
+        [
+          1400,
+          2000
+        ]
+      ],
+      "hypothetical_smaller_sizes_both_orientations": true,
+      "sofa_both_orientations_checked": true,
+      "note": "Even when L-02, the chair zone and the exercise pad are entirely removed, no pair is found if the full 900 mm conceptual kitchen operating strip is also kept free."
+    },
+    "mode_B_allow_kitchen_strip_overlap": {
+      "result": "PAIR_FOUND_WITH_DESK_AND_CHAIR_REMOVED",
+      "sofa_rect_local_mm": [
+        0,
+        830,
+        1400,
+        2930
+      ],
+      "guest_rect_local_mm": [
+        1900,
+        1310,
+        3810,
+        2680
+      ],
+      "inter_bed_clear_gap_mm": 500,
+      "sofa_kitchen_strip_overlap_m2": 0,
+      "guest_kitchen_strip_overlap_m2": 0.3629,
+      "combined_kitchen_strip_overlap_m2": 0.3629,
+      "combined_kitchen_strip_overlap_percent": 16.8,
+      "D_ROOM_bbox_clearance_mm": 0,
+      "D_BALCONY_bbox_clearance_mm": 0,
+      "note": "Both sleeping rectangles touch the conservative door bounding boxes. This is not a usable clearance proof."
+    },
+    "door_bbox_margin_sensitivity": [
+      {
+        "margin_mm": 0,
+        "sofa_rect_local_mm": [
+          0,
+          830,
+          1400,
+          2930
+        ],
+        "guest_rect_local_mm": [
+          1900,
+          1310,
+          3810,
+          2680
+        ],
+        "kitchen_overlap_m2": 0.3629,
+        "kitchen_overlap_percent": 16.8,
+        "inter_bed_gap_mm": 500
+      },
+      {
+        "margin_mm": 50,
+        "sofa_rect_local_mm": [
+          0,
+          880,
+          1400,
+          2980
+        ],
+        "guest_rect_local_mm": [
+          1900,
+          1260,
+          3810,
+          2630
+        ],
+        "kitchen_overlap_m2": 0.4584,
+        "kitchen_overlap_percent": 21.22,
+        "inter_bed_gap_mm": 500
+      },
+      {
+        "margin_mm": 100,
+        "sofa_rect_local_mm": [
+          0,
+          930,
+          1400,
+          3030
+        ],
+        "guest_rect_local_mm": [
+          1900,
+          1210,
+          3810,
+          2580
+        ],
+        "kitchen_overlap_m2": 0.5539,
+        "kitchen_overlap_percent": 25.64,
+        "inter_bed_gap_mm": 500
+      },
+      {
+        "margin_mm": 200,
+        "sofa_rect_local_mm": [
+          0,
+          1030,
+          1400,
+          3130
+        ],
+        "guest_rect_local_mm": [
+          1900,
+          1110,
+          3810,
+          2480
+        ],
+        "kitchen_overlap_m2": 0.7449,
+        "kitchen_overlap_percent": 34.49,
+        "inter_bed_gap_mm": 500
+      }
+    ],
+    "limitations": [
+      "This test entirely removes L-02 and the chair zone, so it violates the always-open workstation requirement and is not an alternative layout.",
+      "The 900 mm kitchen operating strip is a conceptual test envelope, not a norm or confirmed kitchen product clearance.",
+      "Door swing is represented by conservative bounding rectangles; sensitivity margins are arithmetic test values, not norms.",
+      "No actual furniture mechanisms, handles, user movement, equipment envelope or installation tolerances are modelled.",
+      "This test does not change owner requirements, layout geometry or purchase/install/FIT/PASS status."
+    ],
+    "owner_approved": false,
+    "source_model_changed": false,
+    "purchase_approved": false,
+    "installation_approved": false,
+    "fit_pass_assigned": false
   }
 }
