@@ -1,0 +1,162 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-OPEN-SERVICE-ZONE-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_ZONING_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "requirement_or_decision_registry_changed": false,
+  "geometry": {
+    "coordinate_system": "R90-700N room-local mm; origin NW inside corner; X right, Y down",
+    "room_bounds_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ],
+    "desk_polygon_mm": [
+      [
+        3240,
+        1630
+      ],
+      [
+        3940,
+        1630
+      ],
+      [
+        3940,
+        3030
+      ],
+      [
+        3300,
+        3030
+      ],
+      [
+        3300,
+        2680
+      ],
+      [
+        3240,
+        2680
+      ]
+    ],
+    "desk_frontage_mm": 1400,
+    "desk_depth_mm": 700,
+    "notch_mm": [
+      60,
+      350
+    ],
+    "chair_approach_rect_mm": [
+      2340,
+      1630,
+      3240,
+      3030
+    ],
+    "parked_chair_test_rect_mm": [
+      2640,
+      1900,
+      3240,
+      2500
+    ],
+    "balcony_sector_bbox_mm": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "southeast_remainder_rect_mm": [
+      3300,
+      3030,
+      3940,
+      3230
+    ],
+    "southeast_remainder_size_mm": [
+      640,
+      200
+    ],
+    "southeast_remainder_area_m2": 0.128,
+    "southeast_remainder_status": "GEOMETRIC_REMAINDER_ONLY_NOT_CONFIRMED_EQUIPMENT_FOOTPRINT"
+  },
+  "owner_requirements": {
+    "open_direct_access": "REQ-G20-WORK-005 / DEC-G20-WORK-002",
+    "pc_side_shelf_or_separate_surface": "REQ-G20-WORK-003",
+    "ups_for_pc_and_router": "REQ-G20-UPS-001",
+    "ethernet_at_stationary_pc": "REQ-G20-NET-001",
+    "monitor_powered_by_ups": "NOT_DECIDED"
+  },
+  "concepts": [
+    {
+      "id": "SVC-A_FIXED_OPEN_RACK",
+      "arrangement": {
+        "pc": "fixed open shelf",
+        "ups": "fixed open shelf",
+        "router": "fixed open shelf"
+      },
+      "positives": [
+        "No PC/UPS/router mass added to moving desktop frame.",
+        "UPS remains stationary and serviceable.",
+        "Equipment services can be grouped at one fixed location."
+      ],
+      "unresolved": [
+        "No verified floor or wall footprint for the rack.",
+        "Dynamic cable loop needed between fixed PC and moving monitor/peripherals.",
+        "Shelf dimensions, ventilation and service clearances unknown."
+      ],
+      "status": "CONCEPT_CANDIDATE_LOCATION_UNASSIGNED"
+    },
+    {
+      "id": "SVC-B_MOVING_PC_HOLDER_HYBRID",
+      "arrangement": {
+        "pc": "open side holder attached to moving sit-stand frame",
+        "ups": "fixed open shelf",
+        "router": "fixed open shelf"
+      },
+      "positives": [
+        "PC does not occupy main worktop.",
+        "PC and monitor move together if PC holder is mounted to the same moving assembly.",
+        "No separate floor footprint is needed for the PC."
+      ],
+      "unresolved": [
+        "PC and holder add moving load to the lift frame.",
+        "Knee, leg and frame-member clearance is unverified.",
+        "Power and Ethernet require a moving loop between fixed shelf and PC.",
+        "Compatibility of the holder with the selected frame is unknown."
+      ],
+      "status": "CONCEPT_CANDIDATE_MOVING_LOAD_AND_CLEARANCE_UNVERIFIED"
+    }
+  ],
+  "connection_logic": {
+    "mains_to_ups": true,
+    "ups_protected_loads": [
+      "system_unit",
+      "router"
+    ],
+    "monitor_on_ups": "NOT_DECIDED",
+    "ethernet_required_at_system_unit": true,
+    "router_wifi_for_mobile_devices": true,
+    "moving_loop_required": true,
+    "inherited_desktop_travel_mm": 430,
+    "travel_value_status": "ASSUMPTION_NOT_SELECTED_FRAME_SPECIFICATION",
+    "cable_lengths_or_bend_radii_calculated": false
+  },
+  "verification": {
+    "service_rack_footprint_assigned": false,
+    "pc_model_or_dimensions_known": false,
+    "ups_model_or_dimensions_known": false,
+    "router_model_or_dimensions_known": false,
+    "pc_support_weight_checked": false,
+    "moving_frame_load_checked": false,
+    "ventilation_clearances_checked": false,
+    "battery_service_access_checked": false,
+    "cable_topology_finalized": false,
+    "owner_approved": false
+  },
+  "next_steps": [
+    "Keep both service-zone concepts as unapproved alternatives; do not put a rack footprint into the room plan yet.",
+    "Continue coordinating the PC side-support relationship with the desk frame and chair/knee envelope.",
+    "Keep UPS/router on an accessible open shelf concept without assigning dimensions or a room coordinate.",
+    "Keep the UPS protected load to PC and router unless the owner later decides to include the monitor.",
+    "Do not change apartment.yaml or CSV registers."
+  ]
+}
