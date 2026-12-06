@@ -31,6 +31,7 @@
 - `VARIANT_C_H01_CPU_D025_STATIC_FIT_TEST_01.md` и `drawings/variant_c_h01_cpu_d025_static_fit_test_01.json` — условный плановый envelope каркаса CPU-D025BLACK; 3D-механика и вертикальные зазоры не подтверждены.
 - `VARIANT_C_H01_CPU_D025_COMPATIBILITY_REVIEW_02.md` и `drawings/variant_c_h01_cpu_d025_compatibility_review_02.json` — актуальная техническая сверка регулируемых диапазонов CPU-D025BLACK с корпусом Lenovo и ограничений крепления/клиренса H-01. Старый plan-only test 01 помечен как superseded по интерпретации 360×280 мм.
 - `VARIANT_C_H01_CPU_D025_UNDERSIDE_INTERFACE_SCREENING_01.md` и `drawings/variant_c_h01_cpu_d025_underside_interface_screening_01.json` — проверка общей нижней монтажной зоны CPU-D025BLACK и FlexiSpot E7-Pro-EUV3; наличие конфликта обосновано, но пересечения крепежа/профилей не доказаны.
+- `VARIANT_C_H01_CLAMP_ALTERNATIVES_SCREENING_01.md` и `drawings/variant_c_h01_clamp_alternatives_screening_01.json` — скрининг Arozzi Arena PC Mount, VIVO MOUNT-PCLC1, Mount-It! MI-7159 и исключённого VIVO MOUNT-PC01C; ни один держатель не получил FIT/PASS или approval.
 - `VARIANT_C_MOVING_PC_HOLDER_VERTICAL_ENVELOPE_01.md` — параметрический вертикальный расчёт полного хода FlexiSpot 650 мм, корпуса ПК и нерешённого коридора фиксированной полки.
 - `VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md` — исторический расчёт, superseded из-за ошибки знака.
 - `VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md` — исправленная вертикальная оболочка панели Dell S2725DC на ARCTIC X1-3D.
