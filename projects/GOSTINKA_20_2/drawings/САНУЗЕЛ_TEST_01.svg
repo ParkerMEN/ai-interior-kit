@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+<title>GOSTINKA_20_2 — тест санузла по кандидатам короба A/B</title>
+<desc>Слева показана тесная геометрическая упаковка душевой, стиральной машины, WC и тумбы при коробе A. Справа показан короб B и душевая NE; полный набор приборов в заданных размерах и зазорах не найден.</desc>
+<defs>
+ <pattern id="entry" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#467c9c" stroke-width="1" opacity=".4"/></pattern>
+ <pattern id="shaft" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8 L8 0" stroke="#b26a29" stroke-width="1.5" opacity=".5"/></pattern>
+ <style>
+ .title{font:700 19px Arial,sans-serif;fill:#26343d}
+ .sub{font:12px Arial,sans-serif;fill:#63717a}
+ .lab{font:700 12px Arial,sans-serif;fill:#24333d;text-anchor:middle}
+ .small{font:11px Arial,sans-serif;fill:#24333d;text-anchor:middle}
+ </style>
+</defs>
+<rect width="980" height="560" fill="#fff"/>
+<text x="30" y="34" class="title">GOSTINKA_20_2 · BATH LAYOUT TEST 01</text>
+<text x="30" y="56" class="sub">Санузел 1980×1570 мм · локальные координаты · все предметы — тестовые прямоугольники</text>
+<text x="60" y="102" class="title">Кандидат A — один компактный набор найден</text>
+<text x="550" y="102" class="title">Кандидат B — полной упаковки нет</text>
+<!-- left panel scale .18, origin 60 135 -->
+<g transform="translate(60 135) scale(.18)">
+ <rect x="0" y="0" width="1980" height="1570" fill="#f8f8f5" stroke="#26343d" stroke-width="24"/>
+ <rect x="0" y="250" width="700" height="700" fill="url(#entry)" stroke="#467c9c" stroke-width="14" stroke-dasharray="45 30"/>
+ <rect x="1480" y="0" width="500" height="400" fill="url(#shaft)" stroke="#a76025" stroke-width="16" stroke-dasharray="45 25"/>
+ <rect x="1180" y="770" width="800" height="800" fill="#b5cfcd" stroke="#44726f" stroke-width="20"/>
+ <text x="1580" y="1120" class="lab">ДУШ 800×800</text>
+ <rect x="0" y="950" width="600" height="450" fill="#d3c0a5" stroke="#7e6343" stroke-width="18"/>
+ <text x="300" y="1150" class="lab">МАШИНА</text><text x="300" y="1270" class="small">600×450</text>
+ <rect x="700" y="0" width="350" height="550" fill="#d9dfe5" stroke="#687c8a" stroke-width="18"/>
+ <text x="875" y="250" class="lab">WC</text><text x="875" y="360" class="small">350×550</text>
+ <rect x="1050" y="0" width="400" height="350" fill="#e6d7c3" stroke="#92724e" stroke-width="18"/>
+ <text x="1250" y="200" class="lab">ТУМБА</text><text x="1250" y="290" class="small">400×350</text>
+ <!-- 350mm access bands -->
+ <rect x="830" y="770" width="350" height="800" fill="#8aa9c0" fill-opacity=".15" stroke="#557d99" stroke-width="10" stroke-dasharray="30 25"/>
+ <rect x="1180" y="420" width="800" height="350" fill="#8aa9c0" fill-opacity=".15" stroke="#557d99" stroke-width="10" stroke-dasharray="30 25"/>
+ <rect x="600" y="950" width="350" height="450" fill="#8aa9c0" fill-opacity=".15" stroke="#557d99" stroke-width="10" stroke-dasharray="30 25"/>
+ <rect x="700" y="550" width="350" height="350" fill="#8aa9c0" fill-opacity=".15" stroke="#557d99" stroke-width="10" stroke-dasharray="30 25"/>
+ <rect x="1050" y="350" width="400" height="350" fill="#8aa9c0" fill-opacity=".15" stroke="#557d99" stroke-width="10" stroke-dasharray="30 25"/>
+ <g font-family="Arial,sans-serif" fill="#52616b"><text x="990" y="1680" font-size="65">Входная дверь на западной стене</text></g>
+</g>
+<!-- right panel -->
+<g transform="translate(550 135) scale(.18)">
+ <rect x="0" y="0" width="1980" height="1570" fill="#f8f8f5" stroke="#26343d" stroke-width="24"/>
+ <rect x="0" y="250" width="700" height="700" fill="url(#entry)" stroke="#467c9c" stroke-width="14" stroke-dasharray="45 30"/>
+ <rect x="1480" y="1170" width="500" height="400" fill="url(#shaft)" stroke="#a76025" stroke-width="16" stroke-dasharray="45 25"/>
+ <rect x="1180" y="0" width="800" height="800" fill="#b5cfcd" stroke="#44726f" stroke-width="20"/>
+ <text x="1580" y="410" class="lab">ДУШ 800×800</text>
+ <path d="M700 1000 L1450 1000" stroke="#ba5b4c" stroke-width="25" stroke-dasharray="35 25"/>
+ <text x="1070" y="1150" class="lab" fill="#9c3b30">НЕТ ПОЛНОГО</text>
+ <text x="1070" y="1270" class="lab" fill="#9c3b30">НАБОРА ПРИБОРОВ</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#34424b">
+ <rect x="30" y="450" width="16" height="16" fill="url(#entry)" stroke="#467c9c"/><text x="54" y="463" font-size="12">тестовая полоса у входа 700×700</text>
+ <rect x="265" y="450" width="16" height="16" fill="url(#shaft)" stroke="#a76025"/><text x="289" y="463" font-size="12">UNVERIFIED короб A/B</text>
+ <rect x="490" y="450" width="16" height="16" fill="#8aa9c0" fill-opacity=".15" stroke="#557d99" stroke-dasharray="3 2"/><text x="514" y="463" font-size="12">полоса подхода 350 мм</text>
+ <text x="30" y="500" font-size="12" fill="#63717a">Схема A показывает упаковку контуров и тесные полосы доступа, не эргономическую/инженерную проверку.</text>
+ <text x="30" y="522" font-size="12" fill="#63717a">По B поиск на сетке 25 мм не нашёл комплект с теми же габаритами и условиями; не доказательство невозможности других размеров.</text>
+</g>
+</svg>
