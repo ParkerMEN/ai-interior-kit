@@ -1,0 +1,242 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-FIXED-FLOOR-PC-STAND-SCREENING-01",
+  "date": "2026-12-06",
+  "status": "CONDITIONAL_FLOOR_STAND_CANDIDATES_SCREENED_NO_MODEL_SELECTED",
+  "owner_approved": false,
+  "purchase_approved": false,
+  "installation_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "h01_coordinates_changed": false,
+  "registries_changed": false,
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "bottom_support_contact_pattern": "UNKNOWN",
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+  },
+  "sit_stand_frame": {
+    "model": "FlexiSpot E7-Pro-EUV3",
+    "lower_reference_height_mm": 635,
+    "upper_reference_height_mm": 1285,
+    "travel_mm": 650,
+    "rated_lifting_load_kg": 180,
+    "lower_underside_member_envelope": "UNKNOWN",
+    "exact_beam_column_cable_tray_coordinates": "UNKNOWN_BY_OWNER_CONSTRAINT"
+  },
+  "scenarios": {
+    "SVC_A_F": {
+      "name": "Stationary PC on independent floor stand; router separately stationary",
+      "selected": false,
+      "pc_stationary": true,
+      "router_stationary": true,
+      "router_location": "UNASSIGNED",
+      "pc_floor_stand_location": "UNASSIGNED",
+      "pc_added_to_desk_moving_load": false,
+      "fixed_connections": [
+        "ordinary_mains_to_PC",
+        "router_LAN_to_PC_Ethernet",
+        "WAN_to_router"
+      ],
+      "moving_boundary_connections": [
+        "DisplayPort_PC_to_moving_monitor",
+        "wired_USB_if_used",
+        "monitor_power_if_source_is_stationary"
+      ],
+      "floor_stand_candidates": [
+        "TooQ UMCS0024-B",
+        "Techly ICA-CS61"
+      ],
+      "known_stationary_subtotal_kg": {
+        "tooq_pc_plus_stand": 12.82,
+        "techly_pc_plus_stand": 11.76
+      },
+      "status": "PLAN_AND_NUMERIC_SCREEN_ONLY_FLOOR_AND_3D_CLEARANCE_UNVERIFIED"
+    },
+    "SVC_A": {
+      "name": "Fixed PC and fixed router on one open service zone",
+      "previous_status": "CONCEPT_ONLY_LOCATION_NOT_FOUND",
+      "floor_stand_subvariant": "SVC_A_F"
+    },
+    "SVC_B": {
+      "name": "Moving PC on H-01, fixed router on separate open surface",
+      "previous_status": "PLAN_ENVELOPE_CANDIDATE_MECHANICAL_FIT_UNVERIFIED",
+      "selected": false
+    }
+  },
+  "candidates": [
+    {
+      "model": "TooQ UMCS0024-B",
+      "type": "Steel wheeled floor PC stand",
+      "width_adjustment_mm": [
+        160,
+        300
+      ],
+      "depth_adjustment_mm": [
+        400,
+        510
+      ],
+      "published_overall_dimensions_mm": [
+        300,
+        510,
+        113
+      ],
+      "dimensions_axis_note": "Manufacturer webpage lists product dimensions 160-300 x 400-510 x 113mm; seller lists 66mm with castors and 113mm max. Use 113mm for conservative clearance screen.",
+      "max_load_kg": 25,
+      "net_mass_kg": 2.32,
+      "wheels_total": 4,
+      "swivel_wheels": 4,
+      "lockable_wheels": 2,
+      "pc_width_inside_range": true,
+      "pc_depth_inside_range": true,
+      "depth_margin_above_min_mm": 4.5,
+      "depth_margin_below_max_mm": 105.5,
+      "width_margin_above_min_mm": 45,
+      "width_margin_below_max_mm": 95,
+      "pc_mass_utilization_fraction": 0.42,
+      "capacity_headroom_kg": 14.5,
+      "pc_plus_stand_stationary_mass_kg_approx": 12.82,
+      "purchase_or_fit_status": "FIRST_PRIORITY_FOR_STATIC_FIT_MOCKUP_ONLY_NOT_SELECTED",
+      "floor_base_contact_fit": "UNVERIFIED",
+      "caster_orientation_envelope": "UNVERIFIED",
+      "sources": [
+        "https://tooq.com/en/product/umcs0024-b/",
+        "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
+        "https://shopit.se/datorvagnar/tooq-umcs0024-b-cpu-hallarvagn-tower-25-kg-svart-stal-vagrat-p108433281012769",
+        "https://cdon.se/produkt/tooq-umcs0024-b-golvstativ-med-hjul-for-cpu-metall-svart-f00ec736d4665033/"
+      ]
+    },
+    {
+      "model": "Techly ICA-CS61",
+      "type": "Floor or under-desk two-track PC holder with wheels and straps",
+      "width_range_mm": [
+        80,
+        700
+      ],
+      "height_range_mm": [
+        30,
+        650
+      ],
+      "depth_limit_manufacturer": "NO_LIMIT_STATED_BY_MANUFACTURER",
+      "strap_perimeter_formula": "2 * (width + height) <= 1460mm",
+      "computed_case_perimeter_mm": 1284.2,
+      "perimeter_headroom_mm": 175.8,
+      "max_load_kg": 20,
+      "net_mass_kg": 1.26,
+      "wheels_total": 4,
+      "wheel_brake_status": "NOT_CONFIRMED_BY_PRIMARY_MANUFACTURER_PAGE",
+      "component_track_dimensions_mm": [
+        360,
+        30,
+        40
+      ],
+      "case_depth_retailer_conflict_mm": 360,
+      "case_depth_conflict": "Manufacturer states no depth/length limit; some reseller listings state max 360mm. 360mm is also a local component dimension on manufacturer's drawing and must not automatically be treated as case-depth limit.",
+      "pc_width_inside_range": true,
+      "pc_height_inside_range": true,
+      "pc_mass_utilization_fraction": 0.525,
+      "capacity_headroom_kg": 9.5,
+      "pc_plus_stand_stationary_mass_kg_approx": 11.76,
+      "purchase_or_fit_status": "SECONDARY_CANDIDATE_DEPTH_SUPPORT_UNVERIFIED",
+      "rail_case_contact": "UNVERIFIED",
+      "sources": [
+        "https://www.techly.com/universal-pc-case-tower-holder-with-wheels.html",
+        "https://www.techly.it/amfilerating/file/download/file_id/10327/",
+        "https://cdon.se/produkt/techly-ica-cs-61-bordsmonterad-cpu-hallare-skrivbord-20-kg-svart-vagrat-4-hjul-bd2fb6bda20047a3/",
+        "https://www.senetic.se/category/techly-kontorstall-och-fasten-andra-28648/"
+      ]
+    }
+  ],
+  "geometry_test": {
+    "status": "PLAN_ONLY_NOT_COORDINATE_ASSIGNMENT",
+    "anchor_source": "Existing H-01 body rectangle centre",
+    "anchor_center_mm": [
+      3642.5,
+      2427.75
+    ],
+    "anchor_rect_mm": [
+      3540,
+      2225.5,
+      3745,
+      2630
+    ],
+    "tested_candidate": "TooQ UMCS0024-B",
+    "conservative_max_envelope_mm": [
+      300,
+      510
+    ],
+    "centered_envelope_rect_mm": [
+      3492.5,
+      2172.75,
+      3792.5,
+      2682.75
+    ],
+    "inside_existing_desk_polygon": true,
+    "polygon_margin_mm": {
+      "west": 252.5,
+      "east": 147.5,
+      "north": 542.75,
+      "south": 347.25
+    },
+    "test_zones": {
+      "chair_approach": {
+        "intersection_mm2": 0,
+        "distance_mm": 252.5
+      },
+      "kitchen_operating_strip": {
+        "intersection_mm2": 0,
+        "distance_mm": 672.75
+      },
+      "balcony_door_bbox": {
+        "intersection_mm2": 0,
+        "distance_mm": 192.5
+      },
+      "B_SOUTH": {
+        "intersection_mm2": 0,
+        "distance_mm": 347.25
+      }
+    },
+    "caveats": [
+      "This is a maximum adjustable-rectangle test, not the actual caster swivel or case-support footprint.",
+      "Existing test-zone rectangles do not prove full user leg/knee clearance.",
+      "No final floor-stand coordinate is assigned."
+    ]
+  },
+  "vertical_clearance": {
+    "e7_lower_reference_height_mm": 635,
+    "tooq_conservative_stand_height_mm": 113,
+    "pc_height_mm": 437.1,
+    "pc_plus_stand_height_conservative_mm": 550.1,
+    "arithmetic_gap_to_lower_frame_reference_mm": 84.9,
+    "retailer_reported_stand_height_with_wheels_mm": 66,
+    "alternative_pc_plus_stand_height_mm": 503.1,
+    "alternative_arithmetic_gap_mm": 131.9,
+    "use_conservative_113mm_for_screening": true,
+    "actual_frame_member_and_cable_tray_clearance": "UNVERIFIED",
+    "full_650mm_motion_collision_test": false
+  },
+  "moving_load_effect": {
+    "floor_stand_and_PC_are_stationary": true,
+    "PC_added_to_desk_moving_load": false,
+    "prior_SVC_A_partial_moving_mass_kg_approx": 9.51,
+    "prior_SVC_A_partial_mass_recalculated": false,
+    "complete_moving_mass_still_unknown": true
+  },
+  "next_steps": [
+    "Static-fit TooQ width/depth adjustment to actual Lenovo case base/feet; depth allowance is only 4.5mm above minimum.",
+    "Resolve Techly ICA-CS61 depth conflict and verify case contact against the two tracks.",
+    "Check caster locks/stability and ability to park the PC under the desk.",
+    "Check full knee/foot space and service access.",
+    "Check the moving underside/frame sweep above the fixed floor stand through the full 650mm desk travel.",
+    "Keep PC power and Ethernet fixed; design a flexible DisplayPort path to the moving monitor only after locations are established.",
+    "Do not assign coordinates or modify apartment.yaml, geometry, H-01 coordinates or CSV registers."
+  ]
+}
