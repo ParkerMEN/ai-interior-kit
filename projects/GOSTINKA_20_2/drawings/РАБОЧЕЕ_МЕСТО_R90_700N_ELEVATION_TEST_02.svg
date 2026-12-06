@@ -46,13 +46,13 @@
 <path d="M273 698 L273 668 L292 646 L292 606" fill="none" stroke="#647982" stroke-width="3"/>
 <circle cx="273" cy="698" r="4" fill="#647982"/>
 <!-- laptop nominal front envelope -->
-<path d="M379 698 L471 698 L478 704 L371 704 Z" fill="#d9e0e2" stroke="#65757c" stroke-width="1.5"/>
+<path d="M382 698 L474 698 L474 704 L382 704 Z" fill="#d9e0e2" stroke="#65757c" stroke-width="1.5"/>
 <path d="M382 694 L382 653 L468 653 L468 694" fill="#edf1f2" stroke="#65757c" stroke-width="1.5"/>
 <text x="425" y="670" font-size="9" text-anchor="middle" fill="#43555e" font-family="Arial">НОУТБУК</text>
 <text x="425" y="682" font-size="8" text-anchor="middle" fill="#64737a" font-family="Arial">330 мм*</text>
 <!-- keyboard and mouse schematic -->
-<rect x="221" y="690" width="95" height="4" rx="2" fill="#e8e9e7" stroke="#89969b"/>
-<ellipse cx="328" cy="691" rx="4" ry="5" fill="#e8e9e7" stroke="#89969b"/>
+<rect x="221" y="695" width="95" height="3" rx="1.5" fill="#e8e9e7" stroke="#89969b"/>
+<ellipse cx="328" cy="696" rx="4" ry="3" fill="#e8e9e7" stroke="#89969b"/>
 <text x="270" y="747" font-size="9" fill="#64737a" text-anchor="middle" font-family="Arial">клавиатура / мышь — схематично</text>
 <!-- open space and assumed lift supports, dashed -->
 <path d="M159 709 L159 842 M513 709 L513 842" stroke="#74858c" stroke-width="5" stroke-dasharray="8 5" fill="none"/>
