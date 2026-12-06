@@ -169,3 +169,6 @@ Schneider Electric в справке своего UPS Selector приводит 
 - FlexiSpot E7-UKV6 manual: https://s3.springbeetle.eu/dev-de-s3-flexispot/commodity/item/E7-2026-UK-MANUAL_20260120_ysK7Ucfr.pdf
 - EFG Izi Pro: https://www.efg.se/en/product/izi-pro-desk-frame-sit-stand/
 - Schneider Electric UPS Selector guidance: https://www.se.com/us/en/work/products/tools/ups-selector/
+
+
+> **Корректировка от 06.12.2026:** данные о FlexiSpot в разделах 2 и 5 этого документа являются историческими и не должны использоваться как актуальная спецификация E7 Pro: они были собраны по общему семейству E7 и руководству E7-UKV6. Найдено отдельное европейское руководство для артикула E7-Pro-EUV3; актуальная проверка приведена в [VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md](VARIANT_C_FRAME_GEOMETRY_SCREENING_02.md). По EFG Izi Pro продуктовый лист указывает 80 кг, старое руководство 2017 года — 100 кг; числовую нагрузку текущего поставляемого артикула необходимо подтвердить. Машинная проверка: [variant_c_frame_geometry_screening_02.json](drawings/variant_c_frame_geometry_screening_02.json). Разделы этого документа о мониторе, ноутбуке, ПК, UPS и кресле сохраняют статус незакрытых входных данных.
