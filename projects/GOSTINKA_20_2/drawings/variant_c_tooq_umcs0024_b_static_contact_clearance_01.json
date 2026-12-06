@@ -1,0 +1,128 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-TOOQ-UMCS0024-B-STATIC-CONTACT-CLEARANCE-01",
+  "date": "2026-12-06",
+  "status": "NO_FIT_CONFIRMATION_CONTACT_AND_3D_CLEARANCE_UNVERIFIED",
+  "owner_approved": false,
+  "purchase_approved": false,
+  "installation_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "h01_coordinates_changed": false,
+  "registries_changed": false,
+  "ups_scope_status": "CANCELLED_BY_OWNER",
+  "pc": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "mass_kg_approx": 10.5,
+    "bottom_contact_footprint": "NOT_PUBLISHED_IN_DIMENSIONED_FORM",
+    "bottom_support_points": "UNKNOWN",
+    "center_of_gravity_location": "UNKNOWN",
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+  },
+  "stand": {
+    "model": "TooQ UMCS0024-B",
+    "width_adjustment_mm": [
+      160,
+      300
+    ],
+    "depth_adjustment_mm": [
+      400,
+      510
+    ],
+    "case_depth_margin_above_min_mm": 4.5,
+    "max_load_kg": 25,
+    "net_mass_kg": 2.32,
+    "wheels_total": 4,
+    "lockable_wheels": 2,
+    "usable_support_surface_geometry": "NOT_PUBLISHED_IN_DIMENSIONED_FORM",
+    "rail_contact_width_mm": "UNKNOWN",
+    "rail_usable_length_mm": "UNKNOWN",
+    "caster_outer_sweep_mm": "UNKNOWN",
+    "published_third_axis_values_mm": {
+      "without_wheels": 113,
+      "with_wheels": 66,
+      "datum_and_interpretation": "AMBIGUOUS_FROM_AVAILABLE_DOCUMENTATION"
+    },
+    "purchase_or_fit_status": "NO_FIT_CONFIRMATION"
+  },
+  "arithmetic": {
+    "width_margin_above_min_mm": 45,
+    "width_margin_below_max_mm": 95,
+    "depth_margin_above_min_mm": 4.5,
+    "depth_margin_below_max_mm": 105.5,
+    "capacity_headroom_kg": 14.5,
+    "pc_mass_utilization_fraction": 0.42,
+    "conditional_conservative_height_sum_using_113mm_mm": 550.1,
+    "conditional_gap_to_e7_lower_reference_mm": 84.9,
+    "vertical_gap_status": "NOT_ACTUAL_CLEARANCE; 113mm datum not established"
+  },
+  "plan_screen": {
+    "status": "REFERENCE_ONLY_NOT_COORDINATE_ASSIGNMENT",
+    "anchor_source": "Existing H-01 body rectangle centre",
+    "anchor_center_mm": [
+      3642.5,
+      2427.75
+    ],
+    "tested_max_rectangle_mm": [
+      300,
+      510
+    ],
+    "envelope_rect_mm": [
+      3492.5,
+      2172.75,
+      3792.5,
+      2682.75
+    ],
+    "prior_2d_distances_mm": {
+      "chair_approach": 252.5,
+      "kitchen_operating_strip": 672.75,
+      "balcony_door_bbox": 192.5,
+      "B_SOUTH": 347.25
+    },
+    "actual_floor_stand_coordinate": "UNASSIGNED",
+    "wheel_sweep_included": false,
+    "user_leg_and_knee_clearance_proven": false
+  },
+  "frame_clearance": {
+    "e7_lower_reference_height_mm": 635,
+    "e7_upper_reference_height_mm": 1285,
+    "travel_mm": 650,
+    "lower_frame_member_envelope": "UNKNOWN",
+    "column_and_foot_coordinates": "UNKNOWN_BY_OWNER_CONSTRAINT",
+    "cable_tray_envelope": "UNKNOWN",
+    "full_motion_collision_test": false,
+    "status": "UNVERIFIED"
+  },
+  "checks": {
+    "outer_width_numeric_range": "PASS_ONLY",
+    "outer_depth_numeric_range": "PASS_ONLY_WITH_4_5MM_MARGIN",
+    "rated_load_numeric": "PASS_ONLY",
+    "lenovo_bottom_contact": "UNVERIFIED",
+    "stability_and_center_of_gravity": "UNVERIFIED",
+    "caster_sweep": "UNVERIFIED",
+    "legs_feet_knees_clearance": "UNVERIFIED",
+    "service_access": "UNVERIFIED",
+    "installed_vertical_envelope": "UNVERIFIED",
+    "flexispot_collision": "UNVERIFIED",
+    "fit_pass": "NOT_GRANTED"
+  },
+  "sources": [
+    "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html",
+    "https://tooq.com/en/product/umcs0024-b/",
+    "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
+    "https://tienda.inforpor.com/assets/documents/products/52406.pdf"
+  ],
+  "next_steps": [
+    "Do not buy or install TooQ based on numeric outer dimensions alone.",
+    "Keep floor stand coordinate unassigned.",
+    "Do not claim bottom contact, caster clearance, user leg clearance or FlexiSpot swept-volume clearance.",
+    "Continue only with other stands whose published documentation includes dimensioned load-bearing contact surfaces and unambiguous installed height.",
+    "Do not modify apartment.yaml, geometry, H-01 coordinates or CSV registries."
+  ]
+}
