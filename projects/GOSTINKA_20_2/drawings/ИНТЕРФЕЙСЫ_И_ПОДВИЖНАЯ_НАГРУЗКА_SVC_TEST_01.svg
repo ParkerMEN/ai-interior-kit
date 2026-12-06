@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1000" viewBox="0 0 1460 1000">
+<title>GOSTINKA_20_2 — интерфейсы и подвижная нагрузка SVC-A / SVC-B</title>
+<desc>Схема сравнивает состав подвижной массы регулируемого стола при неподвижном ПК в SVC-A и ПК на подвижной боковой опоре в SVC-B. Показывает формулу добавочной массы ПК, держателя и крепежа. Конкретные массы и разъёмы неизвестны.</desc>
+<defs>
+ <style>
+  .head{font:700 29px Arial,sans-serif;fill:#25343d}
+  .sub{font:15px Arial,sans-serif;fill:#64737b}
+  .panel{fill:#fff;stroke:#cbd3d7;stroke-width:2}
+  .h{font:700 22px Arial,sans-serif;fill:#344c56}
+  .text{font:15px Arial,sans-serif;fill:#394b53}
+  .small{font:13px Arial,sans-serif;fill:#63737a}
+  .fixed{fill:#eee8dd;stroke:#98866b;stroke-width:1.6}
+  .moving{fill:#dce8ee;stroke:#5f8193;stroke-width:1.8}
+  .added{fill:#f8e9dc;stroke:#b67d50;stroke-width:2}
+  .formula{fill:#f1f3f2;stroke:#c5ccce;stroke-width:1.5}
+  .warn{fill:#fbf1e7;stroke:#ba8559;stroke-width:1.5}
+  .line{stroke:#6f7f85;stroke-width:2;fill:none}
+ </style>
+</defs>
+<rect width="1460" height="1000" fill="#fafaf8"/>
+<text x="44" y="52" class="head">GOSTINKA_20_2 · ИНТЕРФЕЙСЫ И ПОДВИЖНАЯ НАГРУЗКА</text>
+<text x="44" y="80" class="sub">SVC-A / SVC-B · СРАВНЕНИЕ КОМПОНЕНТОВ · НЕ РАСЧЁТ ДОПУСТИМОЙ НАГРУЗКИ</text>
+
+<rect x="36" y="116" width="680" height="500" rx="12" class="panel"/>
+<text x="64" y="156" class="h">SVC-A · ПК НЕПОДВИЖЕН</text>
+<text x="64" y="184" class="small">Подвижная сборка стола</text>
+<rect x="64" y="212" width="624" height="190" rx="10" class="moving"/>
+<rect x="88" y="238" width="170" height="62" rx="7" class="moving"/>
+<text x="173" y="275" text-anchor="middle" class="text">Столешница</text>
+<rect x="278" y="238" width="160" height="62" rx="7" class="moving"/>
+<text x="358" y="275" text-anchor="middle" class="text">Монитор + опора</text>
+<rect x="458" y="238" width="200" height="62" rx="7" class="moving"/>
+<text x="558" y="275" text-anchor="middle" class="text">Ноутбук + периферия</text>
+<text x="376" y="355" text-anchor="middle" class="small">Движется при регулировке высоты</text>
+<rect x="64" y="430" width="300" height="72" rx="8" class="fixed"/>
+<text x="214" y="458" text-anchor="middle" class="text">ПК + UPS + роутер</text>
+<text x="214" y="480" text-anchor="middle" class="small">Неподвижная открытая стойка</text>
+<path d="M365 465 L470 465" class="line"/>
+<text x="64" y="548" class="text">ПК не входит в подвижную массу стола.</text>
+<text x="64" y="575" class="small">Видео / проводной USB пересекают границу движения.</text>
+
+<rect x="744" y="116" width="680" height="500" rx="12" class="panel"/>
+<text x="772" y="156" class="h">SVC-B · ПК ДВИЖЕТСЯ С ТОЛОМ</text>
+<text x="772" y="184" class="small">Подвижная сборка стола</text>
+<rect x="772" y="212" width="624" height="190" rx="10" class="moving"/>
+<rect x="796" y="238" width="145" height="62" rx="7" class="moving"/>
+<text x="868" y="275" text-anchor="middle" class="text">Столешница</text>
+<rect x="960" y="238" width="150" height="62" rx="7" class="moving"/>
+<text x="1035" y="275" text-anchor="middle" class="text">Монитор</text>
+<rect x="1128" y="238" width="240" height="62" rx="7" class="added"/>
+<text x="1248" y="275" text-anchor="middle" class="text">ПК + держатель + крепёж</text>
+<text x="1084" y="355" text-anchor="middle" class="small">Все элементы движутся совместно</text>
+<rect x="772" y="430" width="300" height="72" rx="8" class="fixed"/>
+<text x="922" y="458" text-anchor="middle" class="text">UPS + роутер</text>
+<text x="922" y="480" text-anchor="middle" class="small">Неподвижная открытая полка</text>
+<path d="M1072 465 L1174 465" class="line"/>
+<text x="772" y="548" class="text">К подвижной массе добавляются ПК и держатель.</text>
+<text x="772" y="575" class="small">Питание и Ethernet пересекают границу движения.</text>
+
+<rect x="36" y="642" width="680" height="164" rx="12" class="formula"/>
+<text x="64" y="682" class="h">Формула SVC-A</text>
+<text x="64" y="726" class="text">Mₐ = m(столешницы) + m(монитора и опоры)</text>
+<text x="64" y="754" class="text">+ m(ноутбука и периферии) + m(движущихся кабелей)</text>
+<text x="64" y="785" class="small">ПК, UPS и роутер остаются вне подвижной сборки.</text>
+
+<rect x="744" y="642" width="680" height="164" rx="12" class="formula"/>
+<text x="772" y="682" class="h">Формула SVC-B</text>
+<text x="772" y="726" class="text">Mᵦ = Mₐ + m(ПК) + m(держателя) + m(крепежа)</text>
+<text x="772" y="765" class="text">ΔM(B−A) = m(ПК) + m(держателя) + m(крепежа)</text>
+<text x="772" y="790" class="small">Это добавка, не вычисленная фактическая масса.</text>
+
+<rect x="36" y="832" width="1388" height="128" rx="12" class="warn"/>
+<text x="64" y="872" class="h">Что пока нельзя вычислить</text>
+<text x="64" y="905" class="text">Фактические массы · центр тяжести и боковое смещение · допустимый эксцентриситет · запас рамы · мощность UPS и автономность.</text>
+<text x="64" y="935" class="small">Масса рамы включается или исключается только по определению изготовителя. Рисунок не является проверкой прочности, совместимости или спецификацией закупки.</text>
+</svg>
