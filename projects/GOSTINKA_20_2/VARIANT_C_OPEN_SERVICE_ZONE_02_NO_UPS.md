@@ -213,7 +213,7 @@ SVC-B получает **приоритет следующей проверки*
 
 
 
-## 7.7. Сверка WS-EAST-01 с уже имеющейся оболочкой монитора
+### 7.7. Сверка WS-EAST-01 с уже имеющейся оболочкой монитора
 
 Повторно сверены существующие документы `VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md` и `VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md`.
 
