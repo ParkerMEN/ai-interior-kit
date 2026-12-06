@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="900" viewBox="0 0 1120 900">
+<title>GOSTINKA_20_2 — вариант C-01, единый встроенный блок</title>
+<desc>CONCEPT_TEST_ONLY. Напольная геометрия соответствует L-02. Верхние секции и связь мебели показаны условно и не имеют подтверждённых высот и глубин.</desc>
+<defs>
+  <pattern id="aisle" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 L12 0" stroke="#9aa6ae" stroke-width="1" opacity=".45"/></pattern>
+</defs>
+<rect width="1120" height="900" fill="#fbfbfa"/>
+<g font-family="Arial, sans-serif" fill="#24313a">
+  <text x="48" y="48" font-size="28" font-weight="700">GOSTINKA_20_2 · ВАРИАНТ C-01</text>
+  <text x="48" y="76" font-size="15" fill="#66747d">ЕДИНЫЙ ВСТРОЕННЫЙ БЛОК · плановый тест на базе L-02 · CONCEPT ONLY</text>
+</g>
+<g transform="translate(135 115) scale(0.18)" stroke-linejoin="round">
+  <rect x="0" y="0" width="3940" height="3230" fill="#f5f3ef" stroke="#26343d" stroke-width="22"/>
+  <rect x="1540" y="600" width="2400" height="900" fill="url(#aisle)" stroke="#77848d" stroke-width="8" stroke-dasharray="35 24"/>
+  <rect x="1540" y="0" width="600" height="600" fill="#b8c4c9" stroke="#26343d" stroke-width="10"/>
+  <rect x="2140" y="0" width="600" height="600" fill="#d8d0c2" stroke="#26343d" stroke-width="10"/>
+  <rect x="2740" y="0" width="600" height="600" fill="#c9b6a5" stroke="#26343d" stroke-width="10"/>
+  <rect x="3340" y="0" width="600" height="600" fill="#b9c8c3" stroke="#26343d" stroke-width="10"/>
+  <rect x="1540" y="0" width="2400" height="600" fill="none" stroke="#9272b2" stroke-width="22" stroke-dasharray="50 30"/>
+  <path d="M3940 600 V1630" stroke="#9272b2" stroke-width="34" stroke-dasharray="55 28" fill="none"/>
+  <rect x="0" y="1030" width="1450" height="2200" fill="#b8b3aa" stroke="#26343d" stroke-width="10"/>
+  <rect x="2540" y="1630" width="1400" height="700" fill="#a9b4bd" stroke="#26343d" stroke-width="10"/>
+  <rect x="1640" y="1630" width="900" height="700" fill="#d9dedb" stroke="#52616b" stroke-width="8" stroke-dasharray="35 22"/>
+  <rect x="1490" y="1500" width="800" height="1500" fill="#d4c4a9" fill-opacity=".78" stroke="#946c37" stroke-width="12" stroke-dasharray="36 24"/>
+  <rect x="350" y="0" width="900" height="830" fill="none" stroke="#547b9e" stroke-width="10" stroke-dasharray="28 24"/>
+  <rect x="2500" y="2680" width="800" height="550" fill="none" stroke="#547b9e" stroke-width="10" stroke-dasharray="28 24"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="13" fill="#26343d" text-anchor="middle">
+  <text x="466" y="158" font-weight="700">ХОЛОДИЛЬНИК</text>
+  <text x="466" y="176">600×600</text>
+  <text x="574" y="158" font-weight="700">ПОДГОТОВКА</text>
+  <text x="574" y="176">600×600</text>
+  <text x="682" y="158" font-weight="700">ПАНЕЛЬ</text>
+  <text x="682" y="176">600×600</text>
+  <text x="790" y="158" font-weight="700">МОЙКА</text>
+  <text x="790" y="176">600×600</text>
+  <text x="790" y="294" font-size="14">Фронтальная полоса кухни · 900 мм</text>
+  <text x="265" y="390" font-weight="700">ДИВАН-КРОВАТЬ</text>
+  <text x="675" y="497" font-weight="700">ЗОНА УПРАЖНЕНИЙ 800×1500</text>
+  <text x="735" y="568" font-weight="700">РЕГУЛИРУЕМЫЙ СТОЛ 1400×700</text>
+  <text x="510" y="555">Зона кресла 900×700</text>
+</g>
+<g font-family="Arial, sans-serif" fill="#24313a">
+  <text x="48" y="760" font-size="14" font-weight="700">Легенда</text>
+  <rect x="48" y="778" width="18" height="18" fill="#b8c4c9" stroke="#26343d"/><text x="76" y="792" font-size="13">напольный кухонный модуль</text>
+  <rect x="290" y="778" width="18" height="18" fill="none" stroke="#77848d" stroke-dasharray="4 3"/><text x="318" y="792" font-size="13">тестовая рабочая полоса кухни</text>
+  <rect x="590" y="778" width="18" height="18" fill="none" stroke="#9272b2" stroke-width="2" stroke-dasharray="5 3"/><text x="618" y="792" font-size="13">верхние секции / вертикальная связь — гипотеза</text>
+  <rect x="48" y="808" width="18" height="18" fill="#d4c4a9" stroke="#946c37"/><text x="76" y="822" font-size="13">спортивная зона, time-share с креслом</text>
+  <text x="48" y="858" font-size="12" fill="#8a4f24">Не рабочий чертёж. Высоты, глубины, фасады, вентиляция и механизм подъёма стола не проверены.</text>
+</g>
+</svg>

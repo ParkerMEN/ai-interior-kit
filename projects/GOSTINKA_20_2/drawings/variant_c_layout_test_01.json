@@ -1,0 +1,270 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_TEST_ONLY",
+  "source_model_changed": false,
+  "owner_approved": false,
+  "coordinate_system": {
+    "origin": "north-west inside corner of STUDIO",
+    "x": "right",
+    "y": "down",
+    "unit": "mm",
+    "room_bounds": [
+      0,
+      0,
+      3940,
+      3230
+    ]
+  },
+  "assumptions": {
+    "kitchen_run_mm": [
+      2400,
+      600
+    ],
+    "module_widths_mm": [
+      600,
+      600,
+      600,
+      600
+    ],
+    "front_clearance_depth_mm": 900,
+    "desk_mm": [
+      1400,
+      700
+    ],
+    "exercise_pad_mm": [
+      800,
+      1500
+    ],
+    "search_grid_inherited_from_layout_test_02_mm": 10,
+    "note": "All furniture, cabinet and clearance dimensions are assumptions. Upper/elevated storage is not represented as a floor footprint."
+  },
+  "kitchen": {
+    "body_rect_local_mm": [
+      1540,
+      0,
+      3940,
+      600
+    ],
+    "front_strip_local_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "modules": [
+      {
+        "id": "FRIDGE_TOWER",
+        "rect_local_mm": [
+          1540,
+          0,
+          2140,
+          600
+        ],
+        "size_mm": [
+          600,
+          600
+        ],
+        "role": "full-height refrigerator niche in plan"
+      },
+      {
+        "id": "PREP_STORAGE",
+        "rect_local_mm": [
+          2140,
+          0,
+          2740,
+          600
+        ],
+        "size_mm": [
+          600,
+          600
+        ],
+        "role": "prep counter, drawers and base storage in C-01A; tall pantry/microwave tower in C-01B"
+      },
+      {
+        "id": "TWO_ZONE_HOB",
+        "rect_local_mm": [
+          2740,
+          0,
+          3340,
+          600
+        ],
+        "size_mm": [
+          600,
+          600
+        ],
+        "role": "hob and adjacent prep surface"
+      },
+      {
+        "id": "SINK",
+        "rect_local_mm": [
+          3340,
+          0,
+          3940,
+          600
+        ],
+        "size_mm": [
+          600,
+          600
+        ],
+        "role": "sink and adjacent counter"
+      }
+    ],
+    "c01a_upper_joinery": "Assumed closed upper cabinets over the run; height/depth/volume/opening not tested.",
+    "c01b_tall_storage_alternative": "Module 2 changes from base prep/storage to full-height pantry/microwave storage; height and useful counter adequacy unverified."
+  },
+  "elevated_joinery": {
+    "included_in_floor_area": false,
+    "concept": "Continuous side panel and upper closed storage linking kitchen line to adjustable workstation along the east wall",
+    "status": "UNVERIFIED_ELEVATION_CONCEPT",
+    "unknowns": [
+      "height",
+      "depth",
+      "storage volume",
+      "front opening path",
+      "clearance to desk",
+      "desk lift range",
+      "facade opening envelope"
+    ]
+  },
+  "workstation": {
+    "desk_rect_local_mm": [
+      2540,
+      1630,
+      3940,
+      2330
+    ],
+    "size_mm": [
+      1400,
+      700
+    ],
+    "chair_approach_rect_local_mm": [
+      1640,
+      1630,
+      2540,
+      2330
+    ],
+    "chair_approach_size_mm": [
+      900,
+      700
+    ],
+    "fixed_to_layout_test_02": true,
+    "lift_mechanism_selected": false,
+    "equipment": [
+      "27-inch monitor",
+      "laptop",
+      "system unit",
+      "UPS",
+      "router/Ethernet"
+    ],
+    "equipment_fit_verified": false
+  },
+  "primary_sofa_open_rect_local_mm": [
+    0,
+    1030,
+    1450,
+    3230
+  ],
+  "exercise_pad": {
+    "rect_local_mm": [
+      1490,
+      1500,
+      2290,
+      3000
+    ],
+    "size_mm": [
+      800,
+      1500
+    ],
+    "overlap_with_desk_body_m2": 0,
+    "overlap_with_chair_approach_m2": 0.455,
+    "overlap_with_primary_sofa_m2": 0,
+    "note": "Exercise and desk-chair use are time-shared."
+  },
+  "door_sector_bounding_boxes_local_mm": {
+    "D_ROOM": [
+      350,
+      0,
+      1250,
+      830
+    ],
+    "D_BALCONY": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "note": "Bounding rectangles only; actual swing sectors are curved and shown in the door-swing drawing."
+  },
+  "computed_checks": {
+    "kitchen_front_area_m2": 2.16,
+    "kitchen_front_vs_desk_overlap_m2": 0,
+    "kitchen_front_vs_chair_approach_overlap_m2": 0,
+    "kitchen_front_to_desk_y_gap_mm": 130,
+    "desk_vs_balcony_door_sector_bbox_overlap_m2": 0,
+    "exercise_vs_desk_body_overlap_m2": 0,
+    "exercise_vs_chair_approach_overlap_m2": 0.455,
+    "sofa_to_exercise_x_gap_mm": 40
+  },
+  "c01c_separate_tower_negative_test": {
+    "rect_local_mm": [
+      3340,
+      600,
+      3940,
+      1500
+    ],
+    "size_mm": [
+      600,
+      900
+    ],
+    "overlap_with_kitchen_front_m2": 0.54,
+    "kitchen_front_area_m2": 2.16,
+    "percentage_of_kitchen_front_blocked": 25,
+    "result": "REJECT_THIS_POSITION_FOR_FULL_900MM_KITCHEN_FRONT"
+  },
+  "guest_mattress": {
+    "inherited_result_from": "drawings/layout_test_02.json",
+    "no_placement_found_when_fixed_l02_desk": true,
+    "tested_sizes_mm": [
+      [
+        1400,
+        2000
+      ],
+      [
+        1300,
+        1900
+      ],
+      [
+        1200,
+        1900
+      ]
+    ],
+    "tested_orientations_both": true,
+    "c01_resolves_conflict_g20_003": false,
+    "note": "C-01A/C-01B keep the L-02 floor footprint; SLEEP-01 uses another desk location and is not interchangeable."
+  },
+  "comparison": {
+    "c01a_floor_footprint_equivalent_to_l02": true,
+    "c01b_floor_footprint_equivalent_to_l02": true,
+    "c01b_dedicated_counter_module_width_mm": 1200,
+    "c01b_countertradeoff": "one 600mm prep/storage base module becomes a full-height pantry/microwave tower",
+    "recommendation": "Continue C-01A to elevation/section testing; do not treat it as selected or fully validated."
+  },
+  "unresolved": [
+    "storage volume",
+    "cabinet heights and depths",
+    "microwave and small-appliance fit",
+    "countertop usability",
+    "desk lift range",
+    "monitor and PC fit",
+    "UPS/router ventilation",
+    "cable routes",
+    "facade opening",
+    "glare and task lighting",
+    "real product dimensions",
+    "guest mattress compatibility"
+  ],
+  "registers_unchanged": true
+}
