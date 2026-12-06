@@ -171,6 +171,8 @@
     "monitor_arm_vertical_sweep_known": false,
     "WS_EAST_01_height_assigned": false,
     "WS_EAST_01_clearance_verified": false,
-    "fixed_shelf_footprint_assigned": false
+    "fixed_shelf_footprint_assigned": false,
+    "corridor_report": "VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md",
+    "corridor_json": "drawings/variant_c_fixed_service_shelf_vertical_corridor_01.json"
   }
 }

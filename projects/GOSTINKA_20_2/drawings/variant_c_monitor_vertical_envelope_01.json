@@ -165,5 +165,7 @@
     "Do not infer frame dimensions from schematic illustrations.",
     "Check horizontal arm/screen swept envelope after clamp point exists.",
     "Keep WS-EAST-01 and UPS model unassigned until their physical envelopes can be tested."
-  ]
+  ],
+  "superseded_svg": "drawings/МОНИТОР_X1-3D_ВЕРТИКАЛЬНЫЙ_ENVELOPE_TEST_01.svg",
+  "corrected_svg": "drawings/МОНИТОР_X1-3D_ВЕРТИКАЛЬНЫЙ_ENVELOPE_TEST_02_CORRECTED.svg"
 }

@@ -188,5 +188,8 @@
     "svg": "drawings/КАБЕЛЬНАЯ_ТОПОЛОГИЯ_SVC_A_SVC_B_TEST_01.svg",
     "fixed_shelf_location_assigned": false,
     "cable_routes_assigned": false
+  },
+  "monitor_panel_vertical_correction": {
+    "corridor_report": "VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md"
   }
 }

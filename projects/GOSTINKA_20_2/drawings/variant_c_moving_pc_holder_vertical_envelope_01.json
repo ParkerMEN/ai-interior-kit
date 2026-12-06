@@ -100,11 +100,23 @@
     "full_vertical_travel_mm": 650
   },
   "monitor_vertical_envelope": {
-    "model": "Dell S2725DC",
-    "display_body_height_without_stand_mm": 355.98,
-    "arm": "ARCTIC X1-3D",
-    "mounting_coordinates_assigned": false,
-    "monitor_top_z_sweep_calculable": false
+    "corrected_report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md",
+    "panel_swept_interval_above_floor_formula_mm": [
+      "661.15+t",
+      "1985.13+t"
+    ],
+    "panel_sweep_at_t20_mm": [
+      681.15,
+      2005.13
+    ],
+    "panel_sweep_at_t55_mm": [
+      716.15,
+      2040.13
+    ],
+    "panel_only_ceiling_margin_at_t20_mm": 694.87,
+    "panel_only_ceiling_margin_at_t55_mm": 659.87,
+    "full_arm_sweep_verified": false,
+    "plan_overlap_with_shelf_verified": false
   },
   "holder_reference": {
     "model": "ROLINE 17.03.1127",
@@ -153,7 +165,9 @@
     "monitor_and_arm_swept_envelope_known": false,
     "fixed_shelf_clearance_verified": false,
     "wall_material_and_fixing_capacity_known": false,
-    "ups_model_dimensions_mass_known": false
+    "ups_model_dimensions_mass_known": false,
+    "corridor_report": "VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md",
+    "monitor_panel_vertical_sweep_known": true
   },
   "checks": {
     "arithmetic_frame_stroke": true,

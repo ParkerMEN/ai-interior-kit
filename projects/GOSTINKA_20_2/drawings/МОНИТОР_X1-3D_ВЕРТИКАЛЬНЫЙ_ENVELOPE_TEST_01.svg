@@ -3,7 +3,7 @@
   <title id="title">Dell S2725DC on ARCTIC X1-3D — vertical envelope</title>
   <desc id="desc">Nominal landscape monitor vertical limits relative to the moving FlexiSpot tabletop. The diagram shows lower and upper desk positions and the resulting screen panel envelope. Tabletop thickness remains a parameter.</desc>
   <rect width="1600" height="980" fill="#ffffff"/>
-  <text x="60" y="52" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#18212f">Dell S2725DC + ARCTIC X1-3D — вертикальная оболочка</text>
+  <text x="60" y="118" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#18212f">Исторический расчёт — не использовать</text>
   <text x="60" y="84" font-family="Arial,sans-serif" font-size="16" fill="#667085">E-01 · параметрический разрез · альбомная ориентация · нейтральный наклон · не монтажный чертёж</text>
 
   <line x1="70" y1="780" x2="1530" y2="780" stroke="#344054" stroke-width="4"/>

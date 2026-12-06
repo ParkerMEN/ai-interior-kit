@@ -1,0 +1,150 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-MONITOR-VERTICAL-ENVELOPE-02-CORRECTED",
+  "date": "2026-12-06",
+  "status": "CORRECTED_PANEL_ENVELOPE_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "correction": {
+    "supersedes": "VARIANT-C-MONITOR-VERTICAL-ENVELOPE-01",
+    "reason": "The previous calculation applied the 175.13mm top-edge-to-VESA-centre dimension with the wrong sign.",
+    "correct_relation": "The VESA/pivot reference centreline is 175.13mm below the top edge; the top edge is above the VESA head, not below it.",
+    "superseded_previous_panel_top_above_tabletop_mm": [
+      31.87,
+      349.87
+    ],
+    "superseded_previous_panel_bottom_above_tabletop_mm": [
+      387.85,
+      705.85
+    ]
+  },
+  "monitor": {
+    "model": "Dell S2725DC",
+    "panel_dimensions_mm": {
+      "width": 611.34,
+      "height": 355.98,
+      "depth": 58.87
+    },
+    "mass_without_stand_kg": 4.62,
+    "vesa_mm": [
+      100,
+      100
+    ],
+    "top_edge_to_vesa_or_pivot_reference_centerline_mm": 175.13,
+    "vesa_or_pivot_reference_centerline_to_bottom_edge_derived_mm": 180.85,
+    "interpretation_note": "The Dell nominal outline drawing shows 175.13mm from panel top to horizontal pivot/reference centreline and centered rear mounting interface. Project interpretation assumes this reference centreline coincides with VESA centre.",
+    "drawing_nominal_not_to_scale": true,
+    "source_product_specs": "https://www.dell.com/sv-se/shop/monitors/apd/dell-s-27-qhd-skrm-med-usb-c-s2725dc/s2725dc/-",
+    "source_outline_dimension_project_url": "https://dl.dell.com/content/manual6301688-dell-27-plus-qhd-usb-c-monitor-s2725dc-outline-dimension.pdf?language=en-us",
+    "source_outline_dimension_mirror_used_for_visual_review": "https://gzhls.at/blob/ldb/f/4/5/d/9d3f38f743fd7abbbd41c99369bc0f65303f.pdf"
+  },
+  "arm": {
+    "model": "ARCTIC X1-3D",
+    "mass_kg": 3.55,
+    "max_monitor_mass_kg": 10,
+    "vesa_mm": [
+      [
+        75,
+        75
+      ],
+      [
+        100,
+        100
+      ]
+    ],
+    "vesa_head_height_above_tabletop_mm": [
+      207,
+      525
+    ],
+    "thickness_clamp_range_mm": [
+      20,
+      55
+    ],
+    "manual_recommendation_mm": ">20",
+    "tilt_deg": [
+      -15,
+      15
+    ],
+    "base_swivel_deg": 180,
+    "vesa_rotation_deg": 360,
+    "source_product_page": "https://www.arctic.de/en/X1-3D",
+    "source_manual": "https://support.arctic.de/en/x1-3d",
+    "clamp_axis_to_vesa_head_offset_mm": null,
+    "horizontal_reach_used_for_room_coordinate": null,
+    "note": "Do not infer missing clamp axis or link geometry from schematic illustrations."
+  },
+  "frame": {
+    "model": "FlexiSpot E7-Pro-EUV3",
+    "frame_reference_height_mm": [
+      635,
+      1285
+    ],
+    "stroke_mm": 650,
+    "tabletop_thickness_symbol": "t",
+    "tabletop_thickness_actual_mm": null,
+    "tabletop_height_range_formula_mm": [
+      "635+t",
+      "1285+t"
+    ],
+    "room_ceiling_height_mm": 2700,
+    "room_ceiling_status": "owner-stated concept parameter, not surveyed"
+  },
+  "corrected_calculation": {
+    "arm_vesa_head_above_tabletop_mm": [
+      207,
+      525
+    ],
+    "vesa_center_to_top_edge_mm": 175.13,
+    "vesa_center_to_bottom_edge_mm": 180.85,
+    "screen_top_above_tabletop_mm": [
+      382.13,
+      700.13
+    ],
+    "screen_bottom_above_tabletop_mm": [
+      26.15,
+      344.15
+    ],
+    "screen_top_above_floor_formula_mm": [
+      "1017.13+t",
+      "1985.13+t"
+    ],
+    "screen_bottom_above_floor_formula_mm": [
+      "661.15+t",
+      "1629.15+t"
+    ],
+    "complete_panel_sweep_above_floor_mm": [
+      "661.15+t",
+      "1985.13+t"
+    ],
+    "full_panel_sweep_at_t20_mm": [
+      681.15,
+      2005.13
+    ],
+    "full_panel_sweep_at_t55_mm": [
+      716.15,
+      2040.13
+    ],
+    "ceiling_margin_at_t20_mm": 694.87,
+    "ceiling_margin_at_t55_mm": 659.87,
+    "calculation_assumption": "landscape orientation, neutral tilt, arm vertical head range independently spans published min/max over full desk travel"
+  },
+  "status_checks": {
+    "monitor_vesa_compatibility": "PASS",
+    "monitor_mass_compatibility": "PASS",
+    "tabletop_clamp_fit": "UNVERIFIED",
+    "arm_link_swept_volume": "UNVERIFIED",
+    "clamp_axis_room_coordinates": "UNKNOWN",
+    "monitor_xy_sweep": "UNVERIFIED",
+    "frame_collision": "UNVERIFIED",
+    "wall_shelf_full_clearance": "UNVERIFIED"
+  },
+  "next_steps": [
+    "Use this corrected panel-only vertical envelope instead of report 01.",
+    "Check WS-EAST-01 only as a plan-dependent conditional ceiling-side zone above panel top.",
+    "Do not call the panel-only interval a full monitor-arm swept envelope.",
+    "Do not assign shelf x/y/z, footprint, fixing or equipment until supporting evidence exists.",
+    "Do not change apartment.yaml or CSV registers."
+  ]
+}

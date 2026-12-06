@@ -75,7 +75,8 @@
     "clamp_point_approved": false,
     "actual_tabletop_thickness_mm": null,
     "clamp_footprint_verified": false,
-    "horizontal_sweep_verified": false
+    "horizontal_sweep_verified": false,
+    "user_alignment_report": "VARIANT_C_MONITOR_ARM_USER_ALIGNMENT_01.md"
   },
   "pc_service_location": {
     "model": "Lenovo LOQ Tower 26L 91DF0095MW",
@@ -220,52 +221,24 @@
     "appliance_coordinates_assigned": false
   },
   "monitor_vertical_envelope": {
+    "report": "VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md",
     "monitor_model": "Dell S2725DC",
-    "orientation": "landscape",
-    "tilt_assumption": "neutral tilt; +/-15deg arm tilt not included",
-    "panel_dimensions_mm": [
-      611.34,
-      355.98,
-      58.87
+    "arm_model": "ARCTIC X1-3D",
+    "panel_swept_interval_above_floor_formula_mm": [
+      "661.15+t",
+      "1985.13+t"
     ],
-    "mass_without_stand_kg": 4.62,
-    "vesa_pattern_mm": [
-      100,
-      100
+    "panel_sweep_at_t20_mm": [
+      681.15,
+      2005.13
     ],
-    "vesa_center_to_top_edge_mm": 175.13,
-    "vesa_center_to_bottom_edge_derived_mm": 180.85,
-    "arm_vesa_head_height_above_tabletop_mm": [
-      207,
-      525
+    "panel_sweep_at_t55_mm": [
+      716.15,
+      2040.13
     ],
-    "panel_top_edge_above_tabletop_mm": [
-      31.87,
-      349.87
-    ],
-    "panel_bottom_edge_above_tabletop_mm": [
-      387.85,
-      705.85
-    ],
-    "frame_height_reference_mm": [
-      635,
-      1285
-    ],
-    "frame_stroke_mm": 650,
-    "tabletop_thickness_symbol": "t",
+    "panel_only_ceiling_margin_at_t20_mm": 694.87,
+    "panel_only_ceiling_margin_at_t55_mm": 659.87,
     "tabletop_thickness_actual_mm": null,
-    "overall_panel_swept_interval_above_floor_formula_mm": [
-      "666.87 + t",
-      "1990.85 + t"
-    ],
-    "global_possible_interval_for_t20_to55_mm": [
-      686.87,
-      2045.85
-    ],
-    "full_plan_sweep_calculable": false,
-    "vesa_horizontal_location_assigned": false,
-    "arm_clamp_location_assigned": false,
-    "portrait_rotation_included": false,
-    "tilt_range_included": false
+    "complete_arm_swept_volume_verified": false
   }
 }

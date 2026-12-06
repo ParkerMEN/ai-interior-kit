@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
 title: "Вертикальный envelope монитора Dell S2725DC на кронштейне ARCTIC X1-3D"
-status: "concept-vertical-envelope-check"
+status: "SUPERSEDED_BY_02_CORRECTED_SIGN_ERROR"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "monitor", "monitor-arm", "vertical-clearance"]
@@ -200,3 +200,12 @@ FlexiSpot E7-Pro-EUV3 публикует минимум 18 мм для стол�
 ## 11. Приоритет P-W1 по пользовательской ориентации
 
 См. VARIANT_C_MONITOR_ARM_USER_ALIGNMENT_01.md. P-W1 — предпочтительная контрольная точка для следующего планового теста, поскольку расположена на западной пользовательской стороне и отклоняется от середины 1400-мм frontage (Y=2330) на 175 мм. P-N1 и P-S1 отклоняются на 700 мм. Это не доказательство досягаемости X1-3D или допустимости зажима. X монитора, ось зажима и горизонтальная траектория остаются UNVERIFIED; точка установки не утверждена.
+
+
+## 12. Уведомление о superseded расчёте
+
+В этом отчёте была обнаружена ошибка знака. Значение 175,13 мм от верхней кромки к центральной оси применено неверно: верхняя кромка находится выше VESA reference centreline. Предыдущие значения, формулы, таблицы и SVG этого отчёта не использовать.
+
+Исправленный документ и единственно актуальные формулы: VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md и drawings/variant_c_monitor_vertical_envelope_02_corrected.json.
+
+Правильная панельная оболочка: [661,15+t;1985,13+t] мм от пола. Это только панель, не вся рука ARCTIC X1-3D.

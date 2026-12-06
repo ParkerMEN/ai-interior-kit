@@ -1,0 +1,181 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-FIXED-SERVICE-SHELF-VERTICAL-CORRIDOR-01",
+  "date": "2026-12-06",
+  "status": "CONDITIONAL_PANEL_ONLY_CORRIDOR",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "wall_candidate": {
+    "id": "WS-EAST-01",
+    "wall_id": "W-EAST",
+    "wall_line_x_mm": 3940,
+    "y_range_mm": null,
+    "z_bottom_mm": null,
+    "z_top_mm": null,
+    "footprint_mm": null,
+    "load_capacity_kg": null,
+    "wall_material": "UNKNOWN",
+    "wall_fixing_capacity": "UNKNOWN",
+    "status": "HYPOTHESIS_ONLY"
+  },
+  "coordinate_system": {
+    "origin": "north-west inside corner of studio",
+    "x": "right",
+    "y": "down",
+    "z": "up from floor",
+    "unit": "mm"
+  },
+  "room": {
+    "bounds_mm": [
+      3940,
+      3230
+    ],
+    "ceiling_z_mm": 2700,
+    "ceiling_status": "OWNER_STATED_CONCEPT_PARAMETER_NOT_SURVEYED"
+  },
+  "desk": {
+    "id": "R90-700N",
+    "polygon_xy_mm": [
+      [
+        3240,
+        1630
+      ],
+      [
+        3940,
+        1630
+      ],
+      [
+        3940,
+        3030
+      ],
+      [
+        3300,
+        3030
+      ],
+      [
+        3300,
+        2680
+      ],
+      [
+        3240,
+        2680
+      ]
+    ],
+    "y_frontage_mm": [
+      1630,
+      3030
+    ],
+    "tabletop_top_z_formula_mm": [
+      "635+t",
+      "1285+t"
+    ],
+    "actual_thickness_t_mm": null,
+    "frame": "FlexiSpot E7-Pro-EUV3",
+    "frame_reference_z_mm": [
+      635,
+      1285
+    ],
+    "stroke_mm": 650
+  },
+  "monitor_panel": {
+    "model": "Dell S2725DC",
+    "orientation": "landscape",
+    "neutral_tilt_assumption": true,
+    "panel_dimensions_mm": [
+      611.34,
+      355.98,
+      58.87
+    ],
+    "vesa_center_to_top_edge_mm": 175.13,
+    "vesa_center_to_bottom_edge_derived_mm": 180.85,
+    "vesa_reference_centreline_assumption": "Coincident with Dell drawing pivot/reference centreline shown through centred rear VESA mounting interface",
+    "vesa_head_above_tabletop_mm": [
+      207,
+      525
+    ],
+    "top_edge_above_tabletop_mm": [
+      382.13,
+      700.13
+    ],
+    "bottom_edge_above_tabletop_mm": [
+      26.15,
+      344.15
+    ],
+    "lowest_panel_point_floor_formula_mm": "661.15+t",
+    "highest_panel_point_floor_formula_mm": "1985.13+t",
+    "full_panel_swept_interval_floor_formula_mm": [
+      "661.15+t",
+      "1985.13+t"
+    ],
+    "t20_panel_floor_interval_mm": [
+      681.15,
+      2005.13
+    ],
+    "t55_panel_floor_interval_mm": [
+      716.15,
+      2040.13
+    ],
+    "ceiling_margin_at_t20_mm": 694.87,
+    "ceiling_margin_at_t55_mm": 659.87,
+    "arm_link_swept_volume_included": false
+  },
+  "conditional_shelf_corridor": {
+    "applies_if_plan_overlap_with_monitor_panel_sweep": true,
+    "underside_must_be_above_z_formula_mm": "1985.13+t+C_panel",
+    "available_vertical_distance_from_panel_top_to_ceiling_formula_mm": "714.87-t-C_panel",
+    "available_before_allowances_for_t20_mm": 694.87,
+    "available_before_allowances_for_t55_mm": 659.87,
+    "shelf_body_height_known": false,
+    "UPS_height_known": false,
+    "router_height_mm": 41,
+    "router_dimensions_mm": [
+      261.1,
+      134.5,
+      41
+    ],
+    "fixing_and_service_clearance_included": false,
+    "means_panel_only_clearance_not_arm_clearance": true
+  },
+  "other_constraints": {
+    "ups_model": null,
+    "ups_dimensions_mm": null,
+    "ups_mass_kg": null,
+    "router_mass_kg": null,
+    "wall_material": "UNKNOWN",
+    "wall_thickness_500mm_status": "UNVERIFIED_ASSUMPTION_NOT_FIXING_DATA",
+    "sockets_coordinates_known": false,
+    "ethernet_entry_coordinate_known": false,
+    "user_accessibility_at_upper_shelf_height_verified": false,
+    "arm_clamp_axis_to_vesa_offset_known": false,
+    "monitor_plan_sweep_known": false,
+    "chair_door_knee_collisions_for_shelf_verified": false
+  },
+  "outcomes": {
+    "corrected_monitor_panel_vertical_envelope_calculated": true,
+    "full_monitor_arm_swept_volume_calculated": false,
+    "WS_EAST_01_location_found": false,
+    "WS_EAST_01_height_assigned": false,
+    "shelf_footprint_assigned": false,
+    "wall_mount_confirmed": false,
+    "shelf_load_calculated": false,
+    "service_access_verified": false,
+    "UPS_selected": false,
+    "SVC_A_selected": false,
+    "SVC_B_selected": false
+  },
+  "next_steps": [
+    "Do not assign shelf coordinates or height from panel-only envelope.",
+    "Evaluate potential UPS models against load and official runtime curves before final shelf footprint.",
+    "Keep actual tabletop thickness t unknown.",
+    "Keep wall substrate and fixing capacity unknown.",
+    "Do not request more dimensions or alter apartment.yaml/CSV registers."
+  ],
+  "sources": [
+    "https://gzhls.at/blob/ldb/f/4/5/d/9d3f38f743fd7abbbd41c99369bc0f65303f.pdf",
+    "https://www.arctic.de/en/X1-3D",
+    "https://support.arctic.de/en/x1-3d",
+    "https://s3.springbeetle.eu/prod-eu-s3/E7-Pro-EUV3%28ET223%28IB%29-HD-ZX%29_20260810_0Mu2LdxE.pdf"
+  ]
+}

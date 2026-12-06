@@ -181,3 +181,10 @@ confidence: "medium"
 - SECOMP, ROLINE 17.03.1129: https://www.secomp-international.com/en/item/roline-pc-holder-with-rotation-function-black/17.03.1129-2.
 - Lenovo PSREF for the 26ADR10 family: https://psref.lenovo.com/Detail/LOQ/LOQ_Tower_26ADR10?M=91DF009CYD.
 
+
+
+## 10. Уточнение вертикального envelope монитора и коридора полки — 06.12.2026
+
+После исправления знака в Dell Outline Dimension использовать VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md. Панель Dell на ARCTIC X1-3D при полном ходе E7-Pro-EUV3 занимает по Z интервал [661,15+t;1985,13+t] мм. Старый мониторный subfield отчёта 01 был неполным/неверным и не описывает arm links.
+
+WS-EAST-01: VARIANT_C_FIXED_SERVICE_SHELF_VERTICAL_CORRIDOR_01.md рассчитывает только условную верхнюю зону относительно панели. Полный arm sweep и столкновения со shelf не известны. Высота/координаты полки не назначены.
