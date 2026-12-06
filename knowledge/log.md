@@ -369,3 +369,12 @@ confidence: "high"
 - PC top arithmetic: 622,1мм на1167 и621,1мм на1187; остаток до E7 reference635мм12,9/13,9мм. Не фактический клиренс.
 - Рифлёная поверхность, контакт ножек, стабильность, CoG, caster swivel sweep, legs/knees, сервисный доступ и полный E7 collision sweep650мм UNVERIFIED. Только два индивидуальных тормоза, центральный totalstop не заявлен.
 - Оба кандидата shortlist only. Не присваивать FIT/PASS, не одобрять покупку/монтаж. Плановый envelope500×500мм пока не назначен и не проверен. apartment.yaml, geometry_check, H-01, CSV не менялись. UPS/ИБП отменён.
+
+## 2026-12-06 · plan-only reference test платформы FETRA 500×500 мм — 04
+
+- Созданы VARIANT_C_FIXED_FLOOR_500X500_PLAN_REFERENCE_04.md и drawings/variant_c_fixed_floor_500x500_plan_reference_04.json.
+- На прежнем H-01 centre anchor (3642,5;2427,75) только как reference проверен квадрат500×500мм: [3392,5;2177,75;3892,5;2677,75]. Координата SVC-A-F не назначена.
+- По прежнему desk polygon получены margins: west152,5; east47,5; north547,75; south352,25мм; все положительные.
+- Предыдущие расстояния от TooQ 300×510 envelope до chair approach252,5; kitchen strip672,75; balcony door bbox192,5; B-SOUTH347,25мм. Новый envelope может приблизиться не более чем на100мм по X, поэтому консервативные остатки:152,5;572,75;92,5;247,25мм соответственно.
+- В рамках только этих ранее заданных 2D контрольных зон overlap не возникает. Это не проверка wheel swivel, реального door swing, ног/коленей, сервиса или полного 3D collision E7.
+- FETRA1167/1187 остаются shortlist/UNVERIFIED. FIT/PASS, покупка и монтаж не одобрены. apartment.yaml, geometry_check, H-01, CSV без изменений. UPS/ИБП отменён.
