@@ -197,5 +197,196 @@
       "result": "NO_PLACEMENT_FOUND",
       "note": "When the L-02 southeast workstation is held fixed, none of the tested guest mattress dimensions or rotations fits. SLEEP-01 alternatives require a separate fixed desk position in the southwest; this does not imply the desk is moved nightly."
     }
+  },
+  "market_reference_screen": {
+    "checked_on": "2026-12-06",
+    "status": "REFERENCE_ONLY_NOT_SELECTED",
+    "selection_made": false,
+    "source_scope": "Manufacturer product pages checked for explicitly stated two-person/double airbeds; not an exhaustive market catalogue.",
+    "confirmed_two_person_models": [
+      {
+        "id": "BESTWAY_67002_26",
+        "manufacturer": "Bestway",
+        "model": "Double Air Bed 67002_26",
+        "ean": "6941607343890",
+        "inflated_dimensions_mm_lwh": [
+          1910,
+          1370,
+          220
+        ],
+        "persons": 2,
+        "maximum_load_kg": 300,
+        "package_dimensions_mm": null,
+        "package_dimensions_note": "Not stated on the reviewed official Bestway product page.",
+        "sources": [
+          "https://www.bestwaystore.de/en/double-air-bed-191-x-137-x-22-cm/67002-26"
+        ],
+        "status": "REFERENCE_ONLY_NOT_SELECTED"
+      },
+      {
+        "id": "COLEMAN_MAXI_COMFORT_DOUBLE_2000039169",
+        "manufacturer": "Coleman",
+        "model": "Maxi Comfort Bed Double",
+        "sku": "2000039169",
+        "inflated_dimensions_mm_lwh": [
+          1980,
+          1370,
+          220
+        ],
+        "persons": 2,
+        "maximum_load_kg": 295,
+        "air_chambers": 2,
+        "package_dimensions_mm": [
+          360,
+          300,
+          110
+        ],
+        "sources": [
+          "https://www.coleman.nl/en/sleeping-bags-beds/airbeds-pumps/airbed-maxi-comfort-double/SP_2337915.html"
+        ],
+        "status": "REFERENCE_ONLY_NOT_SELECTED"
+      },
+      {
+        "id": "BESTWAY_67003",
+        "manufacturer": "Bestway",
+        "model": "Double Air Bed 67003",
+        "ean": "6941607343906",
+        "inflated_dimensions_mm_lwh": [
+          2030,
+          1520,
+          220
+        ],
+        "persons": 2,
+        "maximum_load_kg": 300,
+        "package_dimensions_mm": [
+          120,
+          350,
+          305
+        ],
+        "sources": [
+          "https://www.bestwayservice.de/produkt/1067003XXX23"
+        ],
+        "status": "REFERENCE_ONLY_NOT_SELECTED"
+      }
+    ],
+    "additional_size_reference_not_confirmed_for_two_person_use": {
+      "manufacturer": "Intex",
+      "model": "Full Classic Downy Airbed 64758",
+      "inflated_dimensions_mm_lwh": [
+        1910,
+        1370,
+        250
+      ],
+      "maximum_load_kg": 272,
+      "package_dimensions_mm": [
+        108,
+        355.6,
+        279.4
+      ],
+      "limitation": "Manufacturer page gives size class Full and load rating, but does not explicitly state two persons; not counted among confirmed two-person models.",
+      "source": "https://intexcompany.gr/en/products/airbeds/dura-beam-standard/full-classic-downy-airbed/pn-2573/"
+    },
+    "market_search_limits": [
+      "No manufacturer-confirmed two-person mattress at 1200x1900 mm or 1300x1900 mm was found in the reviewed pages.",
+      "This is not proof that no such product exists; reviewed pages are not an exhaustive market catalogue.",
+      "Package dimensions describe the supplied package/bag and do not guarantee the packed volume after the owner independently deflates and folds the mattress."
+    ],
+    "sleep_01_projection_assumptions": {
+      "primary_bed_rect_local_mm": [
+        0,
+        850,
+        2200,
+        2300
+      ],
+      "guest_mattress_alignment": "right_wall_x2_3940; y1_600",
+      "kitchen_front_strip_local_mm": [
+        1540,
+        600,
+        3940,
+        1500
+      ],
+      "kitchen_front_strip_area_m2": 2.16,
+      "aisle_comparison_threshold_mm": 500,
+      "threshold_is_norm": false,
+      "door_clearances_recalculated": false,
+      "status": "PROJECTION_ONLY_NOT_A_NEW_OPTIMIZED_LAYOUT"
+    },
+    "sleep_01_projections": [
+      {
+        "model_id": "BESTWAY_67002_26",
+        "guest_rect_local_mm": [
+          2570,
+          600,
+          3940,
+          2510
+        ],
+        "shared_aisle_mm": 370,
+        "kitchen_front_overlap_m2": 1.233,
+        "kitchen_front_overlap_percent": 57.08,
+        "door_clearance_status": "NOT_RECALCULATED",
+        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT"
+      },
+      {
+        "model_id": "COLEMAN_MAXI_COMFORT_DOUBLE_2000039169",
+        "guest_rect_local_mm": [
+          2570,
+          600,
+          3940,
+          2580
+        ],
+        "shared_aisle_mm": 370,
+        "kitchen_front_overlap_m2": 1.233,
+        "kitchen_front_overlap_percent": 57.08,
+        "door_clearance_status": "NOT_RECALCULATED",
+        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT"
+      },
+      {
+        "model_id": "BESTWAY_67003",
+        "guest_rect_local_mm": [
+          2420,
+          600,
+          3940,
+          2630
+        ],
+        "shared_aisle_mm": 220,
+        "kitchen_front_overlap_m2": 1.368,
+        "kitchen_front_overlap_percent": 63.33,
+        "door_clearance_status": "NOT_RECALCULATED",
+        "status": "FOOTPRINT_PROJECTION_ONLY; TIGHT_AISLE; KITCHEN_MODE_CONFLICT"
+      }
+    ],
+    "l02_assessment": {
+      "existing_search_tested_sizes_mm": [
+        [
+          1200,
+          1900
+        ],
+        [
+          1300,
+          1900
+        ],
+        [
+          1400,
+          2000
+        ]
+      ],
+      "existing_result_for_1200x1900": "NO_PLACEMENT_FOUND",
+      "confirmed_models_larger_than_minimum_tested_in_both_axes": true,
+      "result": "NO_PLACEMENT_BY_SIZE_MONOTONICITY_INFERENCE",
+      "method": "If the smaller 1200x1900 mm rectangle has no placement under the unchanged obstacle set, any larger rectangle with both sides no smaller cannot fit under those same constraints.",
+      "new_grid_search_run": false
+    },
+    "decision_status": {
+      "conflict_id": "CON-G20-003",
+      "conflict_status": "open",
+      "model_selected": false,
+      "purchase_approved": false,
+      "fit_pass_assigned": false,
+      "requirements_or_decisions_changed": false,
+      "apartment_yaml_changed": false,
+      "geometry_changed": false,
+      "h01_changed": false,
+      "csv_registers_changed": false
+    }
   }
 }
