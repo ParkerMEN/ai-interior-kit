@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
 title: "Плановая проверка footprint 500×500 мм для FETRA 1167/1187 — 04"
-status: "PLAN_REFERENCE_NO_OVERLAP_WITH_EXISTING_2D_ZONES_COORDINATE_UNASSIGNED"
+status: "HISTORICAL_PLAN_REFERENCE_NOT_ACTIVE_BY_OWNER_SCOPE_DECISION"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "pc-placement", "floor-stand", "plan-screening"]
@@ -9,6 +9,10 @@ confidence: "medium"
 ---
 
 # GOSTINKA_20_2 — плановая проверка платформы 500×500 мм — 04
+
+
+> **Исторический материал; направление закрыто владельцем 06.12.2026.** FETRA 1167/1187 и платформы 500×500 мм больше не входят в активный подбор. Сохранённые характеристики и геометрические вычисления остаются в архиве проекта, но не являются текущим shortlist или рекомендацией. Активны только две профильные напольные опоры ПК: TooQ UMCS0024-B и Techly ICA-CS61. См. VARIANT_C_FIXED_FLOOR_STAND_SCOPE_RESET_05.md.
+
 
 **Идентификатор:** VARIANT-C-FIXED-FLOOR-500X500-PLAN-REFERENCE-04  
 **Статус:** PLAN-ONLY REFERENCE TEST · NOT A LOCATION ASSIGNMENT · NO FIT/PASS  
@@ -66,3 +70,8 @@ apartment.yaml, drawings/geometry_check.json, H-01 координаты и ге�
 
 - Предыдущий плановый тест: drawings/variant_c_fixed_floor_pc_stand_screening_01.json
 - Проверка платформ FETRA: VARIANT_C_FIXED_FLOOR_LOW_DOLLIES_SCREENING_03.md
+
+
+## Текущее значение этого отчёта
+
+Историческая плановая reference-проверка, не текущий вариант размещения. По решению владельца направление FETRA закрыто. Ранее рассчитанный envelope 500×500 мм не является координатой для SVC-A-F и не переносится на другую опору. Активны только TooQ UMCS0024-B и Techly ICA-CS61. См. VARIANT_C_FIXED_FLOOR_STAND_SCOPE_RESET_05.md.

@@ -3,7 +3,7 @@
   "model": "E-01",
   "artifact_id": "VARIANT-C-FIXED-FLOOR-LOW-DOLLIES-SCREENING-03",
   "date": "2026-12-06",
-  "status": "SHORTLIST_CANDIDATES_FOUND_CLEARANCE_UNVERIFIED",
+  "status": "HISTORICAL_NOT_ACTIVE_BY_OWNER_SCOPE_DECISION",
   "owner_approved": false,
   "purchase_approved": false,
   "installation_approved": false,
@@ -74,7 +74,7 @@
       "pc_top_height_from_floor_mm": 622.1,
       "arithmetic_difference_to_e7_reference_635_mm": 12.9,
       "platform_contact_to_pc_feet": "UNVERIFIED",
-      "status": "SHORTLIST_UNVERIFIED_NOT_SELECTED"
+      "status": "HISTORICAL_ONLY_NOT_ACTIVE"
     },
     {
       "model": "FETRA Small Dolly 1187",
@@ -104,7 +104,7 @@
       "arithmetic_difference_to_e7_reference_635_mm": 13.9,
       "platform_contact_to_pc_feet": "UNVERIFIED",
       "hand_hole_geometry": "NOT_DIMENSIONED_IN_REVIEWED_SHEET",
-      "status": "SHORTLIST_UNVERIFIED_NOT_SELECTED"
+      "status": "HISTORICAL_ONLY_NOT_ACTIVE"
     }
   ],
   "calculations": {
@@ -133,16 +133,22 @@
     "fit_pass": "NOT_GRANTED"
   },
   "conclusion": {
-    "primary_candidate": "FETRA 1167",
-    "lighter_alternative": "FETRA 1187",
-    "svc_a_f": "SHORTLISTED_FOR_FURTHER_SCREENING_NOT_APPROVED",
-    "svc_b_h01": "SEPARATE_UNRESOLVED_ALTERNATIVE",
+    "primary_candidate": null,
+    "lighter_alternative": null,
+    "historical_candidates": [
+      "FETRA Small Dolly 1167",
+      "FETRA Small Dolly 1187"
+    ],
+    "active_shortlist": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "fit_pass": "NOT_GRANTED",
     "purchase_approved": false,
     "installation_approved": false,
     "next_steps": [
-      "dimensioned caster swivel geometry",
-      "fresh 500x500 plan-only footprint screening",
-      "E7 lower frame and cable tray collision screening if published dimensions allow"
+      "No further FETRA screening under current scope.",
+      "Continue only the TooQ UMCS0024-B / Techly ICA-CS61 comparison in report 05."
     ]
   },
   "sources": [
@@ -151,5 +157,77 @@
     "https://www.fetra.de/medien/pdfdata/EN/1167.pdf",
     "https://www.fetra.de/detail/0190a2478a8271698355db6ad4e06d82",
     "https://cdn.bueromarkt-ag.de/downloads/produktdatenblaetter/1187-1.pdf"
+  ],
+  "owner_scope_direction": {
+    "date": "2026-12-06",
+    "active_selection_status": "CLOSED",
+    "historical_only": true,
+    "reason": "Owner rejected industrial/warehouse-style platform dollies for this home PC placement task.",
+    "active_candidates": [
+      "TooQ UMCS0024-B",
+      "Techly ICA-CS61"
+    ],
+    "current_scope_report": "projects/GOSTINKA_20_2/VARIANT_C_FIXED_FLOOR_STAND_SCOPE_RESET_05.md"
+  },
+  "historical_candidates": [
+    {
+      "model": "FETRA Small Dolly 1167",
+      "manufacturer_page": "https://www.fetra.com/rollers/small_dolly-1167",
+      "manufacturer_datasheet": "https://www.fetra.de/medien/pdfdata/EN/1167.pdf",
+      "platform_material": "steel_chequer_plate",
+      "usable_surface_mm": [
+        500,
+        500
+      ],
+      "overall_dimensions_mm": [
+        500,
+        500,
+        185
+      ],
+      "loading_surface_height_mm": 185,
+      "load_capacity_kg": 400,
+      "trolley_mass_kg": 14.5,
+      "wheel_size_mm": [
+        125,
+        32
+      ],
+      "wheels": 4,
+      "lockable_wheels": 2,
+      "pc_plus_trolley_mass_kg_approx": 25,
+      "pc_top_height_from_floor_mm": 622.1,
+      "arithmetic_difference_to_e7_reference_635_mm": 12.9,
+      "platform_contact_to_pc_feet": "UNVERIFIED",
+      "status": "HISTORICAL_ONLY_NOT_ACTIVE"
+    },
+    {
+      "model": "FETRA Small Dolly 1187",
+      "manufacturer_page": "https://www.fetra.de/detail/0190a2478a8271698355db6ad4e06d82",
+      "manufacturer_datasheet": "https://cdn.bueromarkt-ag.de/downloads/produktdatenblaetter/1187-1.pdf",
+      "platform_material": "aluminium_quintet_plate_with_hand_hole",
+      "usable_surface_mm": [
+        500,
+        500
+      ],
+      "overall_dimensions_mm": [
+        500,
+        500,
+        184
+      ],
+      "loading_surface_height_mm": 184,
+      "load_capacity_kg": 250,
+      "trolley_mass_kg": 9,
+      "wheel_size_mm": [
+        125,
+        32
+      ],
+      "wheels": 4,
+      "lockable_wheels": 2,
+      "pc_plus_trolley_mass_kg_approx": 19.5,
+      "pc_top_height_from_floor_mm": 621.1,
+      "arithmetic_difference_to_e7_reference_635_mm": 13.9,
+      "platform_contact_to_pc_feet": "UNVERIFIED",
+      "hand_hole_geometry": "NOT_DIMENSIONED_IN_REVIEWED_SHEET",
+      "status": "HISTORICAL_ONLY_NOT_ACTIVE"
+    }
   ]
 }

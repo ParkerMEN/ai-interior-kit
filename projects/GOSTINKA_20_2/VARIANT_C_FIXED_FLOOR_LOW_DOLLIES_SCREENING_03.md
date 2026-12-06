@@ -1,7 +1,7 @@
 ---
 type: "concept-study"
 title: "Низкие платформенные тележки FETRA — скрининг 03"
-status: "SHORTLIST_CANDIDATES_FOUND_CLEARANCE_UNVERIFIED"
+status: "HISTORICAL_NOT_ACTIVE_BY_OWNER_SCOPE_DECISION"
 created: "2026-12-06"
 updated: "2026-12-06"
 category: ["workspace", "pc-placement", "floor-stand", "platform", "screening"]
@@ -9,6 +9,10 @@ confidence: "medium"
 ---
 
 # GOSTINKA_20_2 — низкие платформенные тележки FETRA — 03
+
+
+> **Исторический материал; направление закрыто владельцем 06.12.2026.** FETRA 1167/1187 и платформы 500×500 мм больше не входят в активный подбор. Сохранённые характеристики и геометрические вычисления остаются в архиве проекта, но не являются текущим shortlist или рекомендацией. Активны только две профильные напольные опоры ПК: TooQ UMCS0024-B и Techly ICA-CS61. См. VARIANT_C_FIXED_FLOOR_STAND_SCOPE_RESET_05.md.
+
 
 **Идентификатор:** VARIANT-C-FIXED-FLOOR-LOW-DOLLIES-SCREENING-03  
 **Статус:** DOCUMENTARY SHORTLIST · NO FIT/PASS · NO PURCHASE APPROVAL  
@@ -128,3 +132,8 @@ Lenovo LOQ: 205 × 404,5 × 437,1 мм, около 10,5 кг. FETRA platform: 50
 ## 7. Защищённые данные
 
 apartment.yaml, drawings/geometry_check.json, H-01 и его координаты, registers/requirements.csv, registers/decisions.csv, registers/conflicts.csv не изменялись. SVC-A-F остаётся неподтверждённым. SVC-B/H-01 остаётся отдельной альтернативой. UPS/ИБП полностью отменён.
+
+
+## Текущее значение этого отчёта
+
+Историческая запись, не текущий shortlist. По решению владельца направление FETRA закрыто. Все приведённые размеры и расчёты сохранены для истории; не продолжать по ним подбор или CAD-проверки. Активны только TooQ UMCS0024-B и Techly ICA-CS61. См. VARIANT_C_FIXED_FLOOR_STAND_SCOPE_RESET_05.md.
