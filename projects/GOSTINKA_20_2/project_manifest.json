@@ -3,13 +3,11 @@
   "model": "E-01",
   "status": "CONCEPT_ONLY",
   "generated_on": "2026-12-06",
-  "repository_storage": "Partial source package in projects/GOSTINKA_20_2; binary artifacts remain in the locally generated complete snapshot, not in Git.",
-  "scope": {
-    "property_purchase": false,
-    "physical_access": false,
-    "site_visit": false,
-    "field_measurements": false
-  },
+  "notes": [
+    "GitHub stores the current working text set and an SVG concept drawing. PDF/DXF are reproducible via the committed script but the binaries are not committed.",
+    "The complete local snapshot contains the exact PDF, DXF, preview, original WebP plan, Excel workbook and historical artifacts. It was verified as a valid ZIP in this session.",
+    "The local full apartment.yaml and build script are slightly larger revisions than the concise YAML and script versions currently present in Git. Their room, balcony, opening and assumption geometry was checked for semantic agreement; SHA-256 values are listed separately."
+  ],
   "github_files": [
     {
       "path": "README.md",
@@ -33,8 +31,7 @@
     },
     {
       "path": "scripts/build_e01_concept.py",
-      "git_blob": "903bd7d6ba6a88b0beda60979f66023b0e7ea5d4",
-      "note": "Version present in Git; local snapshot has a later file revision"
+      "git_blob": "903bd7d6ba6a88b0beda60979f66023b0e7ea5d4"
     },
     {
       "path": "drawings/geometry_check.json",
@@ -63,6 +60,21 @@
   ],
   "local_snapshot_only_files": [
     {
+      "path": "apartment.yaml (full 16,098-byte local revision)",
+      "bytes": 16098,
+      "sha256": "f8f53375cf34837bed857c8e5e049c5a8e8c6c6cbca83284522822ce19700906"
+    },
+    {
+      "path": "scripts/build_e01_concept.py (full 20,121-byte local revision)",
+      "bytes": 20121,
+      "sha256": "d4e0663f8da98c79163cb6bf668af252d1a6cc4c4ca7cc51ab9cbbb5eb312c02"
+    },
+    {
+      "path": "Техническая_карточка_E-01.md (full 15,268-byte local revision)",
+      "bytes": 15268,
+      "sha256": "bb2d74fab48c4e84afc92f922349fda1680ebfd92927fde4308d81259ed09d96"
+    },
+    {
       "path": "drawings/АР-01_E01_CONCEPT.pdf",
       "bytes": 81355,
       "sha256": "e4bd2e61d7d9a40ba4f9f022e40e319f68c812dd9143adf68cb10b849bb71b9f"
@@ -80,7 +92,7 @@
     {
       "path": "references/Исходная_схема_из_объявления.webp",
       "bytes": 14828,
-      "sha256": "f0d200ce67ece2f5d621416849a1cecfa19a56e26425fe56a3db4c7aa30"
+      "sha256": "f0d200ce67ece2f5d621416849a1cecfa19a56e26425bbc80fe56a3db4c7aa30"
     },
     {
       "path": "archive/field_measurement_templates_NOT_APPLICABLE/Журнал_обмера_M01-M07_NOT_APPLICABLE.xlsx",
@@ -123,29 +135,9 @@
       "sha256": "b8ff5fbc9122ebfc5423725d03873c895d02da7a441cf895491062ea6e22cf6e"
     },
     {
-      "path": "Техническая_карточка_E-01.md",
+      "path": "archive/superseded_interim_outputs/Техническая_карточка_E01_история_редакции.md",
       "bytes": 15268,
       "sha256": "bb2d74fab48c4e84afc92f922349fda1680ebfd92927fde4308d81259ed09d96"
-    },
-    {
-      "path": "scripts/build_e01_concept.py",
-      "bytes": 20121,
-      "sha256": "d4e0663f8da98c79163cb6bf668af252d1a6cc4c4ca7cc51ab9cbbb5eb312c02"
-    },
-    {
-      "path": "README.md",
-      "bytes": 6244,
-      "sha256": "2763c0eac03ebbbfc0cde620ebae2e47a2e6546976dd233b0acf953eff1608ab"
-    },
-    {
-      "path": "HANDOFF.md",
-      "bytes": 7533,
-      "sha256": "5e89164461f07cb21296726cc3c74e37df067a3dd6c6e9e239d2cb54c3940ef0"
-    },
-    {
-      "path": "QA_REPORT.md",
-      "bytes": 9866,
-      "sha256": "935ef2dbe4c7fdbcf2103283564e2c90c2a84f313c237ea240e9c3868517a052"
     },
     {
       "path": "archive/GOSTINKA_20_2_E01_COMPLETE_SNAPSHOT.zip",
@@ -168,10 +160,5 @@
     "workbook_tabs": 9,
     "field_measurements_present": false,
     "field_measurement_required": false
-  },
-  "limitations": [
-    "Binaries in local_snapshot_only_files are not currently downloadable from GitHub; add them separately to make them directly available to a new agent.",
-    "The current Git project folder contains the source YAML and a 2D generator; PDF/DXF can be recreated after dependencies are installed.",
-    "The full local snapshot ZIP is not committed to Git."
-  ]
+  }
 }
