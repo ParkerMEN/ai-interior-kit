@@ -54,7 +54,7 @@
       "horizontal_or_vertical_installation": true,
       "adjustable_depth": true,
       "installation_manual_says": "Place PC and adjust depth if necessary.",
-      "holder_mass_kg": "NOT_PUBLISHED_IN_ACCESSED_MANUFACTURER_SPEC",
+      "holder_mass_kg": "NOT_PUBLISHED_IN_MANUFACTURER_PRODUCT_SHEET",
       "comparison": {
         "pc_mass_fraction_of_max": 0.525,
         "pc_mass_kg": 10.5,
@@ -88,7 +88,13 @@
         "https://www.neomounts.com/_clientfiles/productsheets/EN/CPU-D025BLACK.pdf",
         "https://www.neomounts.com/_clientfiles/PDF/Manuals/CPU-D025BLACK_Nmanual.pdf",
         "https://www.neomounts.com/_clientfiles/PDF/Line%20drawings/CPU-D025BLACK_linedrawing.pdf"
-      ]
+      ],
+      "secondary_retailer_catalog_mass_kg": 1.07,
+      "secondary_mass_sources": [
+        "https://www.fuse.systems/product/detail/CPU-D025BLACK",
+        "https://www.ox.ee/en/product/1718299"
+      ],
+      "secondary_mass_caveat": "Two reseller catalogues list 1.07kg; use as a provisional planning figure, not as an official manufacturer-confirmed weight."
     },
     {
       "model": "ROLINE 17.03.1127",
