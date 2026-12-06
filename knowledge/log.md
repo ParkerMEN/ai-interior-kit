@@ -22,6 +22,16 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-06 · корректировка технического чтения CPU-D025BLACK для H-01
+
+- Созданы VARIANT_C_H01_CPU_D025_COMPATIBILITY_REVIEW_02.md и drawings/variant_c_h01_cpu_d025_compatibility_review_02.json.
+- По официальному Neomounts product sheet подтверждены регулируемая ширина 80–700 мм, высота 30–600 мм и максимум 20 кг; инструкция говорит об установке под столешницей, регулировке глубины, четырёх защитных полосах и восьми винтах.
+- Lenovo LOQ 205×404,5×437,1 мм / около 10,5 кг проходит только предварительный числовой диапазонный screening, не физический FIT/PASS.
+- В прежнем plan-only test 01 отозвана ошибка: 360×280 мм не является единым пределом поддерживаемого корпуса; вывод 44,5 мм overhang superseded.
+- Совместимость крепёжной площадки с R90-700N/FlexiSpot, столешница/винты, полный клиренс, knee zone, масса держателя и смещённый момент остались UNVERIFIED.
+- apartment.yaml, геометрия, H-01 координаты и реестры не менялись.
+
+
 ## 2026-12-06 · plan-only envelope test каркаса CPU-D025BLACK
 
 - Созданы VARIANT_C_H01_CPU_D025_STATIC_FIT_TEST_01.md и drawings/variant_c_h01_cpu_d025_static_fit_test_01.json.
