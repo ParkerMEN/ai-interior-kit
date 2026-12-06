@@ -56,7 +56,15 @@
           "RJ-45 Ethernet",
           "USB-A"
         ],
-        "typical_mass_from_kg": 1.34
+        "typical_mass_from_kg": 1.34,
+        "dimensions_mm_wdh": [
+          313,
+          220.3,
+          [
+            10.1,
+            15.3
+          ]
+        ]
       },
       "observed_price_sek": 16990,
       "sources": [
@@ -84,6 +92,11 @@
         "network": [
           "Gigabit Ethernet",
           "Wi-Fi 6"
+        ],
+        "dimensions_mm_wdh": [
+          205,
+          404.5,
+          437.1
         ]
       },
       "observed_price_sek": 22990,
@@ -210,7 +223,8 @@
           483
         ],
         "mass_kg": 18.9,
-        "warranty_years": 10
+        "warranty_years": 10,
+        "base_diameter_mm": 670
       },
       "observed_price_sek": 11625,
       "sources": [
@@ -370,7 +384,18 @@
     ],
     "selected_pc_minimum_case_side_mm": 205,
     "outcome": "The PC case minimum side is 205mm, greater than the 200mm width of the previous residual band. It cannot be placed there as a direct floor-standing footprint. A different permanently open support/location is needed.",
-    "apartment_yaml_changed": false
+    "apartment_yaml_changed": false,
+    "chair_base_diameter_mm": 670,
+    "chair_approach_width_mm": 900,
+    "chair_base_centered_nominal_side_clearance_mm": 115,
+    "fridge_nominal_kitchen_module_width_mm": 600,
+    "fridge_width_mm": 595,
+    "fridge_depth_mm": 658,
+    "kitchen_module_depth_mm": 600,
+    "fridge_depth_projection_if_aligned_mm": 58,
+    "workfront_monitor_plus_laptop_width_mm": 924.34,
+    "workfront_nominal_remaining_width_mm": 475.66,
+    "workfront_status": "WIDTH_ONLY_PRELIMINARY_PASS_NOT_FULL_LAYOUT"
   },
   "power_and_layout_risks": [
     "IKEA TILLREDA hob can be set for 10A/2200W or 15A/3500W; electrical circuit capacity is unknown.",

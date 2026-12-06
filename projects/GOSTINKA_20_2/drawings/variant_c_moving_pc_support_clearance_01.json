@@ -178,11 +178,11 @@
     "owner_approved": false
   },
   "next_steps": [
-    "Keep B-SOUTH as a conceptual placement direction only; do not add a holder footprint to apartment.yaml.",
-    "Continue comparing SVC-A and SVC-B based on the actual device information already available; do not invent PC or holder dimensions.",
-    "Keep the user-facing chair approach and knee area open; no projection into the chair envelope without a separately modelled clearance check.",
-    "Keep UPS/router on a fixed open shelf and PC holder open; no cabinet or facade.",
-    "Do not infer the load margin of a lift frame without actual masses."
+    "Do not use the 640x200mm B-SOUTH residual as a standing footprint for the selected 205mm-wide PC case.",
+    "Investigate an open side holder for the PC without intrusion into the chair/knee envelope or conflict with frame components.",
+    "Use the actual RH Mereo 300 base diameter of 670mm in subsequent chair clearance tests, not the former 600x600mm placeholder.",
+    "Keep SVC-A and SVC-B unapproved until the rack/holder envelope and moving load have been checked.",
+    "Do not infer the load margin of a lift frame without actual masses and the manufacturer's load-scope definition."
   ],
   "fixed_service_shelf_follow_up": {
     "report": "VARIANT_C_FIXED_SERVICE_SHELF_ZONING_01.md",
@@ -208,5 +208,29 @@
     "video_and_local_usb_inside_moving_assembly": true,
     "monitor_power_source_unresolved": true,
     "cable_lengths_assigned": false
+  },
+  "selected_equipment_follow_up": {
+    "date": "2026-12-06",
+    "report": "VARIANT_C_SELECTED_EQUIPMENT_ENVELOPE_01.md",
+    "pc_model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "pc_case_dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "pc_mass_kg": 10.5,
+    "B_SOUTH_depth_mm": 200,
+    "pc_direct_floor_standing_fit_B_SOUTH": false,
+    "chair_model": "RH Mereo 300",
+    "chair_base_diameter_mm": 670,
+    "previous_assumed_parked_chair_rect_mm": [
+      600,
+      600
+    ],
+    "chair_placeholder_understates_base_by_mm": 70,
+    "svc_a_selected": false,
+    "svc_b_selected": false,
+    "moving_load_verified": false,
+    "apartment_yaml_changed": false
   }
 }

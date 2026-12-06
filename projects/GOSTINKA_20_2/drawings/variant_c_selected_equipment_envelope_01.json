@@ -1,0 +1,182 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-SELECTED-EQUIPMENT-ENVELOPE-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_ENVELOPE_CHECK_ONLY",
+  "source_matrix": "VARIANT_C_EQUIPMENT_MODEL_MATRIX_01.md",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "registers_changed": false,
+  "desk_frontage": {
+    "tabletop_front_mm": 1400,
+    "monitor_model": "Dell S2725DC",
+    "monitor_width_without_stand_mm": 611.34,
+    "laptop_model": "Lenovo ThinkPad E14 Gen 7 21U2004TMX",
+    "laptop_width_mm": 313,
+    "combined_nominal_width_mm": 924.34,
+    "remaining_nominal_width_mm": 475.66,
+    "status": "WIDTH_ONLY_PRELIMINARY_PASS",
+    "not_checked": [
+      "keyboard and mouse footprint",
+      "monitor arm reach and clamp fit",
+      "cable connectors and bend radius",
+      "actual user working positions",
+      "full depth arrangement"
+    ]
+  },
+  "monitor_arm": {
+    "model": "ARCTIC X1-3D",
+    "monitor_mass_without_stand_kg": 4.62,
+    "arm_max_monitor_mass_kg": 10,
+    "vesa_match": "100x100_MATCH",
+    "clamp_tabletop_thickness_mm": [
+      20,
+      55
+    ],
+    "actual_tabletop_thickness": "UNKNOWN",
+    "clamp_fit_confirmed": false
+  },
+  "pc_service_location": {
+    "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+    "case_dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "case_mass_kg": 10.5,
+    "southern_candidate_mm": [
+      640,
+      200
+    ],
+    "minimum_case_side_mm": 205,
+    "depth_deficit_mm": 5,
+    "direct_floor_standing_fit": false,
+    "ventilation_clearance_included": false
+  },
+  "service_scenarios": {
+    "SVC_A": {
+      "fixed_components": [
+        "PC",
+        "UPS",
+        "router"
+      ],
+      "rack_location": "UNASSIGNED",
+      "rack_footprint": "UNKNOWN",
+      "status": "FIXED_OPEN_RACK_LOCATION_NOT_FOUND"
+    },
+    "SVC_B": {
+      "moving_components": [
+        "desk",
+        "monitor",
+        "monitor arm",
+        "laptop",
+        "PC",
+        "PC holder and fasteners"
+      ],
+      "fixed_components": [
+        "UPS",
+        "router"
+      ],
+      "pc_holder_dimensions": "UNKNOWN",
+      "off_centre_load_limit": "UNKNOWN",
+      "holder_mass_kg": "UNKNOWN",
+      "status": "MOUNT_AND_MOVING_LOAD_UNVERIFIED"
+    },
+    "selected": false
+  },
+  "moving_mass_subtotals_kg": {
+    "SVC_A_known": 9.51,
+    "SVC_B_known": 20.01,
+    "excludes": [
+      "tabletop",
+      "keyboard",
+      "mouse",
+      "peripherals",
+      "cable management",
+      "PC holder",
+      "fasteners",
+      "unlisted moving elements"
+    ],
+    "rated_frame_capacity_calculation_performed": false
+  },
+  "chair": {
+    "model": "RH Mereo 300",
+    "base_diameter_mm": 670,
+    "approach_zone_width_mm": 900,
+    "nominal_side_clearance_if_centered_mm": 115,
+    "previous_parked_chair_placeholder_mm": [
+      600,
+      600
+    ],
+    "previous_placeholder_understates_base_diameter_mm": 70,
+    "approach_and_motion_clearance_verified": false
+  },
+  "kitchen": {
+    "refrigerator": {
+      "model": "Samsung RB34C600ESA/EF",
+      "width_mm": 595,
+      "depth_mm": 658,
+      "nominal_module_width_mm": 600,
+      "nominal_width_remainder_mm": 5,
+      "depth_projection_against_600mm_line_mm": 58,
+      "installation_clearance_confirmed": false,
+      "location_assigned": false
+    },
+    "hob": {
+      "model": "IKEA TILLREDA 705.931.21",
+      "footprint_mm": [
+        520,
+        280
+      ],
+      "countertop_depth_mm": 600,
+      "individual_depth_envelope_within_countertop": true,
+      "location_assigned": false,
+      "electrical_group_checked": false
+    },
+    "coffee_machine": {
+      "model": "De'Longhi Magnifica S ECAM22.110.B",
+      "footprint_mm": [
+        230,
+        430
+      ],
+      "countertop_depth_mm": 600,
+      "individual_depth_envelope_within_countertop": true,
+      "service_clearance_checked": false
+    },
+    "microwave": {
+      "model": "IKEA TILLREDA 504.867.92",
+      "footprint_mm": [
+        439,
+        340
+      ],
+      "countertop_depth_mm": 600,
+      "individual_depth_envelope_within_countertop": true,
+      "ventilation_clearance_checked": false
+    }
+  },
+  "connections": {
+    "desktop_to_monitor": "DisplayPort",
+    "laptop_to_monitor": "USB-C DP Alt Mode + PD up to 65W",
+    "ps5_to_monitor": "HDMI",
+    "desktop_to_router": "Gigabit Ethernet",
+    "cable_routes_assigned": false,
+    "lengths_assigned": false,
+    "bend_radii_checked": false
+  },
+  "chair_scenario_update": {
+    "use_actual_base_diameter_for_future_checks_mm": 670,
+    "replace_previous_assumed_parked_chair_rect_600x600": true,
+    "owner_approval": false
+  },
+  "outcome": {
+    "monitor_laptop_frontage_width_only_pass": true,
+    "pc_case_direct_fit_B_SOUTH": false,
+    "service_rack_footprint_assigned": false,
+    "SVC_A_selected": false,
+    "SVC_B_selected": false,
+    "fridge_niche_fit_confirmed": false,
+    "kitchen_appliance_layout_confirmed": false,
+    "appliance_coordinates_assigned": false
+  }
+}
