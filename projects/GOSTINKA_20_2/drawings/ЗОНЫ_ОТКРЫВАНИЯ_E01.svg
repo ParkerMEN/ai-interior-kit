@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="690" viewBox="0 0 760 690">
+<title>GOSTINKA_20_2 E-01 — зоны открывания дверей</title>
+<desc>Схема построена по координатам и параметрам дверей YAML E-01. Показывает геометрические сектора открывания двери в комнату и балконной двери. Не является обмерным или монтажным чертежом.</desc>
+<defs>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#9b5428" stroke-width="2" opacity=".35"/>
+  </pattern>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+    <path d="M0 0 L8 4 L0 8 Z" fill="#52616b"/>
+  </marker>
+</defs>
+<rect width="760" height="690" fill="#fff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#24323b">
+  <text x="34" y="38" font-size="21" font-weight="700">GOSTINKA_20_2 · E-01</text>
+  <text x="34" y="64" font-size="13" fill="#64717a">ЗОНЫ ОТКРЫВАНИЯ ДВЕРЕЙ · координаты владельца · CONCEPT ONLY</text>
+</g>
+<!-- Plan: scale 0.12 px/mm; origin x=120, y=115 corresponds to owner (0,1710). -->
+<g transform="translate(120 115) scale(0.12)" stroke-linejoin="round">
+  <rect x="0" y="1710" width="3940" height="3230" fill="#f0f1ef" stroke="#34414b" stroke-width="28"/>
+  <rect x="0" y="1570" width="3940" height="140" fill="#b8c0c4" stroke="#34414b" stroke-width="10"/>
+  <!-- Door opening from corridor into studio. -->
+  <path d="M350 1710 L1250 1710 A900 900 0 0 1 350 2610 Z" fill="#d77d56" fill-opacity=".24" stroke="#b85c36" stroke-width="15"/>
+  <path d="M350 1710 L350 2610" stroke="#8c3e24" stroke-width="28"/>
+  <path d="M350 1710 L1250 1710" stroke="#8c3e24" stroke-width="22" stroke-dasharray="65 45"/>
+  <!-- Balcony door. -->
+  <path d="M3300 4940 L2500 4940 A800 800 0 0 1 3300 4140 Z" fill="#d77d56" fill-opacity=".24" stroke="#b85c36" stroke-width="15"/>
+  <path d="M3300 4940 L3300 4140" stroke="#8c3e24" stroke-width="28"/>
+  <path d="M2500 4940 L3300 4940" stroke="#8c3e24" stroke-width="22" stroke-dasharray="65 45"/>
+  <!-- Glazing and façade opening line. -->
+  <path d="M1150 4940 L2500 4940" stroke="#2875a8" stroke-width="34"/>
+  <path d="M2500 4940 L3300 4940" stroke="#2875a8" stroke-width="12"/>
+  <!-- Light labels. -->
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#283740" stroke="none">
+    <text x="1800" y="3350" font-size="175" text-anchor="middle" font-weight="700">СТУДИЯ</text>
+    <text x="1800" y="3540" font-size="105" text-anchor="middle">3940 × 3230 мм</text>
+    <text x="720" y="2110" font-size="100" fill="#8c3e24" font-weight="700">D-ROOM</text>
+    <text x="720" y="2230" font-size="88" fill="#8c3e24">900 мм · внутрь</text>
+    <text x="2890" y="4510" font-size="90" fill="#8c3e24" text-anchor="middle" font-weight="700">D-BALCONY</text>
+    <text x="2890" y="4630" font-size="80" fill="#8c3e24" text-anchor="middle">800 мм · внутрь</text>
+    <text x="1810" y="4850" font-size="90" fill="#1f628f" text-anchor="middle">окно 1350 мм</text>
+  </g>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#34414b">
+  <text x="34" y="545" font-size="13" font-weight="700">ЧТО ПОКАЗАНО</text>
+  <rect x="34" y="560" width="18" height="18" fill="#d77d56" fill-opacity=".24" stroke="#b85c36"/>
+  <text x="62" y="574" font-size="12">Сектор, занимаемый полотном при открывании на 90°</text>
+  <line x1="34" y1="596" x2="52" y2="596" stroke="#8c3e24" stroke-width="4"/>
+  <text x="62" y="600" font-size="12">Положение полотна в открытом состоянии по модели</text>
+  <line x1="34" y1="622" x2="52" y2="622" stroke="#2875a8" stroke-width="4"/>
+  <text x="62" y="626" font-size="12">Оконно-балконный блок</text>
+  <text x="34" y="655" font-size="11" fill="#80512f">Дуги выведены по opening-параметрам E-01; фактические дверные изделия и монтажные зазоры не подтверждены.</text>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#66737b">
+  <text x="725" y="38" text-anchor="end">МАСШТАБНАЯ СХЕМА · 0,12 px/мм</text>
+</g>
+</svg>
