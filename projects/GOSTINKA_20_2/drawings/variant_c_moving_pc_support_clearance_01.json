@@ -183,5 +183,18 @@
     "Keep the user-facing chair approach and knee area open; no projection into the chair envelope without a separately modelled clearance check.",
     "Keep UPS/router on a fixed open shelf and PC holder open; no cabinet or facade.",
     "Do not infer the load margin of a lift frame without actual masses."
-  ]
+  ],
+  "fixed_service_shelf_follow_up": {
+    "report": "VARIANT_C_FIXED_SERVICE_SHELF_ZONING_01.md",
+    "json": "drawings/variant_c_fixed_service_shelf_zoning_01.json",
+    "svg": "drawings/ФИКСИРОВАННАЯ_ОТКРЫТАЯ_ПОЛКА_UPS_ROUTER_TEST_01.svg",
+    "shared_southeast_candidate_envelope_mm": [
+      3300,
+      3030,
+      3940,
+      3230
+    ],
+    "shared_candidate_cannot_be_double_counted": true,
+    "fixed_shelf_location_assigned": false
+  }
 }
