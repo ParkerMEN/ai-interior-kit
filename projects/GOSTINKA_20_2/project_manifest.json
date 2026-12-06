@@ -10,7 +10,9 @@
     "Active PDF/DXF binaries, PNG preview, source WebP, workbooks and old binary artifacts are in the verified local snapshot, not in the Git tree. PDF/DXF can be regenerated using the tracked script, but exact audited binaries are local-only.",
     "The local full snapshot ZIP was checked: 26 members, clean ZIP test; all 25 manifest entries matched byte sizes and SHA-256 values.",
     "A PowerShell one-time importer is committed for Windows. It validates the complete ZIP against project_manifest.json, extracts into the project directory and stages the files; user reviews and commits/pushes manually. The script was code-reviewed but not executed in a Windows PowerShell runtime here.",
-    "Preliminary projection coordination is stored in the tracked apartment.yaml and technical card: image center Z=1020 mm is proposed/adjustable; ceiling reference Z=2700 mm is a declared concept parameter; projector lens-center Z remains unresolved until model and mount geometry are selected."
+    "Preliminary projection coordination is stored in the tracked apartment.yaml and technical card: image center Z=1020 mm is proposed/adjustable; ceiling reference Z=2700 mm is a declared concept parameter; projector lens-center Z remains unresolved until model and mount geometry are selected.",
+    "The tracked apartment.yaml and technical card now include a candidate 16:9 projection rectangle 2000×1125 mm (about 90.3 in), Z edges 457.5–1582.5 mm, and owner-Y bounds 2325–4325 mm centered at Y=3325 mm on one of two long side-wall candidates X=0 or X=3940 mm. Neither wall nor sofa position is selected; projector lens coordinates remain unresolved.",
+    "The verified complete local snapshot remains unchanged and predates the AV projection-coordinate additions. Do not treat its archived YAML or technical-card files as containing the candidate projection rectangle."
   ],
   "github_files": [
     {
@@ -19,19 +21,19 @@
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "8469d9e288e450e49b66a693011218c916c11938"
+      "git_blob": "95c54be404c3b6dc515af2e49b99cbc348387de4"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "8dc61f54dbe38dafee593f59918d5e7289338f57"
+      "git_blob": "a70caf54a42bdf8414ffb039887143ca9392a4dd"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "4ba94a70a279bc3f82a1f659147aee56a414b03b"
+      "git_blob": "7fb3c50b74c5b646e436ad2e8f19457b029880d5"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "51553fedce3b0270641df0c8b691c08511416e87"
+      "git_blob": "11f4ec39b8491cb562d1c1ff6bbee6a885947ae8"
     },
     {
       "path": "scripts/build_e01_concept.py",
