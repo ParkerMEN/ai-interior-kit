@@ -102,7 +102,7 @@ Dell S2725DC выбран как общий дисплей для трёх ис�
 
 ## 7. Что пока не выбрано и не подтверждено
 
-- **UPS:** модель не выбрана. Сохраняется требование питать ПК и роутер от 15 минут до примерно 2 часов. Сначала необходимо сопоставить реальную нагрузку с таблицей автономности UPS.
+- **UPS:** модель не выбрана. Актуальная цель — компактный UPS для ПК и роутера минимум на 15 минут для сохранения данных и корректного завершения работы. Этап B (отдельная двухчасовая система/расширенная батарея) отменён владельцем 06.12.2026; не продолжать его подбор.
 - **SVC-A/SVC-B:** ни один вариант не утверждён.
 - **Расположение ПК, UPS и роутера:** открытая сервисная зона ещё не найдена.
 - **Толщина столешницы:** не установлена, зажим кронштейна не подтверждён.
@@ -161,8 +161,8 @@ WS-EAST-01 нельзя назначать только по этому верт
 
 ## 12. UPS screening — 06.12.2026
 
-UPS remains NOT_SELECTED. Scenario calculations and product candidates are in VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md.
+UPS remains NOT_SELECTED. Only the compact Stage A target remains: at least 15 minutes for the PC and router to save work and shut down cleanly. The separate two-hour Stage B was cancelled by the owner on 2026-12-06; do not screen EBM or extended-battery architectures. Scenario calculations and candidates are in VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md.
 
 The exact PSU option fitted to Lenovo 91DF0095MW is UNKNOWN. Lenovo PSREF for the LOQ Tower 26ADR10 family lists 500W/88% and 850W/90% options. PSU output rating is not actual PC wall draw. TP-Link AX55 adapter is rated 12V×1.5A =18W DC output; actual AC wall draw is not measured. The 18W is a screening proxy only.
 
-CyberPower CP1600EPFCLCD remains a candidate for further screening only: 1000W, pure sine, Active PFC compatible, 6 Schuko, 11kg, 100×280×355mm; manufacturer states 9.7 min at 500W and 2.6 min at 1000W. It does not demonstrate 15 minutes at the upper screening scenario, and does not demonstrate 2 hours. Eaton 5P1550I and 9SX2000I + 9SXEBM96T are comparison architectures only. No UPS selection recorded.
+CyberPower CP1600EPFCLCD remains only a comparison reference: its published 9.7 min at 500W is below the active 15-minute minimum at that test point. Eaton 5P1550I has no confirmed runtime at a grounded project load. Eaton 9SX2000I + 9SXEBM96T is retained only as historical context for the cancelled two-hour Stage B; do not continue screening it. No UPS selection recorded.

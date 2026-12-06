@@ -401,14 +401,14 @@
     "ups": {
       "model": null,
       "status": "NOT_SELECTED",
-      "reason": "No UPS selected: workload scenarios and candidate runtime evidence are documented, but actual PC/router AC load and the exact PSU option for SKU 91DF0095MW are not established. Continue screening against a grounded operating-load profile and exact manufacturer runtime curve.",
+      "reason": "No UPS selected. Continue only compact UPS screening for at least 15 minutes at a justified combined PC + router load. Stage B (two-hour autonomy / extended battery system) was cancelled by the owner on 2026-12-06. Actual PC/router AC load and the exact PSU option for SKU 91DF0095MW remain unestablished.",
       "screening_report": "VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md",
       "screening_json": "drawings/variant_c_ups_load_and_runtime_screening_01.json",
       "candidate_status": "NO_MODEL_SELECTED",
       "preliminary_candidates": [
         {
           "model": "CyberPower CP1600EPFCLCD",
-          "status": "FURTHER_SCREENING_ONLY",
+          "status": "FURTHER_SCREENING_ONLY_15_MIN_TARGET_NOT_MET_AT_500W",
           "output_w": 1000,
           "half_load_runtime_min": 9.7,
           "full_load_runtime_min": 2.6,
@@ -418,17 +418,25 @@
         },
         {
           "model": "Eaton 5P1550I",
-          "status": "SECONDARY_COMPARISON_ONLY",
+          "status": "SECONDARY_COMPARISON_ONLY_15_MIN_RUNTIME_UNVERIFIED",
           "output_w": 1100,
           "external_battery": false
         },
         {
           "model": "Eaton 9SX2000I + 9SXEBM96T",
-          "status": "EXTENDED_RUNTIME_ARCHITECTURE_ONLY",
+          "status": "HISTORICAL_STAGE_B_REFERENCE_ONLY_CANCELLED",
           "output_w": 1800,
           "combined_ups_ebm_mass_kg": 82
         }
-      ]
+      ],
+      "active_runtime_target_minutes": 15,
+      "active_purpose": "Save work and shut down the PC correctly; protect PC and router during the shutdown interval.",
+      "stage_b_two_hour_autonomy": {
+        "status": "CANCELLED_BY_OWNER",
+        "owner_decision_date": "2026-12-06",
+        "target_minutes": 120,
+        "instruction": "Do not pursue a separate two-hour UPS or external battery configuration."
+      }
     }
   },
   "connection_plan": {
