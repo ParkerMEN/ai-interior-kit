@@ -32,6 +32,7 @@
 - `VARIANT_C_H01_CPU_D025_COMPATIBILITY_REVIEW_02.md` и `drawings/variant_c_h01_cpu_d025_compatibility_review_02.json` — актуальная техническая сверка регулируемых диапазонов CPU-D025BLACK с корпусом Lenovo и ограничений крепления/клиренса H-01. Старый plan-only test 01 помечен как superseded по интерпретации 360×280 мм.
 - `VARIANT_C_H01_CPU_D025_UNDERSIDE_INTERFACE_SCREENING_01.md` и `drawings/variant_c_h01_cpu_d025_underside_interface_screening_01.json` — проверка общей нижней монтажной зоны CPU-D025BLACK и FlexiSpot E7-Pro-EUV3; наличие конфликта обосновано, но пересечения крепежа/профилей не доказаны.
 - `VARIANT_C_H01_CLAMP_ALTERNATIVES_SCREENING_01.md` и `drawings/variant_c_h01_clamp_alternatives_screening_01.json` — скрининг Arozzi Arena PC Mount, VIVO MOUNT-PCLC1, Mount-It! MI-7159 и исключённого VIVO MOUNT-PC01C; ни один держатель не получил FIT/PASS или approval.
+- `VARIANT_C_FIXED_FLOOR_PC_STAND_SCREENING_01.md` и `drawings/variant_c_fixed_floor_pc_stand_screening_01.json` — напольные опоры TooQ UMCS0024-B и Techly ICA-CS61 для подварианта SVC-A-F; плановая и числовая проверка без выбора изделия.
 - `VARIANT_C_MOVING_PC_HOLDER_VERTICAL_ENVELOPE_01.md` — параметрический вертикальный расчёт полного хода FlexiSpot 650 мм, корпуса ПК и нерешённого коридора фиксированной полки.
 - `VARIANT_C_MONITOR_VERTICAL_ENVELOPE_01.md` — исторический расчёт, superseded из-за ошибки знака.
 - `VARIANT_C_MONITOR_VERTICAL_ENVELOPE_02_CORRECTED.md` — исправленная вертикальная оболочка панели Dell S2725DC на ARCTIC X1-3D.
@@ -192,12 +193,8 @@ git push
 **Исправление:** все формулы вертикального envelope монитора в старом отчёте 01 и SVG 01 superseded. Использовать только отчёт 02 CORRECTED. Старый SVG сохранён для истории, но помечается как superseded.
 
 
-## Скрининг UPS для Lenovo LOQ + TP-Link AX55 — Stage A only
+## Исторический скрининг UPS — полностью отменён владельцем 06.12.2026
 
-Этап B — отдельная двухчасовая UPS/батарейная конфигурация — отменён владельцем и не исследуется. Активная задача — компактный UPS для Lenovo LOQ Tower 26L 91DF0095MW и TP-Link Archer AX55 минимум на 15 минут, чтобы сохранить данные и корректно завершить работу ПК. Монитор автоматически в защищённую нагрузку не включён.
+Все UPS/ИБП, EBM, резервные батареи, автономность, runtime-кандидаты Eaton/CyberPower, защищённые нагрузки и UPS-кабели исключены владельцем из активного проекта. Документы Stage A/Stage B сохранены только как исторические исходные исследования; они не являются текущей задачей. Действуют `REQ-G20-UPS-003` и `DEC-G20-UPS-003`. Не возобновлять подбор UPS без нового прямого решения владельца.
 
-Первоначальный расчёт нагрузки и сравнение моделей: `VARIANT_C_UPS_LOAD_AND_RUNTIME_SCREENING_01.md` и `drawings/variant_c_ups_load_and_runtime_screening_01.json`. Дополнительная проверка текущих компактных кандидатов: `VARIANT_C_UPS_STAGE_A_COMPACT_SCREENING_01.md` и `drawings/variant_c_ups_stage_a_compact_screening_01.json`.
-
-**Результат Stage A на 06.12.2026:** UPS не выбран, подтверждённого PASS на 15 минут нет. Eaton 5P1550IRT2UG2-L Li-ion (13,3 kg; 11,8 min при 675 W) и CyberPower PR1500ELCD (25,1 kg; 17 min при 675 W) оставлены для проверки точного runtime при 518 W или более обоснованной нагрузке. У Eaton опубликовано отклонение фактического времени примерно ±15%; для консервативного PASS типовое значение должно быть не ниже 17,65 min. CyberPower: численная погрешность в изученной странице производителя не указана. Эти контрольные точки не подтверждают 15 минут при фактической нагрузке проекта.
-
-Фактический AC-load ПК и роутера не установлен; точный PSU для SKU 91DF0095MW не подтверждён. 18 W AX55 — номинальный DC-выход адаптера, не измеренное AC-потребление. WS-EAST-01 — гипотеза без координат и подтверждённой стены/нагрузки. `apartment.yaml` не менялся. Реестры: `REQ-G20-UPS-002`, `DEC-G20-UPS-002`.
+**Текущая проверка размещения ПК без UPS:** `VARIANT_C_FIXED_FLOOR_PC_STAND_SCREENING_01.md` и `drawings/variant_c_fixed_floor_pc_stand_screening_01.json` — сравнение независимых напольных опор TooQ UMCS0024-B / Techly ICA-CS61 для подварианта SVC-A-F. Ни одна модель не выбрана.
