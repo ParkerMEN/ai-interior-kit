@@ -1,0 +1,155 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-H01-CPU-D025-UNDERSIDE-INTERFACE-SCREENING-01",
+  "date": "2026-12-06",
+  "status": "UNDERSIDE_INTERFACE_SCREENED_COORDINATE_COMPATIBILITY_UNVERIFIED",
+  "owner_approved": false,
+  "purchase_approved": false,
+  "installation_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "registries_changed": false,
+  "components": {
+    "desk_top": {
+      "model": "R90-700N",
+      "nominal_dimensions_mm": [
+        1400,
+        700
+      ],
+      "thickness_mm": null,
+      "material": null,
+      "cutout_mm": [
+        60,
+        350
+      ],
+      "actual_mounting_coordinates_available": false
+    },
+    "pc_holder": {
+      "model": "Neomounts CPU-D025BLACK",
+      "mounting_surface": "underside_of_tabletop",
+      "mounting_screws_included": 8,
+      "protective_strips": 4,
+      "adjustable_straps": 2,
+      "holder_mount_hole_coordinate_map_available": false,
+      "holder_screw_length_available": false,
+      "product_page": "https://www.neomounts.com/sectors/gaming/pc-mounts/neomounts-cpu-d025black-cpu-holder-max-20-kg-universal/",
+      "manual": "https://www.neomounts.com/_clientfiles/PDF/Manuals/CPU-D025BLACK_Nmanual.pdf",
+      "product_sheet": "https://www.neomounts.com/_clientfiles/productsheets/EN/CPU-D025BLACK.pdf"
+    },
+    "desk_frame": {
+      "model": "FlexiSpot E7-Pro-EUV3",
+      "adjustable_frame_width_mm": [
+        1100,
+        1900
+      ],
+      "tabletop_dimensions_accepted_mm": {
+        "length": [
+          1200,
+          2000
+        ],
+        "depth": [
+          600,
+          800
+        ],
+        "thickness_min": 18
+      },
+      "tabletop_attachment_screws": {
+        "usual_count": 10,
+        "at_maximum_support_beam_extension_count": 11,
+        "source_note": "Manual step 3: 10 tabletop screws normally; 11 when support beams are at maximum width."
+      },
+      "maximum_frame_to_tabletop_edge_distance_mm": 200,
+      "exact_beam_coordinates_in_project": false,
+      "manual": "https://s3.springbeetle.eu/prod-eu-s3/E7-Pro-EUV3%28ET223%28IB%29-HD-ZX%29_20260810_0Mu2LdxE.pdf"
+    }
+  },
+  "interface_screen": {
+    "common_mounting_surface": "underside_of_R90_700N_tabletop",
+    "shared_underside_interface_confirmed": true,
+    "actual_hardware_collision_proven": false,
+    "actual_hardware_noncollision_proven": false,
+    "screw_hole_intersection": "UNVERIFIED",
+    "beam_and_holder_frame_intersection": "UNVERIFIED",
+    "cable_channel_and_holder_intersection": "UNVERIFIED",
+    "tabletop_cutout_intersection": "UNVERIFIED",
+    "tabletop_material_and_thickness": "UNKNOWN",
+    "screw_penetration_compatibility": "UNKNOWN",
+    "assembly_tool_access": "UNVERIFIED",
+    "removal_access": "UNVERIFIED",
+    "note": "The manuals establish mounting methods and component counts, but do not provide a verified combined coordinate map for the project tabletop, FlexiSpot frame, and Neomounts holder. Do not infer dimensions from schematic drawings."
+  },
+  "h01_constraints_unchanged": {
+    "pc_body_bbox_mm_xy": [
+      3540,
+      2225.5,
+      3745,
+      2630
+    ],
+    "pc_body_dimensions_mm_wdh": [
+      205,
+      404.5,
+      437.1
+    ],
+    "body_bbox_is_holder_mount_footprint": false,
+    "known_partial_moving_mass_with_holder_kg_approx": 21.08,
+    "total_moving_mass_known": false,
+    "center_of_mass_known": false,
+    "off_center_moment_calculated": false,
+    "vertical_clearance_formula": "197.9 - a - b mm",
+    "a_known": false,
+    "b_known": false,
+    "full_travel_clearance_verified": false,
+    "knee_clearance_verified": false,
+    "cable_loops_verified": false
+  },
+  "gates": [
+    {
+      "id": "GATE-01",
+      "question": "Do the 8 Neomounts screw positions avoid the 10/11 FlexiSpot tabletop screws?",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "GATE-02",
+      "question": "Does the Neomounts frame clear the FlexiSpot support beams and cable channel?",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "GATE-03",
+      "question": "Does the mount avoid the R90-700N tabletop cutout and its structural consequences?",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "GATE-04",
+      "question": "Are tabletop material, thickness, and screw penetration suitable?",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "GATE-05",
+      "question": "Is there sufficient access to install, adjust, and remove the holder and PC?",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "GATE-06",
+      "question": "Is vertical and knee clearance acceptable through the full 650mm travel?",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "GATE-07",
+      "question": "Are total moving mass, center of mass, and off-center moment acceptable?",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "GATE-08",
+      "question": "Are moving power and Ethernet cable loops physically feasible?",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "owner_constraints": {
+    "request_additional_dimensioned_manufacturer_drawings": false,
+    "request_written_manufacturer_confirmation": false,
+    "reconstruct_frame_dimensions_from_schematics": false,
+    "alter_apartment_yaml_or_geometry": false
+  },
+  "next_step": "Screen alternative PC support concepts whose mounting interfaces do not depend on an unverified shared underside screw field. No alternative is pre-approved."
+}
