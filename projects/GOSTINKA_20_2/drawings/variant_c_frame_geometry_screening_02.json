@@ -166,13 +166,13 @@
       "fit_check": {
         "rectangular_bounding_size_1400x700_within_published_range": true,
         "depth_is_at_minimum_published_value": true,
-        "foot_length_equals_top_depth_mm": true,
         "foot_outline_and_exact_orientation_confirmed": false,
         "leg_and_foot_coordinates_confirmed": false,
         "console_and_mounting_hole_coordinates_confirmed": false,
         "notch_60x350_compatibility_confirmed": false,
         "manufacturer_custom_notch_acceptance": false,
-        "current_variant_load_rating_confirmed": false
+        "current_variant_load_rating_confirmed": false,
+        "foot_length_numeric_equals_minimum_top_depth_mm": true
       },
       "load_rating_issue": "Official product sheet states 80 kg; older 2017 user manual states 100 kg. Current product page gives no numeric value. Exact current order code and permitted load need written confirmation.",
       "status": "RECTANGULAR_SIZE_RANGE_MATCH_NOTCH_AND_SUPPORT_GEOMETRY_UNVERIFIED_LOAD_RATING_TO_CONFIRM",
