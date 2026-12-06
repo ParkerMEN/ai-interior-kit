@@ -1,0 +1,237 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "LAYOUT-TEST-02",
+  "status": "CONCEPT_TEST_ONLY",
+  "date": "2026-12-06",
+  "source_model_changed": false,
+  "coordinate_system": {
+    "local_origin_owner_mm": [
+      0,
+      1710
+    ],
+    "x_local": "X_owner",
+    "y_local": "Y_owner - 1710",
+    "room_bounds_local_mm": [
+      0,
+      0,
+      3940,
+      3230
+    ]
+  },
+  "assumptions": {
+    "kitchen_run_mm": [
+      2400,
+      600
+    ],
+    "kitchen_module_widths_mm": [
+      600,
+      600,
+      600,
+      600
+    ],
+    "kitchen_front_clearance_depth_mm": 900,
+    "desk_mm": [
+      1400,
+      700
+    ],
+    "desk_chair_clearance_depth_mm": 900,
+    "sofa_open_test_mm": [
+      1450,
+      2200
+    ],
+    "exercise_pad_mm": [
+      800,
+      1500
+    ],
+    "guest_mattress_test_mm": [
+      1400,
+      2000
+    ],
+    "search_step_mm": 10,
+    "note": "All fixture/furniture sizes and clearance bands are coordination assumptions, not selected products, regulations or ergonomics certification."
+  },
+  "corrected_l01_audit": {
+    "original_kitchen_front_strip": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "original_desk": [
+      3240,
+      900,
+      3940,
+      2300
+    ],
+    "original_desk_chair_clearance": [
+      2340,
+      900,
+      3240,
+      2300
+    ],
+    "original_conflicts_m2": {
+      "kitchen_strip_vs_desk": 0.42,
+      "kitchen_strip_vs_chair_clearance": 0.54,
+      "total": 0.96
+    },
+    "original_layout_A_pass": false
+  },
+  "kitchen_modules": [
+    {
+      "id": "FRIDGE",
+      "rect_local_mm": [
+        1540,
+        0,
+        2140,
+        600
+      ],
+      "size_mm": [
+        600,
+        600
+      ]
+    },
+    {
+      "id": "PREP_STORAGE",
+      "rect_local_mm": [
+        2140,
+        0,
+        2740,
+        600
+      ],
+      "size_mm": [
+        600,
+        600
+      ]
+    },
+    {
+      "id": "TWO_ZONE_HOB",
+      "rect_local_mm": [
+        2740,
+        0,
+        3340,
+        600
+      ],
+      "size_mm": [
+        600,
+        600
+      ]
+    },
+    {
+      "id": "SINK",
+      "rect_local_mm": [
+        3340,
+        0,
+        3940,
+        600
+      ],
+      "size_mm": [
+        600,
+        600
+      ]
+    }
+  ],
+  "kitchen_front_strip_local_mm": [
+    1540,
+    600,
+    3940,
+    1500
+  ],
+  "corrected_desk": {
+    "rect_local_mm": [
+      2540,
+      1630,
+      3940,
+      2330
+    ],
+    "size_mm": [
+      1400,
+      700
+    ],
+    "chair_clearance_local_mm": [
+      1640,
+      1630,
+      2540,
+      2330
+    ],
+    "chair_clearance_size_mm": [
+      900,
+      700
+    ],
+    "desk_vs_kitchen_front_overlap_m2": 0,
+    "chair_clearance_vs_kitchen_front_overlap_m2": 0,
+    "desk_vs_balcony_door_sector_bbox_overlap_m2": 0
+  },
+  "sofa_open_test_rect_local_mm": [
+    0,
+    1030,
+    1450,
+    3230
+  ],
+  "exercise_pad": {
+    "rect_local_mm": [
+      1490,
+      1500,
+      2290,
+      3000
+    ],
+    "size_mm": [
+      800,
+      1500
+    ],
+    "overlaps_m2": {
+      "sofa_open": 0,
+      "kitchen_front_strip": 0,
+      "kitchen_modules": 0,
+      "corrected_desk": 0,
+      "corrected_chair_clearance": 0.455,
+      "balcony_door_sector_bbox": 0,
+      "room_door_sector_bbox": 0
+    },
+    "edge_gaps_mm": {
+      "sofa_side": 40,
+      "kitchen_front_strip": 0,
+      "desk_body": 250,
+      "balcony_door_sector_bbox": 210
+    },
+    "note": "Training and desk work are time-shared: the exercise rectangle overlaps the desk-chair approach, but not the physical desk."
+  },
+  "door_sector_bounding_boxes_local_mm": {
+    "D_ROOM": [
+      350,
+      0,
+      1250,
+      830
+    ],
+    "D_BALCONY": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "note": "Bounding boxes of the E-01 sector envelopes; actual sectors are curved and are shown in the separate door-swing SVG."
+  },
+  "guest_mattress_search": {
+    "orientations_mm": [
+      [
+        1400,
+        2000
+      ],
+      [
+        2000,
+        1400
+      ]
+    ],
+    "search_step_mm": 10,
+    "obstacles": [
+      "open sofa test envelope",
+      "kitchen footprint plus 900 mm front operational strip",
+      "corrected desk footprint"
+    ],
+    "door_sectors_in_search": false,
+    "result": "NO_PLACEMENT_FOUND",
+    "tested_candidate_positions": 67500,
+    "meaning": "No placement found even without door sectors; test remains conditional on provisional furniture sizes."
+  },
+  "interim_conclusion": "The corrected desk location avoids the kitchen operating strip. An 800x1500 mm exercise mat does not overlap fixed furniture but uses some chair-clearance space. A 1400x2000 mm guest mattress remains unresolved. No layout is owner-approved."
+}
