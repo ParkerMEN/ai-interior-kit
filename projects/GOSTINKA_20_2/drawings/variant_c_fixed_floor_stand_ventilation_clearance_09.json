@@ -135,13 +135,82 @@
   "ups_scope_status": "CANCELLED_BY_OWNER",
   "sources": [
     "https://pcsupport.lenovo.com/us/en/manuals/generic_notices",
-    "https://manuals.plus/m/58d149637726bb0d3db2624a60572cb5be7ceccc7052146609996f6253eed2db",
     "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.PDF?v=b480f852-25e0-4b3b-add6-3995e17613a8",
     "https://pcsupport.lenovo.com/us/en/products/desktops-and-all-in-ones/gaming-series/loq-tower-26adr10/91df/document-userguide",
     "https://www.manualslib.com/manual/4564877/Lenovo-Loq-Tower-26Adr10.html",
     "https://www.manualslib.com/manual/4130816/Lenovo-Loq-Tower-26Adr10.html",
     "https://www.techly.com/amfilerating/file/download/file_id/14880/",
     "https://tooq.com/en/product/umcs0024-b/",
-    "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf"
-  ]
+    "https://tooq.com/wp-content/uploads/2025/07/UMCS0024-B_MANUAL.pdf",
+    "https://cdn.flatironnetworks.com/pim/pdf/20258/Safety_Information.pdf#page=10"
+  ],
+  "manufacturer_document_review": {
+    "checked_on": "2026-12-06",
+    "lenovo_generic_notice": {
+      "document": "Generic Safety and Compliance Notices",
+      "edition": 14,
+      "date": "2025-10",
+      "content_hosting": "THIRD_PARTY_REHOST_NOT_LENOVO_DOMAIN",
+      "accessible_copy_url": "https://cdn.flatironnetworks.com/pim/pdf/20258/Safety_Information.pdf#page=10",
+      "official_landing_page": "https://pcsupport.lenovo.com/us/en/manuals/generic_notices",
+      "confirmed_rules": [
+        "Do not block, cover or disable ventilation slots, fans or heatsinks.",
+        "Do not restrict or block ventilation openings.",
+        "Do not operate or store a desktop computer inside furniture due to overheating risk.",
+        "Airflow temperature into the computer must not exceed 35 C.",
+        "Inspect desktop PC for dust at least every 3 months; power off and unplug before inspection/cleaning."
+      ],
+      "high_traffic_guidance": {
+        "distance_ft": 2,
+        "distance_mm": 609.6,
+        "purpose": "optional dust-reduction guidance for high-traffic areas",
+        "ventilation_or_service_clearance": false
+      },
+      "minimum_clearance_mm": "NOT_SPECIFIED_IN_REVIEWED_NOTICE",
+      "applicability": "GENERAL_DESKTOP_GUIDANCE_NOT_SKU_SPECIFIC"
+    },
+    "psref_caveat": {
+      "pdf_pages": 7,
+      "visible_footer_dates_by_page": {
+        "1": "2026-06-03",
+        "4": "2026-04-17",
+        "5": "2026-11-25",
+        "6": "2026-06-03"
+      },
+      "single_uniform_revision_date": false,
+      "temperature_value_page": 5,
+      "family_fan_options_page": 4,
+      "project_sku_91DF0095MW_found_in_family_psref": false,
+      "exact_project_sku_fan_configuration": "UNVERIFIED",
+      "note": "Use page-specific footer dates; do not describe the complete PDF as a uniform 2026-11-25 revision."
+    },
+    "stand_maintenance": {
+      "TooQ_UMCS0024_B": {
+        "check_interval_months": 3,
+        "instruction": "Check that the bracket is secure and safe to use at regular intervals.",
+        "scope": "STAND_SECURITY_INSPECTION_NOT_PC_DUST_CLEANING"
+      },
+      "Techly_ICA_CS61": {
+        "maintenance_interval": "NOT_SPECIFIED_IN_REVIEWED_MANUAL",
+        "ventilation_or_dust_cleaning_clearance": "NOT_SPECIFIED_IN_REVIEWED_MANUAL"
+      }
+    },
+    "techly_configuration_distinction": {
+      "floor_setup": {
+        "base_pads_count": 4,
+        "pad_location": "MIDDLE_OF_PC_TOP",
+        "straps_count": 2
+      },
+      "under_desk_setup": {
+        "pad_location": "MIDDLE_OF_PC_BOTTOM",
+        "same_as_floor_setup": false
+      },
+      "configuration_must_not_be_mixed": true
+    },
+    "result": {
+      "new_numeric_clearance_found": false,
+      "ventilation_service_fit": "UNVERIFIED_FOR_BOTH",
+      "fit_pass": "NOT_GRANTED"
+    }
+  }
 }
