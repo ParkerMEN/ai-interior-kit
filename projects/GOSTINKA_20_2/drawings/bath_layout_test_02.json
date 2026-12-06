@@ -1,0 +1,277 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "BATH-LAYOUT-02",
+  "status": "CONCEPT_TEST_ONLY",
+  "date": "2026-12-06",
+  "coordinate_system": {
+    "origin_owner_mm": [
+      1960,
+      0
+    ],
+    "local_x": "X_local = X_owner - 1960",
+    "local_y": "Y_local = Y_owner",
+    "room_bounds_local_mm": [
+      0,
+      0,
+      1980,
+      1570
+    ]
+  },
+  "search": {
+    "grid_step_mm": 10,
+    "previous_grid_step_mm": 25,
+    "previous_false_negative_reason": "The 25 mm grid could not generate the exact east-wall shower placement x=1180 mm (1980-800); 1180 is not divisible by 25. The shower candidate list was empty and the search stopped before fixture packing.",
+    "entry_keepout_local_mm": [
+      0,
+      250,
+      700,
+      950
+    ],
+    "entry_keepout_note": "700 mm deep into the room across the 700 mm door opening. Test-only reserve, not a norm.",
+    "front_access_band_depth_mm": 350,
+    "front_access_note": "350 mm is a tight geometric access band used only for packing. It does not prove comfort, serviceability, accessibility or code compliance.",
+    "fixture_families_mm": {
+      "shower": [
+        800,
+        800
+      ],
+      "washer": [
+        600,
+        450
+      ],
+      "wc": [
+        600,
+        360
+      ],
+      "vanity": [
+        450,
+        350
+      ]
+    },
+    "search_scope": "Wall-adjacent rectangles, no footprint/shaft/entry-reserve overlap, one unblocked 350 mm approach band per fixture. Approach bands may share clear floor; they are not independent service clearances."
+  },
+  "shaft_candidates": {
+    "A_local_mm": [
+      1480,
+      0,
+      1980,
+      400
+    ],
+    "B_local_mm": [
+      1480,
+      1170,
+      1980,
+      1570
+    ],
+    "status": "UNVERIFIED / ASSUMPTION"
+  },
+  "candidate_A": {
+    "shaft": "A",
+    "fixtures": [
+      {
+        "id": "SHOWER",
+        "rect_local_mm": [
+          1180,
+          400,
+          1980,
+          1200
+        ],
+        "size_mm": [
+          800,
+          800
+        ],
+        "access_side": "W",
+        "access_rect_local_mm": [
+          830,
+          400,
+          1180,
+          1200
+        ]
+      },
+      {
+        "id": "WASHER",
+        "rect_local_mm": [
+          0,
+          950,
+          600,
+          1400
+        ],
+        "size_mm": [
+          600,
+          450
+        ],
+        "access_side": "E",
+        "access_rect_local_mm": [
+          600,
+          950,
+          950,
+          1400
+        ]
+      },
+      {
+        "id": "WC",
+        "rect_local_mm": [
+          1380,
+          1200,
+          1980,
+          1560
+        ],
+        "size_mm": [
+          600,
+          360
+        ],
+        "access_side": "W",
+        "access_rect_local_mm": [
+          1030,
+          1200,
+          1380,
+          1560
+        ]
+      },
+      {
+        "id": "VANITY",
+        "rect_local_mm": [
+          700,
+          0,
+          1150,
+          350
+        ],
+        "size_mm": [
+          450,
+          350
+        ],
+        "access_side": "S",
+        "access_rect_local_mm": [
+          700,
+          350,
+          1150,
+          700
+        ]
+      }
+    ],
+    "fixture_pair_overlap_area_mm2": 0,
+    "fixture_vs_shaft_overlap_area_mm2": 0,
+    "fixture_vs_entry_keepout_overlap_area_mm2": 0,
+    "access_vs_fixture_overlap_area_mm2": 0,
+    "status": "FOOTPRINTS_AND_TIGHT_ACCESS_BANDS_FIT",
+    "notes": [
+      "Shower is immediately below the assumed shaft A footprint.",
+      "Washer and WC approaches share the entrance-side clear floor.",
+      "Shower glass, entry, mixer, drain and pipe route are not designed."
+    ]
+  },
+  "candidate_B": {
+    "shaft": "B",
+    "fixtures": [
+      {
+        "id": "SHOWER",
+        "rect_local_mm": [
+          1180,
+          370,
+          1980,
+          1170
+        ],
+        "size_mm": [
+          800,
+          800
+        ],
+        "access_side": "W",
+        "access_rect_local_mm": [
+          830,
+          370,
+          1180,
+          1170
+        ]
+      },
+      {
+        "id": "WASHER",
+        "rect_local_mm": [
+          0,
+          1120,
+          600,
+          1570
+        ],
+        "size_mm": [
+          600,
+          450
+        ],
+        "access_side": "N",
+        "access_rect_local_mm": [
+          0,
+          770,
+          600,
+          1120
+        ]
+      },
+      {
+        "id": "WC",
+        "rect_local_mm": [
+          1380,
+          0,
+          1980,
+          360
+        ],
+        "size_mm": [
+          600,
+          360
+        ],
+        "access_side": "W",
+        "access_rect_local_mm": [
+          1030,
+          0,
+          1380,
+          360
+        ]
+      },
+      {
+        "id": "VANITY",
+        "rect_local_mm": [
+          600,
+          1220,
+          1050,
+          1570
+        ],
+        "size_mm": [
+          450,
+          350
+        ],
+        "access_side": "N",
+        "access_rect_local_mm": [
+          600,
+          870,
+          1050,
+          1220
+        ]
+      }
+    ],
+    "fixture_pair_overlap_area_mm2": 0,
+    "fixture_vs_shaft_overlap_area_mm2": 0,
+    "fixture_vs_entry_keepout_overlap_area_mm2": 0,
+    "access_vs_fixture_overlap_area_mm2": 0,
+    "status": "FOOTPRINTS_AND_TIGHT_ACCESS_BANDS_FIT",
+    "notes": [
+      "Shower is immediately above the assumed shaft B footprint.",
+      "Approach bands share parts of the central circulation floor.",
+      "Shower glass, entry, mixer, drain and pipe route are not designed."
+    ]
+  },
+  "correction_to_BATH_LAYOUT_01": {
+    "previous_candidate_B_result": "NO_COMPLETE_PACKING_FOUND",
+    "corrected_conclusion": "FALSE_NEGATIVE_FROM_GRID_RESOLUTION",
+    "evidence": {
+      "with_25mm_grid": {
+        "shower_candidate_count": 0,
+        "search_nodes": 1
+      },
+      "with_10mm_grid": {
+        "shower_candidate_count": 1,
+        "complete_fixture_packing_found": true
+      },
+      "critical_x_mm": 1180,
+      "critical_x_mod_25": 5
+    },
+    "action": "Keep BATH_LAYOUT_TEST_01 for audit history, but do not use its candidate B no-fit conclusion. See BATH_LAYOUT_TEST_02."
+  },
+  "interim_conclusion": "Both shaft candidates A and B permit a provisional 800x800 mm shower, 600x450 mm washer, 600x360 mm WC and 450x350 mm vanity to fit as non-overlapping footprints with 350 mm approach bands on a 10 mm grid. Neither shaft position is confirmed or approved. Service and ergonomic questions remain open."
+}
