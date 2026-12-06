@@ -3,6 +3,7 @@
 <title>GOSTINKA_20_2 — night mode with one single air mattress</title>
 <desc>Conceptual night layout. Arctic 140 open at [0,910,2100,2310] mm; Bestway single air mattress 1850x760 at [0,2390,1850,3150] mm. Kitchen operating strip, chair approach and sports pad may be occupied temporarily at night. Physical kitchen, desk and door swing sectors remain clear. Not an approved installation drawing.</desc>
 <defs>
+  <clipPath id="roomClip"><rect x="0" y="0" width="3940" height="3230"/></clipPath>
   <pattern id="kitchenHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
     <path d="M0 0 L0 8" stroke="#b18432" stroke-width="2" opacity=".45"/>
   </pattern>
@@ -12,8 +13,8 @@
   <style>
     .h1{font:700 23px Arial,sans-serif;fill:#25343d}
     .sub{font:13px Arial,sans-serif;fill:#63717a}
-    .lab{font:700 13px Arial,sans-serif;fill:#25343d}
-    .sm{font:12px Arial,sans-serif;fill:#35424b}
+    .lab{font:700 110px Arial,sans-serif;fill:#25343d}
+    .sm{font:96px Arial,sans-serif;fill:#35424b}
     .tiny{font:11px Arial,sans-serif;fill:#63717a}
   </style>
 </defs>
@@ -23,11 +24,11 @@
 
 <!-- Corridor gross footprint -->
 <text x="80" y="93" class="lab">КОРИДОР / ПРИХОЖАЯ · 1800×1570 мм</text>
-<rect x="110" y="108" width="234" height="204.1" fill="#f3f4f2" stroke="#69757c" stroke-width="2"/>
-<rect x="110" y="108" width="240.5" height="98.8" fill="none" stroke="#b64d42" stroke-width="2.5" stroke-dasharray="8 5"/>
+<rect x="110" y="108" width="198" height="172.7" fill="#f3f4f2" stroke="#69757c" stroke-width="2"/>
+<rect x="110" y="108" width="203.5" height="83.6" fill="none" stroke="#b64d42" stroke-width="2.5" stroke-dasharray="8 5"/>
 <text x="227" y="160" class="sm" text-anchor="middle">1850×760</text>
 <text x="227" y="178" class="tiny" text-anchor="middle">контур не помещается</text>
-<path d="M110 108 L350.5 206.8 M350.5 108 L110 206.8" stroke="#b64d42" stroke-width="2" opacity=".75"/>
+<path d="M110 108 L313.5 191.6 M313.5 108 L110 191.6" stroke="#b64d42" stroke-width="2" opacity=".75"/>
 <text x="360" y="146" class="tiny">Стандартный матрас длиннее коридора:</text>
 <text x="360" y="164" class="tiny">1850 мм против 1800 мм по ширине</text>
 <text x="360" y="182" class="tiny">и против 1570 мм по глубине при повороте.</text>
@@ -35,9 +36,9 @@
 
 <!-- Room plan -->
 <text x="80" y="347" class="lab">КОМНАТА-СТУДИЯ · 3940×3230 мм</text>
-<g transform="translate(110 360) scale(0.13)">
+<g transform="translate(110 360) scale(0.11)">
   <rect x="0" y="0" width="3940" height="3230" fill="#fbfbf8" stroke="#26343d" stroke-width="20"/>
-  <g>
+  <g clip-path="url(#roomClip)">
     <!-- Door swing sectors -->
     <path d="M350 1640 L1250 1640 A900 900 0 0 1 350 2540 Z" transform="translate(0,-1710)" fill="#d77d56" fill-opacity=".12" stroke="#b85c36" stroke-width="10" stroke-dasharray="38 24"/>
     <path d="M3300 3480 L2500 3480 A800 800 0 0 1 3300 2680 Z" fill="#d77d56" fill-opacity=".12" stroke="#b85c36" stroke-width="10" stroke-dasharray="38 24"/>
