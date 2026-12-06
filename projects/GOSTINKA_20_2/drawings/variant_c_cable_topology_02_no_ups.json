@@ -1,0 +1,182 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-CABLE-TOPOLOGY-02-NO-UPS",
+  "date": "2026-12-06",
+  "status": "CONCEPT_TOPOLOGY_NO_UPS_NOT_ROUTED",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "registries_changed": false,
+  "movement": {
+    "frame_model": "FlexiSpot E7-Pro-EUV3",
+    "frame_height_range_mm": [
+      635,
+      1285
+    ],
+    "full_travel_mm": 650,
+    "travel_is_not_cable_length": true
+  },
+  "common_connections": [
+    {
+      "id": "WAN-AX55",
+      "from": "fixed_external_network_handoff_or_modem",
+      "to": "AX55_WAN",
+      "media": "Ethernet",
+      "boundary_crossing": "depends_on_router_location",
+      "location": "UNKNOWN"
+    },
+    {
+      "id": "LAN-AX55-PC",
+      "from": "AX55_LAN",
+      "to": "Lenovo_LOQ_Gigabit_Ethernet",
+      "media": "Gigabit_Ethernet",
+      "boundary_crossing": "SVC_A_FIXED / SVC_B_CROSSES",
+      "required": true
+    },
+    {
+      "id": "PC-DP-MON",
+      "from": "Lenovo_LOQ_DisplayPort",
+      "to": "Dell_S2725DC",
+      "media": "DisplayPort",
+      "boundary_crossing": "SVC_A_CROSSES / SVC_B_INTERNAL"
+    },
+    {
+      "id": "LAPTOP-USBC-MON",
+      "from": "ThinkPad_E14_USB_C",
+      "to": "Dell_S2725DC_USB_C",
+      "media": "USB-C_DP_ALT_MODE_PD_65W",
+      "boundary_crossing": "IN_MOVING_ASSEMBLY"
+    },
+    {
+      "id": "MAINS-PC",
+      "from": "ordinary_mains",
+      "to": "Lenovo_LOQ",
+      "media": "AC_power",
+      "boundary_crossing": "SVC_A_FIXED / SVC_B_CROSSES"
+    },
+    {
+      "id": "MAINS-AX55",
+      "from": "ordinary_mains",
+      "to": "AX55_power_adapter",
+      "media": "AC_to_12V_DC",
+      "boundary_crossing": "FIXED_IF_ROUTER_FIXED"
+    },
+    {
+      "id": "MAINS-MON",
+      "from": "ordinary_mains",
+      "to": "Dell_S2725DC",
+      "media": "AC_power",
+      "boundary_crossing": "CROSSES_IF_SOURCE_FIXED"
+    }
+  ],
+  "scenarios": {
+    "SVC_A": {
+      "fixed_components": [
+        "PC",
+        "router",
+        "WAN_handoff",
+        "ordinary_power_inputs"
+      ],
+      "moving_components": [
+        "desk",
+        "monitor",
+        "monitor_arm",
+        "laptop",
+        "keyboard",
+        "mouse",
+        "peripherals"
+      ],
+      "boundary_crossing_connections": [
+        "PC_DisplayPort_to_moving_monitor",
+        "USB_if_wired_peripherals",
+        "monitor_power_if_source_is_fixed"
+      ],
+      "fixed_connections": [
+        "mains_to_PC",
+        "mains_to_router",
+        "WAN_to_router",
+        "router_LAN_to_PC"
+      ],
+      "pc_fixed_location": "UNASSIGNED",
+      "router_fixed_location": "UNASSIGNED",
+      "status": "CONCEPT_ONLY_NO_FIXED_PC_FOOTPRINT"
+    },
+    "SVC_B": {
+      "fixed_components": [
+        "router",
+        "WAN_handoff",
+        "router_ordinary_power"
+      ],
+      "moving_components": [
+        "height_adjustable_desk",
+        "H01_PC_holder",
+        "PC",
+        "monitor",
+        "monitor_arm",
+        "laptop",
+        "keyboard",
+        "mouse",
+        "peripherals"
+      ],
+      "boundary_crossing_connections": [
+        "ordinary_AC_power_to_moving_PC",
+        "router_LAN_Ethernet_to_moving_PC",
+        "monitor_AC_if_source_is_fixed"
+      ],
+      "internal_moving_connections": [
+        "PC_DisplayPort_to_monitor",
+        "USB_to_moving_peripherals",
+        "laptop_USB_C_to_monitor"
+      ],
+      "h01_body_plan_rect_mm": [
+        3540,
+        2225.5,
+        3745,
+        2630
+      ],
+      "status": "PLAN_ENVELOPE_CANDIDATE_MECHANICAL_FIT_UNVERIFIED"
+    },
+    "ROUTER_MOVES_WITH_DESK": {
+      "status": "NON_BASELINE_ALTERNATIVE",
+      "boundary_crossing_connections": [
+        "fixed_WAN_handoff_to_moving_router",
+        "ordinary_AC_to_moving_router"
+      ],
+      "internal_moving_connections": [
+        "router_LAN_to_PC"
+      ],
+      "evaluation": "Does not eliminate the moving boundary; transfers it to router WAN input and power."
+    }
+  },
+  "cable_design_status": {
+    "physical_routes_assigned": false,
+    "lengths_assigned": false,
+    "bend_radii_checked": false,
+    "strain_relief_designed": false,
+    "pinch_protection_checked": false,
+    "full_travel_test_performed": false,
+    "socket_coordinates": "UNKNOWN",
+    "wan_handoff_coordinate": "UNKNOWN",
+    "router_location": "UNASSIGNED",
+    "pc_location": "UNASSIGNED",
+    "ups_or_backup_power": false
+  },
+  "sources": [
+    {
+      "publisher": "TP-Link",
+      "title": "Archer AX55 Nordic specifications",
+      "url": "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/"
+    },
+    {
+      "publisher": "TP-Link",
+      "title": "Archer AX55 User Guide REV4.0",
+      "url": "https://static.tp-link.com/upload/manual/2023/202312/20231201/1910013469_Archer%20AX55_UG_REV4.0.0.pdf"
+    }
+  ],
+  "next_steps": [
+    "Verify H-01 mount and full-range mechanical envelope.",
+    "Identify a separate fixed router-only location and exact AX55 hardware revision.",
+    "Only after socket and network-handoff coordinates are known, design cable routes, lengths, bend radii and strain relief."
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "artifact_id": "VARIANT-C-OPEN-SERVICE-ZONE-02-NO-UPS",
+  "date": "2026-12-06",
+  "status": "CONCEPT_SCREENING_NO_UPS_SVC_A_SVC_B_NOT_SELECTED",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "geometry_changed": false,
+  "registries_changed": false,
+  "scope": {
+    "ups_included": false,
+    "ibp_included": false,
+    "protected_loads": [],
+    "router_in_project": true,
+    "pc_ethernet_required": true,
+    "pc_power": "ORDINARY_MAINS_ONLY",
+    "runtime_target_minutes": null
+  },
+  "geometry": {
+    "room_mm": [
+      3940,
+      3230
+    ],
+    "desk_id": "R90-700N",
+    "desk_top_mm": [
+      1400,
+      700
+    ],
+    "desk_polygon_bbox_mm": [
+      3240,
+      1630,
+      3940,
+      3030
+    ],
+    "chair_approach_bbox_mm": [
+      2340,
+      1630,
+      3240,
+      3030
+    ],
+    "kitchen_operating_strip_bbox_mm": [
+      1540,
+      600,
+      3940,
+      1500
+    ],
+    "balcony_door_swing_bbox_mm": [
+      2500,
+      2680,
+      3300,
+      3230
+    ],
+    "b_south_bbox_mm": [
+      3300,
+      3030,
+      3940,
+      3230
+    ],
+    "b_south_size_mm": [
+      640,
+      200
+    ],
+    "b_south_pc_fit": false,
+    "b_south_pc_shortfall_mm": 5
+  },
+  "devices": {
+    "pc": {
+      "model": "Lenovo LOQ Tower 26L 91DF0095MW",
+      "dimensions_mm_wdh": [
+        205,
+        404.5,
+        437.1
+      ],
+      "mass_kg_approx": 10.5,
+      "ethernet": "Gigabit Ethernet",
+      "source": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+    },
+    "router": {
+      "model": "TP-Link Archer AX55",
+      "body_dimensions_mm_wdh": [
+        261.1,
+        134.5,
+        41
+      ],
+      "body_only_plan_area_mm2": 35117.95,
+      "antenna_count": 4,
+      "antenna_orientation_for_horizontal_placement": "VERTICAL",
+      "mass_kg": "UNKNOWN_IN_PROJECT",
+      "power_adapter_output_v_a": [
+        12,
+        1.5
+      ],
+      "power_actual_ac_consumption_w": "UNKNOWN",
+      "hardware_revision": "UNKNOWN",
+      "sources": [
+        "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/",
+        "https://static.tp-link.com/upload/manual/2023/202312/20231201/1910013469_Archer%20AX55_UG_REV4.0.0.pdf"
+      ]
+    },
+    "sit_stand_frame": {
+      "model": "FlexiSpot E7-Pro-EUV3",
+      "frame_height_range_mm": [
+        635,
+        1285
+      ],
+      "full_travel_mm": 650,
+      "rated_lifting_load_kg": 180,
+      "off_centre_allowance": "UNKNOWN_NOT_ESTABLISHED",
+      "tabletop_thickness_mm": "UNKNOWN"
+    }
+  },
+  "scenarios": {
+    "SVC_A": {
+      "name": "Fixed PC and fixed router on one open service zone",
+      "fixed_components": [
+        "PC",
+        "router",
+        "ordinary_power_inputs",
+        "WAN_feed"
+      ],
+      "moving_components": [
+        "desk",
+        "monitor",
+        "monitor_arm",
+        "laptop",
+        "keyboard",
+        "mouse",
+        "peripherals"
+      ],
+      "pc_location": "UNASSIGNED_NO_CONFIRMED_FLOOR_FOOTPRINT",
+      "router_location": "UNASSIGNED",
+      "fixed_pc_ethernet": true,
+      "moving_boundary_connections": [
+        "DisplayPort_PC_to_monitor",
+        "USB_if_wired_peripherals",
+        "monitor_power_if_stationary_source"
+      ],
+      "known_moving_mass_kg_approx": 9.51,
+      "status": "CONCEPT_ONLY_LOCATION_NOT_FOUND"
+    },
+    "SVC_B": {
+      "name": "Moving PC on H-01, fixed router on separate open surface",
+      "fixed_components": [
+        "router",
+        "WAN_feed",
+        "router_ordinary_power"
+      ],
+      "moving_components": [
+        "desk",
+        "PC_H01",
+        "monitor",
+        "monitor_arm",
+        "laptop",
+        "keyboard",
+        "mouse",
+        "peripherals"
+      ],
+      "pc_body_plan_rect_mm": [
+        3540,
+        2225.5,
+        3745,
+        2630
+      ],
+      "pc_body_plan_size_mm": [
+        205,
+        404.5
+      ],
+      "body_only_plan_test": {
+        "inside_desk_polygon": true,
+        "overlap_chair_approach_mm2": 0,
+        "distance_to_chair_approach_mm": 300,
+        "overlap_kitchen_strip_mm2": 0,
+        "overlap_balcony_door_bbox_mm2": 0,
+        "overlap_b_south_mm2": 0
+      },
+      "moving_boundary_connections": [
+        "ordinary_mains_to_PC",
+        "Ethernet_router_LAN_to_PC",
+        "monitor_power_if_stationary_source"
+      ],
+      "local_moving_connections": [
+        "DisplayPort_PC_to_monitor",
+        "USB_if_peripherals_are_wired"
+      ],
+      "known_moving_mass_with_PC_kg_approx": 20.01,
+      "holder_reference": {
+        "model": "ROLINE 17.03.1127",
+        "mass_kg": 3.8035,
+        "role": "DIMENSION_AND_MASS_REFERENCE_ONLY_NOT_SELECTED",
+        "theoretical_partial_subtotal_kg": 23.8135,
+        "max_supported_pc_depth": "NOT_PUBLISHED_IN_SOURCE"
+      },
+      "mechanical_fit": "UNVERIFIED",
+      "knee_clearance": "UNVERIFIED",
+      "ventilation_clearance": "UNVERIFIED",
+      "frame_collision_check": "UNVERIFIED",
+      "status": "PLAN_ENVELOPE_CANDIDATE_NOT_MECHANICALLY_VERIFIED"
+    }
+  },
+  "router_placement": {
+    "valid_formats_from_tp_link_guidance": [
+      "horizontal_open_shelf_or_desktop",
+      "wall_mount_subject_to_exact_hardware_revision"
+    ],
+    "target_location": "UNASSIGNED",
+    "wall_substrate_and_capacity": "UNKNOWN",
+    "antenna_clearance": "NOT_DIMENSIONED_IN_PROJECT",
+    "wan_entry_coordinate": "UNKNOWN",
+    "ordinary_power_socket_coordinate": "UNKNOWN",
+    "old_ws_east_01_ups_shelf_dimensions": "HISTORICAL_DO_NOT_REUSE",
+    "wall_mount_hardware_revision_check_required": true
+  },
+  "comparison": {
+    "svc_a_selected": false,
+    "svc_b_selected": false,
+    "next_verification_priority": "SVC_B_H01_MECHANICAL_INTERFACE_AND_KNEE_CLEARANCE",
+    "why": "H-01 is the only existing body-only plan envelope for the selected PC; SVC-A has no confirmed separate PC footprint. This is prioritization for verification, not selection."
+  },
+  "next_steps": [
+    "Verify the H-01 mount, off-centre moment, frame member interference, knee/leg volume, floor clearance, ventilation and service access through full 650mm travel.",
+    "Evaluate an independent router-only open shelf/desktop or wall-mount point; do not reuse UPS+router shelf dimensions.",
+    "Identify the exact Archer AX55 hardware revision before using model-specific wall mounting dimensions.",
+    "Only after positions and socket/WAN entry coordinates are established, design cable paths, lengths, bend radii and strain relief."
+  ],
+  "sources": [
+    {
+      "publisher": "TP-Link",
+      "title": "Archer AX55 Nordic specifications",
+      "url": "https://www.tp-link.com/nordic/home-networking/wifi-router/archer-ax55/"
+    },
+    {
+      "publisher": "TP-Link",
+      "title": "Archer AX55 User Guide REV4.0 — positioning and installation",
+      "url": "https://static.tp-link.com/upload/manual/2023/202312/20231201/1910013469_Archer%20AX55_UG_REV4.0.0.pdf"
+    },
+    {
+      "publisher": "Lenovo",
+      "title": "LOQ Tower 26ADR10 PSREF",
+      "url": "https://psref.lenovo.com/syspool/Sys/PDF/LOQ/LOQ_Tower_26ADR10/LOQ_Tower_26ADR10_Spec.html"
+    }
+  ]
+}
