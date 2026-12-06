@@ -1,0 +1,278 @@
+{
+  "project": "GOSTINKA_20_2",
+  "model": "E-01",
+  "test_id": "VARIANT-C-CABLE-TOPOLOGY-01",
+  "date": "2026-12-06",
+  "status": "CONCEPT_CABLE_TOPOLOGY_ONLY",
+  "owner_approved": false,
+  "apartment_yaml_changed": false,
+  "requirement_or_decision_registry_changed": false,
+  "topology_scope": {
+    "room_layout_coordinates_used": false,
+    "physical_cable_routes_assigned": false,
+    "cable_lengths_assigned": false,
+    "bend_radii_assigned": false,
+    "dynamic_loop_geometry_calculated": false,
+    "desk_travel_430mm_is_assumption_only": true
+  },
+  "common_requirements": {
+    "workstation_open_access": true,
+    "ups_protected_loads": [
+      "system_unit",
+      "router"
+    ],
+    "monitor_on_ups": "NOT_DECIDED",
+    "stationary_pc_ethernet": true,
+    "laptop_mobile_wifi": true,
+    "fixed_shelf_location": "UNASSIGNED",
+    "socket_coordinates": "UNKNOWN",
+    "ethernet_entry_coordinate": "UNKNOWN",
+    "network_topology_or_extra_ont_switch": "NOT_SPECIFIED"
+  },
+  "scenarios": [
+    {
+      "id": "SVC-A_FIXED_PC",
+      "fixed_assembly": [
+        "open_service_shelf",
+        "pc",
+        "ups",
+        "router",
+        "fixed_power_and_network_inputs"
+      ],
+      "moving_assembly": [
+        "height_adjustable_desktop",
+        "monitor",
+        "laptop",
+        "keyboard",
+        "mouse",
+        "desktop_peripherals"
+      ],
+      "fixed_connections": [
+        {
+          "id": "A-PWR-UPS",
+          "from": "fixed_mains_point",
+          "to": "UPS_input",
+          "media": "mains_power",
+          "state": "FIXED_IF_SUPPLY_POINT_IS_STATIONARY"
+        },
+        {
+          "id": "A-PWR-PC",
+          "from": "UPS_output",
+          "to": "stationary_PC",
+          "media": "protected_mains_power",
+          "state": "FIXED"
+        },
+        {
+          "id": "A-PWR-ROUTER",
+          "from": "UPS_output",
+          "to": "stationary_router",
+          "media": "protected_mains_power",
+          "state": "FIXED"
+        },
+        {
+          "id": "A-WAN",
+          "from": "external_network_handoff",
+          "to": "router_WAN",
+          "media": "Ethernet_or_provider_handoff",
+          "state": "FIXED_AFTER_HANDOFF_LOCATION_IS_KNOWN"
+        },
+        {
+          "id": "A-LAN",
+          "from": "router_LAN",
+          "to": "stationary_PC",
+          "media": "Ethernet",
+          "state": "FIXED"
+        }
+      ],
+      "boundary_crossing_connections": [
+        {
+          "id": "A-VIDEO",
+          "from": "stationary_PC",
+          "to": "moving_monitor",
+          "media": "display_signal",
+          "needs_flexible_section": true,
+          "condition": "Required for the PC-to-monitor link in this arrangement."
+        },
+        {
+          "id": "A-USB",
+          "from": "stationary_PC",
+          "to": "wired_desk_peripherals",
+          "media": "USB_or_peripheral_cable",
+          "needs_flexible_section": true,
+          "condition": "Only if desk peripherals are wired to the stationary PC."
+        },
+        {
+          "id": "A-MONITOR-PWR",
+          "from": "stationary_power_source_or_UPS",
+          "to": "moving_monitor",
+          "media": "mains_power",
+          "needs_flexible_section": true,
+          "condition": "If monitor power comes from a stationary outlet or stationary UPS; UPS inclusion remains undecided."
+        }
+      ],
+      "local_or_wireless_connections": [
+        {
+          "id": "A-LAPTOP-WIFI",
+          "from": "laptop",
+          "to": "router",
+          "media": "Wi-Fi",
+          "crosses_moving_boundary": false,
+          "state": "WIRELESS_ASSUMPTION_FROM_OWNER_REQUIREMENT"
+        }
+      ],
+      "cable_topology_advantage": "UPS power and PC Ethernet remain fixed; video and possibly wired USB move across the desk boundary.",
+      "unresolved": [
+        "fixed shelf location",
+        "cable transition point",
+        "cable types and lengths",
+        "bend radius and strain relief",
+        "monitor power source",
+        "actual peripheral connectivity"
+      ]
+    },
+    {
+      "id": "SVC-B_MOVING_PC",
+      "fixed_assembly": [
+        "fixed_open_UPS_router_shelf",
+        "UPS",
+        "router",
+        "fixed_power_and_network_inputs"
+      ],
+      "moving_assembly": [
+        "height_adjustable_desktop",
+        "PC_on_open_side_holder",
+        "monitor",
+        "laptop",
+        "keyboard",
+        "mouse",
+        "desktop_peripherals"
+      ],
+      "required_mount_condition": "PC holder must attach to the same moving assembly as the desktop and monitor; frame compatibility is unverified.",
+      "fixed_connections": [
+        {
+          "id": "B-PWR-UPS",
+          "from": "fixed_mains_point",
+          "to": "UPS_input",
+          "media": "mains_power",
+          "state": "FIXED_IF_SUPPLY_POINT_IS_STATIONARY"
+        },
+        {
+          "id": "B-PWR-ROUTER",
+          "from": "UPS_output",
+          "to": "stationary_router",
+          "media": "protected_mains_power",
+          "state": "FIXED"
+        },
+        {
+          "id": "B-WAN",
+          "from": "external_network_handoff",
+          "to": "router_WAN",
+          "media": "Ethernet_or_provider_handoff",
+          "state": "FIXED_AFTER_HANDOFF_LOCATION_IS_KNOWN"
+        }
+      ],
+      "boundary_crossing_connections": [
+        {
+          "id": "B-PWR-PC",
+          "from": "UPS_output",
+          "to": "moving_PC",
+          "media": "protected_mains_power",
+          "needs_flexible_section": true,
+          "condition": "UPS remains stationary while PC moves with the desk."
+        },
+        {
+          "id": "B-LAN-PC",
+          "from": "router_LAN",
+          "to": "moving_PC",
+          "media": "Ethernet",
+          "needs_flexible_section": true,
+          "condition": "Router remains stationary while PC moves with the desk."
+        },
+        {
+          "id": "B-MONITOR-PWR",
+          "from": "stationary_power_source_or_UPS",
+          "to": "moving_monitor",
+          "media": "mains_power",
+          "needs_flexible_section": true,
+          "condition": "If monitor power comes from a stationary outlet or stationary UPS; UPS inclusion remains undecided."
+        }
+      ],
+      "local_or_wireless_connections": [
+        {
+          "id": "B-VIDEO",
+          "from": "moving_PC",
+          "to": "moving_monitor",
+          "media": "display_signal",
+          "crosses_moving_boundary": false,
+          "state": "LOCAL_TO_COMMON_MOVING_ASSEMBLY"
+        },
+        {
+          "id": "B-USB",
+          "from": "moving_PC",
+          "to": "wired_desk_peripherals",
+          "media": "USB_or_peripheral_cable",
+          "crosses_moving_boundary": false,
+          "state": "LOCAL_TO_COMMON_MOVING_ASSEMBLY_IF_WIRED"
+        },
+        {
+          "id": "B-LAPTOP-WIFI",
+          "from": "laptop",
+          "to": "router",
+          "media": "Wi-Fi",
+          "crosses_moving_boundary": false,
+          "state": "WIRELESS_ASSUMPTION_FROM_OWNER_REQUIREMENT"
+        }
+      ],
+      "cable_topology_advantage": "PC-to-monitor video and local peripheral cables travel within one moving assembly; power and Ethernet cross from stationary services to the moving PC.",
+      "unresolved": [
+        "fixed UPS/router shelf location",
+        "PC holder attachment to selected frame",
+        "cable transition point",
+        "cable types and lengths",
+        "bend radius and strain relief",
+        "monitor power source",
+        "moving load and vertical/knee clearances"
+      ]
+    }
+  ],
+  "comparative_logic": {
+    "SVC_A": {
+      "moving_boundary_cables": [
+        "display_signal_PC_to_monitor",
+        "USB_if_peripherals_are_wired",
+        "monitor_power_if_source_is_stationary"
+      ],
+      "fixed_pc_ethernet": true,
+      "fixed_pc_power_from_UPS": true
+    },
+    "SVC_B": {
+      "moving_boundary_cables": [
+        "protected_power_UPS_to_PC",
+        "Ethernet_router_to_PC",
+        "monitor_power_if_source_is_stationary"
+      ],
+      "video_and_local_USB_move_together": true,
+      "moving_pc_load_added_to_frame": true
+    }
+  },
+  "checks_required_before_routing": [
+    "Identify actual socket and network handoff coordinates.",
+    "Select PC, monitor, router, UPS and sit-stand frame models.",
+    "Confirm which components are fixed and which are attached to the same moving assembly.",
+    "Check cable manufacturer bend radius, connector clearance and minimum lengths.",
+    "Check strain relief, pinch protection and clearance from frame feet, crossbar and moving columns through the full travel.",
+    "Keep all cable paths outside chair/leg access and door/kitchen zones."
+  ],
+  "outcome": {
+    "SVC_A_selected": false,
+    "SVC_B_selected": false,
+    "cable_routes_verified": false,
+    "cable_lengths_calculated": false,
+    "cable_bend_radii_checked": false,
+    "monitor_on_UPS_decided": false,
+    "fixed_shelf_location_assigned": false,
+    "owner_decision_added": false,
+    "apartment_yaml_changed": false,
+    "registries_changed": false
+  }
+}
