@@ -144,7 +144,7 @@
     "sport": "Sports zone is not considered available during guest-night mode.",
     "storage": "Mattress is assumed deflated and stored inside during daytime; storage location and volume not yet assigned."
   },
-  "conclusion": "The owner identifies Hovden Arctic 140 as the preferred dimensional reference for further layout coordination, primarily because of its compact folded footprint (1400x770 mm). Its sleeping surface is 1400x2000 mm and unfolded depth is 2100 mm. This is not purchase or installation approval and no FIT/PASS is assigned. Existing searches show no simultaneous night placement with a real double airbed while L-02 remains fixed. CON-G20-003 remains open.",
+  "conclusion": "The owner updated the guest requirement on 2026-12-06: one single inflatable mattress for one guest is sufficient if a double mattress does not fit; it is stored deflated. Hovden Arctic 140 remains the sole primary sofa-bed planning reference. With the daytime anchor opened to [0,1330,2100,2730], the standard single Bestway 1850x760 mm has no placement on a 10 mm grid while preserving the kitchen body, L-02 desk body and door bounding boxes, even when the kitchen operating strip and sports pad may be occupied. A very narrow 1880x580x40 mm camping mat can only be placed in the kitchen working strip and overlaps the front access envelopes for the refrigerator and hob. A permissive search that allowed the sofa to move still found no pair with all three appliance-front envelopes clear. CON-G20-003 remains open; no purchase, installation or FIT/PASS is approved.",
   "workstation_configuration": {
     "sleep_test_desk_rect_local_mm": [
       0,
@@ -1025,11 +1025,11 @@
       "unfolded_depth": 2100
     },
     "next_scope": [
-      "Keep Hovden Arctic 140 as the single working sofa-bed reference.",
-      "Use [0,1330,770,2730] mm only as the preferred daytime coordination hypothesis along the west wall; it is not an owner-approved exact placement.",
-      "Use the 1400x2000 mm sleeping surface and 2100 mm unfolded depth only for guest-night coordination.",
-      "Do not repeat the fixed-L-02 night-pair search unless a defined input or owner constraint changes; the previous 10 mm search found no pair with a confirmed double mattress.",
-      "Do not continue broad sofa-market comparison or deep mechanism/material research."
+      "Keep Hovden Arctic 140 as the single primary sofa-bed reference.",
+      "Guest requirement is now one single inflatable mattress for one guest, stored deflated, per DEC-G20-GUEST-002.",
+      "Do not treat the standard 1850x760 mm single airbed as fitting at the current open Arctic anchor; the 10 mm grid found no position.",
+      "Do not treat the narrow 1880x580x40 mm camping mat as a confirmed solution: it overlaps the refrigerator and hob access-front test envelopes.",
+      "CON-G20-003 remains open. Any further search requires a change to a fixed layout assumption or acceptance of a specific temporary access compromise."
     ],
     "purchase_approved": false,
     "installation_approved": false,
@@ -1366,6 +1366,245 @@
       "This test does not change owner requirements, layout geometry or purchase/install/FIT/PASS status."
     ],
     "owner_approved": false,
+    "source_model_changed": false,
+    "purchase_approved": false,
+    "installation_approved": false,
+    "fit_pass_assigned": false
+  },
+  "single_guest_mattress_screen": {
+    "date": "2026-12-06",
+    "owner_scope_update": {
+      "guest_capacity": 1,
+      "mattress_type": "single inflatable mattress",
+      "storage": "deflated inside apartment",
+      "previous_double_guest_capacity_required": false,
+      "current_decision_id": "DEC-G20-GUEST-002",
+      "superseded_decision_id": "DEC-G20-GUEST-001"
+    },
+    "manufacturer_size_references": {
+      "standard_single_airbed": {
+        "manufacturer": "Bestway",
+        "model": "Single Air Mattress 67000_26",
+        "inflated_envelope_mm": [
+          1850,
+          760,
+          220
+        ],
+        "capacity_persons": 1,
+        "max_load_kg": 150,
+        "official_url": "https://www.bestwaystore.de/en/single-air-mattress-185-x-76-x-22-cm/67000-26",
+        "role": "primary standard single airbed screening envelope"
+      },
+      "narrow_camping_mat": {
+        "manufacturer": "Badger Outdoor",
+        "model": "1-Person Mattress BO-ITSP1-OLV",
+        "inflated_envelope_mm": [
+          1880,
+          580,
+          40
+        ],
+        "capacity_persons": 1,
+        "max_load_kg": 100,
+        "packed_envelope_mm": [
+          300,
+          100
+        ],
+        "official_url": "https://badger-outdoor.com/product/1-person-mattress-188-x-58-cm-olive-en/",
+        "role": "narrow camping-mat lower-bound diagnostic; not equivalent to a 220 mm airbed"
+      }
+    },
+    "fixed_arctic_open_envelope_local_mm": [
+      0,
+      1330,
+      2100,
+      2730
+    ],
+    "fixed_folded_day_anchor_local_mm": [
+      0,
+      1330,
+      770,
+      2730
+    ],
+    "hard_obstacles": [
+      {
+        "id": "kitchen_body",
+        "rect_local_mm": [
+          1540,
+          0,
+          3940,
+          600
+        ]
+      },
+      {
+        "id": "L02_desk_body",
+        "rect_local_mm": [
+          2540,
+          1630,
+          3940,
+          2330
+        ]
+      },
+      {
+        "id": "D_ROOM_bbox",
+        "rect_local_mm": [
+          350,
+          0,
+          1250,
+          830
+        ]
+      },
+      {
+        "id": "D_BALCONY_bbox",
+        "rect_local_mm": [
+          2500,
+          2680,
+          3300,
+          3230
+        ]
+      }
+    ],
+    "soft_zones_allowed_to_overlap": [
+      {
+        "id": "kitchen_operating_strip",
+        "rect_local_mm": [
+          1540,
+          600,
+          3940,
+          1500
+        ],
+        "area_m2": 2.16
+      },
+      {
+        "id": "exercise_pad",
+        "rect_local_mm": [
+          1490,
+          1500,
+          2290,
+          3000
+        ]
+      }
+    ],
+    "fixed_anchor_search": {
+      "grid_step_mm": 10,
+      "standard_single_bestway": {
+        "mattress_orientations_mm": [
+          [
+            1850,
+            760
+          ],
+          [
+            760,
+            1850
+          ]
+        ],
+        "candidate_positions": 0,
+        "result": "NO_PLACEMENT_FOUND"
+      },
+      "narrow_badger_camping_mat": {
+        "mattress_orientations_mm": [
+          [
+            1880,
+            580
+          ],
+          [
+            580,
+            1880
+          ]
+        ],
+        "candidate_positions_long_x": 1312,
+        "candidate_positions_long_y": 0,
+        "diagnostic_rect_local_mm": [
+          1300,
+          600,
+          3180,
+          1180
+        ],
+        "bed_to_bed_clearance_mm": 150,
+        "D_ROOM_bbox_clearance_mm": 50,
+        "kitchen_front_overlaps_m2": {
+          "refrigerator": 0.348,
+          "prep_storage": 0.348,
+          "induction_hob": 0.2552,
+          "sink": 0
+        },
+        "kitchen_front_overlap_percent": {
+          "refrigerator": 64.44,
+          "prep_storage": 64.44,
+          "induction_hob": 47.26,
+          "sink": 0
+        },
+        "kitchen_strip_overlap_m2": 0.9512,
+        "kitchen_strip_overlap_percent": 44.04,
+        "overlaps_kitchen_body_m2": 0,
+        "overlaps_L02_desk_body_m2": 0,
+        "result": "KITCHEN_FRONT_ACCESS_NOT_VERIFIED",
+        "note": "The only compact pad positions are in the kitchen operating strip; this example overlaps most of the nominal refrigerator and a substantial part of the hob front."
+      }
+    },
+    "permissive_sofa_reposition_search": {
+      "grid_step_mm": 10,
+      "sofa_orientations_mm": [
+        [
+          2100,
+          1400
+        ],
+        [
+          1400,
+          2100
+        ]
+      ],
+      "standard_single_orientations_mm": [
+        [
+          1850,
+          760
+        ],
+        [
+          760,
+          1850
+        ]
+      ],
+      "obstacles": [
+        "kitchen_body",
+        "L02_desk_body",
+        "D_ROOM_bbox",
+        "D_BALCONY_bbox"
+      ],
+      "full_clear_access_to_all_three_fronts": false,
+      "fronts_test_rects_local_mm": {
+        "refrigerator": [
+          1540,
+          600,
+          2140,
+          1500
+        ],
+        "prep_storage": [
+          2140,
+          600,
+          2740,
+          1500
+        ],
+        "induction_hob": [
+          2740,
+          600,
+          3340,
+          1500
+        ],
+        "sink": [
+          3340,
+          600,
+          3940,
+          1500
+        ]
+      },
+      "note": "No non-overlapping pair found with all refrigerator, induction-hob and sink front test rectangles completely clear. This is a geometric envelope test, not a model-specific appliance-door swing check."
+    },
+    "fixed_primary_bed_effects": {
+      "L02_chair_approach_overlap_m2": 0.322,
+      "exercise_pad_overlap_m2": 0.7503,
+      "L02_desk_body_overlap_m2": 0
+    },
+    "status": "OWNER_ACCEPTS_SINGLE_GUEST_MATTRESS; PLACEMENT_UNRESOLVED",
+    "owner_approved_exact_position": false,
     "source_model_changed": false,
     "purchase_approved": false,
     "installation_approved": false,
