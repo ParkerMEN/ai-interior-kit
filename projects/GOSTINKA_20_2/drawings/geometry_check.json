@@ -146,5 +146,8 @@
     "dxf": "АР-01_E01_CONCEPT.dxf",
     "pdf_pages": 1,
     "dxf_units": "mm"
-  }
+  },
+  "config_sha256_scope": "SHA-256 references the full 16,098-byte canonical apartment.yaml stored in the local complete snapshot for this session. The concise GitHub copy has the same E-01 geometry inputs but is not byte-identical.",
+  "github_apartment_yaml_blob": "bce68a31f3d9979e8d90c8126f8555ef453b1b87",
+  "qa_provenance": "Geometry was independently checked and the PDF/DXF regenerated from the full local YAML and builder on 2026-12-06. The GitHub YAML copy is structurally aligned but has a distinct source hash."
 }
