@@ -4,10 +4,10 @@
   "status": "CONCEPT_ONLY",
   "generated_on": "2026-12-06",
   "notes": [
-    "GitHub stores the current working text set and an SVG concept drawing. PDF/DXF are reproducible via the committed script but the binaries are not committed.",
-    "The complete local snapshot contains the exact PDF, DXF, preview, original WebP plan, Excel workbook and historical artifacts. It was verified as a valid ZIP in this session.",
-    "The local full apartment.yaml and build script are slightly larger revisions than the concise YAML and script versions currently present in Git. Their room, balcony, opening and assumption geometry was checked for semantic agreement; SHA-256 values are listed separately.",
-    "Final local rebuild and archive integrity test completed 2026-12-06: ZIP 613,111 bytes, 26 members, clean test, all 25 manifest entries match SHA-256 and byte count. PDF/DXF/XLSX/WebP remain local snapshot-only."
+    "The canonical full apartment.yaml and its SHA-256 match the model used for the final local E-01 geometry checks.",
+    "The committed build_e01_concept.py is byte-identical to the local builder; the full technical card in the local snapshot is a fuller revision than the concise tracked copy.",
+    "PDF/DXF binaries and the source WebP/workbook are listed under local_snapshot_only_files; the 2D PDF/DXF can be regenerated from the committed YAML and script.",
+    "The complete local snapshot was verified as a clean ZIP with all manifest hashes matching. It has not been committed as a binary ZIP."
   ],
   "github_files": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "bce68a31f3d9979e8d90c8126f8555ef453b1b87"
+      "git_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f"
     },
     {
       "path": "Техническая_карточка_E-01.md",
@@ -36,7 +36,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "7e343ffdb1d48d8ee9bb0a462f61bbefe5d7c7c3"
+      "git_blob": "0967569598cde8cfa3913bda67583c0c04b88c02"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
@@ -60,11 +60,6 @@
     }
   ],
   "local_snapshot_only_files": [
-    {
-      "path": "apartment.yaml (full 16,098-byte local revision)",
-      "bytes": 16098,
-      "sha256": "f8f53375cf34837bed857c8e5e049c5a8e8c6c6cbca83284522822ce19700906"
-    },
     {
       "path": "scripts/build_e01_concept.py (full 20,121-byte local revision)",
       "bytes": 20121,
@@ -144,11 +139,6 @@
       "path": "archive/GOSTINKA_20_2_E01_COMPLETE_SNAPSHOT.zip",
       "bytes": 613111,
       "sha256": "ec54abe3ffd04851b38607cd749863c5132043b4dc89cc2e21728c5d33441176"
-    },
-    {
-      "path": "apartment.yaml (full canonical local revision)",
-      "bytes": 16263,
-      "sha256": "5549a9f61a0d7ae052e8cc6d0959c8b0b28817b78274da5821696d058a223710"
     },
     {
       "path": "QA_REPORT.md (full canonical local report)",

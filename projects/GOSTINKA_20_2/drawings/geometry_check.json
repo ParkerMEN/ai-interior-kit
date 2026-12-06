@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "f8f53375cf34837bed857c8e5e049c5a8e8c6c6cbca83284522822ce19700906",
+  "config_sha256": "5549a9f61a0d7ae052e8cc6d0959c8b0b28817b78274da5821696d058a223710",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,7 +147,16 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 references the full 16,098-byte canonical apartment.yaml stored in the local complete snapshot for this session. The concise GitHub copy has the same E-01 geometry inputs but is not byte-identical.",
-  "github_apartment_yaml_blob": "bce68a31f3d9979e8d90c8126f8555ef453b1b87",
-  "qa_provenance": "Geometry was independently checked and the PDF/DXF regenerated from the full local YAML and builder on 2026-12-06. The GitHub YAML copy is structurally aligned but has a distinct source hash."
+  "config_sha256_scope": "SHA-256 of the current canonical apartment.yaml committed in this repository.",
+  "github_apartment_yaml_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f",
+  "qa_provenance": "Geometry was independently checked and the PDF/DXF regenerated from the full local YAML and builder on 2026-12-06. The GitHub YAML copy is structurally aligned but has a distinct source hash.",
+  "artifact_availability": {
+    "pdf_committed_to_git": false,
+    "dxf_committed_to_git": false,
+    "png_preview_committed_to_git": false,
+    "source_webp_committed_to_git": false,
+    "workbook_committed_to_git": false,
+    "pdf_dxf_regeneration_script_committed": true,
+    "note": "PDF, DXF, PNG, source WebP and workbook are in the complete local snapshot linked in this chat; the binary files are not in the repository tree."
+  }
 }
