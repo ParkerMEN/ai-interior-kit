@@ -182,18 +182,56 @@ projection:
     bottom_edge_z_mm: 457.5
     top_edge_z_mm: 1582.5
     horizontal_axis: "owner_Y"
-    center_owner_y_mm: 3325
-    horizontal_bounds_owner_y_mm: [2325, 4325]
-    side_margins_on_3230_mm_wall: 615
-    candidate_wall_owner_x_mm: [0, 3940]
+    center_owner_y_mm: 2850
+    horizontal_bounds_owner_y_mm: [1850, 3850]
+    end_clearance_to_entry_partition_mm: 140
+    end_clearance_to_balcony_wall_mm: 1090
+    candidate_screen_wall_owner_x_mm: 0
     selected_wall_owner_x_mm: null
-    screen_plane_xy_mm: null
     viewing_distance_scenarios:
       - {distance_mm: 2800, horizontal_angle_deg: 39.3}
       - {distance_mm: 3000, horizontal_angle_deg: 36.9}
+      - {distance_mm: 3100, horizontal_angle_deg: 35.8}
       - {distance_mm: 3200, horizontal_angle_deg: 34.7}
     distance_for_36deg_mm: 3078
-    note: "Кандидатный прямоугольник 2000×1125 мм (16:9), центр Z=1020 мм; рассчитан как планировочный резерв. Y=3325 мм — середина студии по диапазону Y=1710…4940 мм; границы изображения Y=2325…4325 мм дают поля по 615 мм на обеих длинных боковых стенах. X=0 и X=3940 мм — два кандидата плоскости экрана; выбор зависит от будущего расположения дивана. Угол обзора рассчитан по theta=2*atan(width/(2*distance)); расстояния 2800/3000/3200 мм — сценарии чувствительности, не установленное расстояние до дивана. THX 36° — рекомендация для самого удалённого места в аудитории, используется здесь только как ориентир, не как квартирная норма."
+    note: "Кандидатный прямоугольник 2000×1125 мм (16:9), центр Z=1020 мм; после предварительного размещения открытого спального места центр по owner Y смещён к 2850 мм, границы Y=1850…3850 мм. Это оставляет 140 мм до границы комнаты со стороны входной перегородки и 1090 мм до стены оконно-балконного блока. Экранная плоскость-кандидат X=0 мм; окончательный выбор не утверждён владельцем и зависит от полной планировки."
+  sofa_bed:
+    requirement_ref: "REQ-G20-SLEEP-001"
+    required_sleeping_surface_mm: [1400, 2000]
+    footprint_orientation: "1400 мм по X, 2000 мм по Y"
+    opened_sleeping_surface_bounds_owner_mm:
+      x: [2540, 3940]
+      y: [1850, 3850]
+    footprint_status: "PLANNING RESERVATION ONLY / NOT SOFA BODY DIMENSIONS"
+    seated_eye_reference_owner_mm: {x: 3100, y: 2850}
+    eye_point_status: "PRELIMINARY GEOMETRIC REFERENCE / NOT MEASURED"
+    viewing_distance_to_candidate_screen_mm: 3100
+    horizontal_view_angle_deg: 35.8
+    note: "Внешний габарит сложенного дивана, высота сиденья, глубина посадки и точное положение глаз неизвестны. Прямоугольник 1400×2000 мм — только подтверждённая требуемая площадь спального места в разложенном состоянии, ориентированная для проверки планировки. Точка глаз (3100,2850) — самостоятельный предварительный ориентир для угла обзора, не положение корпуса дивана."
+  layout_comparison:
+    preferred_candidate:
+      id: "SCREEN_X0_SOFA_X3940"
+      screen_wall_owner_x_mm: 0
+      sofa_open_sleeping_surface_bounds_owner_mm:
+        x: [2540, 3940]
+        y: [1850, 3850]
+      room_entry_door_swing_overlap: false
+      balcony_door_swing_overlap: false
+      clearance_to_balcony_door_swing_envelope_mm: 290
+      status: "PREFERRED FOR NEXT LAYOUT CHECK / NOT OWNER APPROVED"
+    mirrored_candidate:
+      id: "SCREEN_X3940_SOFA_X0"
+      screen_wall_owner_x_mm: 3940
+      sofa_open_sleeping_surface_bounds_owner_mm:
+        x: [0, 1400]
+        y: [1850, 3850]
+      room_entry_door_swing_overlap: true
+      conflicting_opening: "D-ROOM"
+      status: "NOT PREFERRED AT THIS Y POSITION; RELOCATION MAY REMOVE CONFLICT"
+      note: "При зеркальном размещении прямоугольник спального места пересекает сектор открывания двери D-ROOM. Вариант не объявляется невозможным: его можно проверить после смещения дивана и переноса центра изображения."
+    door_swing_reference_bounds_owner_mm:
+      D-ROOM: {x: [350, 1250], y: [1710, 2610]}
+      D-BALCONY: {x: [2500, 3300], y: [4140, 4940]}
   projector:
     mounting_candidate: "ceiling-mounted"
     ceiling_reference_z_mm: 2700
@@ -202,15 +240,16 @@ projection:
     optical_lens_center_z_mm: null
     lens_center_drop_below_ceiling_mm: null
     model_selected: false
-    horizontal_axis_owner_y_mm: 3325
+    projection_axis_owner_y_mm: 2850
     projector_owner_x_mm: null
-    note: "Z=2700 мм — только отметка потолочной плоскости/резервной точки крепления. Линию проекции предварительно совместить с центром изображения Y=3325 мм. Координата X и оптического центра не задаётся до выбора плоскости экрана, расстояния проекции, корпуса и кронштейна."
+    note: "Для предпочтительного сценария ось проекции проходит вдоль X при owner Y=2850 мм, перпендикулярно плоскости экрана X=0. Координата X проектора, расстояние до экрана и высота центра линзы не задаются до выбора проекторной оптики и уточнения конструкции потолка."
   unresolved:
-    - "Выбрать одну из боковых плоскостей экрана X=0 или X=3940 мм после размещения дивана; это координаты концептуальных внутренних граней, конструкция стены не подтверждена."
-    - "Проверить реальное расстояние от глаз сидящего зрителя до изображения и скорректировать ширину по фактической посадке."
-    - "Тип поверхности/полотна, материал, способ сворачивания или стационарного монтажа не выбраны."
-    - "Throw distance, lens offset и диапазон lens shift не определяются без модели проектора."
-    - "Крепёж к наружной стене не проектировать: её материал и несущая способность не подтверждены."
+    - "Проверить внешний габарит сложенного дивана, посадочную глубину, высоту сиденья и положение глаз; они не заданы в REQ-G20-SLEEP-001."
+    - "Проверить проход к балконной двери и доступ к ней при сложенном и разложенном диване."
+    - "Проверить совместимость выбранной экранной стены с рабочим местом, хранением и спортивной зоной."
+    - "Выбрать тип поверхности/полотна, материал и способ установки."
+    - "Проверить X проектора, throw distance, lens offset и диапазон lens shift после выбора модели."
+    - "Не назначать крепёж к наружной стене или потолку без подтверждения конструкции; толщина наружных стен 500 мм остаётся UNVERIFIED / ASSUMPTION."
 
 # Допущения намеренно хранятся отдельно от существующей геометрии.
 assumptions:

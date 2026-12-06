@@ -12,7 +12,9 @@
     "A PowerShell one-time importer is committed for Windows. It validates the complete ZIP against project_manifest.json, extracts into the project directory and stages the files; user reviews and commits/pushes manually. The script was code-reviewed but not executed in a Windows PowerShell runtime here.",
     "Preliminary projection coordination is stored in the tracked apartment.yaml and technical card: image center Z=1020 mm is proposed/adjustable; ceiling reference Z=2700 mm is a declared concept parameter; projector lens-center Z remains unresolved until model and mount geometry are selected.",
     "The tracked apartment.yaml and technical card now include a candidate 16:9 projection rectangle 2000×1125 mm (about 90.3 in), Z edges 457.5–1582.5 mm, and owner-Y bounds 2325–4325 mm centered at Y=3325 mm on one of two long side-wall candidates X=0 or X=3940 mm. Neither wall nor sofa position is selected; projector lens coordinates remain unresolved.",
-    "The verified complete local snapshot remains unchanged and predates the AV projection-coordinate additions. Do not treat its archived YAML or technical-card files as containing the candidate projection rectangle."
+    "The verified complete local snapshot remains unchanged and predates the AV projection-coordinate additions. Do not treat its archived YAML or technical-card files as containing the candidate projection rectangle.",
+    "The latest AV layout candidate places the screen plane at owner X=0, Y=1850–3850 mm and reserves the required 1400×2000 mm open sofa-bed sleeping surface at X=2540–3940, Y=1850–3850 mm. A separate preliminary seated-eye reference at (3100,2850) gives D=3100 mm and 35.8° horizontal angle. Mirrored sofa placement at the same Y conflicts with the D-ROOM opening zone. This is a layout-check candidate, not an owner-approved plan; folded sofa body dimensions and other room functions remain unresolved.",
+    "Added drawings/AV-01_PROJECTION_COORDINATION.svg. The local verified snapshot ZIP remains unchanged and does not contain any of the later AV coordination updates."
   ],
   "github_files": [
     {
@@ -21,19 +23,19 @@
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "95c54be404c3b6dc515af2e49b99cbc348387de4"
+      "git_blob": "579e45bd54e3f256bf75cb52fff26517280cad3c"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "a70caf54a42bdf8414ffb039887143ca9392a4dd"
+      "git_blob": "f83d84e41ed1d4116d3ef6235fb71f9f24cccfe0"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "7fb3c50b74c5b646e436ad2e8f19457b029880d5"
+      "git_blob": "d46a8d84f6574e7739529a010c2858e5bf354508"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "11f4ec39b8491cb562d1c1ff6bbee6a885947ae8"
+      "git_blob": "f497c4ec35c763106dcdb797ba11643013299eab"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -67,6 +69,10 @@
       "path": "scripts/IMPORT_COMPLETE_SNAPSHOT.ps1",
       "git_blob": "406c73327305cbdefb28ddf454ce6d1ca61fd0d6",
       "role": "Windows one-time importer; verifies snapshot manifest hashes, extracts, stages files; no automatic commit/push"
+    },
+    {
+      "path": "drawings/AV-01_PROJECTION_COORDINATION.svg",
+      "git_blob": "1929b125b2dcedaff799ec6a48b85ec379bd8b14"
     }
   ],
   "local_snapshot_only_files": [
