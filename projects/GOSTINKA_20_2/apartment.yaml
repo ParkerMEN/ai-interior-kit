@@ -648,7 +648,8 @@ planning_reservations:
         refrigerator_column:
           module: "600-WIDE TALL APPLIANCE CABINET"
           bounds_owner_mm: {x: [1540, 2140], y: [1710, 2310]}
-          nominal_depth_mm: 600
+          cabinet_depth_reference_mm: 555
+          overall_appliance_reservation_depth_mm: 600
         sink_base:
           module: "600-WIDE BASE CABINET"
           bounds_owner_mm: {x: [2140, 2740], y: [1710, 2165]}
@@ -676,7 +677,7 @@ planning_reservations:
       basis: "Entry opening ends at owner X=1250; the continuous studio-side wall continues to X=3940."
     wet_connection_status: "NEAR BATHROOM IN PLAN; ACTUAL RISERS, DRAINS, VENTILATION AND ALLOWED CONNECTION ROUTES ARE UNKNOWN"
     source_url: "https://www.sachsenkuechen.de/en/planung-service/rastersystem/"
-    note: "A 2400-mm row fits the candidate continuous wall segment. A 600-mm-deep tall refrigerator section is combined with 455-mm-deep base units so the sofa can start immediately below the shallow part of the row. This is a representative standard-module layout from one manufacturer grid, not a universal standard or selected product. Appliance countertop capacity and wet connections remain unverified."
+    note: "A 2400-mm row fits the candidate continuous wall segment. The refrigerator uses a 600-mm overall appliance reservation with a 555-mm tall-cabinet carcass reference; the three base units use the manufacturer's 455-mm depth option. This is a representative module grid, not a universal standard or selected product. Appliance countertop capacity and wet connections remain unverified."
   coordinated_layout_candidate_01:
     id: "K1_STANDARD_KITCHEN_DESK_SOFA_MATTRESS"
     status: "GEOMETRIC CANDIDATE / NOT OWNER APPROVED / OVERALL DOOR AND PROJECTION CHECK STILL REQUIRED"
@@ -684,6 +685,8 @@ planning_reservations:
     kitchen_modules:
       run_length_mm: 2400
       fridge_column_bounds_owner_mm: {x: [1540, 2140], y: [1710, 2310]}
+      fridge_cabinet_depth_reference_mm: 555
+      fridge_appliance_overall_reservation_depth_mm: 600
       sink_base_bounds_owner_mm: {x: [2140, 2740], y: [1710, 2165]}
       hob_base_bounds_owner_mm: {x: [2740, 3340], y: [1710, 2165]}
       prep_base_bounds_owner_mm: {x: [3340, 3940], y: [1710, 2165]}
