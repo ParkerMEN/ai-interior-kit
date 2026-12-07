@@ -788,7 +788,7 @@ planning_reservations:
     note: "Concept-level footprint packing test only. The main rectangular envelopes can be placed without overlap, and a K1-specific bent 600-mm route candidate remains available when the desk is idle; the owner permits crossing the guest mattress. However, the kitchen work aisle is blocked by the sofa and desk, so K1 is not a usable kitchen layout. Rework the kitchen/sofa relationship using standard dimensions before approval; exact products and millimetre adjustments remain deferred."
   coordinated_layout_candidate_02:
     id: "K2_EAST_KITCHEN_WEST_DESK_SOUTH_SOFA"
-    status: "FUNCTIONAL_KITCHEN_ACCESS CANDIDATE / NOT OWNER APPROVED / SERVICE AND AV CHECKS OPEN"
+    status: "LEADING CONCEPT CANDIDATE FOR SPORTS AND AV CHECKS / NOT OWNER APPROVED"
     decision_ref: "DEC-G20-STANDARD-001"
     kitchen_modules:
       wall: "EAST STUDIO WALL"
