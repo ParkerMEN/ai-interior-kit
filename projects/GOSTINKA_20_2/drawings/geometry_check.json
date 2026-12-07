@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "1414b03c97b3b1139b408b8cf4877ac199d2350506598f1ce0047ff08f7010e4",
+  "config_sha256": "47d0089cc2042ab03a3925ef1e62ad4a9d74b2742b94c855e7264906243738a3",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 of tracked apartment.yaml after PC shelf cable-route alternatives and rear-hinge fold-up hypothesis. New shelf and fold checks are planning-only; base geometry QA does not validate door swept volumes, structural openings, airflow or mechanical operation.",
-  "github_apartment_yaml_blob": "e59954c8dbc38fb8c45688e7d1bdfcbbb307eb0e",
-  "qa_provenance": "Base E-01 geometry retained. Corrected the west-shelf cable route conclusion, compared a static east HALL shelf alternative through the right solid wall segment at x=1525 (plan route≈1149 mm to the VESA rear edge), and added a rear-hinge 90-degree fold-up table hypothesis. These are not owner-approved and are not included as dynamic PASS tests.",
+  "config_sha256_scope": "SHA-256 of current apartment.yaml after owner clarification: standard sit-stand table with fixed XY footprint, vertical travel only, chair-under-table candidate. No folding leaves or 1100x300 storage envelope remain in the canonical model.",
+  "github_apartment_yaml_blob": "9320612298cd026d5d24a2ae31195cecf6e9b43b",
+  "qa_provenance": "Base E-01 geometry retained. Owner clarified that the workstation is a normal sit-stand table, not a foldable/vertical-stowing table. Canonical data now records fixed XY tabletop, vertical height travel600..1030 mm and chair-under-table plan candidate; prior fold-up and 1100x300 storage assumptions are cancelled. Route overlap remains0.3885 m² with chair tucked. Geometry QA remains static and does not validate frame clearance, chair height, D-BATH swept volume, wall opening, electrical supply or dynamic movement.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -472,17 +472,12 @@
     }
   },
   "workstation_concept": {
-    "status": "PREFERRED CONCEPT TO TEST / NOT APPROVED / NO MODEL SELECTED",
+    "status": "OWNER CLARIFICATION / STANDARD HEIGHT-ADJUSTABLE DESK / NO FOLDING",
     "deployed_surface_mm": [
       1200,
       800
     ],
     "deployed_area_m2": 0.96,
-    "compact_fallback_surface_mm": [
-      1100,
-      700
-    ],
-    "compact_fallback_area_m2": 0.77,
     "deployed_bounds_owner_mm": {
       "x": [
         1300,
@@ -493,29 +488,13 @@
         2510
       ]
     },
-    "closed_envelope_mm": [
-      1100,
-      300
-    ],
-    "closed_envelope_bounds_owner_mm": {
-      "x": [
-        1300,
-        2400
-      ],
-      "y": [
-        1710,
-        2010
-      ]
-    },
-    "auxiliary_leaves_mm": {
-      "side_width": 100,
-      "depth": 100
-    },
-    "target_height_range_mm": [
+    "tabletop_plan_position_changes_with_height": false,
+    "height_range_mm": [
       600,
       1030
     ],
-    "required_vertical_travel_mm": 430,
+    "vertical_travel_mm": 430,
+    "storage_or_fold_mechanism": "NONE",
     "personalized_height_estimate_mm": {
       "seated_desk": 607,
       "standing_desk": 1002,
@@ -533,8 +512,7 @@
       850,
       800
     ],
-    "generic_DGUV_exception": "Smaller tabletop and legroom may be used for occasional/short-term work with few tools; this 12–18 h/day workstation does not assume that exception.",
-    "personalized_height_status": "Anthropometric starting estimate; generic DGUV product range is not personalized; no compliance claim.",
+    "personalized_height_status": "Anthropometric starting estimate; generic DGUV range is not personalized; no compliance claim.",
     "operator_clearance_bounds_owner_mm": {
       "x": [
         1600,
@@ -643,65 +621,14 @@
       "eye_to_screen_distance_test_mm": 960,
       "eye_point_status": "ASSUMED / NOT MAPPED"
     },
-    "pc_side_shelf": {
-      "status": "TEST / NOT APPROVED / NO PC CASE SELECTED",
-      "bounds_owner_mm": {
-        "x": [
-          0,
-          650
-        ],
-        "y": [
-          900,
-          1250
-        ]
-      },
-      "size_mm": [
-        650,
-        350,
-        600
-      ],
-      "area_m2": 0.2275,
-      "case_reference": {
-        "model": "Fractal Design Pop Air 44L reference only",
-        "size_mm": [
-          473.5,
-          215,
-          454
-        ],
-        "empty_case_mass_kg": 6.8
-      },
-      "clearances_mm": {
-        "to_D_BATH_swing_box_x": 530,
-        "to_D_ROOM_opening_y": 460,
-        "to_HALL_STUDIO_boundary_y": 320,
-        "to_chair_bay_y": 200
-      },
-      "residual_hall_width_mm": 1150,
-      "straight_line_to_worktop_center_mm": 1885,
-      "airflow": "OPEN FRONT MESH AND TOP/REAR EXHAUST",
-      "cable_route": "ALONG WALL OR SKIRTING; NO FLOOR CROSSING; NOT LAID OUT",
-      "load_capacity": "NOT CALCULATED; EMPTY CASE MASS ONLY"
-    },
-    "support_options": {
-      "wall_mounted_twin_rails": {
-        "floor_footprint": "LOW",
-        "advantage": "Preserves legroom",
-        "dependency": "Verified structural substrate and anchors",
-        "blocker": "P-HALL-STUDIO material and load capacity unknown"
-      },
-      "self_supporting_portal_frame": {
-        "floor_footprint": "MEDIUM / FOLDING OUTRIGGERS MAY BE REQUIRED",
-        "advantage": "Does not rely on unverified partition",
-        "dependency": "Anti-tip base/ballast and positive lock",
-        "blocker": "Base/legs may intrude into legroom or route; folded fit not demonstrated"
-      }
-    },
+    "status_of_idle_mode": "RAISE TABLETOP; TUCK THE SAME CHAIR UNDER IT IF FRAME CLEARANCE ALLOWS",
+    "route_effect": "Tabletop XY remains fixed; table still overlaps the selected 600 mm route reserve by 0.3885 m² when chair is tucked under the top.",
     "limitations": [
-      "The 1200×800 mm active target is a conceptual size benchmark, not a selected product.",
-      "Two fold-out 100 mm leaves are required to keep the 1100×300 mm stored target; hinge geometry and locking have not been designed.",
+      "A conventional height-adjustable frame is assumed conceptually; no frame model or leg geometry selected.",
+      "Chair-under-table fit is a plan-footprint test only; vertical clearance, chair total height, motors and crossbars are unknown.",
+      "The desk does not fold, rotate or reduce its plan footprint.",
       "Device fit is static; laptop lid sweep, connector protrusion, elbow space and monitor arm travel are not modelled.",
-      "Personalized height estimates are not anthropometric measurements and do not establish conformity to the generic 680–1180 mm product range.",
-      "PC shelf, airflow, full-system mass, cable route, actuator sizing, stability, anti-pinch and structural load path are not engineered."
+      "PC shelf, airflow, full-system mass, cable route, actuator sizing, stability, anti-pinch and load path are not engineered."
     ]
   },
   "chair_parking_candidate": {
@@ -799,25 +726,14 @@
     "active_operator_zone_transfer_band_overlap_m2": 0.1725,
     "active_operator_zone_interbed_corridor_overlap_m2": 0.342,
     "active_operator_zone_route_overlap_m2": 0.5145,
-    "desk_depth_reduction_when_stowed_mm": 500,
-    "stowed_desk_to_route_clearance_mm": 130,
-    "workstation_chair_stow_required": true,
-    "chair_storage_candidate_bounds_owner_mm": {
-      "x": [
-        0,
-        660
-      ],
-      "y": [
-        0,
-        700
-      ]
-    },
-    "chair_storage_candidate_size_mm": [
-      660,
-      700
-    ],
-    "chair_storage_candidate_gap_to_D_BATH_swing_box_mm": 520,
-    "chair_storage_candidate_status": "NOT APPROVED / NO CHAIR SELECTED"
+    "desk_xy_changes_with_height": false,
+    "chair_stowed_under_table": true,
+    "chair_stow_releases_operator_zone": true,
+    "route_overlap_after_chair_stow_m2": 0.3885,
+    "route_status_when_chair_is_under_table": "BLOCKED BY TABLETOP / 0.3885 M2 OVERLAP REMAINS",
+    "route_status_while_user_is_working": "BLOCKED BY TABLETOP AND OPERATOR ZONE",
+    "table_relocation": "NOT IN CURRENT CONCEPT / NOT TESTED",
+    "note": "Raising the tabletop changes Z only. The fixed tabletop rectangle continues to intersect the transition route. Tucking the chair underneath removes the separate chair footprint but does not restore the 600 mm route."
   },
   "pc_shelf_candidate": {
     "status": "TEST / NOT APPROVED / NO PC CASE SELECTED",
@@ -879,8 +795,7 @@
     "gaps_mm": {
       "to_partition_face": 170,
       "to_D_BATH_static_swing_box": 100,
-      "to_D_ROOM_static_swing_box": 310,
-      "to_chair_parking": 350
+      "to_D_ROOM_static_swing_box": 310
     },
     "pass_through_x_owner_mm": 1525,
     "solid_wall_segment_owner_x_mm": [
@@ -905,38 +820,53 @@
       "PC airflow and service access not tested",
       "wall composition and concealed services unknown",
       "power supply and sockets not modelled",
-      "cable carrier and hinge loop not sized"
-    ]
+      "Sit-stand vertical cable carrier is not selected or sized for the 430 mm height travel."
+    ],
+    "vertical_cable_carrier_stroke_mm": 430,
+    "tabletop_hinge_loop_required": false,
+    "note": "The HALL chair bay is no longer reserved; the chair is intended to tuck under the sit-stand tabletop, subject to physical frame clearance."
   },
   "workstation_foldup_candidate": {
-    "status": "GEOMETRIC HYPOTHESIS / NOT ENGINEERED",
-    "main_panel_mm": [
-      1100,
-      700
-    ],
-    "active_surface_mm": [
-      1200,
-      800
-    ],
-    "rear_hinge_axis_owner_mm": {
+    "status": "SUPERSEDED / CANCELLED BY OWNER CLARIFICATION",
+    "note": "There is no folding tabletop, rear hinge, fold-up panel, folded package or vertical storage latch in the current concept. Use workstation_concept for the ordinary sit-stand table."
+  },
+  "chairParking": {
+    "status": "OWNER-DIRECTED UNDER-TABLE STORAGE CONCEPT / NOT PHYSICALLY VERIFIED",
+    "location": "UNDER THE RAISED SIT-STAND TABLE",
+    "table_bounds_owner_mm": {
       "x": [
         1300,
-        2400
+        2500
       ],
-      "y": 1710
+      "y": [
+        1710,
+        2510
+      ]
     },
-    "rotation_deg": 90,
-    "pre_fold_table_height_mm": 600,
-    "stored_panel_z_bounds_mm": [
-      600,
-      1300
+    "reference_chair": "Steelcase Karman dimensional reference only",
+    "chair_plan_mm": [
+      645,
+      680
     ],
-    "ceiling_reference_z_mm": 2700,
-    "vertical_ceiling_margin_mm": 1400,
-    "front_hinge_alternative_protrusion_mm": 400,
-    "max_storage_depth_mm": 300,
-    "package_fit": "NOT VERIFIED",
-    "load_path": "NOT DESIGNED",
-    "pinch_and_latch_safety": "NOT DESIGNED"
+    "chair_bounds_owner_mm": {
+      "x": [
+        1577.5,
+        2222.5
+      ],
+      "y": [
+        1770,
+        2450
+      ]
+    },
+    "margins_within_table_mm": [
+      277.5,
+      60
+    ],
+    "full_chair_height_mm": null,
+    "underframe_clear_height_mm": null,
+    "table_leg_and_crossbar_intrusion": "NOT MODELED",
+    "rolling_path": "NOT MODELED",
+    "status_of_actual_fit": "PLAN FIT ONLY / PHYSICAL UNDER-TABLE CLEARANCE NOT VERIFIED",
+    "HALL_separate_parking_required": false
   }
 }

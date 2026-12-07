@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1080" viewBox="0 0 1540 1080">
 <title>GOSTINKA_20_2 — AV-01 route and sit-stand workstation layout</title>
-<desc>Conceptual plan in owner coordinates. Shows the conditional route, active desk 1200 by 800 mm, hidden envelope 1100 by 300 mm, baseline west PC shelf and an unapproved east HALL shelf alternative plus a candidate wall crossing. All are assumptions and are not owner-approved.</desc>
+<desc>Conceptual plan in owner coordinates. Shows the conditional route, fixed-XY sit-stand table 1200 by 800 mm, chair tucked under the tabletop in idle mode, baseline west PC shelf and an unapproved east HALL shelf alternative plus a candidate wall crossing. All are assumptions and are not owner-approved.</desc>
 <rect width="1540" height="1080" fill="#ffffff"/>
 <g font-family="DejaVu Sans, Arial, sans-serif" fill="#24323a">
 <text x="36" y="42" font-size="25" font-weight="bold">GOSTINKA_20_2 · AV-01</text>
@@ -22,9 +22,6 @@
 <text x="800" y="2550" font-size="80" fill="#98662f" text-anchor="middle">D-ROOM swing</text>
 <rect x="2500" y="4140" width="800" height="800" fill="#c28c54" fill-opacity="0.06" stroke="#ad793f" stroke-width="10" stroke-dasharray="34 22"/>
 <text x="2900" y="4550" font-size="80" fill="#98662f" text-anchor="middle">D-BALCONY</text>
-<rect x="0" y="0" width="660" height="700" fill="#7d90ac" fill-opacity="0.25" stroke="#536f96" stroke-width="12"/>
-<text x="330" y="280" font-size="80" text-anchor="middle" fill="#3e5b7f" font-weight="bold">CHAIR</text>
-<text x="330" y="385" font-size="70" text-anchor="middle" fill="#3e5b7f">660×700</text>
 <rect x="0" y="900" width="650" height="350" fill="#9d87b0" fill-opacity="0.28" stroke="#7b6393" stroke-width="12"/>
 <text x="325" y="1060" font-size="70" text-anchor="middle" fill="#5f4b77" font-weight="bold">PC SHELF</text>
 <text x="325" y="1160" font-size="66" text-anchor="middle" fill="#5f4b77">650×350</text>
@@ -37,10 +34,10 @@
 <text x="1585" y="1640" font-size="58" fill="#914c2b">ПРОХОД x=1525</text>
 <rect x="1300" y="1710" width="1200" height="800" fill="#82739b" fill-opacity="0.16" stroke="#76648f" stroke-width="12"/>
 <text x="1900" y="2440" font-size="85" fill="#5f5076" text-anchor="middle" font-weight="bold">СТОЛ 1200×800</text>
+<rect x="1577.5" y="1770" width="645" height="680" fill="#4e789f" fill-opacity="0.25" stroke="#365d7c" stroke-width="12" stroke-dasharray="34 22"/>
+<text x="1900" y="2090" font-size="72" fill="#284d6b" font-weight="bold" text-anchor="middle">КРЕСЛО UNDER DESK</text>
 <rect x="1300" y="1710" width="1100" height="700" fill="none" stroke="#76648f" stroke-width="12" stroke-dasharray="42 28"/>
 <text x="1850" y="2330" font-size="70" fill="#5f5076" text-anchor="middle">compact 1100×700</text>
-<rect x="1300" y="1710" width="1100" height="300" fill="none" stroke="#5d4c77" stroke-width="12" stroke-dasharray="28 22"/>
-<text x="1850" y="1915" font-size="64" fill="#5d4c77" text-anchor="middle">CLOSED 1100×300</text>
 <rect x="1600" y="2510" width="850" height="800" fill="#9c7d61" fill-opacity="0.10" stroke="#9c7d61" stroke-width="12" stroke-dasharray="32 24"/>
 <text x="2025" y="3210" font-size="74" fill="#795d45" text-anchor="middle">НОГИ 850×800</text>
 <rect x="2540" y="1850" width="1400" height="2000" fill="#7898b0" fill-opacity="0.19" stroke="#4c728f" stroke-width="12"/>
@@ -85,14 +82,13 @@
 <text x="0" y="492" font-size="12">Поля по ширине: 56,35 и 156,35 мм; смещение монитора13,65 мм.</text>
 <text x="0" y="514" font-size="12">Клавиатура до передней кромки118 мм; мышь125 мм; боковой зазор15 мм.</text>
 <text x="0" y="550" font-size="12" font-weight="bold">ДОПОЛНИТЕЛЬНЫЕ РЕЗЕРВЫ HALL</text>
-<text x="0" y="572" font-size="12">Кресло: 660×700 мм; Karman645×680 — поля15/20 мм.</text>
-<text x="0" y="594" font-size="12">Полка ПК: 650×350×600 мм; корпусный референс44 л.</text>
+<text x="0" y="572" font-size="12">Кресло: задвигается под стол; тестовый габарит645×680 мм.</text>
+<text x="0" y="594" font-size="12">Полка ПК baseline650×350×600; east ALT650×350×600.</text>
 <text x="0" y="616" font-size="12">Западная полка: путь по плинтусу прерывает D-ROOM.</text>
 <text x="0" y="638" font-size="12">Восточная полка ALT: x=1050…1700, y=1050…1400; проход x=1525.</text>
 <text x="0" y="660" font-size="12">Плановая трасса до заднего края VESA≈1149 мм; отверстие не утверждено.</text>
-<text x="0" y="650" font-size="11" fill="#925b26">При раскрытом столе независимый600-мм маршрут к балкону перекрыт.</text>
-<text x="0" y="672" font-size="11" fill="#925b26">Для сна/прохода стол складывается в1100×300 мм, кресло убирается в HALL.</text>
-<text x="0" y="694" font-size="11" fill="#925b26">Все места и конструкции остаются допущениями; динамика и силовая схема не проверены.</text>
+<text x="0" y="682" font-size="11" fill="#925b26">Подъём меняет Z, но не XY: стол остаётся в проходе (пересечение0,3885 м²).</text>
+<text x="0" y="704" font-size="11" fill="#925b26">Кресло под столом освобождает операторскую зону, но не сам проход к балкону.</text>
 </g>
 <text x="36" y="1050" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#7a5b3e">CONCEPT ONLY · 600 мм — планировочный ориентир, не нормативное заключение · техника, кресло, полка и механизм не выбраны</text>
 </svg>
