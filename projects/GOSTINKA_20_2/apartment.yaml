@@ -634,6 +634,36 @@ planning_reservations:
         route_after_chair_stow: "STILL BLOCKED BY TABLETOP / 0.3885 M2 OVERLAP"
         note: "Кресло не нужно уводить в парковочную зону HALL: проверяется его задвигание под стол. Прямоугольник645×680 мм центрируется внутри столешницы1200×800 с полями277,5 и60 мм. Для стандартной спинки Karman прямой guide 2026 даёт высоту994…1111 мм; для low option954…1054, для high-back1187…1305. Совместимость с поперечиной и лотком не подтверждена."
     note: "Рабочее место — обычный подъёмный стол с цельной столешницей1200×800 мм и вертикальной регулировкой600…1030 мм. Складные секции и конверт1100×300 мм исключены. В нерабочем режиме стол поднимается, кресло задвигается под стол при достаточном просвете под рамой. Плановое пересечение столешницы с маршрутом к балкону0,3885 м² при этом сохраняется; проход не объявляется свободным. CON-G20-001 остаётся открытым."
+  kitchen:
+    status: "STANDARD MODULE REFERENCE / LOCATION NOT APPROVED / NO BRAND SELECTED"
+    reference_system: "IKEA METOD dimensions used only as one representative modular-market reference, not as a product choice or universal standard."
+    base_cabinet_reference_mm: [600, 600, 800]
+    tall_appliance_cabinet_reference_mm: [600, 600, 2000]
+    available_reference_module_widths_mm: [200, 300, 400, 600, 800]
+    initial_linear_run_test:
+      module_count: 4
+      nominal_module_width_mm: 600
+      total_run_length_mm: 2400
+      cabinet_depth_mm: 600
+      roles: ["full-size refrigerator column", "sink base", "two-zone hob base", "prep and small-appliance worktop"]
+      microwave_location: "UPPER OR TALL CABINET ZONE / NOT PLACED"
+      appliance_countertop_fit: "NOT VERIFIED; 600-MM PREP MODULE IS ONLY A STARTING RESERVATION"
+    candidate_wall_owner_mm:
+      x: [1540, 3940]
+      y: [1710, 2310]
+      location: "UPPER STUDIO WALL ADJACENT TO BATHROOM / TEST ONLY"
+    available_continuous_wall_segment_owner_mm:
+      x: [1250, 3940]
+      y: [1710, 1710]
+      length_mm: 2690
+      basis: "Entry opening ends at owner X=1250; the continuous studio-side wall continues to X=3940."
+    overlap_with_current_test_reservations_m2:
+      sit_stand_table: 0.576
+      folded_sofa_body: 0.46
+      open_sofa_sleeping_surface: 0.644
+    status_of_combined_layout: "NOT FIT WITH CURRENT DESK AND SOFA RESERVATIONS; THEIR POSITIONS ARE TEST PLACEHOLDERS AND MUST BE COORDINATED WITH KITCHEN BEFORE ANY LAYOUT IS APPROVED"
+    wet_connection_status: "NEAR BATHROOM IN PLAN; ACTUAL RISERS, DRAINS, VENTILATION AND ALLOWED CONNECTION ROUTES ARE UNKNOWN"
+    note: "The 2400x600mm row fits the candidate continuous wall segment as a simple envelope, but overlaps the current sit-stand table and sofa placeholders. This establishes a layout coordination task, not a selected kitchen position. Exact cabinet internals, fronts, countertop dimensions, service locations and appliance models are deferred."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
