@@ -793,9 +793,11 @@ planning_reservations:
     kitchen_modules:
       wall: "EAST STUDIO WALL"
       total_run_length_mm: 2400
+      module_widths_mm: [600, 600, 600, 600]
       cabinet_depth_reference_mm: 555
       overall_depth_reservation_mm: 600
       bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
+      sequence_along_y:
       sequence_along_y:
         refrigerator_column: {y: [1710, 2310], width_mm: 600}
         sink_base: {y: [2310, 2910], width_mm: 600}
