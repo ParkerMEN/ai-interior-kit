@@ -677,10 +677,24 @@ planning_reservations:
       basis: "Entry opening ends at owner X=1250; the continuous studio-side wall continues to X=3940."
     wet_connection_status: "NEAR BATHROOM IN PLAN; ACTUAL RISERS, DRAINS, VENTILATION AND ALLOWED CONNECTION ROUTES ARE UNKNOWN"
     source_url: "https://www.sachsenkuechen.de/en/planung-service/rastersystem/"
+    access_check:
+      guideline_source: "NKBA Kitchen Planning Guideline 6"
+      source_url: "https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=6"
+      recommended_work_aisle_one_cook_mm: 1067
+      recommended_work_aisle_multiple_cooks_mm: 1219
+      measurement_basis: "Between counter frontage, tall cabinets and/or appliances; guidance recommendation, not a universal legal minimum."
+      k1_base_units_front_y_mm: 2165
+      k1_sink_front_clearance_to_sofa_mm: 0
+      k1_hob_front_clearance_to_sofa_mm: 0
+      k1_prep_front_clearance_to_sofa_mm: 0
+      k1_fridge_column_front_y_mm: 2310
+      k1_fridge_front_clearance_to_desk_mm: 200
+      status: "FUNCTIONAL ACCESS FAIL / K1 IS FOOTPRINT PACKING ONLY"
+      note: "The sofa envelope begins on the front line of the sink, hob and preparation units, leaving no working aisle. The desk is only200mm in front of the refrigerator column. K1 therefore does not represent a usable kitchen, even though the main item rectangles do not overlap."
     note: "A 2400-mm row fits the candidate continuous wall segment. The refrigerator uses a 600-mm overall appliance reservation with a 555-mm tall-cabinet carcass reference; the three base units use the manufacturer's 455-mm depth option. This is a representative module grid, not a universal standard or selected product. Appliance countertop capacity and wet connections remain unverified."
   coordinated_layout_candidate_01:
     id: "K1_STANDARD_KITCHEN_DESK_SOFA_MATTRESS"
-    status: "GEOMETRIC CANDIDATE / NOT OWNER APPROVED / OVERALL DOOR AND PROJECTION CHECK STILL REQUIRED"
+    status: "FOOTPRINT PACKING TEST ONLY / NOT FUNCTIONAL KITCHEN ACCESS / NOT OWNER APPROVED"
     decision_ref: "DEC-G20-STANDARD-001"
     kitchen_modules:
       run_length_mm: 2400
@@ -714,6 +728,9 @@ planning_reservations:
       desk_to_sofa_open_sleeping_surface_x_gap_mm: 40
       operator_zone_to_sofa_x_gap_mm: 90
       desk_to_D_ROOM_swing_box_x_gap_mm: 50
+      kitchen_front_to_sofa_access_gap_sink_hob_prep_mm: 0
+      refrigerator_front_to_desk_gap_mm: 200
+      recommended_one_cook_work_aisle_mm: 1067
       guest_mattress_to_open_sofa_x_gap_mm: 540
       open_sofa_overlap_with_D_BALCONY_swing_box_m2: 0.019
       folded_sofa_overlap_with_D_BALCONY_swing_box_m2: 0.009
@@ -729,8 +746,8 @@ planning_reservations:
       image_center_owner_y_mm: 3165
       status: "SCREEN SHIFT CANDIDATE TO ALIGN WITH RELOCATED SOFA; PROJECTOR/SCREEN NOT SELECTED"
       note: "The guest mattress runs close to the west wall; check its height against the lower edge of the projected image. The desk sits below the candidate projection axis in plan, but the beam height and human shadow during active work are not verified."
-    overall_result: "MAIN KITCHEN, DESK, SOFA AND GUEST MATTRESS ENVELOPES DO NOT OVERLAP EACH OTHER; OPERATOR CLEARANCE IS SHARED WITH THE GUEST MATTRESS ONLY IN GUEST-NIGHT MODE. BALCONY DOOR LEAF AND PROJECTION STILL NEED A COARSE VISUAL CHECK."
-    note: "Concept-level alternative only. It demonstrates a plausible placement for the kitchen, 1200x800 desk, 1400x2000 sofa bed and a rotated 2000x1600 guest mattress. It is not owner-approved, and it does not select furniture or resolve exact door leaf, projection, sports-area and kitchen-appliance details."
+    overall_result: "MAIN OBJECT FOOTPRINTS DO NOT OVERLAP, BUT KITCHEN WORK AISLE IS BLOCKED: 0 MM IN FRONT OF SINK/HOB/PREP AND ONLY 200 MM IN FRONT OF FRIDGE. K1 IS NOT A FUNCTIONAL LAYOUT; REPOSITION KITCHEN AND/OR SOFA BEFORE FURTHER APPROVAL."
+    note: "Concept-level footprint packing test only. It demonstrates that the rectangular envelopes of a modular kitchen, 1200x800 desk, 1400x2000 sofa bed and rotated 2000x1600 guest mattress can be placed without overlap. However, the sofa blocks the work aisle in front of the sink, hob and prep units, and the desk blocks the refrigerator approach. K1 must not be described as a usable kitchen layout. Rework the kitchen/sofa relationship using standard dimensions before approval; exact products and millimetre adjustments remain deferred."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
