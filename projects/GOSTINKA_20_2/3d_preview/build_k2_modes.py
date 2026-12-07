@@ -443,11 +443,12 @@ def render_interactive(builders: dict[str,K2Builder], output: Path):
             fig.add_trace(mesh_trace(go,mesh,color,label,key))
             trace_modes.append(key)
         fixed_added=True
+    menu_labels = {'DAILY_IDLE':'День / idle','ACTIVE_WORK':'Работа','OWNER_SLEEP':'Сон владельца','GUEST_NIGHT':'Гостевая ночь','SPORT_ONLY':'Спорт-only'}
     buttons=[]
     for mode,(title,desc) in MODE_INFO.items():
         visible=[(k=='FIXED' or k==mode) for k in trace_modes]
         buttons.append(dict(
-            label=title,
+            label=menu_labels[mode],
             method='update',
             args=[{'visible':visible},{'title':f'GOSTINKA_20_2 · K2 · {title}<br><sup>{desc}</sup>'}],
         ))
@@ -456,7 +457,7 @@ def render_interactive(builders: dict[str,K2Builder], output: Path):
         title=dict(text=f'GOSTINKA_20_2 · K2 · {initial_title}<br><sup>{initial_desc}</sup>',x=.03,xanchor='left',font=dict(size=19)),
         margin=dict(l=0,r=0,t=110,b=0),paper_bgcolor='#F5F5F2',plot_bgcolor='#F5F5F2',
         legend=dict(title='Объекты · наведите курсор',x=.01,y=.98,bgcolor='rgba(255,255,255,.82)',font=dict(size=10)),
-        updatemenus=[dict(type='buttons',direction='down',x=1.02,y=.98,xanchor='left',yanchor='top',buttons=buttons,showactive=True)],
+        updatemenus=[dict(type='dropdown',direction='down',x=.99,y=.99,xanchor='right',yanchor='top',buttons=buttons,showactive=True)],
         scene=dict(
             xaxis=dict(title='X, м',range=[-.45,4.55],backgroundcolor='#F5F5F2',gridcolor='#D7D8D6'),
             yaxis=dict(title='Y владельца, м (вниз)',range=[-.45,7.05],autorange='reversed',backgroundcolor='#F5F5F2',gridcolor='#D7D8D6'),
