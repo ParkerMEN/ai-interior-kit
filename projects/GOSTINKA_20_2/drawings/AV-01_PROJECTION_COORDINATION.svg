@@ -52,6 +52,11 @@
 <rect x="2940" y="2165" width="1000" height="2000" fill="none" stroke="#335a78" stroke-width="12" stroke-dasharray="40 26"/>
 <text x="3240" y="3165" font-size="90" fill="#355b77" text-anchor="middle" font-weight="bold">ДИВАН / СПАЛЬНОЕ</text>
 <text x="3240" y="3295" font-size="80" fill="#355b77" text-anchor="middle">1400×2000</text>
+<rect x="2140" y="2165" width="1800" height="1067" fill="#d9534f" fill-opacity="0.07" stroke="#b53f3f" stroke-width="18" stroke-dasharray="42 28"/>
+<text x="3100" y="2480" font-size="78" text-anchor="middle" fill="#a72f2f" font-weight="bold">КУХОННЫЙ ПРОХОД 1067 · BLOCKED</text>
+<rect x="1540" y="2310" width="600" height="1067" fill="none" stroke="#b53f3f" stroke-width="18" stroke-dasharray="42 28"/>
+<text x="1820" y="2940" font-size="65" text-anchor="middle" fill="#a72f2f" font-weight="bold">FRIDGE AISLE</text>
+<text x="1820" y="3020" font-size="65" text-anchor="middle" fill="#a72f2f">200 mm</text>
 <rect x="0" y="3310" width="2000" height="1600" fill="#c4836d" fill-opacity="0.14" stroke="#b56e56" stroke-width="12" stroke-dasharray="35 25"/>
 <text x="1000" y="4120" font-size="90" fill="#965a48" text-anchor="middle" font-weight="bold">МАТРАС 2000×1600</text>
 <rect x="0" y="3310" width="1600" height="1630" fill="#80a476" fill-opacity="0.17" stroke="#63895a" stroke-width="12" stroke-dasharray="38 24"/>
@@ -92,11 +97,11 @@
 <text x="0" y="550" font-size="12" font-weight="bold">ГОСТЕВОЙ РЕЖИМ</text>
 <text x="0" y="572" font-size="12">Матрас2000×1600: X=0…2000, Y=3310…4910.</text>
 <text x="0" y="594" font-size="12">По матрасу можно пройти; в гостевую ночь стол не используется.</text>
-<text x="0" y="616" font-size="12">Между столом и диваном40 мм; рядом с D-BALCONY нужна проверка створки.</text>
-<text x="0" y="638" font-size="12">Экран на западной стене: новый центр-кандидат Y≈3165.</text>
-<text x="0" y="660" font-size="12">Маршрут к балкону использует свободную операторскую зону.</text>
-<text x="0" y="682" font-size="11" fill="#925b26">Край дивана входит в консервативный box D-BALCONY на0,019 м².</text>
-<text x="0" y="704" font-size="11" fill="#925b26">K1 — кандидат; дверная створка, проекция, спорт и кухня ещё не проверены.</text>
+<text x="0" y="616" font-size="12">Перед мойкой/панелью/подготовкой:0 мм; перед холодильником:200 мм.</text>
+<text x="0" y="638" font-size="12">NKBA recommends 1067 mm work aisle for one cook.</text>
+<text x="0" y="660" font-size="12">По матрасу можно пройти; отдельная дорожка не нужна.</text>
+<text x="0" y="682" font-size="11" fill="#925b26">K1 = footprint test only; kitchen access is blocked.</text>
+<text x="0" y="704" font-size="11" fill="#925b26">Next K2: move kitchen and/or sofa to create a usable work aisle.</text>
 </g>
 <text x="36" y="1050" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#7a5b3e">CONCEPT ONLY · K1 — candidate layout · standard envelopes only · no furniture or appliances selected</text>
 </svg>
