@@ -487,6 +487,36 @@ planning_reservations:
         maximum_frame_drop_standard_back_mm: 221
         maximum_frame_drop_low_option_mm: 261
         maximum_frame_drop_high_back_mm: 28
+        underframe_geometry_review:
+          status: "PARTIALLY CHECKED / LOWER FRAME PROJECTION NOT DIMENSIONED"
+          manual_version: "Desktopia Pro X V8.4 / 07-2026"
+          documented_frame_components:
+            - "Two central rails (Zentralschienen, part 4) slide into the side frame sections."
+            - "The supplied cable cover (Kabelabdeckung) is fastened with eight M6x10 screws and also fixes both central rails."
+          included_rails_and_cover_lower_projection_mm: null
+          dimension_sheet_column_profile_mm: [50, 80]
+          column_profile_interpretation: "Lifting-column cross-section only; it is not the vertical drop of the central rails or cable cover."
+          manual_note: "The manual says that the supplied cover mounting method does not necessarily apply to other cable trays or covers."
+          optional_cable_tray:
+            status: "SEPARATE UNDER-TABLE ACCESSORY / NOT SELECTED / NOT PART OF THE SUPPLIED COVER"
+            mounting: "Screw-mounted to the underside of the tabletop."
+            listed_dimensions_mm:
+              width: 900
+              depth: 210
+              height: 100
+            listed_vertical_height_mm: 100
+            dimension_source_class: "WLW trade listing for Ergotopia GmbH; not a dimensioned Ergotopia technical drawing."
+            position_relative_to_chair_envelope: null
+            tray_only_raw_remaining_gap_standard_back_mm: 151
+            tray_only_raw_remaining_gap_low_option_mm: 191
+            additional_co_located_frame_drop_allowance_with_30mm_reserve_standard_back_mm: 121
+            additional_co_located_frame_drop_allowance_with_30mm_reserve_low_option_mm: 161
+            calculation_note: "Conditional only: assumes the listed 100mm tray height is vertical and the tray is mounted directly below the 1245mm tabletop underside within the chair envelope. Raw chair gaps are 251/291mm; tray-only remaining gaps are 251-100=151mm and 291-100=191mm. After preserving 30mm, any additional obstruction occupying the same vertical path may project a further 121/161mm. This does not prove plan overlap or stack-up with the frame rails."
+            official_product_context_url: "https://www.ergotopia.de/ergonomie-shop/kabelmanagement"
+            listed_dimension_url: "https://www.wlw.at/de/firma/ergotopia-gmbh-1907191/produkte/ergotopia-kabelwanne-ideales-kabelmanagement-fuer-deinen-hoehenverstellbaren-schreibtisch-37483677"
+          manufacturer_sources:
+            assembly_manual_v84: "https://s3.eu-central-1.amazonaws.com/info.ergotopia/anleitungen/Montageanleitung-Desktopia-Pro-X-DE.pdf"
+            dimension_sheet: "https://info.ergotopia.de/anleitungen/Datenblatt-Desktopia-Pro-X.pdf"
         actual_frame_member_drop_mm: null
         status: "CONDITIONAL VERTICAL BUDGET ONLY / FRAME BEAM AND CABLE TRAY DROP NOT PUBLISHED"
         note: "Ergotopia manual specifies the frame without tabletop at598–1245 mm; with a22 mm custom top the approximate top surface is1267 mm and the underside/mounting plane1245 mm. At this underside height the Steelcase standard-back chair at994 mm leaves251 mm raw space, low option at954 mm leaves291 mm, high-back at1187 mm leaves58 mm. With30 mm reserve the frame/crossbar/cable tray may project down no more than221/261/28 mm respectively. Actual lower-face geometry is not dimensioned."
