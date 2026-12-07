@@ -961,7 +961,7 @@ planning_reservations:
             bay_width_y_mm: 600
             z_bounds_mm: [1580, 2580]
             hood_body_depth_x_mm: 350
-            hood_body_height_mm: 80
+            hood_cabinet_min_install_height_mm: 435
             hood_center_owner_y_mm: 2510
             hob_center_owner_y_mm: 2510
             hob_bounds_owner_y_mm: [2310, 2710]
@@ -983,7 +983,7 @@ planning_reservations:
             installation_clearance_source_url: "https://media3.bosch-home.com/Documents/9000281559_A.pdf#page=30"
             exhaust_or_recirculation: null
             duct_route: null
-            status_detail: "The 650-mm design envelope is not a universal legal or manufacturer minimum. Extraction mode and route remain unresolved. The 80-mm 3D hood body is a display marker, not a specification."
+            status_detail: "The 650-mm design envelope is not a universal legal or manufacturer minimum. Extraction mode and route remain unresolved. The hood's exact physical geometry is not selected. The435-mm value is the minimum installation cabinet height in the Bosch dimensional example, not the hood body's physical height."
           - id: "PREPARATION_OPEN_APPLIANCE_ZONE"
             y_bounds_owner_mm: [2810, 3510]
             bay_width_y_mm: 700
@@ -1029,8 +1029,9 @@ planning_reservations:
             open_space_above_device_to_ceiling: 990
             vertical_gap_above_coffee_machine_top_z_1215: 215
           installation_rules_reference:
-            side_clearance_reference_mm: 100
-            requirement_note: "The Bosch freestanding-microwave manual shows a 100-mm side clearance and instructs that ventilation slots remain clear; its manual also explicitly prohibits installing it in built-in furniture. The open platform is not an enclosed niche, but final appliance manual and setup must still be checked."
+            side_clearance_diagram_reference_mm: 100
+            geometric_platform_side_clearance_each_mm: 104
+            requirement_note: "The Bosch freestanding-microwave manual's safety-clearance diagram shows100 mm from an adjacent side obstruction and instructs that ventilation slots remain clear; it does not state a universal 100-mm minimum to both sides in the text. The proposed separate platform has104 mm geometric side clearance each side, but the selected appliance manual and setup must still be checked. The manual explicitly prohibits installation in built-in furniture."
             source_url: "https://media3.bosch-home.com/Documents/9001625721_C.pdf"
           electrical_and_structural:
             receptacle_location: null
