@@ -205,4 +205,13 @@ Route bands:1023/1067/1027 мм; дверной проём балкона800 м�
 
 Открытый пролёт над подготовительной секцией700 мм — компромисс по верхнему хранению. Платформа, кронштейны, анкеры, основание стены, нагрузка, питание/кабель и эргономика доступа пользователю ростом160 см не проверены. K2 и фасад не утверждены.
 
-В Git обновлены apartment.yaml и 3D-генератор: generator читает kitchen_upper_elevation и microwave_open_shelf_platform, а hood marker uses min-installation-cabinet height435 instead of fictitious physical body height80. QA_REPORT 26.14 contains details. Binary six-mode export has not yet been rebuilt from full canonical YAML; prior package stays five-mode.
+В Git обновлены apartment.yaml и 3D-генератор: generator читает kitchen_upper_elevation и microwave_open_shelf_platform, а hood marker uses min-installation-cabinet height435 instead of fictitious physical body height80. QA_REPORT 26.14 contains kitchen-elevation details; verified canonical six-mode export is recorded in QA_REPORT 26.15.
+
+
+## Дополнение 2026-12-07 — успешная сборка шести режимов K2 из canonical YAML
+
+GitHub Actions workflow `.github/workflows/gostinka-k2-3d-preview.yml` выполнил run №6 (`47881448220`) успешно. Генератор был исправлен по фактической схеме YAML: для `av_sports_alternative_test.screen_candidate` используется `image_size_mm`. В workflow добавлены зависимости `scipy` и `networkx`, требуемые `trimesh` для исправления нормалей и adjacency. Полная геометрия взята из `projects/GOSTINKA_20_2/apartment.yaml`; `furniture[]` и реестры не менялись.
+
+Сформированы шесть GLB, HTML и десять PNG. Все шесть GLB проверены загрузкой через trimesh; кухонные объёмы верхнего хранения, min435 монтажный резерв вытяжки, независимая открытая платформа и отдельностоящая СВЧ присутствуют в каждой сцене. Структурный контроль прошёл; браузерное переключение не подтверждено. ZIP/artifact доступен в GitHub Actions run до06.01.2027; точная ссылка и файловый состав — в `3d_preview/README.md`. Локально собран нормализованный ZIP без двойной вложенности.
+
+**Следующий технический шаг:** визуально осмотреть все шесть режимов, особенно полный пространственный вид и вертикальную кухню в контексте комнаты; затем зафиксировать только замечания, которые реально меняют координаты или объёмы. Не утверждать K2 или изделия и не выполнять миллиметровую подгонку. Отдельно остаются неизвестными: основания и крепления верхней платформы, электрическая точка/кабель, вытяжной канал, доступность полок для роста160см, реальная механика дивана, двери и проекторная оптика.
