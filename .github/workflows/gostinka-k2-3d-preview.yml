@@ -5,6 +5,7 @@ on:
     paths:
       - "projects/GOSTINKA_20_2/apartment.yaml"
       - "projects/GOSTINKA_20_2/3d_preview/build_k2_modes.py"
+      - "projects/GOSTINKA_20_2/3d_preview/README.md"
       - ".github/workflows/gostinka-k2-3d-preview.yml"
   workflow_dispatch:
 
@@ -27,7 +28,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
 
       - name: Install preview dependencies
         run: |
@@ -61,6 +61,8 @@ jobs:
           Commit: ${GITHUB_SHA}
           Built at: $(date -u +'%Y-%m-%dT%H:%M:%SZ')
           EOF
+          echo "Commit: ${GITHUB_SHA}" >> build/k2_modes/BUILD_INFO.md
+          echo "Built at: $(date -u +'%Y-%m-%dT%H:%M:%SZ')" >> build/k2_modes/BUILD_INFO.md
           cd build
           zip -qr GOSTINKA_20_2_K2_SIX_MODES_PREVIEW.zip k2_modes
 
