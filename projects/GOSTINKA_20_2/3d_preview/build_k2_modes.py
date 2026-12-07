@@ -263,10 +263,10 @@ class K2Builder:
         sy0,sy1=map(float,mods['sink_base']['y'])
         self.box_owner('Sink bowl · placeholder',[3500,3790],[sy0+125,sy1-125],[875,905],self.mat['appliance'],'fixed')
         hy0,hy1=map(float,mods['two_zone_hob_base']['y'])
-        self.box_owner('Two-zone hob · placeholder',[3500,3820],[hy0+35,hy1-35],[875,900],self.mat['appliance'],'fixed')
+        self.box_owner('Two-zone hob · placeholder',[3500,3820],[hy0+35,hy1-35],[875,926],self.mat['appliance'],'fixed')
         py0,py1=map(float,mods['preparation_base']['y'])
-        self.box_owner('Kettle envelope · placeholder',[3400,3612],[py0+70,py0+220],[875,1125],self.mat['appliance'],'fixed')
-        self.box_owner('Coffee-machine envelope · placeholder',[3400,3630],[py0+280,py0+710],[875,1215],self.mat['appliance'],'fixed')
+        self.box_owner('Kettle envelope · 248-mm height reference',[3400,3612],[py0+70,py0+220],[875,1123],self.mat['appliance'],'fixed')
+        self.box_owner('Coffee-machine envelope · 340-mm height reference',[3400,3630],[py0+280,py0+710],[875,1215],self.mat['appliance'],'fixed')
         # Upper microwave niche is noted by a frame only; height and mounting are not designed.
         self.box_owner('Microwave niche reservation · 600×400 plan envelope',[3340,3940],[py0+195,py0+595],[1400,1420],self.mat['desk_frame'],'fixed')
 
@@ -295,17 +295,21 @@ class K2Builder:
             self.box_owner('Left arm · generic placeholder',[x0,x0+170],[y0+25,y1],[420,720],self.mat['sofa'],'mode')
             self.box_owner('Right arm · generic placeholder',[x1-170,x1],[y0+25,y1],[420,720],self.mat['sofa'],'mode')
 
-    def add_desk_and_chair(self, active: bool):
+    def add_desk_and_chair(self, active: bool, table_height_mm: float | None = None, include_chair: bool = True):
         cand=self.cfg['planning_reservations']['coordinated_layout_candidate_02']
         d=cand['desk']; b=d['bounds_owner_mm']; xb=list(map(float,b['x'])); yb=list(map(float,b['y']))
-        top_h=740.0 if active else 1267.0
+        # Scenario heights come from K2 vertical_coordination: seated 607 mm,
+        # standing 1002 mm, upper stow 1267 mm. Stow is never a work preset.
+        top_h=float(table_height_mm if table_height_mm is not None else (607.0 if active else 1267.0))
         under=top_h-22.0
-        self.box_owner('Sit-stand tabletop · 1200×800 · height is a generic scenario reference',xb,yb,[under,top_h],self.mat['desk_top'],'mode')
+        self.box_owner(f'Sit-stand tabletop · 1200×800 · top Z={top_h:.0f} mm (scenario only)',xb,yb,[under,top_h],self.mat['desk_top'],'mode')
         # Generic two-leg supports. Crossbars and exact underframe geometry are not represented.
         legw=70.0
         for i,x in enumerate([xb[0]+85,xb[1]-155],1):
             self.box_owner(f'Generic sit-stand support {i} · not selected',[x,x+legw],[yb[0]+55,yb[1]-55],[0,under-5],self.mat['desk_frame'],'mode')
             self.box_owner(f'Generic desk foot {i} · not selected',[x-85,x+legw+85],[yb[0]+45,yb[1]-45],[0,55],self.mat['desk_frame'],'mode')
+        if not include_chair:
+            return
         chair=cand['desk']['chair_reference']
         cb=chair['active_operator_bounds_owner_mm'] if active else chair['stowed_under_table_bounds_owner_mm']
         x0,x1=map(float,cb['x']); y0,y1=map(float,cb['y'])
@@ -339,7 +343,9 @@ class K2Builder:
         elif self.mode=='OWNER_SLEEP':
             self.add_sofa(True); self.add_desk_and_chair(False)
         elif self.mode=='ACTIVE_WORK':
-            self.add_sofa(False); self.add_desk_and_chair(True)
+            self.add_sofa(False); self.add_desk_and_chair(True, table_height_mm=607.0)
+        elif self.mode=='STANDING_WORK':
+            self.add_sofa(False); self.add_desk_and_chair(False, table_height_mm=1002.0, include_chair=False)
         elif self.mode=='SPORT_ONLY':
             self.add_sofa(False); self.add_desk_and_chair(False); self.add_sport_mat()
         else:  # DAILY_IDLE
@@ -351,7 +357,8 @@ class K2Builder:
 
 MODE_INFO = {
     'DAILY_IDLE': ('ДЕНЬ · РАБОЧЕЕ МЕСТО НЕ ИСПОЛЬЗУЕТСЯ', 'Диван сложен; кресло условно задвинуто под поднятый стол; кухня и маршрут доступны. Спорт — отдельный подрежим.'),
-    'ACTIVE_WORK': ('АКТИВНАЯ РАБОТА', 'Диван сложен; стол на условной рабочей высоте; кресло в операторской зоне. AV не совмещается с активной работой.'),
+    'ACTIVE_WORK': ('РАБОТА СИДЯ', 'Стол на персональном расчётном ориентире607 мм; кресло в операторской зоне. Ориентир не заменяет индивидуальную настройку.'),
+    'STANDING_WORK': ('РАБОТА СТОЯ', 'Стол на персональном расчётном ориентире1002 мм; кресло не показано, место его парковки не задано.'),
     'OWNER_SLEEP': ('СОН ВЛАДЕЛЬЦА', 'Диван разложен; гостевой матрас убран. Кухонный проход и маршрут остаются геометрически свободными.'),
     'GUEST_NIGHT': ('ГОСТЕВАЯ НОЧЬ', 'Диван и тестовый матрас разложены одновременно. Работа, спорт и приготовление пищи у мойки/панели/подготовки отключены.'),
     'SPORT_ONLY': ('СПОРТ · ОТДЕЛЬНЫЙ РЕЖИМ', 'Коврик 600×1800 мм в общей полосе. Кухня и сквозной проход по этой полосе на время тренировки не используются.'),
