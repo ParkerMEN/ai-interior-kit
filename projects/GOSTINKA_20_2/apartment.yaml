@@ -786,6 +786,81 @@ planning_reservations:
       note: "The guest mattress runs close to the west wall; check its height against the lower edge of the projected image. The desk sits below the candidate projection axis in plan, but the beam height and human shadow during active work are not verified."
     overall_result: "MAIN OBJECT FOOTPRINTS DO NOT OVERLAP, BUT KITCHEN WORK AISLE IS BLOCKED: 0 MM IN FRONT OF SINK/HOB/PREP AND ONLY 200 MM IN FRONT OF FRIDGE. K1 IS NOT A FUNCTIONAL LAYOUT; REPOSITION KITCHEN AND/OR SOFA BEFORE FURTHER APPROVAL."
     note: "Concept-level footprint packing test only. The main rectangular envelopes can be placed without overlap, and a K1-specific bent 600-mm route candidate remains available when the desk is idle; the owner permits crossing the guest mattress. However, the kitchen work aisle is blocked by the sofa and desk, so K1 is not a usable kitchen layout. Rework the kitchen/sofa relationship using standard dimensions before approval; exact products and millimetre adjustments remain deferred."
+  coordinated_layout_candidate_02:
+    id: "K2_EAST_KITCHEN_WEST_DESK_SOUTH_SOFA"
+    status: "FUNCTIONAL_KITCHEN_ACCESS CANDIDATE / NOT OWNER APPROVED / SERVICE AND AV CHECKS OPEN"
+    decision_ref: "DEC-G20-STANDARD-001"
+    kitchen_modules:
+      wall: "EAST STUDIO WALL"
+      total_run_length_mm: 2400
+      cabinet_depth_reference_mm: 555
+      overall_depth_reservation_mm: 600
+      bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
+      sequence_along_y:
+        refrigerator_column: {y: [1710, 2310], width_mm: 600}
+        sink_base: {y: [2310, 2910], width_mm: 600}
+        two_zone_hob_base: {y: [2910, 3510], width_mm: 600}
+        prep_base: {y: [3510, 4110], width_mm: 600}
+      working_aisle:
+        bounds_owner_mm: {x: [2273, 3340], y: [1710, 4110]}
+        clear_width_mm: 1067
+        guideline_reference: "NKBA Kitchen Planning Guideline 6: 1067 mm for one cook; recommendation, not universal statutory minimum."
+        simultaneous_with_desk: "CLEAR; desk and operator zone end at X=2100, aisle begins X=2273"
+        simultaneous_with_sofa: "CLEAR; sofa ends at X=2000"
+      services:
+        bathroom_proximity: "NOT VERIFIED; EAST WALL MAY BE FARTHER FROM ACTUAL WET SERVICES"
+        risers_drain_ventilation: "UNKNOWN / NO ROUTES ASSUMED"
+      countertop_appliance_capacity: "NOT VERIFIED; KETTLE, COFFEE MACHINE, MICROWAVE AND PREP AREA STILL REQUIRE A COARSE TOP-SURFACE TEST"
+    desk:
+      size_mm: [1200, 800]
+      bounds_owner_mm: {x: [100, 1300], y: [2610, 3410]}
+      orientation: "1200 MM ALONG X; 800 MM ALONG Y"
+      status: "STANDARD SIT-STAND DESK ENVELOPE / MODEL NOT SELECTED"
+    operator_clearance:
+      size_mm: [800, 850]
+      bounds_owner_mm: {x: [1300, 2100], y: [2585, 3435]}
+      position: "EAST SIDE OF DESK"
+      status: "OPERATIONAL RESERVATION / DESK USE ONLY"
+    sofa_bed:
+      folded_body_bounds_owner_mm: {x: [0, 2000], y: [3540, 4540]}
+      opened_sleeping_surface_bounds_owner_mm: {x: [0, 2000], y: [3540, 4940]}
+      sleeping_surface_size_mm: [2000, 1400]
+      orientation: "2000 MM ALONG X; 1400 MM ALONG Y"
+      status: "ROTATED STANDARD SOFA BED ENVELOPE / PRODUCT NOT SELECTED"
+    guest_air_mattress:
+      dimensions_mm: [2000, 1600]
+      bounds_owner_mm: {x: [1300, 3300], y: [1710, 3310]}
+      orientation: "2000 MM ALONG X; 1600 MM ALONG Y"
+      status: "GUEST-NIGHT TEST / MODEL NOT SELECTED"
+      overlaps_operator_clearance_m2: 0.58
+      overlaps_kitchen_working_aisle_m2: 1.6432
+      walking_over_mattress: "OWNER ACCEPTED; PASSAGE MAY CROSS MATTRESS"
+      operating_restriction: "DURING GUEST NIGHT, THE MAT COVERS PART OF THE KITCHEN AISLE; WALK-OVER IS ACCEPTED, BUT COOKING/STANDING ON AN INFLATABLE MAT IS NOT ASSUMED"
+    balcony_route:
+      status: "GEOMETRIC ROUTE CANDIDATE / NOT OWNER APPROVED"
+      route_bounds_owner_mm: {x: [2273, 3340], y: [1710, 4940]}
+      clear_width_mm: 1067
+      path: "ALONG THE CLEAR KITCHEN WORK AISLE TO THE BALCONY DOOR APPROACH"
+      guest_night: "ROUTE PASSES OVER DEPLOYED MAT WHERE THE MAT COVERS THE AISLE; OWNER ACCEPTS WALK-OVER"
+      D_BALCONY_swing_box_owner_mm: {x: [2500, 3300], y: [4140, 4940]}
+      sofa_clear_of_D_BALCONY_swing_box: true
+      D_ROOM: "FULLY OPEN BEFORE PASSAGE"
+    derived_clearances:
+      kitchen_aisle_width_mm: 1067
+      operator_zone_to_kitchen_aisle_gap_mm: 173
+      desk_to_sofa_longitudinal_gap_mm: 100
+      operator_zone_to_sofa_longitudinal_gap_mm: 75
+      sofa_to_D_BALCONY_swing_box_x_gap_mm: 500
+      mattress_to_sofa_longitudinal_gap_mm: 200
+      mattress_to_D_ROOM_swing_box_x_gap_mm: 50
+    sports:
+      status: "NOT YET RESERVED / EQUIPMENT NOT SELECTED"
+      note: "The former 1600x1630-mm sports reservation is not preserved as a dedicated clear rectangle in K2. The 1067x2400-mm kitchen aisle is shared floor and cannot be treated as a dedicated exercise zone while the kitchen is in use. Need a separate coarse sport-mode check."
+    projection:
+      status: "NOT COORDINATED / SCREEN WALL AND THROW NOT SELECTED"
+      note: "The sofa is rotated to the south-west and faces toward the room; do not assume the previous west-wall screen position remains valid. Re-check the screen wall and viewing distance at concept level."
+    overall_result: "KITCHEN WORK AISLE IS AVAILABLE IN DAILY MODE; MAIN FURNITURE ENVELOPES DO NOT OVERLAP. GUEST MATTRESS SHARES THE KITCHEN AISLE TEMPORARILY; SERVICE PROXIMITY, SPORTS RESERVATION AND PROJECTION REMAIN OPEN."
+    note: "K2 is a functional-access alternative to K1, not a selected layout. It moves the kitchen to the east wall, which may conflict with the requirement to stay near existing wet services; actual risers and drains are unknown. During guest night the mat covers part of the aisle, but the owner accepts walking over it. No cooking or exercise while standing on the inflatable mat is assumed. The sports zone and AV arrangement must be checked before approval."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
