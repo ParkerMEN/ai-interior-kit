@@ -74,6 +74,8 @@ class K2Builder:
             'operator': material('Operator zone · diagram overlay', '#A78DC4', .12, 1.0),
             'guest_zone': material('Guest mattress envelope · diagram overlay', '#C77F68', .10, 1.0),
             'projector_ref': material('Projector reference marker · not an installed device', '#C28B4D', 1.0, .5),
+            'treadmill': material('Folded treadmill · vertical storage candidate, not selected', '#56636A', 1.0, .62),
+            'treadmill_detail': material('Treadmill folded-frame details · generic envelope', '#30383D', 1.0, .58),
         }
         self.fixed_start = 0
         self.mode_start = 0
@@ -320,6 +322,25 @@ class K2Builder:
                 f0,f1=map(float,bay['top_closure_z_mm'])
                 self.box_owner('Top closure · refrigerator cabinet to ceiling',[front_x0,wall_x],[y0,y1],[f0,f1],self.mat['cabinet_upper'],'fixed')
 
+    def add_folded_treadmill(self):
+        # Hall storage candidate from planning_reservations.sport_storage_candidates.
+        # The complete 660×570×1660 mm reservation is kept; internal details are
+        # deliberately schematic because the exact treadmill model is not selected.
+        storage=self.cfg['planning_reservations']['sport_storage_candidates']['treadmill_vertical_hall_bay']
+        b=storage['bounds_owner_mm']
+        x0,x1=map(float,b['x']); y0,y1=map(float,b['y'])
+        z1=float(storage['size_mm'][2])
+        cx=(x0+x1)/2; cy=(y0+y1)/2
+        self.box_owner('Folded treadmill · vertical hall storage · 660×570×1660 candidate envelope',
+                       [x0+65,x1-65],[y0+90,y1-90],[120,z1-90],self.mat['treadmill'],'fixed')
+        self.box_owner('Folded treadmill · floor stabiliser',[x0+15,x1-15],[y0+15,y0+95],[0,85],
+                       self.mat['treadmill_detail'],'fixed')
+        self.box_owner('Folded treadmill · upper handle/hinge block',[x0+95,x1-95],[y1-145,y1-65],
+                       [z1-260,z1-110],self.mat['treadmill_detail'],'fixed')
+        for side_x in (x0+75,x1-115):
+            self.box_owner('Folded treadmill · side rail indication',[side_x,side_x+40],
+                           [cy-35,cy+35],[z1-430,z1-160],self.mat['treadmill_detail'],'fixed')
+
     def add_route_and_zones(self):
         cand=self.cfg['planning_reservations']['coordinated_layout_candidate_02']
         route=cand['balcony_route']['segments_owner_mm']
@@ -386,6 +407,7 @@ class K2Builder:
     def build(self):
         self.add_floors_and_shell()
         self.add_screen_and_kitchen()
+        self.add_folded_treadmill()
         self.add_route_and_zones()
         self.fixed_start=0; self.mode_start=len(self.items)
         if self.mode=='GUEST_NIGHT':
@@ -398,6 +420,8 @@ class K2Builder:
             self.add_sofa(False); self.add_desk_and_chair(False, table_height_mm=1002.0, include_chair=False)
         elif self.mode=='SPORT_ONLY':
             self.add_sofa(False); self.add_desk_and_chair(False); self.add_sport_mat()
+        elif self.mode=='FULL_CANDIDATE_LAYOUT':
+            self.add_sofa(False); self.add_desk_and_chair(False)
         else:  # DAILY_IDLE
             self.add_sofa(False); self.add_desk_and_chair(False)
         # Export dimensions in metres. Mesh data remains mm until this point.
@@ -412,6 +436,7 @@ MODE_INFO = {
     'OWNER_SLEEP': ('СОН ВЛАДЕЛЬЦА', 'Диван разложен; гостевой матрас убран. Кухонный проход и маршрут остаются геометрически свободными.'),
     'GUEST_NIGHT': ('ГОСТЕВАЯ НОЧЬ', 'Диван и тестовый матрас разложены одновременно. Работа, спорт и приготовление пищи у мойки/панели/подготовки отключены.'),
     'SPORT_ONLY': ('СПОРТ · ОТДЕЛЬНЫЙ РЕЖИМ', 'Коврик 600×1800 мм в общей полосе. Кухня и сквозной проход по этой полосе на время тренировки не используются.'),
+    'FULL_CANDIDATE_LAYOUT': ('ВСЯ КВАРТИРА · КАНДИДАТЫ', 'Единая сцена: сложенный диван, подъёмный стол, кресло под столом, вся кухня, холодильник и сложенная вертикально дорожка в прихожей.'),
 }
 
 
@@ -502,7 +527,7 @@ def render_interactive(builders: dict[str,K2Builder], output: Path):
             fig.add_trace(mesh_trace(go,mesh,color,label,key))
             trace_modes.append(key)
         fixed_added=True
-    menu_labels = {'DAILY_IDLE':'День / idle','ACTIVE_WORK':'Работа сидя','STANDING_WORK':'Работа стоя','OWNER_SLEEP':'Сон владельца','GUEST_NIGHT':'Гостевая ночь','SPORT_ONLY':'Спорт-only'}
+    menu_labels = {'DAILY_IDLE':'День / idle','ACTIVE_WORK':'Работа сидя','STANDING_WORK':'Работа стоя','OWNER_SLEEP':'Сон владельца','GUEST_NIGHT':'Гостевая ночь','SPORT_ONLY':'Спорт-only','FULL_CANDIDATE_LAYOUT':'Вся квартира · кандидаты'}
     buttons=[]
     for mode,(title,desc) in MODE_INFO.items():
         visible=[(k=='FIXED' or k==mode) for k in trace_modes]
@@ -553,6 +578,9 @@ def validate_cfg(cfg):
         raise ValueError('Unexpected K2 folded sofa Y bounds; review current candidate before rendering.')
     if list(sofa['opened_sleeping_surface_bounds_owner_mm']['y']) != [3540,4940]:
         raise ValueError('Unexpected K2 open sofa bounds; review current candidate before rendering.')
+    treadmill=planning.get('sport_storage_candidates',{}).get('treadmill_vertical_hall_bay')
+    if not treadmill or list(treadmill.get('size_mm',[])) != [660,570,1660]:
+        raise ValueError('Missing or changed folded treadmill hall-storage candidate; review before rendering.')
 
 
 def main():
