@@ -242,7 +242,7 @@ class K2Builder:
         vertical=cand['vertical_coordination']
         xb=sc['bounds_owner_mm']['x']
         wall_y=float(sc['bounds_owner_mm']['y'][0])
-        image_height=float(sc['size_mm'][1])
+        image_height=float(sc['image_size_mm'][1])
         image_center=float(sc['center_z_mm'])
         screen_z=[image_center-image_height/2,image_center+image_height/2]
         self.box_owner('Retractable screen · 1600×900 · candidate, not selected',xb,[wall_y-12,wall_y+10],screen_z,self.mat['screen'],'fixed')
@@ -541,6 +541,13 @@ def validate_cfg(cfg):
     vertical=cand['vertical_coordination']
     if 'kitchen_upper_elevation' not in vertical or 'microwave_open_shelf_platform' not in vertical['kitchen_upper_elevation']:
         raise ValueError('Missing K2 kitchen_upper_elevation or microwave_open_shelf_platform.')
+    av=cand.get('av_sports_alternative_test', {})
+    screen=av.get('screen_candidate', {})
+    for key in ['bounds_owner_mm', 'image_size_mm', 'center_z_mm']:
+        if key not in screen:
+            raise ValueError(f'Missing av_sports_alternative_test.screen_candidate.{key}')
+    if len(screen['image_size_mm']) != 2 or len(screen['bounds_owner_mm'].get('x', [])) != 2:
+        raise ValueError('K2 screen dimensions or X bounds are malformed.')
     sofa=cand['sofa_bed']
     if list(sofa['folded_body_bounds_owner_mm']['y']) != [3940,4940]:
         raise ValueError('Unexpected K2 folded sofa Y bounds; review current candidate before rendering.')
