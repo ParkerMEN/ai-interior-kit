@@ -4,17 +4,18 @@
 
 ## Файлы комплекта
 
-В ранее переданном ZIP-комплекте (до расширения генератора) находились:
+**Актуальная сборка из полного канонического `apartment.yaml` выполнена 07.12.2026.**
 
-- `GOSTINKA_20_2_K2_MODES_INTERACTIVE.html` — автономная HTML-сцена с пятью прежними режимами. Можно вращать, панорамировать и масштабировать; сервер не требуется.
-- Пять GLB: `DAILY_IDLE`, `ACTIVE_WORK`, `OWNER_SLEEP`, `GUEST_NIGHT`, `SPORT_ONLY`.
-- PNG: вид сверху и аксонометрия для четырёх основных режимов.
-- `GOSTINKA_20_2_K2_FOUR_MODES_OVERVIEW.png` — обзор четырёх основных режимов.
-- `build_k2_modes.py` — генератор, читающий канонический `apartment.yaml`.
+- Автономный `GOSTINKA_20_2_K2_MODES_INTERACTIVE.html` с шестью переключаемыми режимами.
+- Шесть GLB: `DAILY_IDLE`, `ACTIVE_WORK`, `STANDING_WORK`, `OWNER_SLEEP`, `GUEST_NIGHT`, `SPORT_ONLY`.
+- Десять PNG: виды сверху и аксонометрия для пяти режимов; `SPORT_ONLY` представлен отдельным GLB.
+- `BUILD_INFO.md` с указанием канонического источника, генератора и коммита сборки.
 
-Текущая версия генератора в Git формирует **шесть** режимов: к прежним пяти добавлен `STANDING_WORK`. Предыдущие переданные ZIP/HTML/GLB остаются пяти-режимными и построены из локального тестового YAML, а не из полного канонического `apartment.yaml`. В GitHub настроен workflow `.github/workflows/gostinka-k2-3d-preview.yml`: он запускается при изменении канонического YAML, генератора или этой инструкции и публикует ZIP `GOSTINKA_20_2_K2_SIX_MODES_PREVIEW` как GitHub Actions artifact на 30 дней. Считать сборку выполненной только после успешного завершения workflow.
+Успешная GitHub Actions сборка №6: [run 47881448220](https://github.com/ParkerMEN/ai-interior-kit/actions/runs/47881448220), commit `fd632694af6b07ee9cdc9ebb905ff0850da0c330`. Проверено: шесть GLB читаются через trimesh; во всех шести присутствуют объёмы верхнего хранения, монтажный резерв вытяжки, отдельная открытая платформа и контрольная СВЧ, а также шкаф над холодильником. HTML содержит шесть наборов геометрии/режимных ключей; полноценный браузерный click-test в этой среде не выполнялся.
 
-Бинарные результаты в Git не коммитятся; в Git хранится исходный генератор и данная инструкция.
+Ранее переданный пяти-режимный ZIP остаётся исторической версией: он строился из локального тестового YAML, а не из полного канонического файла. Его не использовать для новых геометрических выводов.
+
+В GitHub настроен workflow `.github/workflows/gostinka-k2-3d-preview.yml`: он запускается при изменении канонического YAML, генератора, этой инструкции или самого workflow и публикует содержимое папки сборки как GitHub Actions artifact на 30 дней. Текущий artifact доступен в [run 47881448220](https://github.com/ParkerMEN/ai-interior-kit/actions/runs/47881448220) до 06.01.2027. Бинарные результаты в Git не коммитятся; в Git хранятся исходный генератор и инструкция.
 
 ## Координаты K2 в просмотре
 
@@ -83,6 +84,6 @@
 python projects/GOSTINKA_20_2/3d_preview/build_k2_modes.py projects/GOSTINKA_20_2/apartment.yaml --out-dir projects/GOSTINKA_20_2/3d_preview/k2_modes
 ```
 
-Зависимости: `pyyaml`, `shapely`, `trimesh`, `matplotlib`, `plotly`, `numpy`.
+Зависимости: `pyyaml`, `shapely`, `trimesh`, `matplotlib`, `plotly`, `numpy`, `scipy`, `networkx`, `pygltflib`.
 
 Генератор проверяет актуальные контрольные границы K2 wide-aisle перед сборкой. Он не изменяет `apartment.yaml`, `furniture[]`, реестры требований/решений/конфликтов и не запускает основной Blender/IFC-конвейер.
