@@ -1712,6 +1712,34 @@ planning_reservations:
               limitations:
                 - "800x800-mm sit-stand frame, stability, leg/frame geometry and ergonomics for 12-18-hour daily work are not verified."
                 - "The separate PC tower shelf, cable path and monitor mounting are not placed."
+          pc_side_shelf:
+            status: "REUSE EXISTING HALL STORAGE RESERVATION / COMPACT K2 COORDINATION TEST / NOT APPROVED"
+            source: "planning_reservations.sport_storage_candidates.pc_shelf_shifted_candidate"
+            bounds_owner_mm: {x: [0, 650], y: [960, 1310]}
+            bay_size_mm: [650, 350, 600]
+            case_reference:
+              model: "Fractal Design Pop Air / dimensional reference only / NOT SELECTED"
+              size_mm: [473.5, 215, 454]
+              empty_case_mass_kg: 6.8
+              remaining_bay_dimensions_mm: {along_wall: 176.5, depth: 135, height: 146}
+            hall_storage_chain:
+              sequence_owner_y_mm: [[0, 570], [590, 940], [960, 1310]]
+              minimum_gap_between_items_mm: 20
+              maximum_storage_projection_x_mm: 660
+              residual_clear_hall_width_mm: 1140
+            relationship_to_compact_desk:
+              desk_bounds_owner_mm: {x: [20, 820], y: [2670, 3470]}
+              no_plan_overlap: true
+              nearest_wall_to_wall_cable_run_mm: 1360
+              center_to_center_distance_mm: 1937
+              cable_route: "FOLLOW THE CONTINUOUS WEST WALL / SKIRTING FROM THE HALL SHELF TO THE WEST EDGE OF THE DESK; KEEP OFF THE WALKING FLOOR AND OUTSIDE THE D-ROOM OPENING. THE 1360-MM VALUE IS THE EDGE-TO-EDGE WALL RUN BEFORE END LEADS AND SERVICE LOOP."
+            airflow: "OPEN SHELF; FRONT MESH FACES THE HALL; DO NOT ENCLOSE OR OBSTRUCT FRONT INTAKE AND TOP/REAR EXHAUST. EXACT MODEL CLEARANCES REMAIN UNVERIFIED."
+            power_and_data:
+              socket_owner_coordinates: null
+              ethernet_point_owner_coordinates: null
+              route_status: "NOT PLACED; WALL-ROUTED CABLE RESERVATION ONLY"
+            load_capacity: "NOT CALCULATED; 6.8 KG IS EMPTY CASE MASS ONLY; FINISHED PC MASS UNKNOWN"
+            result: "THE EXISTING 650x350x600-MM HALL BAY REMAINS AVAILABLE IN THE COMPACT K2 TEST AND IS SEPARATE FROM THE 800x800 DESK. CABLE ROUTE CAN FOLLOW THE WEST WALL WITHOUT CROSSING THE FLOOR; POWER, ETHERNET, LOAD AND MODEL-SPECIFIC AIRFLOW ARE UNRESOLVED."
           operator_clearance:
             bounds_owner_mm: {x: [820, 1670], y: [2670, 3470]}
             size_mm: [850, 800]
@@ -1750,8 +1778,54 @@ planning_reservations:
             plan_distance_mm: 2653
             horizontal_view_angle_deg: 33.5
             horizontal_off_axis_angle_deg: 17.5
-            projector_position: null
-            status: "SCREEN/SOFA GEOMETRY ONLY; PROJECTOR LOCATION, THROW, VENTILATED ENCLOSURE, BEAM AND MOUNTING NOT COORDINATED"
+            projector_position_owner_xy_mm: [2050, 4240]
+            screen_center_owner_xyz_mm: [2050, 1710, 1020]
+            plan_throw_distance_mm: 2530
+            target_throw_ratio_for_1600_mm_image: 1.58
+            mounting_datum_z_mm: 2700
+            lens_center_z_mm: null
+            viewer_eye_reference_owner_xy_mm: [1250, 4240]
+            viewer_horizontal_off_axis_deg: 17.5
+            enclosure_candidate:
+              type: "CEILING-MOUNTED / CEILING-HUNG CONCEALABLE COMPARTMENT ABOVE EAST SIDE OF SOFA"
+              center_owner_xy_mm: [2050, 4240]
+              size_mm: null
+              size_status: "NOT RESERVED UNTIL A PROJECTOR MODEL IS CHOSEN"
+              relation_to_sofa: "PLAN POINT LIES WITHIN THE OPEN SOFA ENVELOPE; COMPARTMENT IS OVERHEAD, NOT A FLOOR OBJECT."
+              relation_to_route: "THE 700-MM VERTICAL ROUTE BAND STARTS AT X=2550; KEEP THE COMPARTMENT BODY WEST OF X=2550. IF CENTERED AT X=2050, THE MAXIMUM SYMMETRIC PLAN WIDTH BEFORE TOUCHING THE ROUTE IS 1000 MM."
+              concealment:
+                off_state: "DOOR / HATCH CLOSED TO HIDE THE PROJECTOR"
+                projection_state: "DOOR / HATCH FULLY RETRACTED OR OPENED OUTSIDE THE OPTICAL APERTURE; NO PANEL MAY REMAIN IN THE BEAM"
+                mechanism: "SLIDING, RETRACTING OR SIDE-OPENING CONCEPT ONLY; EXACT MECHANISM NOT SELECTED"
+              ventilation:
+                operating_state: "INTAKE AND EXHAUST MUST HAVE A CLEAR AIR PATH TO THE ROOM; DO NOT OPERATE INSIDE A SEALED CLOSED COMPARTMENT."
+                intake_exhaust_direction: "MODEL-SPECIFIC / NOT KNOWN"
+                fan_or_duct: "NOT SPECIFIED"
+              structure_and_ceiling:
+                ceiling_reference_z_mm: 2700
+                ceiling_substrate: "UNKNOWN"
+                recess_into_slab: "NOT ASSUMED"
+                load_and_anchors: "NOT CALCULATED"
+              cable_route:
+                concept: "ALONG CEILING / WALL TO THE COMPARTMENT; NO FLOOR CROSSING"
+                power_socket_owner_coordinates: null
+                signal_cable_route: null
+                status: "NOT PLACED"
+            conditional_beam_envelope_if_lens_center_z_is_2700_mm:
+              at_guest_mattress_south_edge_y3310:
+                lower_edge_z_mm: 1917
+                center_z_mm: 2082
+                upper_edge_z_mm: 2248
+              at_desk_south_edge_y3470:
+                lower_edge_z_mm: 2052
+                center_z_mm: 2189
+                upper_edge_z_mm: 2326
+              at_open_sofa_north_edge_y3540:
+                lower_edge_z_mm: 2111
+                center_z_mm: 2235
+                upper_edge_z_mm: 2360
+              caveat: "INTERPOLATED RAYS FROM SCREEN EDGES TO A HYPOTHETICAL LENS AT CEILING DATUM Z=2700; THE REAL LENS WILL BE BELOW THE CEILING AND THE ACTUAL BEAM MUST BE RECALCULATED AFTER MODEL AND MOUNT SELECTION. PROJECTION IS NOT ASSUMED TO RUN DURING GUEST-MATTRESS USE."
+            status: "PRELIMINARY CEILING-AXIS AND ENCLOSURE LOCATION CANDIDATE / NO PROJECTOR OR ENCLOSURE SELECTED / STRUCTURE, LENS HEIGHT, VENTILATION AND OPTICS UNVERIFIED"
           clearances_mm:
             operator_to_kitchen_aisle_x: 603
             sofa_to_kitchen_aisle_x: 23
