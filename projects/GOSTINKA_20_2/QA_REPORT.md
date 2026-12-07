@@ -716,7 +716,7 @@ K2 проверяется как альтернатива K1. Кухонный �
 
 Три пятна не пересекаются; минимальный промежуток между предметами около20 мм. Максимальный вынос хранения по X —660 мм, остаточная ширина коридора —1140 мм. До входного дверного проёма остаётся60 мм, до проёма D-ROOM —260 мм по Y. Это геометрический storage-fit, но примыкание к D-ENTRY очень плотное. Требуются проверка открывания полотна, наличника и безопасного обращения с тяжёлой дорожкой. Полка ПК и шкаф для спорта также остаются незакреплёнными кандидатами; фактическая масса ПК и спортивных грузов не рассчитана.
 
-**Эксплуатация дорожки:** хранение в прихожей не решает задачу использования. Руководство TS100 V2 требует2 м свободного пространства сзади и1 м сбоку. K2 sports strip1067×2400 мм этим условиям не соответствует, даже при свободной кухне. Не объявлять дорожку функционально размещённой только из-за того, что её сложенный корпус можно хранить вертикально.
+**Эксплуатация дорожки:** хранение в прихожей не решает задачу использования. Руководство TS100 V2 требует2 м свободного пространства сзади и1 м сбоку; K2 sports strip1067×2400 мм этим условиям не соответствует. В качестве независимого компактного примера проверен WalkingPad C2/WPS1F:1445×518 мм; его руководство требует1 м сзади и500 мм по бокам, то есть около2445×1518 мм безопасного габарита. Это на45 мм длиннее и451 мм шире полосы K2. Требования относятся к указанным моделям и не универсальны для всех walking pads. Не объявлять дорожку функционально размещённой только из-за того, что её сложенный корпус можно хранить вертикально.
 
 **Настенный турник:** руководство производителя настенной модели требует массивную/несущую стену и запрещает пустотелые перегородки. P-HALL-STUDIO остаётся UNVERIFIED. Дверная перекладина в D-ROOM имеет подходящую номинальную ширину проёма900 мм (верх диапазона51–91 см), но короб, выступ наличника и угловой зазор не заданы. Размещение остаётся условным.
 
@@ -728,5 +728,7 @@ K2 проверяется как альтернатива K1. Кухонный �
 - Decathlon TS100 dimensions and vertical storage: https://www.decathlon.de/p/walkingband-zusammenklappbar-mit-decathlon-garantie-ts100/339783/c382m8756473
 - Decathlon TS100 support and manual download: https://support.decathlon.de/ts100
 - TS100 V2 manual, setup instructions, p.21 (manual copy): https://www.manualslib.de/manual/1349625/Decathlon-Ts-100.html?page=21
+- WalkingPad C2/WPS1F manufacturer dimensions and folded footprint: https://www.walkingpad.com/products/walkingpad-c2-foldable-walking-machine
+- WalkingPad C2/WPS1F manual, safety distances (retailer-hosted copy): https://static.mvideo.ru/ins/50168355.pdf#page=10
 - Decathlon wall pull-up bar, solid-wall requirement: https://support.decathlon.de/klimmzugstange-zur-wandbefestigung-gebrauchsanweisung-reparatur
 - Decathlon door-frame bar, frame width/depth requirements: https://support.decathlon.de/klimmzugstange-fur-turrahmen
