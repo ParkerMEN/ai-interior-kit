@@ -5,7 +5,6 @@ on:
     paths:
       - "projects/GOSTINKA_20_2/apartment.yaml"
       - "projects/GOSTINKA_20_2/3d_preview/build_k2_modes.py"
-      - "projects/GOSTINKA_20_2/3d_preview/README.md"
       - ".github/workflows/gostinka-k2-3d-preview.yml"
   workflow_dispatch:
 
