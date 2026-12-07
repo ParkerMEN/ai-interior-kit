@@ -373,7 +373,6 @@ planning_reservations:
         to_D_BATH_swing_box_x: 530
         to_D_ROOM_opening_y: 460
         to_HALL_STUDIO_boundary_y: 320
-        to_chair_parking_bay_y: 200
       residual_hall_width_mm: 1150
       straight_line_distance_to_worktop_center_mm: 1885
       airflow: "OPEN FRONT MESH AND TOP/REAR EXHAUST / NOT AN ENCLOSED CABINET"
@@ -387,13 +386,62 @@ planning_reservations:
       tabletop_plan_position_changes_with_height: false
       height_range_mm: [600, 1030]
       vertical_travel_mm: 430
+      candidate_frame_mount_plane_upper_height_mm: [1245, 1285]
+      upper_stow_position_is_not_a_working_preset: true
+      tabletop_thickness_reference_mm: 22
+      candidate_tabletop_top_surface_height_mm: [1267, 1307]
+      height_basis_note: "Ergotopia manual gives frame-only height598–1245 mm and complete reference-table height623–1270 mm; with a22 mm custom top the approximate range is620–1267 mm. FlexiSpot E7 Pro gives frame-only height635–1285 mm; with22 mm top it is approximately657–1307 mm. Exact top thickness and revision must be confirmed."
       storage_or_fold_mechanism: "NONE"
-      support_frame: "CONVENTIONAL HEIGHT-ADJUSTABLE FRAME; EXACT MODEL AND LEG GEOMETRY NOT SELECTED"
+      support_frame: "CONVENTIONAL TWO-LEG HEIGHT-ADJUSTABLE FRAME; EXACT MODEL AND LEG GEOMETRY NOT SELECTED"
+      frame_reference_candidates:
+        MAIDESITE_T2_PRO_PLUS:
+          status: "MANUFACTURER DATA / REFERENCE ONLY / NOT SELECTED"
+          height_range_mm: [620, 1270]
+          adjustable_frame_width_mm: [1000, 1800]
+          compatible_tabletop_width_mm: [1100, 2000]
+          compatible_tabletop_depth_mm: [600, 900]
+          motor_count: 2
+          tabletop_1200x800_compatible: true
+          height_basis_note: "Product page does not clearly state whether endpoints refer to tabletop top or bare mounting plane; exact revision manual required."
+          source_url: "https://www.maidesite.de/products/maidesite-tischgestell-elektrisch-hohenverstellbar-t2-pro-plus"
+        ERGOTOPIA_DESKTOPIA_PRO_X:
+          status: "MANUFACTURER DIMENSION SHEET / REFERENCE ONLY / NOT SELECTED"
+          total_height_range_mm: [623, 1270]
+          frame_height_without_tabletop_mm: [598, 1245]
+          approximate_work_height_with_22mm_custom_top_mm: [620, 1267]
+          adjustable_frame_width_mm: [1080, 1800]
+          compatible_tabletop_width_mm: [1100, 1900]
+          recommended_tabletop_width_mm: [1200, 1800]
+          compatible_tabletop_depth_mm: [600, 800]
+          recommended_tabletop_depth_mm: 800
+          foot_depth_mm: 625
+          side_support_depth_mm: 575
+          lifting_column_profile_mm: [50, 80]
+          tabletop_1200x800_compatible: true
+          frame_width_at_min_mm: 1080
+          side_overhang_if_centered_under_1200_top_mm: 60
+          approximate_inside_column_span_mm: 980
+          approximate_chair_side_margin_inside_columns_mm: 167.5
+          inside_span_assumption: "Assumes 1080 mm total frame width includes two 50 mm columns at outer ends; exact centre spacing and bracket widths are not dimensioned."
+          height_basis_note: "Manual specifies frame-only height598–1245 mm and complete desk working height623–1270 mm with the reference tabletop. A22 mm custom top implies approximately620–1267 mm tabletop height."
+          source_url: "https://info.ergotopia.de/anleitungen/Datenblatt-Desktopia-Pro-X.pdf"
+        FLEXISPOT_E7_PRO:
+          status: "STOW-HEIGHT REFERENCE / NOT SELECTED"
+          frame_height_without_tabletop_mm: [635, 1285]
+          compatible_tabletop_width_mm: [1200, 2000]
+          compatible_tabletop_depth_mm: [600, 800]
+          example_tabletop_thickness_mm: 22
+          tabletop_1200x800_compatible: true
+          height_basis_note: "Manufacturer explicitly states frame height without tabletop; adding a 22 mm board gives approximately1307 mm tabletop top at the upper endpoint."
+          source_url: "https://www.flexispot.de/homeoffice-all-in-one-system.html"
       monitor_moves_with_tabletop: true
       keyboard_mouse_remain_on_tabletop: true
       idle_state:
         action: "RAISE TABLETOP; MOVE THE SAME CHAIR UNDER THE TABLE"
-        raised_tabletop_height_mm: 1030
+        raised_tabletop_height_mm: 1267
+        raised_tabletop_underside_reference_mm: 1245
+        tabletop_thickness_assumption_mm: 22
+        raised_height_status: "UPPER STOW REFERENCE ONLY / NOT A WORKING PRESET / FRAME NOT SELECTED"
         tabletop_xy_unchanged: true
         chair_under_table_clearance_status: "PLAN-FOOTPRINT TEST ONLY; UNDERFRAME AND VERTICAL CLEARANCE NOT VERIFIED"
         note: "Подъём меняет только отметку Z. Столешница остаётся в XY X=1300…2500,Y=1710…2510. Кресло можно задвинуть под стол только при достаточном просвете под рамой; размеры рамы, приводов, поперечин и полная высота кресла не заданы."
@@ -415,7 +463,34 @@ planning_reservations:
         MARKUS_margins_mm: [290, 100]
         JARVFJALLET_margins_mm: [260, 60]
         status: "ALL REFERENCE RECTANGLES FIT INSIDE TABLE PLAN ONLY"
-      full_chair_height_mm: null
+      vertical_reference:
+        source_date: "Steelcase Seating Specification Guide, October 2026"
+        standard_back_overall_height_mm: [994, 1111]
+        standard_back_seat_height_mm: [400, 518]
+        standard_back_low_option_overall_height_mm: [954, 1054]
+        standard_back_high_option_overall_height_mm: [1013, 1146]
+        high_back_overall_height_mm: [1187, 1305]
+        source_url: "https://www.steelcase.com/content/uploads/2026/11/seating-spec-guide.pdf"
+        note: "Direct overall-height dimensions from the October2026 manufacturer guide replace the former derived1055 mm envelope. Chair height is configuration-dependent; low-option and high-back variants differ materially."
+      vertical_clearance_scenario:
+        candidate_frame_mount_plane_height_mm: 1245
+        tabletop_thickness_assumption_mm: 22
+        tabletop_top_surface_height_mm: 1267
+        tabletop_underside_reference_z_mm: 1245
+        standard_back_raw_clearance_at_upper_stow_mm: 251
+        standard_back_low_option_raw_clearance_at_upper_stow_mm: 291
+        high_back_raw_clearance_at_upper_stow_mm: 58
+        standard_back_raw_clearance_at_working_max_1030_mm: 14
+        low_option_raw_clearance_at_working_max_1030_mm: 54
+        high_back_raw_clearance_at_working_max_1030_mm: -179
+        desired_clearance_reserve_mm: 30
+        maximum_frame_drop_standard_back_mm: 221
+        maximum_frame_drop_low_option_mm: 261
+        maximum_frame_drop_high_back_mm: 28
+        actual_frame_member_drop_mm: null
+        status: "CONDITIONAL VERTICAL BUDGET ONLY / FRAME BEAM AND CABLE TRAY DROP NOT PUBLISHED"
+        note: "Ergotopia manual specifies the frame without tabletop at598–1245 mm; with a22 mm custom top the approximate top surface is1267 mm and the underside/mounting plane1245 mm. At this underside height the Steelcase standard-back chair at994 mm leaves251 mm raw space, low option at954 mm leaves291 mm, high-back at1187 mm leaves58 mm. With30 mm reserve the frame/crossbar/cable tray may project down no more than221/261/28 mm respectively. Actual lower-face geometry is not dimensioned."
+      full_chair_height_mm: [994, 1111]
       underframe_clear_height_mm: null
       leg_and_crossbar_intrusion: "NOT MODELED"
       rolling_and_tuck_in_path: "NOT MODELED"
@@ -424,7 +499,9 @@ planning_reservations:
     dynamic_followup_checks:
       status: "ANALYTICAL BOUNDS ONLY / NO MECHANISM OR ROUTE APPROVED"
       sit_stand_chair_stow:
-        table_height_mm: 1030
+        working_height_max_mm: 1030
+        candidate_frame_mount_plane_stow_height_mm: 1245
+        candidate_tabletop_top_surface_height_mm: 1267
         table_xy_fixed: true
         chair_location: "UNDER TABLETOP / NO HALL PARKING BAY"
         reference_chair_plan_mm: [645, 680]
@@ -432,12 +509,17 @@ planning_reservations:
         plan_margins_within_table_mm: [277.5, 60]
         underframe_clear_height_mm: null
         frame_leg_geometry: null
-        chair_overall_height_mm: null
-        fit_status: "PLAN RECTANGLE FITS; PHYSICAL UNDER-TABLE CLEARANCE NOT VERIFIED"
+        standard_back_min_overall_height_mm: 994
+        standard_back_low_option_min_overall_height_mm: 954
+        high_back_min_overall_height_mm: 1187
+        raw_clearance_standard_back_at_upper_stow_mm: 251
+        max_frame_drop_for_30mm_reserve_standard_back_mm: 221
+        frame_member_drop_mm: null
+        fit_status: "PLAN FIT YES; VERTICAL FIT CONDITIONAL; FRAME MEMBER DROP AND ROLL-IN NOT VERIFIED"
         operator_zone_when_chair_is_tucked: "FLOOR AREA OUTSIDE TABLETOP IS RELEASED"
         desk_route_overlap_when_chair_is_tucked_m2: 0.3885
         route_status_when_chair_is_tucked: "STILL BLOCKED BY FIXED TABLETOP XY FOOTPRINT"
-        note: "Перемещение кресла под стол освобождает внешнюю операторскую зону, но не убирает столешницу из переходной полосы. Само расположение кресла под столом проверено только по плановым прямоугольникам; вертикальный просвет и рама не заданы."
+        note: "Стандартная спинка Steelcase Karman по руководству2026 имеет полную высоту994…1111 мм; low option954…1054 мм, high-back1187…1305 мм. При верхе монтажной плоскости1245 мм запас до standard-back min994 равен251 мм до нижней грани рамы; для30-мм резерва допустимое падение поперечины/лотка —221 мм. Реальная нижняя грань рамы не размерена. При рабочей высоте1030 мм запас без рамы всего14 мм для standard-back, поэтому задвигание рассматривается только в отдельном верхнем положении."
       monitor_arm_sweep:
         monitor_panel_x_owner_mm: [1733.65, 2343.65]
         laptop_base_x_owner_mm: [1356.35, 1713.65]
@@ -513,7 +595,7 @@ planning_reservations:
         movement_path: "ROLL UNDER TABLE / EXACT FRAME CLEARANCES NOT VERIFIED"
         status: "PLAN FIT ONLY / PHYSICAL CLEARANCE NOT VERIFIED"
         route_after_chair_stow: "STILL BLOCKED BY TABLETOP / 0.3885 M2 OVERLAP"
-        note: "Кресло не нужно уводить в парковочную зону HALL: проверяется его задвигание под стол. Прямоугольник645×680 мм центрируется внутри столешницы1200×800 с полями277,5 и60 мм. Без размеров подъёмной рамы и полной высоты кресла физический проход под столом не подтверждён."
+        note: "Кресло не нужно уводить в парковочную зону HALL: проверяется его задвигание под стол. Прямоугольник645×680 мм центрируется внутри столешницы1200×800 с полями277,5 и60 мм. Для стандартной спинки Karman прямой guide 2026 даёт высоту994…1111 мм; для low option954…1054, для high-back1187…1305. Совместимость с поперечиной и лотком не подтверждена."
     note: "Рабочее место — обычный подъёмный стол с цельной столешницей1200×800 мм и вертикальной регулировкой600…1030 мм. Складные секции и конверт1100×300 мм исключены. В нерабочем режиме стол поднимается, кресло задвигается под стол при достаточном просвете под рамой. Плановое пересечение столешницы с маршрутом к балкону0,3885 м² при этом сохраняется; проход не объявляется свободным. CON-G20-001 остаётся открытым."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
@@ -600,7 +682,7 @@ planning_reservations:
       owner_y: [2140, 3850]
       note: "Маршрут пересекает кандидатную полосу изображения и предварительную ось Y=2850; влияние человека на проекционный луч/тень не проверено. Проектор не выбран."
     entry_connection_status: "D-ROOM MUST BE FULLY OPEN; THE 600-MM ROUTE IS STILL NOT CONTINUOUS WHILE THE SIT-STAND TABLE REMAINS IN ITS CURRENT XY POSITION."
-    note: "Четыре прямоугольных сегмента образуют связный статический путь D-ROOM → D-BALCONY. Он существует только при полностью убранном рабочем месте и кресле. При открытом столе и занятой операторской зоне маршрут перекрыт. Дверь D-ROOM пересекает входной сегмент во время движения; проходить следует после полного открытия. Точная кинематика створок, динамика мебели и влияние на проекцию не проверены."
+    note: "Четыре прямоугольных сегмента сами по себе образуют связный статический путь D-ROOM → D-BALCONY, но фиксированная по XY столешница пересекает переходную полосу на0,3885 м². Подъём стола и задвигание кресла под него этого не устраняют. Дверь D-ROOM пересекает входной сегмент во время движения; проходить следует после полного открытия. Точная кинематика створок, обход стола и влияние на проекцию не проверены."
   guest_air_mattress:
     status: "TEST ENVELOPE / MODEL NOT SELECTED"
     tested_sizes_mm:
@@ -622,7 +704,6 @@ planning_reservations:
   folded_sofa_clearances_mm:
     basis: "Прямоугольные расстояния между контрольным корпусом сложенного дивана и существующими тестовыми резервами; это не подтверждение проходов."
     folded_body_to_desk_x: 440
-    folded_body_to_desk_1100_fallback_x: 540
     folded_body_to_operator_zone_x: 490
     folded_body_to_sport_clear_floor_x: 1340
     folded_body_to_guest_air_mattress_x: 1340
@@ -636,7 +717,6 @@ planning_reservations:
     route_to_sports_clear_floor_x: 150
     route_to_guest_air_mattress_x: 150
     route_to_open_sleep_surface_x: 190
-    route_to_stowed_workstation_y: 130
     open_sleep_surface_to_desk_x: 40
     open_sleep_surface_to_operator_zone_x: 90
     open_sleep_surface_to_sport_clear_floor_x: 940
@@ -646,20 +726,20 @@ planning_reservations:
     added_floor_area_when_opened_m2: 0.8
   use_modes:
     - id: "DAILY_WORK_AND_SPORT"
-      note: "Дневной маршрут к балкону непрерывен только при полностью убранном столе и припаркованном кресле. При активной работе отдельного 600-мм прохода нет. Чистая спортивная зона — 2,608 м²; буфер до маршрута — 150 мм; диван сложен, гостевой матрас убран."
+      note: "При фиксированном XY столешницы независимый600-мм маршрут к балкону не подтверждён даже после подъёма стола и задвигания кресла под него: остаётся пересечение0,3885 м². Чистая спортивная зона —2,608 м²; буфер до линии маршрута —150 мм; диван сложен, гостевой матрас убран."
     - id: "OWNER_SLEEP"
       note: "Используется прямоугольник основного спального места дивана 1400×2000 мм из projection.sofa_bed."
     - id: "GUEST_NIGHT"
-      note: "Основное спальное место дивана и тестовый гостевой матрас размещены одновременно; маршрут между ними остаётся свободным только при полностью убранном столе и кресле. Спортивный режим отключён; матрас занимает 2,288 м² спортивного резерва."
+      note: "Основное спальное место дивана и тестовый гостевой матрас размещены одновременно; непрерывность маршрута к балкону при фиксированном XY столешницы не подтверждена даже с креслом под столом. Спортивный режим отключён; матрас занимает2,288 м² спортивного резерва."
   unresolved:
     - "Траектория и динамический габарит механизма трансформации; статические конверты сложенного корпуса и открытой поверхности сна зафиксированы отдельно."
     - "Реальные размеры двухместного воздушного матраса и его высота."
-    - "Механическая реализация активной столешницы1200×800 мм с двумя складными расширениями; статическое расположение устройств проверено, динамика крышки/кронштейна и положение локтей — нет."
+    - "Фактическая совместимость выбранной двухопорной рамы и кресла: вертикальный просвет под поперечиной/кабельным лотком, расстояние между колоннами, боковые крепления и путь задвигания."
     - "Персональная проверка высоты сидя/стоя: ориентиры607/1002 мм — расчёт по пропорциям тела, не замер; согласовать диапазон механизма с фактической посадкой."
     - "Габариты спортивного оборудования, рабочие отступы и место хранения."
     - "Свободный подход к экрану и доступность проекции при гостевом матрасе у стены X=0."
     - "При размещении спортинвентаря проверить реальные габариты, безопасные отступы и свободный подход к D-BALCONY; резерв 1600×1630 мм и буфер 150 мм — только геометрические зоны, не проверка фактического оборудования."
-    - "В активном рабочем режиме отдельный проход не сохраняется: стол и операторская зона пересекают маршрут; для выхода к балкону нужно убрать стол и кресло."
+    - "При текущем фиксированном XY стола отдельный проход к балкону не сохраняется даже после подъёма столешницы и задвигания кресла под неё; обход стола не рассчитан."
     - "Проверить вертикальный просвет подъёмной рамы и возможность задвинуть кресло под цельную столешницу; плановое перекрытие маршрута столешницей0,3885 м² сохраняется (CON-G20-001)."
     - "Проверить фактическую кинематику D-ROOM и D-BALCONY: проход через входной участок доступен после полного открытия створки."
     - "AV: полоса прохода X=1750…2350, Y=3310…3850 пересекает кандидатную полосу изображения; возможная тень или временная помеха во время просмотра не оценена."

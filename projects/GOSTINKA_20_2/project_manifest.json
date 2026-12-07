@@ -38,28 +38,31 @@
     "Added a rear-edge 90-degree fold-up hypothesis for the 1100x700 main panel at Y=1710, with folding leaves and monitor retained parallel. At table height600 the main panel occupies approximately Z=600..1300, leaving1400 mm to the concept ceiling. The 300 mm storage package, hinge, supports, latches, load path and pinch safety remain unverified.",
     "Owner clarification on 2026-12-07: the workstation is an ordinary height-adjustable sit-stand desk with a fixed 1200x800 mm tabletop in XY. It is not foldable and does not rotate into vertical storage. The former 1100x300 stored envelope, two fold-out leaves and fold-up hinge concept are cancelled. In idle mode the tabletop is raised and the same chair is intended to tuck underneath, subject to frame/vertical-clearance verification. The fixed tabletop still overlaps the selected balcony-route band by 0.3885 m²; chair stow does not restore the 600 mm route.",
     "Canonical geometry_check updated for the sit-stand clarification: chair under-table plan footprint 645x680 mm fits within the 1200x800 tabletop rectangle with plan margins 277.5/60 mm, but frame, chair height and actual roll-in are not verified. The active-work route overlap remains 0.5145 m² including operator zone; with chair tucked but user absent, tabletop overlap remains 0.3885 m².",
-    "Owner corrected the workstation concept: a normal sit-stand tabletop stays fixed in plan and only changes height. HALL chair-parking bay is retired; chair is intended to tuck under the desk, subject to physical frame clearance. The east shelf's former 350 mm reference gap to the HALL chair bay is no longer applicable."
+    "Owner corrected the workstation concept: a normal sit-stand tabletop stays fixed in plan and only changes height. HALL chair-parking bay is retired; chair is intended to tuck under the desk, subject to physical frame clearance. The east shelf's former 350 mm reference gap to the HALL chair bay is no longer applicable.",
+    "On 2026-12-07, corrected the upper-height datum using the Ergotopia Desktopia Pro X manual: frame-only height598..1245 mm, complete reference desktop623..1270 mm; a22 mm custom tabletop estimates620..1267 mm. FlexiSpot E7 Pro frame-only635..1285 mm; with22 mm top approximately657..1307. This supersedes the earlier assumption that Ergotopia's1270 mm is the bare frame mounting plane.",
+    "Chair clearance uses Steelcase Seating Specification Guide October2026 direct overall-height ranges: standard-back994..1111 mm, low-option954..1054 mm, high-back1187..1305 mm. Against the Ergotopia frame-only upper plane1245 mm, raw clearance is251/291/58 mm; with30 mm reserve the frame-member projection limit is221/261/28 mm. Crossbar/cable-tray lower face remains undocumented, so tuck-in is not verified.",
+    "geometry_check legacy scenario now supersedes the old HALL chair bay and1100x300 folded desk. The sit-stand table remains fixed in XY and keeps a0.3885 m² overlap with the balcony route when the chair is tucked."
   ],
   "github_files": [
     {
       "path": "README.md",
-      "git_blob": "edeab853a0981a7ed5f1e5b6f1857914d10c2560"
+      "git_blob": "8e1aa259ac29256834ee19d5fbf6b0da5995a971"
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "69e51532e7164281b8bf1ee01e4f1a0c06eade07"
+      "git_blob": "c6252e71d2fff9cd6615e08658746557c2b32b70"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "9320612298cd026d5d24a2ae31195cecf6e9b43b"
+      "git_blob": "15e7fcbd44e63ba2587c5e78e341e50b5531d776"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "30712da89e2c34cb822f196a8279fa3eb426c775"
+      "git_blob": "7779df5150d45a9ed8d5200fe47a3e6ce1f7a22f"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "fc38d07d7b69f35375879a94c5a475e3e37789ca"
+      "git_blob": "483ebb27c87dfcaabbd3496d7810e3542790c2e5"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -67,7 +70,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "f385a661727b94828570524ff45354d48175363f"
+      "git_blob": "a5b371031be1714affbc43c38c3e5768f7f66693"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
@@ -100,7 +103,7 @@
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "c141c3a756234b3f6022e87fda3acb6493409a57",
+      "git_blob": "17968d0eef1b7b1ff15994944537a467366fd542",
       "role": "project documentation updated with 3D preview handoff"
     },
     {
