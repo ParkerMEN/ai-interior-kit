@@ -1013,6 +1013,18 @@ planning_reservations:
             manufacturer_support_page: "https://support.decathlon.de/ts100"
             manual_copy_reference: "https://www.manualslib.de/manual/1349625/Decathlon-Ts-100.html?page=21"
           caveat: "The 2m rear / 1m side instruction is specific to TS100 V2. Do not generalise it to every walking pad; check the selected model's own manual."
+        alternate_walkingpad_reference:
+          model: "WALKINGPAD C2 / WPS1F; COMPARATIVE MANUAL EXAMPLE ONLY, NOT SELECTED"
+          working_footprint_mm: [1445, 518]
+          folded_footprint_mm: [825, 518, 136]
+          manual_safety_clearance: "1m CLEAR AT THE REAR; 500mm ON BOTH SIDES"
+          overall_required_clear_envelope_mm: [2445, 1518]
+          difference_to_K2_strip_mm: {length_shortfall: 45, width_shortfall: 451}
+          fit_status: "FAIL; THE REQUIRED CLEAR-SPACE ENVELOPE EXCEEDS THE K2 STRIP IN BOTH DIRECTIONS"
+          sources:
+            manufacturer_product_page: "https://www.walkingpad.com/products/walkingpad-c2-foldable-walking-machine"
+            manual_copy_reference: "https://static.mvideo.ru/ins/50168355.pdf#page=10"
+          caveat: "Clearance figures are from the cited C2/WPS1F manual copy hosted by a retailer; verify the manual supplied with the exact regional model before any purchase."
         pullup_bar:
           status: "NO WALL MOUNTING APPROVED; TWO CONDITIONAL REFERENCES RECORDED"
           wall_mounted_reference:
@@ -1036,7 +1048,7 @@ planning_reservations:
       sources:
         walkingband_dimensions: "https://www.decathlon.de/p/walkingband-zusammenklappbar-mit-decathlon-garantie-ts100/339783/c382m8756473"
         treadmill_safety_manual: "https://manuals.hammer.de/5163.pdf#page=3"
-    overall_result: "K2 STANDARD MODULE RUN 600/400/800/600 MM FITS 2400 MM; DAYTIME KITCHEN AISLE 1067 MM. KETTLE, COFFEE MACHINE AND 300x400 PREP BOARD FIT ON 800-MM TOP; MICROWAVE HAS SEPARATE UPPER NICHE. WIDE-AISLE SOFA BASELINE PRESERVES 1067-MM AISLE; NORTH-WALL 72-IN SCREEN IS A GEOMETRIC CANDIDATE. TS100 VERTICAL STORAGE HAS A HALL CANDIDATE BUT SAFE USE DOES NOT FIT THE SHARED SPORTS STRIP; PULL-UP BAR MOUNTING REMAINS UNVERIFIED."
+    overall_result: "K2 STANDARD MODULE RUN 600/400/800/600 MM FITS 2400 MM; DAYTIME KITCHEN AISLE 1067 MM. KETTLE, COFFEE MACHINE AND 300x400 PREP BOARD FIT ON 800-MM TOP; MICROWAVE HAS SEPARATE UPPER NICHE. WIDE-AISLE SOFA BASELINE PRESERVES 1067-MM AISLE; NORTH-WALL 72-IN SCREEN IS A GEOMETRIC CANDIDATE. TS100 VERTICAL STORAGE HAS A HALL CANDIDATE; TS100 V2 AND WALKINGPAD C2 SAFETY ENVELOPES BOTH EXCEED THE SHARED SPORTS STRIP. PULL-UP BAR MOUNTING REMAINS UNVERIFIED."
     note: "K2 is the leading kitchen/layout candidate, not an owner-approved selection. The sink-first module sequence is only adjacent to unverified SHAFT-CANDIDATE-B. In wide-aisle sofa mode the daytime kitchen passage stays1067mm throughout; the AV-centred sofa alternative reduces the southern end to940mm. The 800mm preparation top fits a kettle, coffee machine and300x400mm board by footprint; microwave is reserved separately in an upper niche. Guest-mattress walk-over is accepted, but cooking on the mat is not assumed. The shared sports area accommodates a floor mat and possible dumbbell use when the kitchen/passage is idle. TS100 can be stored vertically in a hall candidate but its manual safety clearances do not fit the K2 sports strip; pull-up bar wall/frame mounting remains unverified."
   kitchen_layout_comparison:
     status: "CONCEPTUAL COMPARISON / NO LAYOUT OWNER-APPROVED"
@@ -1067,7 +1079,7 @@ planning_reservations:
     current_leading_candidate: "K2 FOR KITCHEN AND MAIN FURNITURE / AV CANDIDATE FOUND / FULL SPORTS FIT NOT VERIFIED; NOT SELECTED OR OWNER APPROVED"
     reason: "K2 solves K1's zero-width kitchen working-front problem without overlapping the main furniture envelopes; its wet-service concern may be reduced by sink-first module order."
     remaining_gates_before_any_choice:
-      - "Check whether the K2 shared strip can support all required exercise types; the floor mat fits, but the treadmill safety zone and pull-up bar anchorage remain unverified."
+      - "The K2 floor mat/dumbbell mode is a shared-use candidate. TS100 V2 and WalkingPad C2 safety envelopes both exceed the shared strip; do not assume any other walking pad fits without its own manual. Pull-up bar mounting remains unverified."
       - "K2 north-wall 72-inch screen candidate is only a geometry test: check whether its retractable screen can coexist with a wall pull-up bar in alternating modes."
       - "Keep actual risers, drains and ventilation unverified; the candidate shaft-B proximity is only a plan relation."
       - "Check coarse countertop capacity for kettle, coffee machine, microwave and food preparation."
