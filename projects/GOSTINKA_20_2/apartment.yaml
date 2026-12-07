@@ -961,6 +961,7 @@ planning_reservations:
             bay_width_y_mm: 600
             z_bounds_mm: [1580, 2580]
             hood_body_depth_x_mm: 350
+            hood_body_height_mm: 80
             hood_center_owner_y_mm: 2510
             hob_center_owner_y_mm: 2510
             hob_bounds_owner_y_mm: [2310, 2710]
