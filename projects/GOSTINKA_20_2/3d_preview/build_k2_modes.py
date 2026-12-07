@@ -147,7 +147,7 @@ class K2Builder:
         self.box_world(name, center, ext, mat, 'shell')
         # static renders use a 950 mm cutaway; GLB retains full wall height
         self.items[-1] = (self.items[-1][0], self.items[-1][1], 'full_wall', self.items[-1][3])
-        cut_top = 950.0
+        cut_top = 550.0
         render_h = min(h1, cut_top)-h0
         if render_h > .5:
             rex = list(ext); rex[1] = render_h
@@ -368,7 +368,7 @@ def render_png(builder: K2Builder, output: Path, top: bool = False):
     ax.set_proj_type('persp')
     polys=[]; colors=[]
     for mesh,color,cat,label in builder.items:
-        # Full-height walls are skipped in PNG; their 950-mm cutaway copies remain.
+        # Full-height walls are skipped in PNG; their 550-mm cutaway copies remain.
         if cat=='full_wall':
             continue
         v=mesh.vertices.copy()
@@ -385,7 +385,7 @@ def render_png(builder: K2Builder, output: Path, top: bool = False):
         ax.view_init(elev=88,azim=-90)
         view='ВИД СВЕРХУ'
     else:
-        ax.view_init(elev=28,azim=-54)
+        ax.view_init(elev=35,azim=-54)
         view='АКСОНОМЕТРИЯ'
     title,desc=MODE_INFO[builder.mode]
     ax.set_title(f'GOSTINKA_20_2 · K2 · {title} · {view}',pad=18,fontsize=15,fontweight='bold')
@@ -468,7 +468,7 @@ def render_interactive(builders: dict[str,K2Builder], output: Path):
             camera=dict(eye=dict(x=1.45,y=-1.75,z=1.55),up=dict(x=0,y=0,z=1),projection=dict(type='orthographic')),
             dragmode='orbit'),
         uirevision='gostinka-k2-four-modes',
-        annotations=[dict(text='Интерактивная сцена: стены срезаны до 950 мм для обзора интерьера; GLB сохраняют полную высоту 2700 мм. Вращение, панорамирование и масштабирование доступны; двери не анимируются.',xref='paper',yref='paper',x=.01,y=.015,showarrow=False,font=dict(size=10,color='#53616A'))],
+        annotations=[dict(text='Интерактивная сцена: стены срезаны до 550 мм для обзора интерьера; GLB сохраняют полную высоту 2700 мм. Вращение, панорамирование и масштабирование доступны; двери не анимируются.',xref='paper',yref='paper',x=.01,y=.015,showarrow=False,font=dict(size=10,color='#53616A'))],
     )
     fig.write_html(output,include_plotlyjs=True,full_html=True,config={'displaylogo':False,'responsive':True,'scrollZoom':True})
 
