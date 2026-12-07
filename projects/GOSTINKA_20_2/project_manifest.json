@@ -25,7 +25,8 @@
     "On 2026-12-07, added a concept-only 600 mm route reserve from the operator zone to the balcony approach pad. The route avoids the open sofa sleeping surface and guest mattress in the tested positions. The exercise clear-floor envelope is reduced from 3.912 m² to 2.8525 m². The entrance-side connection from D-ROOM, door-leaf kinematics, exact sports equipment, and projection interference remain unverified.",
     "Corrected the paired geometry_check.json sports-reservation bounds and sofa-to-sports clearances to match the protected 600 mm balcony-route scenario: sports floor X=0…1750, area 2.8525 m²; gap to D-BALCONY swing box 750 mm.",
     "On 2026-12-07, corrected the earlier access-route conclusion: the previous lower passage connected only to the operator-zone boundary and did not establish continuity from D-ROOM. The revised D-ROOM-to-D-BALCONY route is a static conditional route through four connected bands and is usable only with the workstation and chair fully stowed.",
-    "The workstation stow constraint is an unselected design envelope of 1100×300 mm, with 130 mm to the transfer route; chair storage remains undefined. The route is blocked while the desk/operator zone is active. The sports clear-floor reserve has been reduced to 1600×1630 mm (2.608 m²) with a 150 mm separation buffer. D-ROOM must be fully open before passage; D-BALCONY dynamics and AV interference remain schematic/unverified."
+    "The workstation stow constraint is an unselected design envelope of 1100×300 mm, with 130 mm to the transfer route; chair storage remains undefined. The route is blocked while the desk/operator zone is active. The sports clear-floor reserve has been reduced to 1600×1630 mm (2.608 m²) with a 150 mm separation buffer. D-ROOM must be fully open before passage; D-BALCONY dynamics and AV interference remain schematic/unverified.",
+    "Synchronized the remaining YAML unresolved notes with the corrected route geometry: the former 100 mm and 140 mm sports gaps are superseded by a 150 mm sport-to-route buffer and 940 mm sport-to-open-sofa clearance; actual equipment fit remains open."
   ],
   "github_files": [
     {
@@ -38,7 +39,7 @@
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "73e82869ad46b4dabe537fe3ee398011adb717fa"
+      "git_blob": "48030448c95be9d9acaa79f184a61658e08fbd40"
     },
     {
       "path": "Техническая_карточка_E-01.md",
@@ -54,7 +55,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "f3ccec3ffe140a09b28796252ea06f6776de69e5"
+      "git_blob": "0b152450eb80b3755828b081b76cb11f6685a91f"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
