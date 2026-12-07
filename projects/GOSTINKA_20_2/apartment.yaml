@@ -1581,6 +1581,62 @@ planning_reservations:
           - "A 700-mm approach is achieved only as an exact geometric width; no margin remains for handles, door leaf, body clearance or local protrusions."
           - "A suitable full-size refrigerator envelope and its hinge geometry have not been verified."
       kitchen_and_fridge_screening_conclusion: "WITH THE C2 SOFA AND DESK RETAINED, THE 1250x555-MM PARTIAL KITCHEN CORE IS THE BEST CURRENT NORTH-WALL TEST. IT CAN ACCOMMODATE THE REFERENCE HOB CUTOUT DIMENSIONALLY AND RETAINS A 700-MM STATIC ROUTE, BUT IT HAS ONLY 450 MM OF PREP WIDTH AND NO FRIDGE. TESTED HALL FRIDGE POSITIONS EITHER REDUCE THE D-ROOM APPROACH BELOW 700 MM, LEAVE EXACTLY 700 MM WITH NO RESERVE, OR CREATE 10-MM DOOR/PARTITION CLEARANCES AND DISPLACE THE PC SHELF. NO FULL KITCHEN + FULL-SIZE FRIDGE OPTION HAS PASSED WITHOUT A FURTHER LAYOUT CHANGE."
+      full_K2_vs_rotated_desk_comparison:
+        status: "TRADE-OFF CHECK / GRID-BASED STATIC GEOMETRY / NO OWNER DECISION"
+        full_K2_reference:
+          source: "planning_reservations.coordinated_layout_candidate_02.av_sports_alternative_test"
+          kitchen_bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
+          kitchen_run_mm: 2400
+          working_aisle_bounds_owner_mm: {x: [2273, 3340], y: [1710, 4110]}
+          working_aisle_width_mm: 1067
+          desk_bounds_owner_mm: {x: [100, 1300], y: [2610, 3410]}
+          desk_orientation: "1200 MM ALONG X; 800 MM ALONG Y; NOT ROTATED TO LONG EDGE ALONG WEST WALL"
+          operator_bounds_owner_mm: {x: [1377.5, 2022.5], y: [2670, 3350]}
+          operator_to_kitchen_aisle_gap_mm: 250.5
+          sofa_open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+          sofa_folded_bounds_owner_mm: {x: [250, 2250], y: [3940, 4940]}
+          guest_mattress_bounds_owner_mm: {x: [1300, 3300], y: [1710, 3310]}
+          guest_mattress_size_mm: [2000, 1600]
+          no_overlap_clearances_mm:
+            mattress_to_desk_side_edge: 0
+            mattress_to_kitchen_front: 40
+            mattress_to_open_sofa_y: 230
+          guest_mode: "MAT COVERS PART OF KITCHEN AISLE; COOKING AND WORK ARE OFF; OWNER MAY WALK DIRECTLY OVER MAT"
+          status_detail: "This is the currently recorded full-kitchen geometry reference, not a fully validated ergonomics or product fit. The mattress touches the desk-side boundary and sits40 mm from the kitchen front."
+        rotated_desk_on_west_wall_with_K2_sofa:
+          rotated_desk_bounds_owner_mm: {x: [20, 820], y: [3610, 4810]}
+          sofa_open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+          sofa_folded_bounds_owner_mm: {x: [250, 2250], y: [3940, 4940]}
+          overlap_with_open_sofa_m2: 0.684
+          overlap_with_folded_sofa_m2: 0.4959
+          result: "PHYSICAL TABLE-TO-SOFA OVERLAP / NOT ACCEPTABLE"
+        rotated_desk_north_side_test:
+          desk_bounds_owner_mm: {x: [1300, 2100], y: [1810, 3010]}
+          desk_size_mm: [800, 1200]
+          clearances_mm:
+            west_edge_to_D_ROOM_swing_box_x: 50
+            east_edge_to_K2_working_aisle_x: 173
+            desk_south_edge_to_open_sofa_north_edge_y: 530
+          active_operator_example_bounds_owner_mm: {x: [1300, 2150], y: [3010, 3810]}
+          mode_logic: "Operator zone does not touch the folded sofa; during owner sleep the chair is stowed under the table and the operator floor reservation may overlap the open sofa envelope."
+          guest_mattress_placement_scan:
+            method: "25-MM GRID; AXIS-ALIGNED RECTANGLES; MAT MUST NOT OVERLAP THE TABLETOP, OPEN SOFA, KITCHEN CABINETS, D-ROOM OR D-BALCONY CONSERVATIVE SWING BOXES; OVERLAP WITH VACANT KITCHEN AISLE/OPERATOR RESERVATION IS ALLOWED IN GUEST MODE."
+            tested_sizes_mm: [[1600, 2000], [1400, 2000], [2000, 1600]]
+            placements_found: 0
+            result: "NO STATIC GUEST-MATTRESS POSITION FOUND WITH THIS TABLE, SOFA AND K2 KITCHEN HELD FIXED."
+          limitation: "The desk is rotated but no longer lies along the west/window-side wall; the guest-mattress scenario fails under all three tested standard mattress orientations."
+        current_C2_kitchen_conflict:
+          K2_east_kitchen_vs_C2_open_sofa_overlap_m2: 1.16
+          calculation_mm: "X overlap 580 mm (3340..3920) × Y overlap 2000 mm (2040..4040) = 1,160,000 mm² = 1.16 m²."
+          north_2400_run_vs_C2_open_sofa_cabinet_overlap_m2: 0.175
+          north_2400_run_aisle_overlap_m2: 1.4938
+          north_core_1250x555:
+            cabinet_overlap_m2: 0
+            working_aisle_overlap_with_open_sofa_m2: 0
+            status: "PARTIAL CORE ONLY; DOES NOT CONTAIN A FRIDGE OR 800-MM PREP TOP"
+          result: "THE ROTATED-WEST-DESK + EAST-SOFA C2 PLACEMENT BLOCKS THE FULL EAST K2 KITCHEN; A FULL NORTH RUN IS ALSO PHYSICALLY INTERFERED WITH BY THE SOFA AND ITS WORKING AISLE. ONLY THE 1250x555 PARTIAL CORE CURRENTLY CLEARS."
+        conclusion: "THE FULL K2 KITCHEN, K2 SOFA POSITION AND GUEST MATTRESS COEXIST IN THE DOCUMENTED K2 REFERENCE ONLY WITH THE DESK IN ITS 1200x800 ORIENTATION (1200 ALONG X). ROTATING THE DESK 90 DEGREES AGAINST THE WEST WALL CREATES 0.684 M² OVERLAP WITH THE K2 OPEN SOFA. A ROTATED DESK MOVED TO THE NORTH-SIDE TEST POSITION FITS THE FIXED ITEMS BUT LEAVES NO 25-MM-GRID POSITION FOR A STANDARD 1600x2000, 1400x2000 OR 2000x1600 GUEST MAT. THIS IS A TRADE-OFF, NOT A PROOF THAT ALL OTHER LAYOUTS ARE IMPOSSIBLE."
+
         conclusion: "A 100-MM NORTH SHIFT REMOVES THE ZERO-RESERVE SOFA/ BALCONY-DOOR BOUNDARY CONTACT AND ALLOWS A 700-MM STATIC ROUTE IN FOUR MODES. THE 1250-MM NORTH KITCHEN CORE REMAINS THE ONLY NON-OVERLAPPING NORTH-WALL KITCHEN TEST; 2000/2400-MM RUNS INTERSECT THE SOFA. A HALL FRIDGE FOOTPRINT IS ONLY CONDITIONAL AND DISPLACES THE PC SHELF."
   kitchen_layout_comparison:
     status: "CONCEPTUAL COMPARISON / NO LAYOUT OWNER-APPROVED"
