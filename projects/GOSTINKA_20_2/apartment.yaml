@@ -1082,7 +1082,7 @@ planning_reservations:
       - "The K2 floor mat/dumbbell mode is a shared-use candidate. TS100 V2 and WalkingPad C2 safety envelopes both exceed the shared strip; do not assume any other walking pad fits without its own manual. Pull-up bar mounting remains unverified."
       - "K2 north-wall 72-inch screen candidate is only a geometry test: check whether its retractable screen can coexist with a wall pull-up bar in alternating modes."
       - "Keep actual risers, drains and ventilation unverified; the candidate shaft-B proximity is only a plan relation."
-      - "Check coarse countertop capacity for kettle, coffee machine, microwave and food preparation."
+      - "Footprint test for kettle, coffee machine and prep board on the800x555mm top is complete; microwave has a600x400mm upper-niche reservation. Final user access, ventilation, heat/steam and mounting clearances remain for appliance selection."
     K3_trigger: "North-wall K3 quick test is rejected: operator zone overlaps0.44352m² of the kitchen aisle, the current guest-mattress position overlaps1.056m² of kitchen cabinets, and the screen would lower in front of part of the kitchen. Reopen K3 only with a materially different desk/guest-mattress arrangement; do not develop this test further."
     guest_mattress_rule: "In guest-night mode, a route may cross the deployed mattress by owner approval; no separate clear-floor corridor through it is required. The mattress must still avoid fixed furniture and door openings. Cooking while standing on the inflatable mat is not assumed."
   sport_storage_candidates:
