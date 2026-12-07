@@ -274,6 +274,7 @@ planning_reservations:
   working_place:
     status: "TEST ENVELOPE / ASSUMPTION"
     desk_top_size_mm: [1100, 700]
+    desk_top_area_m2: 0.77
     desk_body_bounds_owner_mm:
       x: [1300, 2400]
       y: [1710, 2410]
@@ -291,7 +292,78 @@ planning_reservations:
       desk_to_open_sofa_sleeping_surface: 140
       operator_zone_to_folded_sofa_body: 590
       operator_zone_to_open_sofa_sleeping_surface: 190
-    note: "Размеры стола и зоны оператора — расчётное допущение, не выбранная модель. До сложенного контрольного корпуса остаётся 540 мм от стола и 590 мм от зоны оператора; до разложенной поверхности сна — соответственно 140 и 190 мм. При ширине стола 1200 мм зазор до сложенного корпуса составит 440 мм, до открытой поверхности сна — 40 мм. Скрытие рабочего места и полный ход регулируемого стола не доказаны; CON-G20-001 остаётся открытым."
+    ergonomic_starting_points:
+      owner_stature_cm: 160
+      seated_desk_height_mm: 610
+      standing_desk_height_mm: 1000
+      chair_seat_height_mm: 410
+      target_adjustment_range_mm: [600, 1030]
+      minimum_vertical_travel_mm: 430
+      seated_monitor_top_height_mm: 1145
+      standing_monitor_top_height_mm: 1520
+      note: "Стартовые расчётные ориентиры по антропометрическому калькулятору, использующему ANSUR II и правила OSHA; это не замеры тела и не окончательная персональная настройка. Подгонять положение по расслабленным плечам, локтям около 90°, опоре стоп и верхней кромке экрана на уровне глаз или ниже."
+    work_surface_layout_test:
+      monitor:
+        size_in: 27
+        aspect_ratio: "16:9 assumption"
+        nominal_active_image_mm: [597, 336]
+        mount: "ARTICULATING VESA ARM / MODEL NOT SELECTED"
+        target_eye_to_screen_distance_mm: [500, 800]
+      laptop:
+        usage: "SIMULTANEOUS WITH EXTERNAL DISPLAY"
+        support: "SIDE STAND / ANGLED CRADLE TEST"
+        exact_footprint: "TBD AFTER LAPTOP MODEL"
+      keyboard_mouse:
+        placement: "FRONT WORK ZONE"
+        keyboard_front_edge_gap_mm: [100, 150]
+        mouse_zone: "ADJACENT TO KEYBOARD; EXACT LAYOUT NOT MODELLED"
+      system_unit:
+        placement: "SEPARATE FIXED VENTILATED SIDE SHELF"
+        shelf_location: "NOT COORDINATED"
+        shelf_size: "TBD AFTER CASE MODEL"
+        under_desk_storage: false
+        inside_folded_envelope: false
+      note: "1100×700 мм — компактный тестовый формат. 27-дюймовый экран и клавиатура/мышь размещаются на подвижной поверхности; ноутбук предполагается поставить в боковую подставку. Системный блок не входит в габарит стола и не ставится под столешницу. Реальная совместимость зависит от размеров ноутбука, клавиатуры, мыши и корпуса ПК."
+    foldaway_concept:
+      status: "PREFERRED CONCEPT TO TEST / NOT APPROVED / NO MODEL SELECTED"
+      type: "Синхронизированная вертикальная каретка с двумя направляющими и столешницей, складывающейся вверх"
+      deployed_surface_mm: [1100, 700]
+      deployed_bounds_owner_mm:
+        x: [1300, 2400]
+        y: [1710, 2410]
+      closed_envelope_bounds_owner_mm:
+        x: [1300, 2400]
+        y: [1710, 2010]
+      closed_envelope_mm: [1100, 300]
+      vertical_adjustment_range_mm: [600, 1030]
+      required_vertical_travel_mm: 430
+      monitor_moves_with_worktop: true
+      monitor_arm_folds_flat_for_storage: true
+      worktop_has_positive_open_position_lock: true
+      laptop_has_retained_side_dock: "CONCEPT / DETAILS TBD"
+      keyboard_mouse_storage: "INTEGRATED RETAINER / TRAY REQUIRED"
+      cable_management: "FLEXIBLE CABLE CHAIN OR CONTROLLED LOOP; NO DAILY DISCONNECTION"
+      support_mode: "NOT DECIDED: WALL FIXING ONLY AFTER STRUCTURAL VERIFICATION; ALTERNATIVE IS A SELF-SUPPORTING FRAME WITH FOLDING SUPPORTS"
+      daily_disassembly_required: false
+      structural_load_path: "NOT DESIGNED / NOT CALCULATED"
+      note: "Это не готовая мебельная схема. Требуются две синхронизированные направляющие, фиксация столешницы в рабочем горизонтальном положении, складывание экрана/кронштейна, удержание периферии и безопасная кабельная петля. Нельзя крепить консольную конструкцию к перегородке P-HALL-STUDIO только на основании её условной толщины 140 мм: материал, стойки/армирование и несущая способность неизвестны. Нужен проверенный путь передачи нагрузки — к подтверждённой стене либо к самостоятельной раме; расчёт нагрузок и устойчивости в проект не входит."
+    chair_parking_candidate:
+      status: "TEST ENVELOPE / NOT APPROVED / CHAIR MODEL NOT SELECTED"
+      location: "HALL NORTH-WEST CORNER"
+      bounds_owner_mm:
+        x: [0, 650]
+        y: [0, 650]
+      size_mm: [650, 650]
+      area_m2: 0.4225
+      clearances_mm:
+        to_D_ENTRY_opening_x: 70
+        to_D_BATH_swing_box_x: 530
+        to_D_ROOM_opening_y: 920
+      no_static_overlap_with_known_door_openings_and_swing_boxes: true
+      residual_hall_width_with_D_BATH_closed_mm: 1150
+      gap_to_D_BATH_swing_box_when_open_mm: 530
+      note: "Кандидатная парковка стандартного офисного кресла в северо-западном углу прихожей/коридора, вне маршрута внутри студии. Прямоугольник 650×650 мм не пересекается с проёмами D-ENTRY, D-ROOM или консервативным боксом D-BATH. При полностью открытой двери D-BATH между парковкой и её сектором остаётся только 530 мм; поэтому удобство прохода при одновременно открытой D-BATH не подтверждено. Размер самого кресла не выбран; место не утверждено."
+    note: "1100×700 мм — компактная тестовая столешница, а не утверждённый размер. По DGUV functional reference 1200×800 мм больше на 100 мм по каждой стороне; текущая поверхность составляет около 80,2% этой площади. Для сохранения компактности предварительно тестируется монитор на VESA-руке, ноутбук в боковой подставке и системный блок на отдельной вентилируемой полке. Скрытие выполняется складыванием столешницы вверх и укладкой экрана в конверт 1100×300 мм; ход 600…1030 мм. Все узлы и хранение кресла остаются допущениями; CON-G20-001 открыт."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
@@ -369,14 +441,20 @@ planning_reservations:
       closed_depth_geometric_upper_limit_mm: 420
       closed_to_route_clearance_mm: 130
       chair_must_be_stowed_outside_route: true
-      chair_storage_location: "NOT DEFINED"
+      chair_storage_location: "HALL_NW_CANDIDATE / NOT APPROVED"
+      chair_storage_bounds_owner_mm:
+        x: [0, 650]
+        y: [0, 650]
+      chair_storage_size_mm: [650, 650]
+      chair_storage_candidate_gap_to_D_BATH_swing_box_mm: 530
+      chair_storage_status: "STATIC FIT ONLY / CHAIR MODEL NOT SELECTED"
       open_desk_route_overlap_m2: 0.2835
       active_operator_zone_transfer_band_overlap_m2: 0.231
       active_operator_zone_interbed_corridor_overlap_m2: 0.342
       active_operator_zone_route_overlap_m2: 0.573
       route_status_when_open: "BLOCKED / NOT CONTINUOUS"
       route_status_when_fully_stowed: "CONNECTED / STATIC RECTANGLE CHECK ONLY"
-      note: "Для сохранения маршрута стол и кресло должны быть полностью убраны. Контрольный закрытый конверт стола 1100×300 мм по полу оставляет 130 мм до переходной полосы. Глубина 420 мм — лишь математический предел с почти нулевым запасом, не целевой размер. Конструкция подъёмного/убираемого стола и хранение кресла не спроектированы."
+      note: "Для сохранения маршрута стол должен складываться вверх в контрольный конверт 1100×300 мм, а кресло перемещаться в кандидатную парковку HALL X=0…650, Y=0…650. От закрытого стола до переходной полосы — 130 мм. Парковка кресла не утверждена: при открытой D-BATH до её swing-box остаётся 530 мм; габарит и конструкция стола ещё не выбраны."
     connectivity:
       day_sports_mode: "CONNECTED WHEN DESK AND CHAIR ARE STOWED"
       guest_night_mode: "CONNECTED WHEN DESK AND CHAIR ARE STOWED"

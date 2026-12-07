@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "67c25f8ec46d8832ee3ffaa946ea3784789443cc12b0f85c099f25c1160196d1",
+  "config_sha256": "c1e04813ddc9ce60ddf1fc0599233b67480bcf793dc6d965eb010b5d5ba6cd09",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 актуального apartment.yaml после синхронизации route overlap; базовая геометрия E-01 сохранена.",
+  "config_sha256_scope": "SHA-256 актуального apartment.yaml после добавления концепции складываемой sit-stand станции и кандидатной парковки кресла.",
   "github_apartment_yaml_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f",
-  "qa_provenance": "Базовые проверки E-01 сохранены; planning_scenario содержит условный полный маршрут от D-ROOM до D-BALCONY, ограничение на скрытую рабочую станцию и пересчитанную спортивную площадь на 2026-12-07. Пересечение активной операторской зоны с маршрутом скорректировано на 0,573 м² (0,231 + 0,342); config_sha256 пересчитан по текущему YAML.",
+  "qa_provenance": "Базовые проверки E-01 сохранены; workstation_concept и chair_parking_candidate добавлены как сценарные/неутверждённые резервы на 2026-12-07. config_sha256 пересчитан по текущему YAML.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -426,5 +426,115 @@
       "workstation_chair_stow_required": true,
       "storage_location_unresolved": true
     }
+  },
+  "workstation_concept": {
+    "status": "PREFERRED CONCEPT TO TEST / NOT APPROVED / NO MODEL SELECTED",
+    "deployed_surface_mm": [
+      1100,
+      700
+    ],
+    "deployed_area_m2": 0.77,
+    "closed_envelope_mm": [
+      1100,
+      300
+    ],
+    "closed_envelope_bounds_owner_mm": {
+      "x": [
+        1300,
+        2400
+      ],
+      "y": [
+        1710,
+        2010
+      ]
+    },
+    "target_height_range_mm": [
+      600,
+      1030
+    ],
+    "required_vertical_travel_mm": 430,
+    "initial_work_heights_mm": {
+      "seated": 610,
+      "standing": 1000,
+      "chair_seat": 410
+    },
+    "monitor_top_initial_mm": {
+      "seated": 1145,
+      "standing": 1520
+    },
+    "nominal_27_in_16_9_active_image_mm": [
+      597,
+      336
+    ],
+    "DGUV_reference_mm": {
+      "functional": [
+        1200,
+        800
+      ],
+      "minimal": [
+        800,
+        600
+      ]
+    },
+    "area_ratio_to_DGUV_functional_percent": 80.2083,
+    "proposed_architecture": "Two synchronized vertical guides/carriage, fold-up worktop, folding monitor arm, retained peripheral storage, flexible cable chain.",
+    "pc_side_shelf": "Separate fixed ventilated shelf, exact position/size TBD; not under the desk and not within the folded envelope.",
+    "structural_support": "Not selected; partition P-HALL-STUDIO material/load capacity unknown. No cantilever wall fixing to be assumed.",
+    "limitations": [
+      "The 1100×700 mm work surface is compact and smaller than DGUV's functional 1200×800 mm reference; ergonomics and simultaneous device layout require a dedicated fit check.",
+      "StarTech/Ergotron examples demonstrate foldable sit-stand monitor/keyboard mechanisms but do not provide the required 1100×700 mm worktop.",
+      "No structural load path, actuator sizing, stability, anti-pinch or cable-chain design has been calculated.",
+      "PC side-shelf dimensions and position remain unresolved until the PC case is selected."
+    ]
+  },
+  "chair_parking_candidate": {
+    "status": "TEST ENVELOPE / NOT APPROVED / CHAIR MODEL NOT SELECTED",
+    "location": "HALL NORTH-WEST CORNER",
+    "bounds_owner_mm": {
+      "x": [
+        0,
+        650
+      ],
+      "y": [
+        0,
+        650
+      ]
+    },
+    "size_mm": [
+      650,
+      650
+    ],
+    "area_m2": 0.4225,
+    "clearances_mm": {
+      "to_D_ENTRY_opening_x": 70,
+      "to_D_BATH_swing_box_x": 530,
+      "to_D_ROOM_opening_y": 920
+    },
+    "no_static_overlap_with_known_door_openings_and_swing_boxes": true,
+    "residual_hall_width_with_D_BATH_closed_mm": 1150,
+    "gap_to_D_BATH_swing_box_when_open_mm": 530,
+    "limitations": [
+      "Chair body dimensions are not yet selected.",
+      "With D-BATH fully open, only 530 mm remains between the candidate parking box and the conservative D-BATH swing envelope.",
+      "This is a static rectangle check, not an ergonomic or access approval."
+    ]
+  },
+  "workstation_route_constraint": {
+    "chair_storage_candidate_bounds_owner_mm": {
+      "x": [
+        0,
+        650
+      ],
+      "y": [
+        0,
+        650
+      ]
+    },
+    "chair_storage_candidate_size_mm": [
+      650,
+      650
+    ],
+    "chair_storage_candidate_gap_to_D_BATH_swing_box_mm": 530,
+    "chair_storage_candidate_status": "NOT APPROVED / MODEL NOT SELECTED"
   }
 }

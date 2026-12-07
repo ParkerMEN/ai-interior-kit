@@ -27,28 +27,30 @@
     "On 2026-12-07, corrected the earlier access-route conclusion: the previous lower passage connected only to the operator-zone boundary and did not establish continuity from D-ROOM. The revised D-ROOM-to-D-BALCONY route is a static conditional route through four connected bands and is usable only with the workstation and chair fully stowed.",
     "The workstation stow constraint is an unselected design envelope of 1100×300 mm, with 130 mm to the transfer route; chair storage remains undefined. The route is blocked while the desk/operator zone is active. The sports clear-floor reserve has been reduced to 1600×1630 mm (2.608 m²) with a 150 mm separation buffer. D-ROOM must be fully open before passage; D-BALCONY dynamics and AV interference remain schematic/unverified.",
     "Synchronized the remaining YAML unresolved notes with the corrected route geometry: the former 100 mm and 140 mm sports gaps are superseded by a 150 mm sport-to-route buffer and 940 mm sport-to-open-sofa clearance; actual equipment fit remains open.",
-    "Corrected active operator-zone route overlap after separate polygon intersection: 0.231 m² with the transfer band plus 0.342 m² with the interbed corridor, total 0.573 m². This confirms the route is blocked in active-work mode unless the workstation and chair are stowed."
+    "Corrected active operator-zone route overlap after separate polygon intersection: 0.231 m² with the transfer band plus 0.342 m² with the interbed corridor, total 0.573 m². This confirms the route is blocked in active-work mode unless the workstation and chair are stowed.",
+    "Added a test fold-away sit-stand workstation specification: 1100×700 mm active worktop, 600–1030 mm target height range, 1100×300 mm stored envelope, two synchronized vertical guides, folding VESA arm and controlled cable management. This is a custom concept, not a selected product or engineered structure.",
+    "The worktop is 80.2% of DGUV's 1200×800 mm functional home-office reference. A separate fixed ventilated PC shelf is required. The HALL north-west chair-parking test envelope is 650×650 mm; clearance to the D-BATH swing box is 530 mm when that door is fully open. No wall fixing, load path or exact chair/PC model has been approved."
   ],
   "github_files": [
     {
       "path": "README.md",
-      "git_blob": "5941d52e1930fc60b8068bbadd23cc1711b4030d"
+      "git_blob": "eb67cac9ad6c7b95662038c708799b44d92359d4"
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "38fd6cb6a725b16572a308781e143ed0b6ebb1b1"
+      "git_blob": "95900f8cefba43c7319e8d732cb1c593bc9a669e"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "1ac94bc564a7966c1f2fb1f98fc8f01e246018f4"
+      "git_blob": "639af2963712ec43e1ed23189e75d3c74add1552"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "c29600f87cd439336ecfc0c0cb888f66c7f52999"
+      "git_blob": "f3da4805b9d297a21aa769ffc67e1686402ef7db"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "f7006b89dee487349f4867948f8b204374a836a3"
+      "git_blob": "9e24d884f6e54b968a5bf72ca487099e7608cca8"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -56,7 +58,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "7f18ffecd1dbeacee8b06914fd977ebb372764b2"
+      "git_blob": "5f71855597cb609c4ca5c66417d16793898ba38b"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
@@ -89,7 +91,7 @@
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "5175bf23b0df7cbaaf30d9037817eda0c333f314",
+      "git_blob": "5f5e7e3fa93a0c8be1e22d3de3123cd31c2df8c1",
       "role": "project documentation updated with 3D preview handoff"
     },
     {
