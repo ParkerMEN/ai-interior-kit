@@ -1456,6 +1456,73 @@ planning_reservations:
       - "Recheck the west-wall monitor/screen sharing and projector vertical beam after the room arrangement is stabilized."
       - "Do not replace K2 as the leading kitchen candidate; C2 is an unapproved partial alternative."
 
+
+    sofa_north_shift_test_100:
+      status: "RECOMMENDED SENSITIVITY TEST / BETTER BALCONY-DOOR RESERVE / FULL KITCHEN STILL CONFLICTS / NOT OWNER APPROVED"
+      shift_north_owner_y_mm: 100
+      folded_body_bounds_owner_mm: {x: [2920, 3920], y: [2040, 4040]}
+      opened_sleeping_surface_bounds_owner_mm: {x: [2520, 3920], y: [2040, 4040]}
+      clearances_mm:
+        opened_sofa_to_D_BALCONY_swing_box_y: 100
+        opened_sofa_to_D_BALCONY_open_leaf_y: 100
+        opened_sofa_to_east_room_boundary_x: 20
+        opened_sofa_to_1250_kitchen_core_x: 20
+        opened_sofa_to_primary_guest_mattress_x: 50
+        primary_guest_mattress_to_D_BALCONY_swing_box_x: 30
+        primary_guest_mattress_to_D_ROOM_swing_box_y: 50
+      kitchen_intersection_test:
+        run_2000_base_depth_455:
+          bounds_owner_mm: {x: [1940, 3940], y: [1710, 2165]}
+          overlap_with_open_sofa_m2: 0.175
+          overlap_with_folded_body_m2: 0.125
+          result: "PHYSICAL RECTANGLE OVERLAP / NOT ACCEPTABLE"
+        run_2400_base_depth_455:
+          bounds_owner_mm: {x: [1540, 3940], y: [1710, 2165]}
+          overlap_with_open_sofa_m2: 0.175
+          overlap_with_folded_body_m2: 0.125
+          result: "PHYSICAL RECTANGLE OVERLAP / NOT ACCEPTABLE"
+        core_1250:
+          bounds_owner_mm: {x: [1250, 2500], y: [1710, 2165]}
+          overlap_with_open_sofa_m2: 0
+          minimum_x_gap_to_open_sofa_mm: 20
+          result: "NO RECTANGLE OVERLAP; PARTIAL KITCHEN ONLY"
+      route_700mm:
+        status: "CONNECTED IN FOUR STATIC MODES / 25-MM GRID / DOORS ASSUMED FULLY OPEN"
+        nominal_clear_width_mm: 700
+        method: "ROUTE CENTERLINE TEST WITH 350-MM BUFFER TO FIXED OBSTACLES AND ROOM BOUNDARIES; MAT MAY BE CROSSED IN GUEST MODE BY OWNER APPROVAL"
+        common_centerline_waypoints_owner_mm: [[800, 2060], [800, 2535], [2100, 2535], [2100, 4410], [2900, 4585]]
+        clearances_mm:
+          D_ROOM_opening_side_margin_each: 100
+          north_kitchen_buffer_after_clear_corridor: 20
+          active_operator_buffer: 80
+          open_sofa_buffer: 70
+          D_BALCONY_opening_side_margin_each: 50
+          south_room_boundary_at_door_threshold: 5
+        mode_conditions:
+          day_idle: "FOLDED SOFA; MAT STORED; KITCHEN USE AND THROUGH-TRAFFIC ALTERNATE"
+          active_work: "FOLDED SOFA; OPERATOR ZONE OCCUPIED; ROUTE RUNS EAST OF OPERATOR ZONE; COOKING PAUSED DURING TRANSIT"
+          owner_sleep: "SOFA OPEN; ROUTE RUNS WEST OF SLEEPING ENVELOPE; MAT STORED"
+          guest_night: "SOFA OPEN; ROUTE CROSSES DEPLOYED MAT; WORK AND COOKING OFF"
+        limitations:
+          - "The 5-mm south-boundary margin is a threshold endpoint in the open 800-mm balcony doorway, not a standing area beyond the door."
+          - "Actual D-ROOM and D-BALCONY leaf thickness, handles and dynamic sweeps are not modeled."
+          - "The route relies on a 700-mm clear band; the D-BALCONY opening leaves only50 mm nominal margin on each side."
+      hall_fridge_candidate:
+        status: "CONDITIONAL STORAGE TEST / NOT A FIT PASS / PC SHELF DISPLACED"
+        footprint_mm: [600, 600]
+        bounds_owner_mm: {x: [0, 600], y: [950, 1550]}
+        replaces_candidate: "sport_storage_candidates.pc_shelf_shifted_candidate"
+        clearances_mm:
+          to_small_sports_equipment_cabinet_y: 10
+          to_hall_studio_partition_y: 20
+          to_D_ROOM_clear_approach_width_remaining: 650
+        corridor_residual_width_when_fridge_closed_mm: 1200
+        door_and_access_notes:
+          - "The 600-mm rectangle fits in the hall footprint only by displacing the current PC shelf candidate."
+          - "The approach to the 900-mm D-ROOM opening is reduced to an approximately650-mm west-side clear band at the threshold; leaf and body clearance require further checking."
+          - "Fridge-door opening direction and its interaction with the 1200-mm hall strip are model-specific and unresolved."
+          - "This is a separated fridge-in-hall concept, not an integrated kitchen solution."
+      conclusion: "A 100-MM NORTH SHIFT REMOVES THE ZERO-RESERVE SOFA/ BALCONY-DOOR BOUNDARY CONTACT AND ALLOWS A 700-MM STATIC ROUTE IN FOUR MODES. THE 1250-MM NORTH KITCHEN CORE REMAINS THE ONLY NON-OVERLAPPING NORTH-WALL KITCHEN TEST; 2000/2400-MM RUNS INTERSECT THE SOFA. A HALL FRIDGE FOOTPRINT IS ONLY CONDITIONAL AND DISPLACES THE PC SHELF."
   kitchen_layout_comparison:
     status: "CONCEPTUAL COMPARISON / NO LAYOUT OWNER-APPROVED"
     candidates:
