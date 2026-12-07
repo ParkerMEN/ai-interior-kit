@@ -1,4 +1,4 @@
-name: GOSTINKA K2 six-mode 3D preview
+name: GOSTINKA K2 full-apartment candidate 3D preview
 
 on:
   push:
@@ -33,7 +33,7 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install pyyaml shapely trimesh matplotlib plotly numpy scipy networkx pygltflib
 
-      - name: Build all six modes from canonical apartment.yaml
+      - name: Build all seven modes from canonical apartment.yaml
         env:
           MPLBACKEND: Agg
         run: |
@@ -53,7 +53,7 @@ jobs:
           meshes are generic planning envelopes, not selected products or construction geometry.
           Do not use for manufacture, installation, or construction.
 
-          Modes: DAILY_IDLE, ACTIVE_WORK, STANDING_WORK, OWNER_SLEEP, GUEST_NIGHT, SPORT_ONLY.
+          Modes: DAILY_IDLE, ACTIVE_WORK, STANDING_WORK, OWNER_SLEEP, GUEST_NIGHT, SPORT_ONLY, FULL_CANDIDATE_LAYOUT.
           The HTML and PNG views use 550 mm cutaway wall copies for visibility; GLB files
           preserve the full concept wall height from the YAML.
           
@@ -61,10 +61,10 @@ jobs:
           echo "Commit: ${GITHUB_SHA}" >> build/k2_modes/BUILD_INFO.md
           echo "Built at: $(date -u +'%Y-%m-%dT%H:%M:%SZ')" >> build/k2_modes/BUILD_INFO.md
 
-      - name: Upload six-mode preview
+      - name: Upload full-apartment candidate preview
         uses: actions/upload-artifact@v4
         with:
-          name: GOSTINKA_20_2_K2_SIX_MODES_PREVIEW
+          name: GOSTINKA_20_2_K2_FULL_CANDIDATE_PREVIEW
           path: build/k2_modes/
           if-no-files-found: error
           retention-days: 30
