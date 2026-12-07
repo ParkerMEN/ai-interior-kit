@@ -58,18 +58,14 @@ jobs:
           The HTML and PNG views use 550 mm cutaway wall copies for visibility; GLB files
           preserve the full concept wall height from the YAML.
           
-          Commit: ${GITHUB_SHA}
-          Built at: $(date -u +'%Y-%m-%dT%H:%M:%SZ')
           EOF
           echo "Commit: ${GITHUB_SHA}" >> build/k2_modes/BUILD_INFO.md
           echo "Built at: $(date -u +'%Y-%m-%dT%H:%M:%SZ')" >> build/k2_modes/BUILD_INFO.md
-          cd build
-          zip -qr GOSTINKA_20_2_K2_SIX_MODES_PREVIEW.zip k2_modes
 
       - name: Upload six-mode preview
         uses: actions/upload-artifact@v4
         with:
           name: GOSTINKA_20_2_K2_SIX_MODES_PREVIEW
-          path: build/GOSTINKA_20_2_K2_SIX_MODES_PREVIEW.zip
+          path: build/k2_modes/
           if-no-files-found: error
           retention-days: 30
