@@ -907,6 +907,30 @@ planning_reservations:
       note: "The sofa is rotated to the south-west and faces toward the room; do not assume the previous west-wall screen position remains valid. Re-check the screen wall and viewing distance at concept level."
     overall_result: "KITCHEN WORK AISLE 1067 MM IS AVAILABLE IN DAILY MODE; MAIN FURNITURE ENVELOPES DO NOT OVERLAP. GUEST MATTRESS SHARES PART OF THE AISLE TEMPORARILY; COOKING DURING GUEST NIGHT IS NOT ASSUMED. EAST-WALL SERVICE PROXIMITY, SPORTS RESERVATION AND PROJECTION REMAIN OPEN."
     note: "K2 is the stronger current candidate for kitchen access, but is not a selected layout. An alternate sink-first module order places the sink directly below the unverified candidate shaft B in the bathroom; this improves plan proximity only and does not prove service routing. In daily mode the 1067-mm kitchen aisle is unobstructed. During guest night the mat covers1.6432 m² of the aisle; the owner accepts walking over it, but cooking or standing at the hob while on the inflatable mat is not assumed. The sports strip retains almost the same area as K1 but is narrower and shared with kitchen access. AV arrangement remains open."
+  kitchen_layout_comparison:
+    status: "CONCEPTUAL COMPARISON / NO LAYOUT OWNER-APPROVED"
+    candidates:
+      K1:
+        kitchen_location: "UPPER STUDIO WALL ADJACENT TO BATHROOM"
+        kitchen_access: "FAIL; 0 MM IN FRONT OF SINK/HOB/PREP AND ABOUT 200 MM IN FRONT OF FRIDGE"
+        wet_service_proximity: "GEOMETRICALLY NEAR BATHROOM; ACTUAL SERVICES UNKNOWN"
+        sports: "DEDICATED 1600x1630 MM DAYTIME CLEAR-FLOOR RESERVATION; GUEST MAT DISPLACES MOST OF IT"
+        projection: "WEST-WALL SCREEN CANDIDATE ALREADY EXISTS, BUT MUST BE CHECKED WITH CURRENT SOFA AND MAT"
+      K2:
+        kitchen_location: "EAST STUDIO WALL"
+        kitchen_access: "1067 MM CLEAR DAILY WORK AISLE / ONE-COOK PLANNING REFERENCE"
+        wet_service_proximity: "SINK-FIRST ORDER PLACES SINK NEXT TO UNVERIFIED SHAFT-CANDIDATE-B; NO SERVICES ROUTE PROVEN"
+        sports: "1067x2400 MM SHARED STRIP, 2.5608 M2; ABOUT 1.8 PERCENT LESS AREA THAN K1, BUT NARROWER AND SHARED WITH KITCHEN/PASSAGE"
+        projection: "SCREEN WALL AND VIEWING GEOMETRY NOT YET COORDINATED"
+    current_leading_candidate: "K2 FOR THE NEXT ROUND OF CONCEPT CHECKS; NOT SELECTED OR OWNER APPROVED"
+    reason: "K2 solves K1's zero-width kitchen working-front problem without overlapping the main furniture envelopes; its wet-service concern may be reduced by sink-first module order."
+    remaining_gates_before_any_choice:
+      - "Check whether the K2 shared sports strip can support the owner's likely exercise use; do not assume area alone proves suitability."
+      - "Check a screen location and viewing direction for the rotated K2 sofa without blocking essential circulation."
+      - "Keep actual risers, drains and ventilation unverified; the candidate shaft-B proximity is only a plan relation."
+      - "Check coarse countertop capacity for kettle, coffee machine, microwave and food preparation."
+    K3_trigger: "Only develop K3 if K2 fails the sports or projection concept checks, or if the sink-first position is incompatible with the eventual service layout."
+    guest_mattress_rule: "In guest-night mode, a route may cross the deployed mattress by owner approval; no separate clear-floor corridor through it is required. The mattress must still avoid fixed furniture and door openings. Cooking while standing on the inflatable mat is not assumed."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
