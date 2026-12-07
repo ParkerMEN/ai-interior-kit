@@ -907,6 +907,17 @@ planning_reservations:
       note: "The sofa is rotated to the south-west and faces toward the room; do not assume the previous west-wall screen position remains valid. Re-check the screen wall and viewing distance at concept level."
     av_sports_alternative_test:
       status: "GEOMETRIC CANDIDATE / NOT OWNER APPROVED / MODE AND APPLIANCE ACCESS TRADE-OFFS OPEN"
+      module_order_for_sofa_shift:
+        status: "ALTERNATE ORDER TO KEEP SINK/HOB/PREP ACCESS IN THE FULL-WIDTH AISLE / NOT OWNER APPROVED"
+        sequence_along_y:
+          sink_base: {y: [1710, 2310], width_mm: 600}
+          two_zone_hob_base: {y: [2310, 2910], width_mm: 600}
+          preparation_base: {y: [2910, 3510], width_mm: 600}
+          refrigerator_column: {y: [3510, 4110], width_mm: 600}
+        rationale: "The sofa shift narrows the aisle only beside the southernmost module; place the refrigerator there and keep sink, hob and preparation modules in the full 1067-mm section."
+        aisle_width_before_refrigerator_mm: 1067
+        aisle_width_before_refrigerator_after_sofa_shift_mm: 940
+        aisle_width_before_sink_hob_prep_mm: 1067
       sofa_shifted_for_north_screen:
         opened_sleeping_surface_bounds_owner_mm: {x: [400, 2400], y: [3540, 4940]}
         folded_body_bounds_owner_mm: {x: [400, 2400], y: [3540, 4540]}
@@ -951,7 +962,13 @@ planning_reservations:
           safety_clearance_example: "HAMMER Q.VADIS 10 MANUAL REQUIRES AT LEAST2m CLEAR SPACE BEHIND THE RUNNING SURFACE"
           safety_clearance_fit: "NOT FITTED / 1350mm MACHINE LENGTH PLUS2000mm REAR CLEARANCE EXCEEDS THE2400mm STRIP"
           caution: "The cited safety requirement is model-specific, not a universal rule for all walking pads. No exact treadmill or user manual is selected."
-        pullup_bar: "NO FINAL LOCATION CLAIMED; THE NORTH WALL IS SHARED WITH THE SCREEN CANDIDATE. A DIFFERENT WALL/SCREEN MODE OR ALTERNATE PLAN MAY BE REQUIRED."
+        pullup_bar:
+          status: "WALL-MOUNTED CANDIDATE / NOT VERIFIED"
+          wall_segment_owner_mm: {x: [1800, 2700], y: [1710, 1710]}
+          width_reference_mm: 900
+          relation_to_screen: "SAME NORTH WALL AS RETRACTABLE SCREEN; ALTERNATE MODES ONLY. SCREEN MUST BE RETRACTED FOR PULL-UP USE."
+          floor_clearance_mode: "USE WHEN DESK IS IDLE; CLEAR FLOOR BELOW THE BAR IS APPROXIMATELY X=1800…2700, Y=1710…2585."
+          structural_status: "WALL SUBSTRATE AND SAFE ANCHORAGE UNKNOWN; NOT A MOUNTING APPROVAL"
       overall_result: "K2 AV SCREEN CANDIDATE FOUND; MAT/DUMBBELL FLOOR USE POSSIBLE IN SHARED MODE; FULL TREADMILL SAFETY ZONE AND FINAL PULL-UP BAR PLACEMENT NOT VERIFIED. SOFA SHIFT REDUCES AISLE TO940mm IN FRONT OF SOUTHERN FRIDGE MODULE."
       sources:
         walkingband_dimensions: "https://www.decathlon.de/p/walkingband-zusammenklappbar-mit-decathlon-garantie-ts100/339783/c382m8756473"
