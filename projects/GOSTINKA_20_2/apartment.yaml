@@ -835,7 +835,7 @@ planning_reservations:
       services:
         bathroom_proximity: "UNVERIFIED; A SINK-FIRST MODULE ORDER CAN PLACE THE SINK IMMEDIATELY BELOW SHAFT-CANDIDATE-B, BUT THE CANDIDATE BOX AND ALL SERVICES REMAIN UNVERIFIED"
         risers_drain_ventilation: "UNKNOWN / NO ROUTES ASSUMED"
-      countertop_appliance_capacity: "NOT VERIFIED; KETTLE, COFFEE MACHINE, MICROWAVE AND PREP AREA STILL REQUIRE A COARSE TOP-SURFACE TEST"
+      countertop_appliance_capacity: "PARTIAL STANDARD FOOTPRINT FIT: KETTLE + COFFEE MACHINE + 300x400 PREP BOARD FIT ON 800-MM TOP; MICROWAVE HAS SEPARATE 600x400 UPPER NICHE. FINAL ACCESS, VENTILATION AND WORKING GAPS DEFERRED."
     desk:
       size_mm: [1200, 800]
       bounds_owner_mm: {x: [100, 1300], y: [2610, 3410]}
@@ -847,11 +847,11 @@ planning_reservations:
       position: "EAST SIDE OF DESK"
       status: "OPERATIONAL RESERVATION / DESK USE ONLY"
     sofa_bed:
-      folded_body_bounds_owner_mm: {x: [0, 2000], y: [3540, 4540]}
-      opened_sleeping_surface_bounds_owner_mm: {x: [0, 2000], y: [3540, 4940]}
+      folded_body_bounds_owner_mm: {x: [250, 2250], y: [3540, 4540]}
+      opened_sleeping_surface_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
       sleeping_surface_size_mm: [2000, 1400]
       orientation: "2000 MM ALONG X; 1400 MM ALONG Y"
-      status: "ROTATED STANDARD SOFA BED ENVELOPE / PRODUCT NOT SELECTED"
+      status: "WIDE-AISLE K2 BASELINE ENVELOPE / PRODUCT NOT SELECTED; AV-CENTRED ALTERNATIVE IS RECORDED BELOW"
     guest_air_mattress:
       dimensions_mm: [2000, 1600]
       bounds_owner_mm: {x: [1300, 3300], y: [1710, 3310]}
@@ -890,7 +890,7 @@ planning_reservations:
       operator_zone_to_kitchen_aisle_gap_mm: 173
       desk_to_sofa_longitudinal_gap_mm: 130
       operator_zone_to_sofa_longitudinal_gap_mm: 105
-      sofa_to_D_BALCONY_swing_box_x_gap_mm: 500
+      sofa_to_D_BALCONY_swing_box_x_gap_mm: 250
       mattress_to_sofa_longitudinal_gap_mm: 230
       mattress_to_D_ROOM_swing_box_x_gap_mm: 50
       mattress_to_kitchen_aisle_overlap_m2: 1.6432
@@ -913,8 +913,8 @@ planning_reservations:
         shape_comparison: "K1 nearly square 1600x1630 mm; K2 narrow strip 1067x2400 mm"
       note: "K2 does not preserve a dedicated sports rectangle, but it retains a shared strip of almost the same floor area as K1 (about1.8% smaller). The K2 strip is narrower and doubles as the kitchen aisle and route to the balcony; it can only be used for exercise when the kitchen and passage are idle. Equipment widths, storage and safe operating clearances are not verified. The guest mattress covers1.6432 m² of this strip in guest-night mode; sports are paused then."
     projection:
-      status: "NOT COORDINATED / SCREEN WALL AND THROW NOT SELECTED"
-      note: "The sofa is rotated to the south-west and faces toward the room; do not assume the previous west-wall screen position remains valid. Re-check the screen wall and viewing distance at concept level."
+      status: "NORTH-WALL 1600x900 SCREEN GEOMETRY CANDIDATE FOUND / PROJECTOR AND FINAL SCREEN SETUP NOT SELECTED"
+      note: "Wide-aisle sofa baseline X=250…2250 yields about17.5-degree horizontal off-axis viewing to the north-wall screen; AV-centred option X=400…2400 yields about14.4 degrees but narrows the southern kitchen aisle to940mm. Neither option is owner-approved; lens shift, throw and ceiling mounting remain unselected."
     av_sports_alternative_test:
       status: "GEOMETRIC CANDIDATE / NOT OWNER APPROVED / MODE AND APPLIANCE ACCESS TRADE-OFFS OPEN"
       module_order_for_sofa_shift:
@@ -1013,8 +1013,8 @@ planning_reservations:
       sources:
         walkingband_dimensions: "https://www.decathlon.de/p/walkingband-zusammenklappbar-mit-decathlon-garantie-ts100/339783/c382m8756473"
         treadmill_safety_manual: "https://manuals.hammer.de/5163.pdf#page=3"
-    overall_result: "KITCHEN WORK AISLE 1067 MM IS AVAILABLE IN DAILY MODE; MAIN FURNITURE ENVELOPES DO NOT OVERLAP. GUEST MATTRESS SHARES PART OF THE AISLE TEMPORARILY; COOKING DURING GUEST NIGHT IS NOT ASSUMED. EAST-WALL SERVICE PROXIMITY, SPORTS RESERVATION AND PROJECTION REMAIN OPEN."
-    note: "K2 is the stronger current candidate for kitchen access, but is not a selected layout. An alternate sink-first module order places the sink directly below the unverified candidate shaft B in the bathroom; this improves plan proximity only and does not prove service routing. In daily mode the 1067-mm kitchen aisle is unobstructed. During guest night the mat covers1.6432 m² of the aisle; the owner accepts walking over it, but cooking or standing at the hob while on the inflatable mat is not assumed. The sports strip retains almost the same area as K1 but is narrower and shared with kitchen access. AV arrangement remains open."
+    overall_result: "K2 STANDARD MODULE RUN 600/400/800/600 MM FITS 2400 MM; DAYTIME KITCHEN AISLE 1067 MM. KETTLE, COFFEE MACHINE AND 300x400 PREP BOARD FIT ON 800-MM TOP; MICROWAVE HAS SEPARATE UPPER NICHE. WIDE-AISLE SOFA BASELINE PRESERVES 1067-MM AISLE; NORTH-WALL 72-IN SCREEN IS A GEOMETRIC CANDIDATE. ACTUAL SERVICES, APPLIANCE CLEARANCES, TREADMILL SAFETY ZONE AND PULL-UP BAR ANCHORAGE REMAIN OPEN."
+    note: "K2 is the leading kitchen/layout candidate, not an owner-approved selection. The sink-first module sequence is only adjacent to unverified SHAFT-CANDIDATE-B. In wide-aisle sofa mode the daytime kitchen passage stays1067mm throughout; the AV-centred sofa alternative reduces the southern end to940mm. The 800mm preparation top fits a kettle, coffee machine and300x400mm board by footprint; microwave is reserved separately in an upper niche. Guest-mattress walk-over is accepted, but cooking on the mat is not assumed. The shared sports area accommodates a floor mat and possible dumbbell use when the kitchen/passage is idle; treadmill safety clearance and pull-up bar anchorage remain unverified."
   kitchen_layout_comparison:
     status: "CONCEPTUAL COMPARISON / NO LAYOUT OWNER-APPROVED"
     candidates:
