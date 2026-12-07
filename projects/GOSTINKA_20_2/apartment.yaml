@@ -847,11 +847,15 @@ planning_reservations:
       position: "EAST SIDE OF DESK"
       status: "OPERATIONAL RESERVATION / DESK USE ONLY"
     sofa_bed:
-      folded_body_bounds_owner_mm: {x: [250, 2250], y: [3540, 4540]}
+      folded_body_bounds_owner_mm: {x: [250, 2250], y: [3940, 4940]}
       opened_sleeping_surface_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+      deployment_extension_bounds_owner_mm: {x: [250, 2250], y: [3540, 3940]}
+      folded_body_size_mm: [2000, 1000]
+      deployment_extension_size_mm: [2000, 400]
       sleeping_surface_size_mm: [2000, 1400]
-      orientation: "2000 MM ALONG X; 1400 MM ALONG Y"
-      status: "WIDE-AISLE K2 BASELINE ENVELOPE / PRODUCT NOT SELECTED; AV-CENTRED ALTERNATIVE IS RECORDED BELOW"
+      orientation: "2000 MM ALONG X; 1400 MM ALONG Y; SEATED POSITION FACES NORTH TOWARD SCREEN"
+      folded_body_positioning_assumption: "FOLDED BODY AT SOUTH EDGE; THE EXTRA 400 MM OF THE OPEN SLEEPING SURFACE EXTENDS NORTH TOWARD THE SCREEN. GEOMETRIC ASSUMPTION ONLY; THE ACTUAL TRANSFORMATION DIRECTION MUST BE CHECKED AGAINST A SELECTED SOFA MODEL."
+      status: "WIDE-AISLE K2 BASELINE GEOMETRY CANDIDATE / PRODUCT NOT SELECTED / TRANSFORMATION NOT VERIFIED; AV-CENTRED ALTERNATIVE IS RECORDED BELOW"
     guest_air_mattress:
       dimensions_mm: [2000, 1600]
       bounds_owner_mm: {x: [1300, 3300], y: [1710, 3310]}
@@ -892,6 +896,15 @@ planning_reservations:
       operator_zone_to_sofa_longitudinal_gap_mm: 105
       sofa_to_D_BALCONY_swing_box_x_gap_mm: 250
       mattress_to_sofa_longitudinal_gap_mm: 230
+      folded_body_to_desk_y_gap_mm: 530
+      folded_body_to_operator_zone_y_gap_mm: 505
+      opened_sleeping_surface_to_desk_y_gap_mm: 130
+      opened_sleeping_surface_to_operator_zone_y_gap_mm: 105
+      folded_body_to_guest_mattress_y_gap_mm: 630
+      opened_sleeping_surface_to_guest_mattress_y_gap_mm: 230
+      sofa_to_kitchen_aisle_x_gap_mm: 23
+      sofa_to_kitchen_cabinets_x_gap_mm: 1090
+      sofa_to_D_BALCONY_swing_box_x_gap_mm: 250
       mattress_to_D_ROOM_swing_box_x_gap_mm: 50
       mattress_to_kitchen_aisle_overlap_m2: 1.6432
       mattress_to_operator_clearance_overlap_m2: 0.58
@@ -931,7 +944,10 @@ planning_reservations:
       sofa_wide_aisle_option:
         status: "ALTERNATE SOFA POSITION / BETTER KITCHEN-PASSAGE WIDTH / SLIGHTLY MORE OFF-CENTRE SCREEN VIEW"
         opened_sleeping_surface_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
-        folded_body_bounds_owner_mm: {x: [250, 2250], y: [3540, 4540]}
+        folded_body_bounds_owner_mm: {x: [250, 2250], y: [3940, 4940]}
+        deployment_extension_bounds_owner_mm: {x: [250, 2250], y: [3540, 3940]}
+        orientation: "2000 MM ALONG X; 1400 MM ALONG Y; SEATED POSITION FACES NORTH TOWARD SCREEN"
+        folded_body_positioning_assumption: "BODY AT SOUTH EDGE; 400-MM OPENING EXTENSION TOWARD NORTH SCREEN; MODEL-SPECIFIC MECHANISM NOT VERIFIED"
         seated_eye_reference_owner_mm: {x: 1250, y: 4240}
         fit: "NO OVERLAP WITH DESK, OPERATOR RESERVATION, KITCHEN CABINETS OR D-BALCONY SWING BOX"
         kitchen_aisle_overlap_m2: 0.0
@@ -951,8 +967,10 @@ planning_reservations:
         guest_mattress_rule: "WALK-OVER ACCEPTED; NO CLEAR CORRIDOR THROUGH MAT REQUIRED"
       sofa_shifted_for_north_screen:
         opened_sleeping_surface_bounds_owner_mm: {x: [400, 2400], y: [3540, 4940]}
-        folded_body_bounds_owner_mm: {x: [400, 2400], y: [3540, 4540]}
-        orientation: "2000 MM ALONG X; 1400 MM ALONG Y; SEATED POSITION FACES NORTH"
+        folded_body_bounds_owner_mm: {x: [400, 2400], y: [3940, 4940]}
+        deployment_extension_bounds_owner_mm: {x: [400, 2400], y: [3540, 3940]}
+        orientation: "2000 MM ALONG X; 1400 MM ALONG Y; SEATED POSITION FACES NORTH TOWARD SCREEN"
+        folded_body_positioning_assumption: "BODY AT SOUTH EDGE; 400-MM OPENING EXTENSION TOWARD NORTH SCREEN; MODEL-SPECIFIC MECHANISM NOT VERIFIED"
         fit: "NO OVERLAP WITH DESK, OPERATOR RESERVATION, KITCHEN CABINETS OR BALCONY DOOR SWING BOX"
         kitchen_aisle_overlap_m2: 0.07239
         minimum_kitchen_aisle_width_at_southern_fridge_module_mm: 940
