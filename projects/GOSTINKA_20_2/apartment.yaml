@@ -841,6 +841,13 @@ planning_reservations:
       bounds_owner_mm: {x: [100, 1300], y: [2610, 3410]}
       orientation: "1200 MM ALONG X; 800 MM ALONG Y"
       status: "STANDARD SIT-STAND DESK ENVELOPE / MODEL NOT SELECTED"
+      chair_reference:
+        model_reference: "STEELCASE KARMAN STANDARD-BACK; DIMENSIONAL ENVELOPE ONLY / NOT SELECTED"
+        footprint_mm: [645, 680]
+        stowed_under_table_bounds_owner_mm: {x: [377.5, 1022.5], y: [2670, 3350]}
+        active_operator_bounds_owner_mm: {x: [1377.5, 2022.5], y: [2670, 3350]}
+        margins_inside_table_plan_mm: [277.5, 60]
+        status: "BOTH ARE PLAN-FOOTPRINT PLACEMENTS ONLY; ROLL-IN, CASTERS, FRAME, CROSSBAR AND VERTICAL CLEARANCE NOT VERIFIED"
     operator_clearance:
       size_mm: [800, 850]
       bounds_owner_mm: {x: [1300, 2100], y: [2585, 3435]}
@@ -865,6 +872,15 @@ planning_reservations:
       overlaps_kitchen_working_aisle_m2: 1.6432
       walking_over_mattress: "OWNER ACCEPTED; PASSAGE MAY CROSS MATTRESS"
       operating_restriction: "DURING GUEST NIGHT, THE MAT COVERS PART OF THE KITCHEN AISLE; WALK-OVER IS ACCEPTED, BUT COOKING/STANDING ON AN INFLATABLE MAT IS NOT ASSUMED"
+      gap_to_desk_side_mm: 0
+      gap_to_kitchen_cabinet_front_mm: 40
+      overlap_entry_transfer_m2: 0.851375
+      overlap_balcony_route_kitchen_aisle_m2: 1.6432
+      overlap_combined_entry_and_aisle_route_m2: 2.494575
+      D_ROOM_swing_box_gap_mm: 50
+      D_BALCONY_swing_box_y_gap_mm: 830
+      refrigerator_aisle_not_covered: true
+      fit_status: "STATIC STANDARD-ENVELOPE NO-OVERLAP WITH DESK/CABINETS/DOOR SWING BOXES, BUT ZERO CLEARANCE TO DESK EDGE AND ONLY 40 MM TO CABINET FRONT; PHYSICAL FIT REMAINS CONDITIONAL"
     balcony_route:
       status: "GEOMETRIC ROUTE CANDIDATE / SHARED KITCHEN AISLE / NOT OWNER APPROVED"
       segments_owner_mm:
@@ -963,6 +979,54 @@ planning_reservations:
         overlap_sofa_with_original_shared_aisle_m2: 0.0
         gap_to_D_BALCONY_swing_box_mm: 250
         guest_mattress_rule: "WALK-OVER ACCEPTED; NO CLEAR CORRIDOR THROUGH MAT REQUIRED"
+      mode_check:
+        status: "FOUR K2 USE MODES CHECKED BY STATIC RECTANGLES AND ROUTE-BAND CONNECTIVITY; CONCEPT ONLY / NOT OWNER APPROVED"
+        route:
+          entry_transfer_width_mm: 1023
+          kitchen_aisle_width_mm: 1067
+          balcony_approach_width_mm: 1027
+          balcony_door_opening_width_mm: 800
+          connection: "ENTRY_TRANSFER -> KITCHEN_AISLE -> BALCONY_APPROACH -> D-BALCONY; D-ROOM AND D-BALCONY MUST COMPLETE OPENING BEFORE PASSAGE"
+          kitchen_and_through_traffic: "SHARED AISLE; DO NOT ASSUME SIMULTANEOUS COOKING AND THROUGH-TRAFFIC"
+          balcony_door_swing: "KEEP D-BALCONY SWING BOX CLEAR UNTIL THE LEAF IS FULLY OPEN; THE POST-OPEN LEAF IS OUTSIDE THE APPROACH STRIP"
+        av:
+          screen_center_owner_mm: [2050, 1710]
+          seated_eye_reference_owner_mm: [1250, 4240]
+          plan_line_of_sight_crosses_operator_zone: true
+          line_x_at_operator_zone_y_3435_mm: 1504.5
+          line_x_at_operator_zone_y_2585_mm: 1773.3
+          operator_zone_x_bounds_mm: [1300, 2100]
+          status: "VIEWING CANDIDATE WITH WORKSTATION IDLE; AN ACTIVE USER IN THE OPERATOR ZONE CROSSES THE PLAN LINE OF SIGHT. VERTICAL SIGHTLINE, MONITOR OCCLUSION AND PROJECTOR BEAM NOT VERIFIED."
+        DAILY_IDLE:
+          sofa: "FOLDED"
+          workstation: "IDLE; THE 645x680-MM CHAIR REFERENCE FITS UNDER THE 1200x800 DESK IN PLAN WITH 277.5/60-MM MARGINS; PHYSICAL STOW REMAINS UNVERIFIED"
+          kitchen: "FULL 1067-MM FRONT AISLE IS AVAILABLE"
+          balcony: "CONNECTED CONCEPT ROUTE; 1023/1067/1027-MM ROUTE BANDS LEAD TO THE 800-MM OPENING"
+          sports: "SEPARATE SUBMODE ONLY WHEN KITCHEN AND THROUGH-ROUTE ARE IDLE; 600x1800-MM MAT FITS BY FOOTPRINT, WORKING CLEARANCES UNVERIFIED"
+          av: "MAY BE USED WITH WORKSTATION IDLE; SPORTS/KITCHEN/THROUGH-TRAFFIC ARE SEPARATE MODES"
+        ACTIVE_WORK:
+          sofa: "FOLDED"
+          workstation: "ACTIVE; CHAIR REFERENCE IS WITHIN THE 800x850-MM OPERATOR RESERVATION"
+          kitchen: "NO PLAN OVERLAP; OPERATOR ZONE ENDS AT X=2100, KITCHEN AISLE STARTS AT X=2273 (173-MM PLAN GAP)"
+          balcony: "ROUTE BANDS DO NOT OVERLAP THE OPERATOR RESERVATION; KITCHEN AISLE AND TRANSIT STILL SHARE THE SAME STRIP"
+          sports: "PAUSED WHILE THE KITCHEN AISLE/ROUTE IS IN USE"
+          av: "NOT SIMULTANEOUS: PLAN LINE OF SIGHT FROM SOFA EYE REFERENCE TO SCREEN CENTRE CROSSES THE OPERATOR ZONE"
+        OWNER_SLEEP:
+          sofa: "OPEN; SLEEPING SURFACE X=250..2250, Y=3540..4940"
+          workstation: "NO RECTANGLE OVERLAP, BUT ONLY 130 MM TO DESK EDGE AND 105 MM TO OPERATOR RESERVATION; COMFORT AND CHAIR MANOEUVRE NOT VERIFIED"
+          guest_mattress: "STORED"
+          kitchen: "1067-MM AISLE REMAINS GEOMETRICALLY CLEAR"
+          balcony: "CONNECTED CONCEPT ROUTE REMAINS; SOFA IS 23 MM WEST OF AISLE AND 250 MM FROM D-BALCONY SWING BOX"
+          sports: "SEPARATE MODE; DO NOT OCCUPY THE SHARED AISLE DURING KITCHEN USE OR TRANSIT"
+        GUEST_NIGHT:
+          sofa: "OPEN; OWNER SLEEPING SURFACE RETAINED"
+          guest_mattress: "DEPLOYED X=1300..3300, Y=1710..3310; 230-MM GAP TO THE OPEN SOFA SLEEPING SURFACE"
+          fixed_furniture: "NO RECTANGLE OVERLAP WITH DESK OR KITCHEN CABINETS; MAT TOUCHES THE DESK SIDE EDGE (0 MM) AND IS 40 MM FROM THE KITCHEN CABINET FRONT"
+          workstation: "INACTIVE; MAT OVERLAPS 0.58 M2 OF THE OPERATOR RESERVATION"
+          kitchen: "MAT COVERS 1.6432 M2 OF THE AISLE IN FRONT OF SINK/HOB/PREP; THOSE WORKFRONTS ARE NOT TREATED AS USABLE WHILE THE MAT IS DEPLOYED. THE FRIDGE-FRONT SEGMENT IS OUTSIDE THE MAT BOUNDS."
+          balcony: "OWNER-ACCEPTED WALK-OVER ROUTE; MAT COVERS 0.851375 M2 OF ENTRY_TRANSFER AND 1.6432 M2 OF KITCHEN_AISLE. D-ROOM/D-BALCONY MUST BE FULLY OPEN BEFORE PASSAGE."
+          sports: "OFF; THE MAT COVERS 1.6432 M2 OF THE SHARED SPORTS STRIP"
+          fit_status: "STATIC NO-OVERLAP ONLY; ZERO DESK-EDGE CLEARANCE AND 40-MM CABINET-FRONT GAP MAKE THE REAL-MATTRESS FIT CONDITIONAL"
       sofa_shifted_for_north_screen:
         opened_sleeping_surface_bounds_owner_mm: {x: [400, 2400], y: [3540, 4940]}
         folded_body_bounds_owner_mm: {x: [400, 2400], y: [3940, 4940]}
