@@ -1342,6 +1342,99 @@ planning_reservations:
         treadmill_safety_manual: "https://manuals.hammer.de/5163.pdf#page=3"
     overall_result: "K2 STANDARD MODULE RUN 600/400/800/600 MM FITS 2400 MM; DAYTIME KITCHEN AISLE 1067 MM. KETTLE, COFFEE MACHINE AND 300x400 PREP BOARD FIT ON 800-MM TOP; MICROWAVE HAS SEPARATE UPPER NICHE. WIDE-AISLE SOFA BASELINE PRESERVES 1067-MM AISLE; NORTH-WALL 72-IN SCREEN IS A GEOMETRIC CANDIDATE. TS100 VERTICAL STORAGE HAS A HALL CANDIDATE; TS100 V2 AND WALKINGPAD C2 SAFETY ENVELOPES BOTH EXCEED THE SHARED SPORTS STRIP. PULL-UP BAR MOUNTING REMAINS UNVERIFIED."
     note: "K2 is the leading kitchen/layout candidate, not an owner-approved selection. The sink-first module sequence is only adjacent to unverified SHAFT-CANDIDATE-B. In wide-aisle sofa mode the daytime kitchen passage stays1067mm throughout; the AV-centred sofa alternative reduces the southern end to940mm. The 800mm preparation top fits a kettle, coffee machine and300x400mm board by footprint; microwave is reserved separately in an upper niche. Guest-mattress walk-over is accepted, but cooking on the mat is not assumed. The shared sports area accommodates a floor mat and possible dumbbell use when the kitchen/passage is idle. TS100 can be stored vertically in a hall candidate but its manual safety clearances do not fit the K2 sports strip; pull-up bar wall/frame mounting remains unverified."
+  coordinated_layout_candidate_03:
+    id: "C2_WEST_DESK_SOUTH_GUEST_MAT_EAST_SOFA_WEST_SCREEN"
+    status: "PARTIAL FOOTPRINT FIT / KITCHEN AND FRIDGE UNRESOLVED / ROUTE AND DOOR SWEEP NOT FULLY VERIFIED / NOT OWNER APPROVED"
+    source_decisions: ["DEC-G20-STANDARD-001", "DEC-G20-GUEST-PASS-001"]
+    coordinate_basis: "Owner coordinates; all dimensions in mm; studio X=0..3940, Y=1710..4940."
+    desk:
+      size_mm: [800, 1200]
+      bounds_owner_mm: {x: [20, 820], y: [3610, 4810]}
+      orientation: "800 MM ALONG X; 1200 MM ALONG Y"
+      change_from_initial_C_test_mm: {delta_x: -80, delta_y: 70}
+      clearances_mm: {to_west_wall: 20, to_south_room_boundary: 130}
+      status: "STANDARD TABLE ENVELOPE / TEST POSITION / NOT OWNER APPROVED"
+    operator_clearance:
+      size_mm: [850, 800]
+      bounds_owner_mm: {x: [820, 1670], y: [3810, 4610]}
+      chair_reference_footprint_mm: [645, 680]
+      illustrative_chair_bounds_owner_mm: {x: [922.5, 1567.5], y: [3870, 4550]}
+      status: "ACTIVE-WORK MODE ONLY / INACTIVE IN GUEST MODE"
+    sofa_bed:
+      folded_body_bounds_owner_mm: {x: [2920, 3920], y: [2140, 4140]}
+      opened_sleeping_surface_bounds_owner_mm: {x: [2520, 3920], y: [2140, 4140]}
+      deployment_extension_bounds_owner_mm: {x: [2520, 2920], y: [2140, 4140]}
+      folded_body_size_mm: [1000, 2000]
+      sleeping_surface_size_mm: [1400, 2000]
+      orientation: "2000 MM ALONG Y; FOLDED BODY AT EAST; 400-MM SLEEPING EXTENSION TO WEST; SEATED SIDE FACES WEST"
+      status: "STANDARD-ENVELOPE GEOMETRIC TEST / PRODUCT AND TRANSFORMATION NOT VERIFIED"
+    guest_air_mattress:
+      primary_size_mm: [1600, 2000]
+      primary_bounds_owner_mm: {x: [870, 2470], y: [2660, 4660]}
+      alternative_size_mm: [1400, 2000]
+      alternative_bounds_owner_mm: {x: [900, 2300], y: [2660, 4660]}
+      status: "GUEST-NIGHT TEST / MODEL NOT SELECTED"
+      walking_over_mattress: "OWNER ACCEPTED UNDER DEC-G20-GUEST-PASS-001"
+      work_and_cooking_during_guest_night: "DISABLED"
+      operator_zone_overlap_m2: {primary_1600_width: 0.64, alternative_1400_width: 0.616}
+      kitchen_aisle_overlap_m2: {primary_1600_width: 0.69784, alternative_1400_width: 0.6006}
+    clearances_mm:
+      desk_to_primary_guest_mattress: 50
+      primary_guest_mattress_to_open_sofa: 50
+      alternative_1400_mattress_to_open_sofa: 220
+      primary_mattress_to_D_ROOM_swing_box_y: 50
+      primary_mattress_to_D_BALCONY_swing_box_x: 30
+      alternative_mattress_to_D_BALCONY_swing_box_x: 200
+      open_sofa_to_D_BALCONY_swing_box_y: 0
+      open_sofa_to_east_room_boundary: 20
+      open_sofa_to_kitchen_cabinets_in_X: 20
+    kitchen_core_candidate:
+      wall: "NORTH STUDIO WALL"
+      bounds_owner_mm: {x: [1250, 2500], y: [1710, 2165]}
+      size_mm: [1250, 455]
+      module_widths_mm: [400, 400, 450]
+      module_roles: ["SINK", "TWO-ZONE HOB", "PREP / APPLIANCE SURFACE"]
+      working_aisle_bounds_owner_mm: {x: [1250, 2500], y: [2165, 3232]}
+      working_aisle_depth_mm: 1067
+      limitations:
+        - "This 1250-mm core is shorter than the previously tested 2000- and 2400-mm kitchen runs."
+        - "The 450-mm preparation module does not preserve the K2 800-mm preparation surface."
+        - "A full-size refrigerator is not included or located in this candidate."
+        - "In guest mode the deployed mattress overlaps part of the working aisle; cooking is disabled."
+      status: "PARTIAL KITCHEN CORE ONLY / NOT A FUNCTIONAL KITCHEN PASS"
+    projection:
+      status: "WEST-WALL SCREEN ALTERNATIVE / GEOMETRY ONLY / NOT SELECTED"
+      screen_wall_owner_x_mm: 0
+      screen_size_mm: [1900, 1069]
+      screen_bounds_owner_y_mm: [1710, 3610]
+      screen_center_owner_y_mm: 2660
+      screen_center_z_mm: 1020
+      screen_vertical_bounds_z_mm: [485.5, 1554.5]
+      assumed_eye_reference_owner_mm: {x: 3420, y: 3140}
+      eye_point_status: "SOFA BODY CENTRE PROXY / NOT AN ANTHROPOMETRIC SEATED-EYE MEASUREMENT"
+      distance_to_screen_mm: 3454
+      horizontal_view_angle_deg: 30.8
+      horizontal_off_axis_angle_deg: 8.0
+      wall_sharing: "PROJECTION SCREEN AND WORK MONITOR WOULD OCCUPY DIFFERENT Y SEGMENTS; MONITOR POSITION IS NOT COORDINATED"
+      projector_candidate:
+        owner_xy_mm: [3420, 2660]
+        throw_distance_to_screen_mm: 3420
+        target_throw_ratio: 1.8
+        lens_center_z_mm: null
+        model_selected: false
+        note: "Ceiling axis candidate only; lens height, beam envelope, lens shift, ventilation and mounting are unresolved."
+      east_wall_alternative:
+        eye_to_east_wall_distance_mm: 520
+        status: "NOT SUITABLE AT THIS SOFA POSITION; VIEWING DISTANCE IS TOO SHORT FOR A NORMAL-SIZE SCREEN"
+    unresolved:
+      - "Place a full-size refrigerator without blocking the hall route, door operation, screen wall or guest mattress."
+      - "Check whether the PC side shelf can be relocated if refrigerator storage is moved into the hall."
+      - "Check the actual D-BALCONY leaf sweep because the opened sofa ends exactly at the conservative swing-box boundary."
+      - "Trace the continuous route to D-BALCONY in day, active-work, owner-sleep and guest-night modes."
+      - "Confirm kitchen worktop usability and permanent appliance placement on the 1250-mm core."
+      - "Recheck the west-wall monitor/screen sharing and projector vertical beam after the room arrangement is stabilized."
+      - "Do not replace K2 as the leading kitchen candidate; C2 is an unapproved partial alternative."
+
   kitchen_layout_comparison:
     status: "CONCEPTUAL COMPARISON / NO LAYOUT OWNER-APPROVED"
     candidates:
