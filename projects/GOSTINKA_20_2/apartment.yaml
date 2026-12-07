@@ -1001,12 +1001,15 @@ planning_reservations:
         microwave_open_shelf_platform:
           status: "PREFERRED GEOMETRIC CANDIDATE / NOT OWNER APPROVED / SEPARATE OPEN PLATFORM, NOT A BUILT-IN NICHE"
           bounds_owner_mm:
-            x: [3540, 3940]
+            x: [3390, 3940]
             y: [2835, 3485]
           shelf_surface_z_mm: 1450
           shelf_thickness_mm: 20
           shelf_board_z_mm: [1430, 1450]
-          size_depth_x_by_width_y_mm: [400, 650]
+          size_depth_x_by_width_y_mm: [550, 650]
+          projection_beyond_upper_cabinet_mm: 180
+          remains_within_base_kitchen_depth_reservation: true
+          front_margin_to_base_cabinet_plane_mm: 50
           support: "Separate wall-bracketed solid platform; no cabinet sides, back panel, door or upper cabinet directly over the appliance. Brackets and substrate are not selected."
           reference_device:
             model: "Bosch FFL020MS2 / dimensional reference only / NOT SELECTED"
@@ -1015,16 +1018,16 @@ planning_reservations:
             source_url: "https://www.bosch-home.com/de/de/product/kochen-backen/mikrowellen/mikrowellen-freistehend/FFL020MS2"
             manual_url: "https://media3.bosch-home.com/Documents/9001625721_C.pdf"
             bounds_owner_mm:
-              x: [3540, 3885]
+              x: [3440, 3785]
               y: [2939, 3381]
               z: [1450, 1710]
           derived_clearances_mm:
             side_clearance_to_700mm_bay_each: 129.5
             side_clearance_to_650mm_platform_each: 104
-            rear_gap_to_east_wall: 55
-            front_platform_margin: 0
+            rear_gap_to_east_wall: 155
+            front_platform_margin: 50
             open_space_above_device_to_ceiling: 990
-            vertical_gap_above_coffee_machine_top_z_1215: 235
+            vertical_gap_above_coffee_machine_top_z_1215: 215
           installation_rules_reference:
             side_clearance_reference_mm: 100
             requirement_note: "The Bosch freestanding-microwave manual shows a 100-mm side clearance and instructs that ventilation slots remain clear; its manual also explicitly prohibits installing it in built-in furniture. The open platform is not an enclosed niche, but final appliance manual and setup must still be checked."
