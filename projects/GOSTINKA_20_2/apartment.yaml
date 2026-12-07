@@ -798,11 +798,24 @@ planning_reservations:
       overall_depth_reservation_mm: 600
       bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
       sequence_along_y:
-      sequence_along_y:
         refrigerator_column: {y: [1710, 2310], width_mm: 600}
         sink_base: {y: [2310, 2910], width_mm: 600}
         two_zone_hob_base: {y: [2910, 3510], width_mm: 600}
         prep_base: {y: [3510, 4110], width_mm: 600}
+      service_priority_order_test:
+        status: "ALTERNATE MODULE ORDER / SAME K2 FOOTPRINT / NOT OWNER APPROVED"
+        proposed_sequence_along_y:
+          sink_base: {y: [1710, 2310], width_mm: 600}
+          refrigerator_column: {y: [2310, 2910], width_mm: 600}
+          two_zone_hob_base: {y: [2910, 3510], width_mm: 600}
+          prep_base: {y: [3510, 4110], width_mm: 600}
+        sink_bounds_owner_mm: {x: [3340, 3940], y: [1710, 2310]}
+        nearest_unverified_service_candidate: "SHAFT-CANDIDATE-B"
+        relation_to_candidate_B: "SINK MODULE IS DIRECTLY BELOW THE CANDIDATE SHAFT ZONE ACROSS THE BATHROOM/STUDIO PARTITION; HORIZONTAL X-RANGES OVERLAP"
+        edge_gap_to_candidate_B_mm: 140
+        edge_gap_to_candidate_A_mm: 1310
+        interpretation: "PLAN PROXIMITY ONLY; BOTH SHAFT POSITIONS ARE UNVERIFIED ASSUMPTIONS AND NO PIPE, DRAIN OR VENT ROUTE IS PROVEN"
+        layout_effect: "NO CHANGE TO KITCHEN ROW, 1067-MM WORK AISLE, DESK, SOFA OR GUEST-MATTRESS ENVELOPE"
       working_aisle:
         bounds_owner_mm: {x: [2273, 3340], y: [1710, 4110]}
         clear_width_mm: 1067
@@ -810,7 +823,7 @@ planning_reservations:
         simultaneous_with_desk: "CLEAR; desk and operator zone end at X=2100, aisle begins X=2273"
         simultaneous_with_sofa: "CLEAR; sofa ends at X=2000"
       services:
-        bathroom_proximity: "NOT VERIFIED; EAST WALL MAY BE FARTHER FROM ACTUAL WET SERVICES"
+        bathroom_proximity: "UNVERIFIED; A SINK-FIRST MODULE ORDER CAN PLACE THE SINK IMMEDIATELY BELOW SHAFT-CANDIDATE-B, BUT THE CANDIDATE BOX AND ALL SERVICES REMAIN UNVERIFIED"
         risers_drain_ventilation: "UNKNOWN / NO ROUTES ASSUMED"
       countertop_appliance_capacity: "NOT VERIFIED; KETTLE, COFFEE MACHINE, MICROWAVE AND PREP AREA STILL REQUIRE A COARSE TOP-SURFACE TEST"
     desk:
@@ -882,12 +895,18 @@ planning_reservations:
         size_mm: [1067, 2400]
         area_m2: 2.5608
         availability: "ONLY WHEN KITCHEN IS NOT IN USE AND AISLE IS KEPT CLEAR"
-      note: "K2 does not preserve the previous 1600x1630-mm dedicated sports rectangle. Its 1067x2400-mm kitchen aisle is a possible shared clear-floor strip when the kitchen is idle, but exercise equipment and safe operating clearances are not verified. Guest mattress covers1.6432 m² of this strip, so sport is disabled in guest-night mode."
+      comparison_to_K1:
+        K1_dedicated_sports_area_m2: 2.608
+        K2_shared_strip_area_m2: 2.5608
+        K2_area_difference_m2: -0.0472
+        K2_area_difference_percent: -1.8098
+        shape_comparison: "K1 nearly square 1600x1630 mm; K2 narrow strip 1067x2400 mm"
+      note: "K2 does not preserve a dedicated sports rectangle, but it retains a shared strip of almost the same floor area as K1 (about1.8% smaller). The K2 strip is narrower and doubles as the kitchen aisle and route to the balcony; it can only be used for exercise when the kitchen and passage are idle. Equipment widths, storage and safe operating clearances are not verified. The guest mattress covers1.6432 m² of this strip in guest-night mode; sports are paused then."
     projection:
       status: "NOT COORDINATED / SCREEN WALL AND THROW NOT SELECTED"
       note: "The sofa is rotated to the south-west and faces toward the room; do not assume the previous west-wall screen position remains valid. Re-check the screen wall and viewing distance at concept level."
     overall_result: "KITCHEN WORK AISLE 1067 MM IS AVAILABLE IN DAILY MODE; MAIN FURNITURE ENVELOPES DO NOT OVERLAP. GUEST MATTRESS SHARES PART OF THE AISLE TEMPORARILY; COOKING DURING GUEST NIGHT IS NOT ASSUMED. EAST-WALL SERVICE PROXIMITY, SPORTS RESERVATION AND PROJECTION REMAIN OPEN."
-    note: "K2 is a functional-access alternative to K1, not a selected layout. It moves the kitchen to the east wall, which may be farther from the bathroom and actual wet services; risers and drains are unknown. In daily mode the 1067-mm kitchen aisle is unobstructed. During guest night the mat covers1.6432 m² of the aisle; the owner accepts walking over it, but no cooking while standing on the inflatable mat is assumed. K2 does not reserve a dedicated sports rectangle, and the AV arrangement remains open."
+    note: "K2 is the stronger current candidate for kitchen access, but is not a selected layout. An alternate sink-first module order places the sink directly below the unverified candidate shaft B in the bathroom; this improves plan proximity only and does not prove service routing. In daily mode the 1067-mm kitchen aisle is unobstructed. During guest night the mat covers1.6432 m² of the aisle; the owner accepts walking over it, but cooking or standing at the hob while on the inflatable mat is not assumed. The sports strip retains almost the same area as K1 but is narrower and shared with kitchen access. AV arrangement remains open."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
