@@ -905,6 +905,57 @@ planning_reservations:
     projection:
       status: "NOT COORDINATED / SCREEN WALL AND THROW NOT SELECTED"
       note: "The sofa is rotated to the south-west and faces toward the room; do not assume the previous west-wall screen position remains valid. Re-check the screen wall and viewing distance at concept level."
+    av_sports_alternative_test:
+      status: "GEOMETRIC CANDIDATE / NOT OWNER APPROVED / MODE AND APPLIANCE ACCESS TRADE-OFFS OPEN"
+      sofa_shifted_for_north_screen:
+        opened_sleeping_surface_bounds_owner_mm: {x: [400, 2400], y: [3540, 4940]}
+        folded_body_bounds_owner_mm: {x: [400, 2400], y: [3540, 4540]}
+        orientation: "2000 MM ALONG X; 1400 MM ALONG Y; SEATED POSITION FACES NORTH"
+        fit: "NO OVERLAP WITH DESK, OPERATOR RESERVATION, KITCHEN CABINETS OR BALCONY DOOR SWING BOX"
+        kitchen_aisle_overlap_m2: 0.07239
+        minimum_kitchen_aisle_width_at_southern_fridge_module_mm: 940
+        normal_kitchen_aisle_width_elsewhere_mm: 1067
+        gap_to_D_BALCONY_swing_box_mm: 100
+      screen_candidate:
+        wall: "NORTH PARTITION / P-HALL-STUDIO WALL, Y=1710"
+        bounds_owner_mm: {x: [1250, 2850], y: [1710, 1710]}
+        image_size_mm: [1600, 900]
+        diagonal_in_approx: 72.3
+        format: "16:9"
+        center_z_mm: 1020
+        center_owner_x_mm: 2050
+        left_edge_alignment: "SCREEN STARTS AT THE EAST JAMB OF D-ROOM OPENING; DOES NOT OVERLAP THE OPENING IN PLAN"
+        seated_eye_reference_owner_mm: {x: 1400, y: 4240}
+        screen_plane_view_distance_mm: 2530
+        direct_eye_to_screen_center_distance_mm: 2612
+        horizontal_view_angle_deg: 34.1
+        horizontal_off_axis_angle_deg: 14.4
+        note: "A smaller1600x900mm (about72-inch) image fits the available uninterrupted north-wall section to the right of D-ROOM. It is approximately aligned to the shifted sofa, though the viewing axis is about14 degrees off-centre. This is a geometric screen reservation only; the mounting surface, exact seated eye point, lens shift and projector throw are not selected."
+      projector_candidate:
+        mounting: "CEILING-MOUNTED / NOT SELECTED"
+        lens_reference_owner_mm: [2050, 4240, 2700]
+        approximate_throw_distance_mm: 2530
+        approximate_throw_ratio_for_1600mm_image: 1.58
+        status: "PLAN-AXIS REFERENCE ONLY / MODEL AND CEILING STRUCTURE UNKNOWN"
+      sports_test:
+        shared_strip_bounds_owner_mm: {x: [2273, 3340], y: [1710, 4110]}
+        nominal_size_mm: [1067, 2400]
+        sofa_shifted_effective_area_m2: 2.48841
+        exercise_mat_reference_mm: [600, 1800]
+        mat_fit: "FITS AS A FLOOR-MAT ENVELOPE WHEN KITCHEN AND THROUGH-ROUTE ARE IDLE"
+        dumbbell_use: "GENERAL FLOOR SPACE AVAILABLE IN NON-KITCHEN MODE; STORAGE AND DYNAMIC CLEARANCE NOT TESTED"
+        treadmill_reference:
+          example_type: "COMPACT FOLDING WALKING/TREADMILL UNIT; DIMENSIONAL EXAMPLE ONLY"
+          example_footprint_mm: [1350, 660]
+          footprint_fit: "MACHINE FOOTPRINT FITS IN THE1067x2400 STRIP WHEN ALIGNED LENGTHWISE"
+          safety_clearance_example: "HAMMER Q.VADIS 10 MANUAL REQUIRES AT LEAST2m CLEAR SPACE BEHIND THE RUNNING SURFACE"
+          safety_clearance_fit: "NOT FITTED / 1350mm MACHINE LENGTH PLUS2000mm REAR CLEARANCE EXCEEDS THE2400mm STRIP"
+          caution: "The cited safety requirement is model-specific, not a universal rule for all walking pads. No exact treadmill or user manual is selected."
+        pullup_bar: "NO FINAL LOCATION CLAIMED; THE NORTH WALL IS SHARED WITH THE SCREEN CANDIDATE. A DIFFERENT WALL/SCREEN MODE OR ALTERNATE PLAN MAY BE REQUIRED."
+      overall_result: "K2 AV SCREEN CANDIDATE FOUND; MAT/DUMBBELL FLOOR USE POSSIBLE IN SHARED MODE; FULL TREADMILL SAFETY ZONE AND FINAL PULL-UP BAR PLACEMENT NOT VERIFIED. SOFA SHIFT REDUCES AISLE TO940mm IN FRONT OF SOUTHERN FRIDGE MODULE."
+      sources:
+        walkingband_dimensions: "https://www.decathlon.de/p/walkingband-zusammenklappbar-mit-decathlon-garantie-ts100/339783/c382m8756473"
+        treadmill_safety_manual: "https://manuals.hammer.de/5163.pdf#page=3"
     overall_result: "KITCHEN WORK AISLE 1067 MM IS AVAILABLE IN DAILY MODE; MAIN FURNITURE ENVELOPES DO NOT OVERLAP. GUEST MATTRESS SHARES PART OF THE AISLE TEMPORARILY; COOKING DURING GUEST NIGHT IS NOT ASSUMED. EAST-WALL SERVICE PROXIMITY, SPORTS RESERVATION AND PROJECTION REMAIN OPEN."
     note: "K2 is the stronger current candidate for kitchen access, but is not a selected layout. An alternate sink-first module order places the sink directly below the unverified candidate shaft B in the bathroom; this improves plan proximity only and does not prove service routing. In daily mode the 1067-mm kitchen aisle is unobstructed. During guest night the mat covers1.6432 m² of the aisle; the owner accepts walking over it, but cooking or standing at the hob while on the inflatable mat is not assumed. The sports strip retains almost the same area as K1 but is narrower and shared with kitchen access. AV arrangement remains open."
   kitchen_layout_comparison:
