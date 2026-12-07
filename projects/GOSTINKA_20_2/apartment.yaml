@@ -676,6 +676,52 @@ planning_reservations:
         y: [3850, 4940]
         clear_width_mm: 750
     approach_landing_area_m2: 0.8175
+    route_geometry_note: "The original TRANSFER_BAND is a broad rectangular reservation that overlaps the tabletop; that overlap alone does not rule out a bent route around the desk when the workstation is idle."
+    bent_route_candidate:
+      status: "GEOMETRIC CANDIDATE / NOT OWNER APPROVED / DESK MUST BE IDLE"
+      shape: "L-SHAPED ROUTE WITH WIDENED TURN PAD"
+      target_clear_width_mm: 600
+      segments_owner_mm:
+        ENTRY_LEFT_OF_DESK:
+          x: [650, 1250]
+          y: [1710, 2510]
+          clear_width_mm: 600
+        TURN_PAD_BEHIND_DESK:
+          x: [650, 2350]
+          y: [2510, 3110]
+          clear_depth_mm: 600
+        INTERBED_CORRIDOR:
+          x: [1750, 2350]
+          y: [3110, 3850]
+          clear_width_mm: 600
+        BALCONY_APPROACH:
+          x: [1750, 2500]
+          y: [3850, 4940]
+          clear_width_mm: 750
+      concept_clearances_mm:
+        between_entry_lane_and_table_edge: 50
+        between_turn_pad_and_open_sofa_sleeping_surface: 190
+        between_interbed_corridor_and_sports_floor: 150
+      rectangle_intersections_m2:
+        desk_top: 0.0
+        stowed_chair: 0.0
+        folded_sofa: 0.0
+        open_sofa_sleeping_surface: 0.0
+        sports_clear_floor: 0.0
+        guest_mattress: 0.3515
+        operator_zone: 0.57
+      operating_conditions:
+        D_ROOM: "FULLY OPEN; PASSAGE ONLY AFTER DOOR LEAF STOPS MOVING"
+        desk: "NOT IN USE; TABLETOP REMAINS AT THE SAME XY POSITION"
+        chair: "TUCKED UNDER THE TABLE; EXACT FRAME CLEARANCE DEFERRED"
+        operator_zone: "MUST BE VACANT; ROUTE USES PART OF THIS TEMPORARILY FREE FLOOR AREA"
+        guest_mattress: "STORED; DEPLOYED MATTRESS INTERSECTS THE TURN PAD"
+      mode_results:
+        workstation_idle_sports_mode: "CANDIDATE ROUTE CONNECTED; SPORTS RESERVE REMAINS SEPARATE"
+        owner_sleep_mode: "CANDIDATE ROUTE CONNECTED WHEN DESK IDLE AND GUEST MATTRESS STORED"
+        active_work_mode: "NOT AVAILABLE; PATH USES THE OCCUPIED OPERATOR ZONE"
+        guest_night_mode: "NOT AVAILABLE; GUEST MATTRESS OCCUPIES PART OF THE TURN PAD AND BREAKS THE 600-MM CONNECTION"
+      note: "The route is only a concept-level path test. It goes left of the desk, turns through the operator floor area behind it, then joins the existing interbed corridor and balcony approach. It avoids the tabletop and open sofa envelope, but it is unavailable while the desk is in active use or while the current guest mattress rectangle is deployed. The 50-mm nominal gap from the entry lane to the desk is a tight side margin, not an additional walking width."
     D_ROOM_open_leaf_owner_mm:
       x: 350
       y: [1710, 2610]
@@ -710,16 +756,17 @@ planning_reservations:
       route_status_if_table_is_relocated: "NOT TESTED / NO RELOCATION MECHANISM IN CURRENT CONCEPT"
       note: "Подъём стола и задвигание кресла под него не освобождают плановый прямоугольник столешницы. Пересечение выделенной переходной полосы0,3885 м² остаётся; внешняя операторская зона освобождается, но непрерывный проход к балкону не подтверждён."
     connectivity:
-      day_sports_mode: "600-MM BALCONY ROUTE NOT CONNECTED WITH FIXED DESK XY FOOTPRINT"
-      guest_night_mode: "600-MM BALCONY ROUTE NOT CONNECTED WITH FIXED DESK XY FOOTPRINT"
-      active_work_mode: "NO SEPARATE 600-MM ROUTE"
+      day_sports_mode: "BENT 600-MM ROUTE CANDIDATE CONNECTED WHEN DESK IS IDLE AND CHAIR IS TUCKED"
+      owner_sleep_mode: "BENT 600-MM ROUTE CANDIDATE CONNECTED WHEN DESK IS IDLE AND GUEST MATTRESS IS STORED"
+      guest_night_mode: "NOT CONNECTED; DEPLOYED GUEST MATTRESS BLOCKS THE TURN PAD"
+      active_work_mode: "NOT AVAILABLE; OPERATOR ZONE IS OCCUPIED"
       route_is_always_open: false
-      note: "Кресло может быть убрано под стол; положение столешницы по XY не меняется. Маршрут D-ROOM→D-BALCONY при этом остаётся перекрытым."
+      note: "The earlier straight transfer-band reservation overlapped the tabletop, but a bent route around the desk is geometrically possible when the desk is idle. It uses part of the operator zone and is blocked by the current guest-mattress position during guest night."
     projection_band_overlap:
       owner_y: [2140, 3850]
       note: "Маршрут пересекает кандидатную полосу изображения и предварительную ось Y=2850; влияние человека на проекционный луч/тень не проверено. Проектор не выбран."
-    entry_connection_status: "D-ROOM MUST BE FULLY OPEN; THE 600-MM ROUTE IS STILL NOT CONTINUOUS WHILE THE SIT-STAND TABLE REMAINS IN ITS CURRENT XY POSITION."
-    note: "Четыре прямоугольных сегмента сами по себе образуют связный статический путь D-ROOM → D-BALCONY, но фиксированная по XY столешница пересекает переходную полосу на0,3885 м². Подъём стола и задвигание кресла под него этого не устраняют. Дверь D-ROOM пересекает входной сегмент во время движения; проходить следует после полного открытия. Точная кинематика створок, обход стола и влияние на проекцию не проверены."
+    entry_connection_status: "D_ROOM MUST BE FULLY OPEN; A BENT 600-MM ROUTE CANDIDATE AVOIDS THE FIXED TABLE WHEN THE WORKSTATION IS IDLE; IT IS NOT AVAILABLE DURING ACTIVE WORK OR WITH THE GUEST MATTRESS DEPLOYED."
+    note: "Первоначальный прямоугольный TRANSFER_BAND пересекает столешницу на0,3885 м², но это не исключает ломаный обход. В bent_route_candidate показан путь слева от стола с поворотом через свободную операторскую зону. Он доступен только при неработающем столе и убранном кресле; развёрнутый гостевой матрас занимает поворотную площадку. Дверь D-ROOM должна быть полностью открыта. Влияние движения человека на проекцию не оценено."
   guest_air_mattress:
     status: "TEST ENVELOPE / MODEL NOT SELECTED"
     tested_sizes_mm:
@@ -763,11 +810,11 @@ planning_reservations:
     added_floor_area_when_opened_m2: 0.8
   use_modes:
     - id: "DAILY_WORK_AND_SPORT"
-      note: "При фиксированном XY столешницы независимый600-мм маршрут к балкону не подтверждён даже после подъёма стола и задвигания кресла под него: остаётся пересечение0,3885 м². Чистая спортивная зона —2,608 м²; буфер до линии маршрута —150 мм; диван сложен, гостевой матрас убран."
+      note: "Когда рабочее место не используется, стол поднят, а кресло задвинуто под него, геометрически возможен ломаный600-мм обход слева от стола через свободную операторскую зону. Во время активной работы этот путь занят пользователем. Чистая спортивная зона —2,608 м²; буфер до межспального коридора —150 мм; диван сложен, гостевой матрас убран."
     - id: "OWNER_SLEEP"
       note: "Используется прямоугольник основного спального места дивана 1400×2000 мм из projection.sofa_bed."
     - id: "GUEST_NIGHT"
-      note: "Основное спальное место дивана и тестовый гостевой матрас размещены одновременно; непрерывность маршрута к балкону при фиксированном XY столешницы не подтверждена даже с креслом под столом. Спортивный режим отключён; матрас занимает2,288 м² спортивного резерва."
+      note: "Основное спальное место дивана и тестовый гостевой матрас размещены одновременно; матрас пересекает поворотную площадку ломаного маршрута на0,3515 м², поэтому непрерывный600-мм путь от двери к существующему межспальному коридору не сохраняется. Спортивный режим отключён; матрас занимает2,288 м² спортивного резерва."
   unresolved:
     - "Траектория и динамический габарит механизма трансформации; статические конверты сложенного корпуса и открытой поверхности сна зафиксированы отдельно."
     - "Реальные размеры двухместного воздушного матраса и его высота."
@@ -776,8 +823,8 @@ planning_reservations:
     - "Габариты спортивного оборудования, рабочие отступы и место хранения."
     - "Свободный подход к экрану и доступность проекции при гостевом матрасе у стены X=0."
     - "При размещении спортинвентаря проверить реальные габариты, безопасные отступы и свободный подход к D-BALCONY; резерв 1600×1630 мм и буфер 150 мм — только геометрические зоны, не проверка фактического оборудования."
-    - "При текущем фиксированном XY стола отдельный проход к балкону не сохраняется даже после подъёма столешницы и задвигания кресла под неё; обход стола не рассчитан."
-    - "Проверить вертикальный просвет подъёмной рамы и возможность задвинуть кресло под цельную столешницу; плановое перекрытие маршрута столешницей0,3885 м² сохраняется (CON-G20-001)."
+    - "Ломаный600-мм обход вокруг стола рассчитан как концептуальный кандидат для нерабочего режима; при активной работе он занят пользователем, а при гостевом матрасе перекрывается его текущим положением."
+    - "Проверка точного вертикального просвета рамы и кресла отложена до финальной комплектации по DEC-G20-STANDARD-001; на концептуальном этапе использовать стандартный габарит и общий fit."
     - "Проверить фактическую кинематику D-ROOM и D-BALCONY: проход через входной участок доступен после полного открытия створки."
     - "AV: полоса прохода X=1750…2350, Y=3310…3850 пересекает кандидатную полосу изображения; возможная тень или временная помеха во время просмотра не оценена."
     - "Маршрут пересекает кандидатную полосу изображения и ось Y=2850; проверить тень/помеху проекционному лучу без выбора проектора на этом этапе."
