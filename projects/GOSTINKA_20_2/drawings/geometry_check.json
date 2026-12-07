@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "b3e4adc0250dd862d7d97e6c977c314aa9249698b0e9ba6e3f043e3aa08cab33",
+  "config_sha256": "1414b03c97b3b1139b408b8cf4877ac199d2350506598f1ce0047ff08f7010e4",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 of tracked apartment.yaml after workstation dynamic follow-up annotations. The generator QA remains limited to room/opening geometry and static planning reservations; folding, arm/lid sweeps, cable routing and chair movement are analytical NOT VERIFIED checks.",
-  "github_apartment_yaml_blob": "530cb6a5f2a6012f3f8f673628e2bc2e0efefea5",
-  "qa_provenance": "Base E-01 geometry and previous static checks retained. Added documentation-only dynamic_followup_checks for folding-area arithmetic, VESA plan-envelope threshold, laptop-lid unknowns, HALL-to-studio cable crossing and chair movement. These checks do not modify room geometry and do not claim mechanical validation.",
+  "config_sha256_scope": "SHA-256 of tracked apartment.yaml after PC shelf cable-route alternatives and rear-hinge fold-up hypothesis. New shelf and fold checks are planning-only; base geometry QA does not validate door swept volumes, structural openings, airflow or mechanical operation.",
+  "github_apartment_yaml_blob": "e59954c8dbc38fb8c45688e7d1bdfcbbb307eb0e",
+  "qa_provenance": "Base E-01 geometry retained. Corrected the west-shelf cable route conclusion, compared a static east HALL shelf alternative through the right solid wall segment at x=1525 (plan route≈1149 mm to the VESA rear edge), and added a rear-hinge 90-degree fold-up table hypothesis. These are not owner-approved and are not included as dynamic PASS tests.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -857,5 +857,86 @@
     "airflow": "OPEN FRONT MESH AND TOP/REAR EXHAUST",
     "cable_route": "ALONG WALL OR SKIRTING; NO FLOOR CROSSING; NOT LAID OUT",
     "load_capacity": "NOT CALCULATED; EMPTY CASE MASS ONLY"
+  },
+  "pc_shelf_cable_alternative": {
+    "status": "TEST ONLY / NOT OWNER APPROVED",
+    "east_hall_bounds_owner_mm": {
+      "x": [
+        1050,
+        1700
+      ],
+      "y": [
+        1050,
+        1400
+      ]
+    },
+    "size_mm": [
+      650,
+      350,
+      600
+    ],
+    "free_hall_strip_width_mm": 1050,
+    "gaps_mm": {
+      "to_partition_face": 170,
+      "to_D_BATH_static_swing_box": 100,
+      "to_D_ROOM_static_swing_box": 310,
+      "to_chair_parking": 350
+    },
+    "pass_through_x_owner_mm": 1525,
+    "solid_wall_segment_owner_x_mm": [
+      1250,
+      1800
+    ],
+    "pass_through_margins_mm": [
+      275,
+      275
+    ],
+    "plan_route_to_VESA_rear_edge_mm": 1149,
+    "route_breakdown_mm": [
+      150,
+      345,
+      140,
+      513.65
+    ],
+    "no_floor_or_threshold_crossing": true,
+    "limitations": [
+      "D-BATH door swept volume not proven",
+      "100 mm is only an AABB gap, not an accepted service/door clearance",
+      "PC airflow and service access not tested",
+      "wall composition and concealed services unknown",
+      "power supply and sockets not modelled",
+      "cable carrier and hinge loop not sized"
+    ]
+  },
+  "workstation_foldup_candidate": {
+    "status": "GEOMETRIC HYPOTHESIS / NOT ENGINEERED",
+    "main_panel_mm": [
+      1100,
+      700
+    ],
+    "active_surface_mm": [
+      1200,
+      800
+    ],
+    "rear_hinge_axis_owner_mm": {
+      "x": [
+        1300,
+        2400
+      ],
+      "y": 1710
+    },
+    "rotation_deg": 90,
+    "pre_fold_table_height_mm": 600,
+    "stored_panel_z_bounds_mm": [
+      600,
+      1300
+    ],
+    "ceiling_reference_z_mm": 2700,
+    "vertical_ceiling_margin_mm": 1400,
+    "front_hinge_alternative_protrusion_mm": 400,
+    "max_storage_depth_mm": 300,
+    "package_fit": "NOT VERIFIED",
+    "load_path": "NOT DESIGNED",
+    "pinch_and_latch_safety": "NOT DESIGNED"
   }
 }

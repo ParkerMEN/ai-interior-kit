@@ -33,28 +33,30 @@
     "Added explicit external source URLs for the ergonomic and foldable-workstation references in the technical card and QA report; updated hot.md with the 430 mm adjustment travel and 650×650 mm chair-parking test envelope.",
     "On 2026-12-07, revised the active workstation test from 1100×700 to 1200×800 mm, with 850×800 mm legroom, while retaining a 1100×300 mm stored envelope through two conceptual 100 mm folding leaves. The personalized 600–1030 mm height estimate is not represented as compliant with the generic DGUV 680–1180 mm product range.",
     "Added a reference-device layout test for a 16-inch open laptop, 27-inch monitor, full keyboard and mouse; separate HALL PC shelf candidate 650×350×600 mm; and chair bay 660×700 mm. Route overlap is recalculated: open desk 0.3885 m²; operator zone 0.1725 m² on transfer band plus 0.342 m² on interbed corridor, total 0.5145 m². No furniture, device model, support system or storage solution is owner-approved.",
-    "On 2026-12-07, added analytical workstation dynamic follow-up: leaf-area increase is 0.19 m²; main top still needs a 400 mm plan-depth reduction to meet the 1100×300 mm stored envelope; nominal monitor/laptop X-gap is 20 mm; the PC-to-desk cable crossing through P-HALL-STUDIO/D-ROOM is unresolved; chair roll-in/turning path to HALL is not verified. These are constraints, not owner approvals or mechanical PASS results."
+    "On 2026-12-07, added analytical workstation dynamic follow-up: leaf-area increase is 0.19 m²; main top still needs a 400 mm plan-depth reduction to meet the 1100×300 mm stored envelope; nominal monitor/laptop X-gap is 20 mm; the PC-to-desk cable crossing through P-HALL-STUDIO/D-ROOM is unresolved; chair roll-in/turning path to HALL is not verified. These are constraints, not owner approvals or mechanical PASS results.",
+    "On 2026-12-07, corrected PC shelf routing: a west-side pass-through at x=175 is only a local wall crossing and does not provide a continuous studio-side baseboard route because D-ROOM interrupts it. Added an east-side HALL shelf alternative X=1050..1700/Y=1050..1400, pass-through x=1525 in the right solid wall segment, and a plan route of approximately 1149 mm to the VESA rear edge. The shelf has only a 100 mm gap to the D-BATH static swing rectangle; door sweep, airflow, service access, wall structure, concealed services and electrical supply remain unverified.",
+    "Added a rear-edge 90-degree fold-up hypothesis for the 1100x700 main panel at Y=1710, with folding leaves and monitor retained parallel. At table height600 the main panel occupies approximately Z=600..1300, leaving1400 mm to the concept ceiling. The 300 mm storage package, hinge, supports, latches, load path and pinch safety remain unverified."
   ],
   "github_files": [
     {
       "path": "README.md",
-      "git_blob": "e75916fea3b2c1d6e56d86b083277f1eb73623d3"
+      "git_blob": "e2f39065107c684f18d15fee7c9d61dfe2ac409c"
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "552051b74fa9255ad2484de3a2839f191d7977ad"
+      "git_blob": "dcc401892248e3d0a8115c6889e338612731f08f"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "530cb6a5f2a6012f3f8f673628e2bc2e0efefea5"
+      "git_blob": "e59954c8dbc38fb8c45688e7d1bdfcbbb307eb0e"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "dcd867bd550e93118ae86cf09b309b36dead943c"
+      "git_blob": "35dbc1be505371085e165b08cf2aed13709b513c"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "d5803e13bc9d25b50abbd2d0e1b0d932b2997a12"
+      "git_blob": "4144584aa39c7bacd41ed1bdeb4e0b78188f0b02"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -62,7 +64,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "b45a914d0c54fd27e49110705ffc4a71447a57f1"
+      "git_blob": "b8fe8b2ccc13a9c8e0d6185f83f507d6892d7728"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
@@ -91,11 +93,11 @@
     },
     {
       "path": "drawings/AV-01_PROJECTION_COORDINATION.svg",
-      "git_blob": "8b2daa3e2473a626b770bb6b2c2fe5f48ee82a16"
+      "git_blob": "72ec4e0c1ca5004e01eb3bd4fed38bebb7782913"
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "2b9fee28990ceca85f098d4de5c8c11ab7e6a77a",
+      "git_blob": "4700662362179fa41b3164a15bb62592819fbf52",
       "role": "project documentation updated with 3D preview handoff"
     },
     {

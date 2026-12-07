@@ -495,19 +495,56 @@ planning_reservations:
         status: "NOT VERIFIED / EXACT LID SWEEP NOT MODELLED"
         note: "Размер основания не определяет траекторию крышки. Нужны угол раскрытия, положение шарнира и высота панели конкретного ноутбука; запас20 мм до панели внешнего монитора не подтверждает зазор крышки."
       pc_cable_route:
-        pc_shelf_center_owner_mm: [325, 1075]
-        worktop_center_owner_mm: [1900, 2110]
-        straight_center_reference_mm: 1885
-        door_opening_id: D-ROOM
-        door_opening_width_mm: 900
-        door_opening_x_owner_mm: [350, 1250]
+        status: "ROUTE OPTIONS REVIEWED / NO ROUTE OR WALL OPENING APPROVED"
         partition_id: P-HALL-STUDIO
-        required_vertical_worktop_travel_mm: 430
-        route_status: "NOT ROUTED / PARTITION CROSSING UNRESOLVED"
-        cable_chain_status: "FLEXIBLE CHAIN OR CONTROLLED LOOP REQUIRED; MODEL AND BEND RADII NOT SELECTED"
-        no_floor_crossing: true
-        options_to_study: ["Проверяемый проход через перегородку вне дверного проёма", "Защищённая трасса по дверной коробке/над проёмом", "Изменение места ПК или точки входа кабеля"]
-        note: "1885 мм — прямая между центрами кандидатной полки и столешницы, не длина кабеля. Стена P-HALL-STUDIO и проём D-ROOM прерывают непрерывный маршрут по плинтусу; пересечение через порог не закладывать как решение. Петля должна обслуживать полный ход430 мм, изгибы, коннекторы и все положения столешницы."
+        owner_partition_band_y_mm: [1570, 1710]
+        partition_thickness_mm: 140
+        D_ROOM_opening_x_owner_mm: [350, 1250]
+        solid_partition_segments_owner_x_mm: [[0, 350], [1250, 1800]]
+        west_shelf_baseline:
+          bounds_owner_mm: {x: [0, 650], y: [900, 1250]}
+          left_pass_through_x_owner_mm: 175
+          pass_through_edge_margins_mm: [175, 175]
+          studio_side_baseboard_route: "BLOCKED BY D-ROOM OPENING X=350…1250"
+          overhead_bypass: "SURFACE RACEWAY ABOVE D-ROOM / CEILING ROUTE; NOT DIMENSIONED"
+          overhead_bypass_status: "NOT VERIFIED; D-ROOM HEIGHT 2100 IS A 2D PLACEHOLDER; CEILING SUBSTRATE UNKNOWN"
+          note: "Проход x=175 через левый сегмент стены решает только локальное пересечение перегородки. На стороне комнаты дальнейший путь вдоль плинтуса снова прерывает D-ROOM; западная полка не имеет непрерывного напольного/плинтусного маршрута без верхнего обхода двери."
+        east_hall_shelf_alternative:
+          status: "PREFERRED ROUTE ALTERNATIVE TO TEST / NOT APPROVED"
+          bounds_owner_mm: {x: [1050, 1700], y: [1050, 1400]}
+          size_mm: [650, 350, 600]
+          center_owner_mm: [1375, 1225]
+          free_hall_strip_width_mm: 1050
+          gap_to_partition_hall_face_mm: 170
+          gap_to_D_BATH_static_swing_box_y_mm: 100
+          D_BATH_swing_box_basis: "AV-01 rectangle x=1180…1880, y=250…950; not a true door sweep"
+          gap_to_D_ROOM_static_swing_box_y_mm: 310
+          gap_to_chair_parking_y_mm: 350
+          pass_through_x_owner_mm: 1525
+          pass_through_wall_segment_owner_x_mm: [1250, 1800]
+          pass_through_edge_margins_mm: [275, 275]
+          cable_plan_endpoint_owner_mm: [2038.65, 1710]
+          plan_route_to_VESA_rear_edge_mm: 1149
+          route_breakdown_mm: [150, 345, 140, 513.65]
+          floor_or_threshold_crossing: false
+          fit_status: "STATIC RECTANGLES ONLY; D_BATH SWEEP, PC ACCESS, AIRFLOW AND WALL PASS-THROUGH NOT VERIFIED"
+          note: "Полка x=1050…1700,y=1050…1400 оставляет1050 мм свободной полосы слева. Проход x=1525 находится посередине правого сплошного сегмента стены1250…1800 (поля275/275). От центра полки до задней кромки тестового VESA-зажима получено150+345+140+513,65=1148,65 мм. Это плановая оценка трассы, не длина кабеля и не трасса питания."
+        moving_cable_management:
+          vertical_lift_stroke_mm: 430
+          tabletop_fold_rotation_deg: 90
+          axes: ["VERTICAL CARRIAGE TRAVEL", "TABLETOP HINGE ROTATION"]
+          concept: "FIXED RACEWAY TO CARRIAGE VIA VERTICAL CABLE CARRIER; SEPARATE FLEX LOOP ACROSS TABLETOP HINGE"
+          carrier_length_mm: null
+          bend_radius_mm: null
+          cable_outer_diameters_mm: null
+          strain_relief: "FIXED AND MOVING ENDS; CONNECTORS MUST NOT CARRY CABLE TENSION"
+          status: "NOT SELECTED / NOT SIZED"
+        electrical_power:
+          sockets_defined: false
+          PC_supply: "UNRESOLVED"
+          sit_stand_drive_supply: "UNRESOLVED"
+          note: "Расчёт1149 мм относится только к плановой сигнальной/периферийной трассе. Розетки отсутствуют в модели; питание системного блока и привода стола не спроектировано."
+        note: "Западная полка остаётся исходной кандидатной позицией; восточная полка — более прямой маршрутный вариант, но не решение владельца. Отверстие через перегородку нельзя принимать до проверки материала, скрытых коммуникаций и допустимости прохода."
       chair_movement:
         parking_bounds_owner_mm: {x: [0, 660], y: [0, 700]}
         pedestrian_route_clear_width_reference_mm: 600
@@ -515,6 +552,32 @@ planning_reservations:
         markus_min_plan_dimension_mm: 600
         status: "ROLL-IN / TURNING PATH TO HALL NOT VERIFIED"
         note: "Маршрут шириной600 мм нельзя автоматически считать траекторией кресла: референс Karman имеет минимальный плановый габарит645 мм (+45 мм к ширине), MARKUS —600 мм без бокового запаса. Отдельная траектория перемещения и разворота к парковке HALL не построена."
+    fold_up_kinematic_candidate:
+      status: "PREFERRED GEOMETRIC HYPOTHESIS / NOT OWNER APPROVED / NOT ENGINEERED"
+      main_panel_mm: [1100, 700]
+      active_surface_mm: [1200, 800]
+      rear_hinge_axis_owner_mm: {x: [1300, 2400], y: 1710}
+      rotation_deg: 90
+      side_leaf_folds_inboard: true
+      depth_leaf_folds_inboard: true
+      monitor_arm_stows_parallel_to_panel: true
+      stow_before_fold_table_height_mm: 600
+      stored_panel_z_bounds_mm: [600, 1300]
+      ceiling_reference_z_mm: 2700
+      vertical_ceiling_margin_mm: 1400
+      stowed_envelope_owner_mm: {x: [1300, 2400], y: [1710, 2010]}
+      max_stowed_plan_depth_mm: 300
+      front_hinge_alternative:
+        axis_y_mm: 2410
+        protrusion_beyond_stowed_envelope_mm: 400
+        status: "DOES NOT MATCH CURRENT WALL-SIDE 1100x300 STORAGE STRIP"
+      stack_depth_budget: "PANEL + FOLDED LEAVES + MONITOR/ARM + DEVICE RETENTION + CARRIAGE + LATCHES <= 300 MM"
+      folding_sequence_candidate: ["LOWER TO 600 MM", "CLOSE AND RETAIN LAPTOP", "RETAIN KEYBOARD AND MOUSE", "FOLD BOTH LEAVES INBOARD", "FOLD MONITOR/ARM PARALLEL TO MAIN PANEL", "ROTATE MAIN PANEL UP 90 DEG", "ENGAGE POSITIVE STORAGE LATCH"]
+      daily_operation: "MULTI-STEP; ONE-MOTION LINKAGE NOT DESIGNED"
+      load_path_and_supports: "NOT DESIGNED / WALL SUBSTRATE UNKNOWN / FREESTANDING BASE NOT CHECKED"
+      hinge_protection: "PINCH-POINT PROTECTION AND MECHANICAL STOPS NOT DESIGNED"
+      cable_hinge_loop: "SEPARATE FLEXIBLE LOOP REQUIRED IN ADDITION TO VERTICAL CARRIER"
+      note: "Задняя ось y=1710 поворачивает основную панель вверх, не перенося её переднюю кромку за пределы активной глубины y=2410. При высоте стола600 мм панель занимает ориентировочно z=600…1300 мм, оставляя1400 мм до заявленного потолка. Это не доказывает толщину пакета300 мм; монитор, кронштейн, фиксаторы, каретка и замок должны уложиться вместе в этот предел. Передняя ось y=2410 оставляет вертикальную панель на400 мм глубже принятой полосы хранения."
     note: "Вместо прежнего компактного рабочего размера1100×700 теперь проверяется целевая активная поверхность1200×800 мм с двумя складными расширениями100 мм, при сохранении закрытого конверта1100×300 мм. Это лучше соответствует общему эргономическому ориентиру DGUV для постоянной работы, но механизм и интеграция в комнату не подтверждены. Кресло и ПК проверяются отдельно в HALL. Ни одна мебель или конструкция не утверждена; CON-G20-001 остаётся открытым."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
