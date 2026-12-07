@@ -1682,6 +1682,107 @@ planning_reservations:
             - "This is an axis-aligned rectangular footprint scan, not a proof over all nonstandard shapes, reduced dimensions or custom mechanisms."
             - "The kitchen working aisle is not blocked by the sofa in this scan; rejecting sofa placements for aisle interference would only reduce the tested set further."
             - "Door leaves are represented by conservative swing-box obstacles; actual leaf geometry is not known."
+        compact_square_desk_full_K2_test:
+          status: "FULL-KITCHEN + GUEST-MAT STATIC FIT / COMPACT DESK AND ALTERNATE SOFA ORIENTATION REQUIRED / NOT OWNER APPROVED"
+          desk:
+            size_mm: [800, 800]
+            bounds_owner_mm: {x: [20, 820], y: [2670, 3470]}
+            orientation: "SQUARE TOP; LONG-SIDE 1200-MM WEST-WALL ROTATION IS NO LONGER PRESERVED"
+            clearances_mm:
+              to_D_ROOM_swing_box_y: 60
+              to_open_sofa_y: 70
+              to_guest_mattress_x: 480
+            area_m2: 0.64
+            comparison_to_1200x800:
+              original_area_m2: 0.96
+              area_reduction_m2: 0.32
+              area_reduction_percent: 33.3
+              shift_of_center_north_owner_y_mm: 1140
+              distance_from_south_room_boundary_to_desk_south_edge_mm: 1470
+            status_detail: "Compact square sensitivity test. It is 800x800, not the previously used 1200x800 sit-stand tabletop, and it is moved substantially north from the C2 near-balcony/window position."
+            device_pack_test:
+              monitor:
+                reference_overall_width_mm: 610
+                wall_mount: true
+                side_margin_each_mm_if_centered: 95
+              laptop_bounds_local_mm: {x: [80, 330.6], y: [50, 407.3]}
+              keyboard_bounds_local_mm: {x: [500, 631.63], y: [40, 470.2]}
+              mouse_bounds_local_mm: {x: [500, 624.9], y: [490, 574.3]}
+              result: "LAPTOP, KEYBOARD AND MOUSE RECTANGLES FIT WITHOUT OVERLAP IF THE 27-INCH MONITOR IS WALL-MOUNTED. SYSTEM UNIT SIDE-SHELF IS NOT INCLUDED OR LOCATED."
+              limitations:
+                - "800x800-mm sit-stand frame, stability, leg/frame geometry and ergonomics for 12-18-hour daily work are not verified."
+                - "The separate PC tower shelf, cable path and monitor mounting are not placed."
+          operator_clearance:
+            bounds_owner_mm: {x: [820, 1670], y: [2670, 3470]}
+            size_mm: [850, 800]
+            chair_reference_footprint_mm: [645, 680]
+            chair_example_bounds_owner_mm: {x: [922.5, 1567.5], y: [2730, 3410]}
+            margins_mm: {x_each: 102.5, y_each: 60}
+            status: "ACTIVE-WORK MODE / FOOTPRINT ONLY; CHAIR STOW UNDER TOP IN OTHER MODES IS NOT VERIFIED AGAINST A FRAME"
+          sofa:
+            open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+            folded_bounds_owner_mm: {x: [250, 2250], y: [3940, 4940]}
+            orientation: "2000 MM ALONG X; 1400 MM ALONG Y; SEATED SIDE FACES NORTH"
+            status: "ALTERNATE TO OWNER-CONTROL ORIENTATION 2000 MM ALONG Y; NOT APPROVED"
+          kitchen:
+            source: "K2_EAST_KITCHEN_WEST_DESK_SOUTH_SOFA"
+            bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
+            modules_mm: [600, 400, 800, 600]
+            roles: ["SINK", "TWO-ZONE HOB", "PREP", "FULL-SIZE REFRIGERATOR"]
+            working_aisle_bounds_owner_mm: {x: [2273, 3340], y: [1710, 4110]}
+            working_aisle_width_mm: 1067
+          guest_mattress:
+            size_mm: [2000, 1600]
+            bounds_owner_mm: {x: [1300, 3300], y: [1710, 3310]}
+            overlap_with_tabletop_m2: 0
+            overlap_with_kitchen_cabinets_m2: 0
+            overlap_with_open_sofa_m2: 0
+            overlap_with_D_ROOM_swing_box_m2: 0
+            overlap_with_D_BALCONY_swing_box_m2: 0
+            overlap_with_operator_clearance_m2: 0.2368
+            mode_condition: "GUEST MODE: WORK AND COOKING OFF; CHAIR STOWED; OWNER MAY WALK DIRECTLY OVER MAT"
+          projection:
+            screen_source: "EXISTING K2 NORTH-WALL SCREEN CANDIDATE"
+            screen_bounds_owner_mm: {x: [1250, 2850], y: [1710, 1710]}
+            image_size_mm: [1600, 900]
+            center_z_mm: 1020
+            sofa_eye_reference_owner_mm: {x: 1250, y: 4240}
+            plan_distance_mm: 2653
+            horizontal_view_angle_deg: 33.5
+            horizontal_off_axis_angle_deg: 17.5
+            projector_position: null
+            status: "SCREEN/SOFA GEOMETRY ONLY; PROJECTOR LOCATION, THROW, VENTILATED ENCLOSURE, BEAM AND MOUNTING NOT COORDINATED"
+          clearances_mm:
+            operator_to_kitchen_aisle_x: 603
+            sofa_to_kitchen_aisle_x: 23
+            sofa_to_D_BALCONY_swing_box_x: 250
+            mattress_to_D_ROOM_swing_box_x: 50
+            mattress_to_kitchen_front_x: 40
+            mattress_to_open_sofa_y: 230
+          route_700mm:
+            status: "CONNECTED CONCEPT ROUTE / 4 MODES / DOOR LEAF DYNAMICS UNVERIFIED"
+            centerline_waypoints_owner_mm: [[800, 2200], [2900, 2200], [2900, 4585]]
+            corridor_width_mm: 700
+            corridor_bands_owner_mm:
+              horizontal_leg: {x: [450, 3250], y: [1850, 2550]}
+              vertical_leg: {x: [2550, 3250], y: [2550, 4935]}
+            clearances_mm:
+              D_ROOM_opening_side_margin_each: 100
+              D_BALCONY_opening_side_margin_each: 50
+              south_threshold_buffer_extra: 5
+              north_desk_to_horizontal_route_y: 120
+              kitchen_cabinet_front_to_vertical_route_x: 90
+              sofa_to_vertical_route_x: 300
+            mode_conditions:
+              day_idle: "MAT STORED; KITCHEN USE AND ROUTE TRANSIT ARE ALTERNATE"
+              active_work: "OPERATOR ZONE OCCUPIED; ROUTE AVOIDS TABLE AND OPERATOR ZONE; COOKING PAUSED DURING TRANSIT"
+              owner_sleep: "SOFA OPEN; ROUTE PASSES THROUGH K2 WORKING AISLE EAST OF SOFA; COOKING PAUSED"
+              guest_night: "MAT DEPLOYED; ROUTE CROSSES MAT BY OWNER APPROVAL; WORK AND COOKING OFF"
+            limitations:
+              - "D-ROOM AND D-BALCONY ARE ASSUMED FULLY OPEN; leaf thickness, handles and dynamic sweep are unresolved."
+              - "The route occupies part of the 1067-mm kitchen aisle; it is not concurrent with cooking."
+              - "The 5-mm south threshold reserve is an endpoint at the doorway, not a standing area."
+          result: "THE FULL K2 KITCHEN, GUEST MATTRESS, AND ALTERNATE 2000x1400 SOFA ORIENTATION HAVE NO FIXED-FOOTPRINT OVERLAP WITH AN 800x800 WEST-WALL DESK. THIS TRADE-OFF DOES NOT PRESERVE THE 1200x800 TABLE, ITS NEAR-WINDOW POSITION, OR THE OWNER-CONTROL SOFA ORIENTATION."
         conclusion: "THE FULL K2 KITCHEN, K2 SOFA POSITION AND GUEST MATTRESS COEXIST IN THE DOCUMENTED K2 REFERENCE ONLY WITH THE DESK IN ITS 1200x800 ORIENTATION (1200 ALONG X). ROTATING THE DESK 90 DEGREES AGAINST THE WEST WALL CREATES 0.684 M² OVERLAP WITH THE K2 OPEN SOFA. A ROTATED DESK MOVED TO THE NORTH-SIDE TEST POSITION FITS THE FIXED ITEMS BUT LEAVES NO 25-MM-GRID POSITION FOR A STANDARD 1600x2000, 1400x2000 OR 2000x1600 GUEST MAT. THIS IS A TRADE-OFF, NOT A PROOF THAT ALL OTHER LAYOUTS ARE IMPOSSIBLE."
 
         conclusion: "A 100-MM NORTH SHIFT REMOVES THE ZERO-RESERVE SOFA/ BALCONY-DOOR BOUNDARY CONTACT AND ALLOWS A 700-MM STATIC ROUTE IN FOUR MODES. THE 1250-MM NORTH KITCHEN CORE REMAINS THE ONLY NON-OVERLAPPING NORTH-WALL KITCHEN TEST; 2000/2400-MM RUNS INTERSECT THE SOFA. A HALL FRIDGE FOOTPRINT IS ONLY CONDITIONAL AND DISPLACES THE PC SHELF."
