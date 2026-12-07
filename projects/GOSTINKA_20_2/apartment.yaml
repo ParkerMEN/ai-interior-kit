@@ -465,7 +465,58 @@ planning_reservations:
       gap_to_D_BATH_swing_box_when_open_mm: 520
       movement_clearance_status: "NOT VERIFIED / STATIC PARKING BOX ONLY"
       note: "Парковочный резерв660×700 мм статически вмещает Karman645×680 мм (поля15/20) и MARKUS620×600 мм (40/100), но JÄRVFJÄLLET680×680 мм не помещается по ширине на20 мм. Karman — только габаритный и высотный референс; 15/20 мм поля слишком малы, чтобы подтвердить манёвр колёс и подлокотников. У MARKUS нижняя высота сиденья460 мм выше персонального стартового ориентира411 мм; нужна проверка опоры стоп или подножка. Ни одна модель не выбирается."
-    note: "Вместо прежнего компактного рабочего размера1100×700 теперь проверяется целевая активная поверхность1200×800 мм с двумя складными расширениями100 мм, при сохранении закрытого конверта1100×300 мм. Это лучше соответствует общему эргономическому ориентиру DGUV для постоянной работы, но механизм и интеграция в комнату не подтверждены. Кресло и ПК проверяются отдельно в HALL. Ни одна мебель или конструкция не утверждена; CON-G20-001 остаётся открытым."  sport:
+    dynamic_followup_checks:
+      status: "ANALYTICAL BOUNDS ONLY / NO MECHANISM OR ROUTE APPROVED"
+      fold_geometry:
+        compact_base_size_mm: [1100, 700]
+        target_active_size_mm: [1200, 800]
+        compact_base_area_m2: 0.77
+        target_active_area_m2: 0.96
+        net_added_area_m2: 0.19
+        side_leaf_bounds_owner_mm: {x: [2400, 2500], y: [1710, 2410]}
+        side_leaf_area_m2: 0.07
+        depth_leaf_bounds_owner_mm: {x: [1300, 2500], y: [2410, 2510]}
+        depth_leaf_area_m2: 0.12
+        required_base_depth_reduction_to_stored_envelope_mm: 400
+        note: "Две секции дают0,19 м² дополнительной площади (0,07+0,12), но не объясняют переход основного корпуса глубиной700 мм в закрытый конверт300 мм. Поворот основного полотна вверх/вертикальное хранение или иная складная кинематика не рассчитаны; пакет в300 мм не доказан."
+      monitor_arm_sweep:
+        monitor_panel_x_owner_mm: [1733.65, 2343.65]
+        laptop_base_x_owner_mm: [1356.35, 1713.65]
+        nominal_plan_gap_mm: 20
+        max_leftward_monitor_center_shift_before_plan_projection_overlap_mm: 20
+        monitor_center_x_owner_mm: 2038.65
+        monitor_clamp_test_bounds_owner_mm: {x: [1988.65, 2088.65], y: [1710, 1810]}
+        status: "NO ARM MODEL / SWEEP ENVELOPE NOT VERIFIED"
+        note: "Смещение центра панели влево более чем на20 мм заставит прямоугольные проекции монитора и основания ноутбука пересечься по X. Это геометрический триггер для 3D-проверки, не доказательство столкновения; положение по Y/Z и ход рычага не заданы."
+      laptop_lid_sweep:
+        laptop_base_mm: [357.3, 250.6]
+        hinge_angle_deg: null
+        lid_panel_envelope_mm: null
+        status: "NOT VERIFIED / EXACT LID SWEEP NOT MODELLED"
+        note: "Размер основания не определяет траекторию крышки. Нужны угол раскрытия, положение шарнира и высота панели конкретного ноутбука; запас20 мм до панели внешнего монитора не подтверждает зазор крышки."
+      pc_cable_route:
+        pc_shelf_center_owner_mm: [325, 1075]
+        worktop_center_owner_mm: [1900, 2110]
+        straight_center_reference_mm: 1885
+        door_opening_id: D-ROOM
+        door_opening_width_mm: 900
+        door_opening_x_owner_mm: [350, 1250]
+        partition_id: P-HALL-STUDIO
+        required_vertical_worktop_travel_mm: 430
+        route_status: "NOT ROUTED / PARTITION CROSSING UNRESOLVED"
+        cable_chain_status: "FLEXIBLE CHAIN OR CONTROLLED LOOP REQUIRED; MODEL AND BEND RADII NOT SELECTED"
+        no_floor_crossing: true
+        options_to_study: ["Проверяемый проход через перегородку вне дверного проёма", "Защищённая трасса по дверной коробке/над проёмом", "Изменение места ПК или точки входа кабеля"]
+        note: "1885 мм — прямая между центрами кандидатной полки и столешницы, не длина кабеля. Стена P-HALL-STUDIO и проём D-ROOM прерывают непрерывный маршрут по плинтусу; пересечение через порог не закладывать как решение. Петля должна обслуживать полный ход430 мм, изгибы, коннекторы и все положения столешницы."
+      chair_movement:
+        parking_bounds_owner_mm: {x: [0, 660], y: [0, 700]}
+        pedestrian_route_clear_width_reference_mm: 600
+        karman_min_plan_dimension_mm: 645
+        markus_min_plan_dimension_mm: 600
+        status: "ROLL-IN / TURNING PATH TO HALL NOT VERIFIED"
+        note: "Маршрут шириной600 мм нельзя автоматически считать траекторией кресла: референс Karman имеет минимальный плановый габарит645 мм (+45 мм к ширине), MARKUS —600 мм без бокового запаса. Отдельная траектория перемещения и разворота к парковке HALL не построена."
+    note: "Вместо прежнего компактного рабочего размера1100×700 теперь проверяется целевая активная поверхность1200×800 мм с двумя складными расширениями100 мм, при сохранении закрытого конверта1100×300 мм. Это лучше соответствует общему эргономическому ориентиру DGUV для постоянной работы, но механизм и интеграция в комнату не подтверждены. Кресло и ПК проверяются отдельно в HALL. Ни одна мебель или конструкция не утверждена; CON-G20-001 остаётся открытым."
+  sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
       x: [0, 1600]

@@ -32,7 +32,8 @@
     "The worktop is 80.2% of DGUV's 1200×800 mm functional home-office reference. A separate fixed ventilated PC shelf is required. The HALL north-west chair-parking test envelope is 650×650 mm; clearance to the D-BATH swing box is 530 mm when that door is fully open. No wall fixing, load path or exact chair/PC model has been approved.",
     "Added explicit external source URLs for the ergonomic and foldable-workstation references in the technical card and QA report; updated hot.md with the 430 mm adjustment travel and 650×650 mm chair-parking test envelope.",
     "On 2026-12-07, revised the active workstation test from 1100×700 to 1200×800 mm, with 850×800 mm legroom, while retaining a 1100×300 mm stored envelope through two conceptual 100 mm folding leaves. The personalized 600–1030 mm height estimate is not represented as compliant with the generic DGUV 680–1180 mm product range.",
-    "Added a reference-device layout test for a 16-inch open laptop, 27-inch monitor, full keyboard and mouse; separate HALL PC shelf candidate 650×350×600 mm; and chair bay 660×700 mm. Route overlap is recalculated: open desk 0.3885 m²; operator zone 0.1725 m² on transfer band plus 0.342 m² on interbed corridor, total 0.5145 m². No furniture, device model, support system or storage solution is owner-approved."
+    "Added a reference-device layout test for a 16-inch open laptop, 27-inch monitor, full keyboard and mouse; separate HALL PC shelf candidate 650×350×600 mm; and chair bay 660×700 mm. Route overlap is recalculated: open desk 0.3885 m²; operator zone 0.1725 m² on transfer band plus 0.342 m² on interbed corridor, total 0.5145 m². No furniture, device model, support system or storage solution is owner-approved.",
+    "On 2026-12-07, added analytical workstation dynamic follow-up: leaf-area increase is 0.19 m²; main top still needs a 400 mm plan-depth reduction to meet the 1100×300 mm stored envelope; nominal monitor/laptop X-gap is 20 mm; the PC-to-desk cable crossing through P-HALL-STUDIO/D-ROOM is unresolved; chair roll-in/turning path to HALL is not verified. These are constraints, not owner approvals or mechanical PASS results."
   ],
   "github_files": [
     {
@@ -94,7 +95,7 @@
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "128378cca019850fa8a35eb6af9fde9cd27db240",
+      "git_blob": "2b9fee28990ceca85f098d4de5c8c11ab7e6a77a",
       "role": "project documentation updated with 3D preview handoff"
     },
     {
