@@ -5,7 +5,7 @@ Reads the canonical apartment.yaml. Furniture meshes are generic visual envelope
 not selected products or construction geometry. Planning coordinates remain in the
 separate planning_reservations block; furniture[] is not modified.
 
-Dependencies: pyyaml, shapely, trimesh, matplotlib, plotly, numpy.
+Dependencies: pyyaml, shapely, trimesh, matplotlib, plotly, numpy, scipy, networkx, pygltflib.
 """
 from __future__ import annotations
 import argparse
