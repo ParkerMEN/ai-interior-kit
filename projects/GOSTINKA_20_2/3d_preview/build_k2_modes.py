@@ -236,10 +236,14 @@ class K2Builder:
         cand=self.cfg['planning_reservations']['coordinated_layout_candidate_02']
         av=cand['av_sports_alternative_test']
         sc=av['screen_candidate']
+        vertical=cand['vertical_coordination']
         xb=sc['bounds_owner_mm']['x']
-        # Screen sits just inside the studio at owner Y=1710; its dimensions are a candidate only.
-        self.box_owner('Retractable screen · 1600×900 · candidate, not selected',xb,[1698,1720],[570,1470],self.mat['screen'],'fixed')
-        eye=cand['av_sports_alternative_test']['sofa_wide_aisle_option']['seated_eye_reference_owner_mm']
+        wall_y=float(sc['bounds_owner_mm']['y'][0])
+        image_height=float(sc['size_mm'][1])
+        image_center=float(sc['center_z_mm'])
+        screen_z=[image_center-image_height/2,image_center+image_height/2]
+        self.box_owner('Retractable screen · 1600×900 · candidate, not selected',xb,[wall_y-12,wall_y+10],screen_z,self.mat['screen'],'fixed')
+        eye=av['sofa_wide_aisle_option']['seated_eye_reference_owner_mm']
         sphere=trimesh.creation.icosphere(subdivisions=2,radius=45)
         sphere.apply_translation([float(eye['x']),80,float(eye['y'])-OWNER_Y_MAX])
         self.add_mesh(sphere,'Seated-view point · XY reference only, height not specified',self.mat['projector_ref'],'fixed')
@@ -250,25 +254,29 @@ class K2Builder:
             sph.apply_translation([float(lens[0]),float(lens[2]),float(lens[1])-OWNER_Y_MAX])
             self.add_mesh(sph,'Projector lens coordinate · reference only, no device model',self.mat['projector_ref'],'fixed')
 
-        # East-wall kitchen: generic base modules and worktop, using only standard envelopes.
+        # East-wall kitchen: presentation-only vertical envelopes are declared in the YAML.
         kitchen=cand['kitchen_modules']
         mods=kitchen['sequence_along_y']
+        kv=vertical['kitchen_visual_envelopes']
         x0,x1=map(float,kitchen['bounds_owner_mm']['x'])
+        carcass_z=kv['base_carcass_z_mm']
+        worktop_z=kv['worktop_z_mm']
         for key,label in [('sink_base','Sink module · 600 mm'),('two_zone_hob_base','Domino module · 400 mm'),('preparation_base','Preparation module · 800 mm')]:
             m=mods[key]; y0,y1=map(float,m['y'])
-            self.box_owner(label,[x0,x1],[y0,y1],[0,820],self.mat['cabinet'],'fixed')
-            self.box_owner(label+' · worktop',[x0,x1],[y0,y1],[820,875],self.mat['worktop'],'fixed')
+            self.box_owner(label,[x0,x1],[y0,y1],carcass_z,self.mat['cabinet'],'fixed')
+            self.box_owner(label+' · worktop',[x0,x1],[y0,y1],worktop_z,self.mat['worktop'],'fixed')
         fridge=mods['refrigerator_column']; fy0,fy1=map(float,fridge['y'])
-        self.box_owner('Refrigerator column · generic 600-mm envelope',[x0,x1],[fy0,fy1],[0,2050],self.mat['cabinet'],'fixed')
+        self.box_owner('Refrigerator column · generic 600-mm envelope',[x0,x1],[fy0,fy1],kv['refrigerator_column_z_mm'],self.mat['cabinet'],'fixed')
         sy0,sy1=map(float,mods['sink_base']['y'])
-        self.box_owner('Sink bowl · placeholder',[3500,3790],[sy0+125,sy1-125],[875,905],self.mat['appliance'],'fixed')
+        self.box_owner('Sink bowl · placeholder',[3500,3790],[sy0+125,sy1-125],[worktop_z[1],worktop_z[1]+30],self.mat['appliance'],'fixed')
         hy0,hy1=map(float,mods['two_zone_hob_base']['y'])
-        self.box_owner('Two-zone hob · placeholder',[3500,3820],[hy0+35,hy1-35],[875,926],self.mat['appliance'],'fixed')
+        self.box_owner('Two-zone hob · 51-mm height reference',[3500,3820],[hy0+35,hy1-35],kv['hob_z_mm'],self.mat['appliance'],'fixed')
         py0,py1=map(float,mods['preparation_base']['y'])
-        self.box_owner('Kettle envelope · 248-mm height reference',[3400,3612],[py0+70,py0+220],[875,1123],self.mat['appliance'],'fixed')
-        self.box_owner('Coffee-machine envelope · 340-mm height reference',[3400,3630],[py0+280,py0+710],[875,1215],self.mat['appliance'],'fixed')
-        # Upper microwave niche is noted by a frame only; height and mounting are not designed.
-        self.box_owner('Microwave niche reservation · 600×400 plan envelope',[3340,3940],[py0+195,py0+595],[1400,1420],self.mat['desk_frame'],'fixed')
+        self.box_owner('Kettle envelope · 248-mm height reference',[3400,3612],[py0+70,py0+220],kv['kettle_z_mm'],self.mat['appliance'],'fixed')
+        self.box_owner('Coffee-machine envelope · 340-mm height reference',[3400,3630],[py0+280,py0+710],kv['coffee_machine_z_mm'],self.mat['appliance'],'fixed')
+        # This is only a plan/height marker. It is not a designed microwave niche.
+        mw=kv['microwave']
+        self.box_owner('Microwave marker · not a built niche',[3340,3940],[py0+195,py0+595],mw['visual_marker_z_mm'],self.mat['desk_frame'],'fixed')
 
     def add_route_and_zones(self):
         cand=self.cfg['planning_reservations']['coordinated_layout_candidate_02']
