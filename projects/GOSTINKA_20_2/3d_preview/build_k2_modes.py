@@ -295,11 +295,13 @@ class K2Builder:
                 self.box_owner('Top closure · sink cabinet to ceiling',[front_x0,wall_x],[y0,y1],top_closure,self.mat['cabinet_upper'],'fixed')
             elif bay_id=='INTEGRATED_HOOD':
                 hood_bottom=float(bay['hood_underside_z_mm'])
-                hood_height=float(bay['hood_body_height_mm'])
+                hood_height=float(bay['hood_cabinet_min_install_height_mm'])
                 hood_depth=float(bay['hood_body_depth_x_mm'])
                 hood_x0=wall_x-hood_depth
-                self.box_owner('Upper cabinet · integrated hood storage',[front_x0,wall_x],[y0,y1],[hood_bottom+hood_height,main_z1],self.mat['cabinet_upper'],'fixed')
-                self.box_owner('Integrated extractor hood · 600-mm conceptual envelope',[hood_x0,wall_x],[y0,y1],[hood_bottom,hood_bottom+hood_height],self.mat['hood'],'fixed')
+                # The 435-mm value is the minimum installation-cabinet height
+                # from a Bosch dimensional example, not the physical hood body.
+                self.box_owner('Upper cabinet envelope above hood · internal duct/storage layout unresolved',[front_x0,wall_x],[y0,y1],[hood_bottom+hood_height,main_z1],self.mat['cabinet_upper'],'fixed')
+                self.box_owner('Integrated extractor hood installation envelope · min 435-mm cabinet-height reference',[hood_x0,wall_x],[y0,y1],[hood_bottom,hood_bottom+hood_height],self.mat['hood'],'fixed')
                 self.box_owner('Top closure · hood cabinet to ceiling',[front_x0,wall_x],[y0,y1],top_closure,self.mat['cabinet_upper'],'fixed')
             elif bay_id=='PREPARATION_OPEN_APPLIANCE_ZONE':
                 # No enclosed cabinet in this bay: a freestanding microwave is
