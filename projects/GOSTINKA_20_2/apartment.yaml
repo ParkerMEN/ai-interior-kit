@@ -1594,6 +1594,7 @@ planning_reservations:
           operator_bounds_owner_mm: {x: [1377.5, 2022.5], y: [2670, 3350]}
           operator_to_kitchen_aisle_gap_mm: 250.5
           sofa_open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+          sofa_orientation_vs_DEC_G20_SOFA_ENVELOPE_001: "ROTATED ALTERNATIVE: THIS WIDE-AISLE TEST USES 2000 MM ALONG X AND 1400 MM ALONG Y; THE OWNER-APPROVED CONTROL ENVELOPE USES 2000 MM ALONG Y. THIS IS A GEOMETRY ALTERNATIVE, NOT AN APPROVED ORIENTATION."
           sofa_folded_bounds_owner_mm: {x: [250, 2250], y: [3940, 4940]}
           guest_mattress_bounds_owner_mm: {x: [1300, 3300], y: [1710, 3310]}
           guest_mattress_size_mm: [2000, 1600]
