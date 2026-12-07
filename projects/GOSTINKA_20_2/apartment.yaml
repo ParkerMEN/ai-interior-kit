@@ -904,13 +904,11 @@ planning_reservations:
       opened_sleeping_surface_to_guest_mattress_y_gap_mm: 230
       sofa_to_kitchen_aisle_x_gap_mm: 23
       sofa_to_kitchen_cabinets_x_gap_mm: 1090
-      sofa_to_D_BALCONY_swing_box_x_gap_mm: 250
       mattress_to_D_ROOM_swing_box_x_gap_mm: 50
       mattress_to_kitchen_aisle_overlap_m2: 1.6432
       mattress_to_operator_clearance_overlap_m2: 0.58
       entry_transfer_width_mm: 1023
       balcony_door_opening_width_mm: 800
-      mattress_to_D_ROOM_swing_box_x_gap_mm: 50
     sports:
       status: "NOT YET RESERVED / SHARED-USE FLOOR CANDIDATE ONLY / EQUIPMENT NOT SELECTED"
       shared_floor_candidate:
