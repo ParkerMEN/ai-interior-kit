@@ -13,6 +13,15 @@ confidence: "high"
 
 Новые записи — сверху. Одна запись: дата, что сделано, какие файлы изменились, что проверено.
 
+## 2026-12-07 · K2: успешная шестирежимная 3D-сборка из канонического YAML
+
+- Настроен GitHub Actions workflow для воспроизводимой сборки из полного `projects/GOSTINKA_20_2/apartment.yaml`; успешно завершился run №6 (`47881448220`).
+- В ходе реального прогона добавлены зависимости `scipy` и `networkx`; исправлено обращение генератора к экранному размеру: K2 YAML задаёт `image_size_mm` в `av_sports_alternative_test.screen_candidate`.
+- Сборка содержит шесть GLB (DAILY_IDLE, ACTIVE_WORK, STANDING_WORK, OWNER_SLEEP, GUEST_NIGHT, SPORT_ONLY), один HTML и десять PNG. Все GLB читаются trimesh; проверено наличие верхнего хранения мойки, монтажного объёма вытяжки, открытой СВЧ-платформы, отдельностоящей СВЧ и шкафа над холодильником во всех режимах.
+- HTML структурно содержит шесть режимных групп; browser click-test не проводился. Это build/structural PASS, а не общий пространственный или construction QA.
+- Workflow artifact ID `16086078605`; локально собран нормализованный ZIP без двойного ZIP-вложения. Артефакт в GitHub хранится до06.01.2027.
+- Обновлены: `.github/workflows/gostinka-k2-3d-preview.yml`, `3d_preview/build_k2_modes.py`, `3d_preview/README.md`, `README.md`, `QA_REPORT.md`, `HANDOFF.md`, `knowledge/hot.md`, `knowledge/log.md`. Геометрия, `furniture[]` и реестры решений не менялись.
+
 ## 2026-12-07 · K2: повышение обзорности 3D-просмотра
 
 - Исправлено дублирование полноразмерных стен и их низких копий в браузерной HTML-сцене; HTML теперь использует только стены-срезы.
