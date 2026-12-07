@@ -280,21 +280,18 @@ class K2Builder:
         self.box_owner('Kettle envelope · 248-mm height reference',[3400,3612],[py0+70,py0+220],kv['kettle_z_mm'],self.mat['appliance'],'fixed')
         self.box_owner('Coffee-machine envelope · 340-mm height reference',[3400,3630],[py0+280,py0+710],kv['coffee_machine_z_mm'],self.mat['appliance'],'fixed')
 
-        # Upper storage and hood bay. Bay allocations are design envelopes, not
-        # selected cabinet widths or a fastening/installation drawing.
+        # Upper cabinets, integrated hood and separate microwave shelf are
+        # presentation envelopes read from the canonical K2 elevation in YAML.
         front_x0,wall_x=map(float,upper['upper_cabinet_front_projection_bounds_owner_mm']['x'])
         top_closure=upper['top_closure_to_ceiling_z_mm']
-        niche=upper['microwave_open_niche']
-        nx0,nx1=map(float,niche['bounds_owner_mm']['x'])
-        ny0,ny1=map(float,niche['bounds_owner_mm']['y'])
-        nz0,nz1=map(float,niche['opening_z_mm'])
-        top_z=map(float,upper['main_upper_band_z_mm'])
         main_z0,main_z1=map(float,upper['main_upper_band_z_mm'])
+        microwave_shelf=upper['microwave_open_shelf_platform']
         for bay in upper['upper_bays']:
             bay_id=bay['id']
             y0,y1=map(float,bay['y_bounds_owner_mm'])
             if bay_id=='SINK_STORAGE':
-                self.box_owner('Upper cabinet · sink storage · conceptual',[front_x0,wall_x],[y0,y1],bay['z_bounds_mm'],self.mat['cabinet_upper'],'fixed')
+                z0,z1=map(float,bay['z_bounds_mm'])
+                self.box_owner('Upper cabinet · sink storage · conceptual',[front_x0,wall_x],[y0,y1],[z0,z1],self.mat['cabinet_upper'],'fixed')
                 self.box_owner('Top closure · sink cabinet to ceiling',[front_x0,wall_x],[y0,y1],top_closure,self.mat['cabinet_upper'],'fixed')
             elif bay_id=='INTEGRATED_HOOD':
                 hood_bottom=float(bay['hood_underside_z_mm'])
@@ -302,23 +299,19 @@ class K2Builder:
                 hood_depth=float(bay['hood_body_depth_x_mm'])
                 hood_x0=wall_x-hood_depth
                 self.box_owner('Upper cabinet · integrated hood storage',[front_x0,wall_x],[y0,y1],[hood_bottom+hood_height,main_z1],self.mat['cabinet_upper'],'fixed')
-                self.box_owner('Integrated 600-mm extractor hood · dimensional envelope',[hood_x0,wall_x],[y0,y1],[hood_bottom,hood_bottom+hood_height],self.mat['hood'],'fixed')
+                self.box_owner('Integrated extractor hood · 600-mm conceptual envelope',[hood_x0,wall_x],[y0,y1],[hood_bottom,hood_bottom+hood_height],self.mat['hood'],'fixed')
                 self.box_owner('Top closure · hood cabinet to ceiling',[front_x0,wall_x],[y0,y1],top_closure,self.mat['cabinet_upper'],'fixed')
-            elif bay_id=='PREPARATION_AND_MICROWAVE':
-                # Upper storage above the niche; sides and shelves frame an open,
-                # rear-ventilated niche. The niche projects 30 mm beyond the 370-mm
-                # cabinet reference to provide a 400-mm-deep open shelf.
-                self.box_owner('Upper cabinet · prep storage above microwave niche',[front_x0,wall_x],[y0,y1],[nz1+20,main_z1],self.mat['cabinet_upper'],'fixed')
-                self.box_owner('Microwave niche · left cheek',[nx0,nx1],[y0,ny0],[nz0,nz1],self.mat['cabinet_upper'],'fixed')
-                self.box_owner('Microwave niche · right cheek',[nx0,nx1],[ny1,y1],[nz0,nz1],self.mat['cabinet_upper'],'fixed')
-                shelf_bottom=float(nz0)-20.0
-                self.box_owner('Microwave niche · open shelf',[nx0,nx1],[ny0,ny1],[shelf_bottom,nz0],self.mat['cabinet_upper'],'fixed')
-                self.box_owner('Microwave niche · top lintel',[nx0,nx1],[ny0,ny1],[nz1,nz1+20],self.mat['cabinet_upper'],'fixed')
-                db=niche['reference_device_bounds_owner_mm']
-                dx=list(map(float,db['x'])); dy=list(map(float,db['y']))
-                dz=list(map(float,niche['reference_device_z_mm']))
-                self.box_owner('Countertop microwave · 442×345×260 reference only',[dx[0],dx[1]],[dy[0],dy[1]],dz,self.mat['microwave'],'fixed')
-                self.box_owner('Top closure · prep cabinet to ceiling',[front_x0,wall_x],[y0,y1],top_closure,self.mat['cabinet_upper'],'fixed')
+            elif bay_id=='PREPARATION_OPEN_APPLIANCE_ZONE':
+                # No enclosed cabinet in this bay: a freestanding microwave is
+                # shown on a separate, open wall platform, not inside a cubby.
+                platform=microwave_shelf['bounds_owner_mm']
+                px0,px1=map(float,platform['x'])
+                py0,py1=map(float,platform['y'])
+                pz0,pz1=map(float,microwave_shelf['shelf_board_z_mm'])
+                self.box_owner('Separate open microwave platform · not a cabinet shelf',[px0,px1],[py0,py1],[pz0,pz1],self.mat['cabinet_upper'],'fixed')
+                device=microwave_shelf['reference_device']['bounds_owner_mm']
+                dx=list(map(float,device['x'])); dy=list(map(float,device['y'])); dz=list(map(float,device['z']))
+                self.box_owner('Freestanding microwave · 260×442×345 reference only',[dx[0],dx[1]],[dy[0],dy[1]],[dz[0],dz[1]],self.mat['microwave'],'fixed')
             elif bay_id=='REFRIGERATOR_OVERHEAD':
                 z0,z1=map(float,bay['z_bounds_mm'])
                 self.box_owner('Upper cabinet · above refrigerator',[front_x0,wall_x],[y0,y1],[z0,z1],self.mat['cabinet_upper'],'fixed')
@@ -507,7 +500,7 @@ def render_interactive(builders: dict[str,K2Builder], output: Path):
             fig.add_trace(mesh_trace(go,mesh,color,label,key))
             trace_modes.append(key)
         fixed_added=True
-    menu_labels = {'DAILY_IDLE':'День / idle','ACTIVE_WORK':'Работа','OWNER_SLEEP':'Сон владельца','GUEST_NIGHT':'Гостевая ночь','SPORT_ONLY':'Спорт-only'}
+    menu_labels = {'DAILY_IDLE':'День / idle','ACTIVE_WORK':'Работа сидя','STANDING_WORK':'Работа стоя','OWNER_SLEEP':'Сон владельца','GUEST_NIGHT':'Гостевая ночь','SPORT_ONLY':'Спорт-only'}
     buttons=[]
     for mode,(title,desc) in MODE_INFO.items():
         visible=[(k=='FIXED' or k==mode) for k in trace_modes]
@@ -540,9 +533,12 @@ def validate_cfg(cfg):
     if 'coordinated_layout_candidate_02' not in planning:
         raise ValueError('Canonical YAML has no planning_reservations.coordinated_layout_candidate_02 section.')
     cand=planning['coordinated_layout_candidate_02']
-    for key in ['kitchen_modules','desk','operator_clearance','sofa_bed','guest_air_mattress','balcony_route']:
+    for key in ['kitchen_modules','desk','operator_clearance','sofa_bed','guest_air_mattress','balcony_route','vertical_coordination']:
         if key not in cand:
             raise ValueError(f'Missing K2 field: {key}')
+    vertical=cand['vertical_coordination']
+    if 'kitchen_upper_elevation' not in vertical or 'microwave_open_shelf_platform' not in vertical['kitchen_upper_elevation']:
+        raise ValueError('Missing K2 kitchen_upper_elevation or microwave_open_shelf_platform.')
     sofa=cand['sofa_bed']
     if list(sofa['folded_body_bounds_owner_mm']['y']) != [3940,4940]:
         raise ValueError('Unexpected K2 folded sofa Y bounds; review current candidate before rendering.')
