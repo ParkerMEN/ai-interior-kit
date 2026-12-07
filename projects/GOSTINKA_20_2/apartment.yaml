@@ -1658,6 +1658,30 @@ planning_reservations:
           alternate_sofa_orientation_2000x1400_placements_found: 0
           method: "Room-bounded axis-aligned 25-mm placement scan; sofa is rejected when it overlaps the desk, guest mattress or either conservative door swing-box. Kitchen aisle intersections are evaluated after valid sofa placements are found; the sofa may not block the cooking aisle."
           interpretation: "With the C2 west-wall desk and central guest mattress held fixed, the owner-control 1400x2000 sofa can only occupy the north-east band. All found positions physically conflict with a full east kitchen or block a large portion of a full north-kitchen working aisle. The 2000x1400 rotated sofa has no placement under these fixed C2 obstacles."
+        full_K2_rotated_west_desk_sofa_mattress_search:
+          status: "FULL-KITCHEN + ROTATED WEST-DESK + DAILY SOFA + GUEST MAT SEARCH / NO COMPLETE MAT-SOFA PLACEMENT FOUND"
+          fixed_rotated_desk_bounds_owner_mm: {x: [20, 820], y: [3610, 4810]}
+          fixed_full_K2_kitchen_bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
+          fixed_D_ROOM_swing_box: {x: [350, 1250], y: [1710, 2610]}
+          fixed_D_BALCONY_swing_box: {x: [2500, 3300], y: [4140, 4940]}
+          search_method: "25-MM GRID; SOFA AND MATTRESS AXIS-ALIGNED; ROOM BOUNDS ENFORCED; SOFA MAY NOT OVERLAP DESK, FULL KITCHEN CABINETS OR EITHER CONSERVATIVE DOOR SWING-BOX; MATTRESS MAY NOT OVERLAP DESK, SOFA, KITCHEN CABINETS OR EITHER DOOR SWING-BOX. Kitchen aisle use is mode-dependent and is not treated as a fixed obstacle for the mattress."
+          sofa_search:
+            owner_control_orientation_1400x2000:
+              valid_sofa_placements_before_mattress_search: 672
+              orientation: "1400 MM ALONG X; 2000 MM ALONG Y"
+            alternate_orientation_2000x1400:
+              valid_sofa_placements_before_mattress_search: 270
+              orientation: "2000 MM ALONG X; 1400 MM ALONG Y"
+          mattress_search:
+            tested_sizes_mm: [[1600, 2000], [1400, 2000], [2000, 1600]]
+            placements_found_by_sofa_orientation:
+              owner_control_sofa_1400x2000: 0
+              alternate_sofa_2000x1400: 0
+            result: "NO COMBINATION OF ONE TESTED DAILY SOFA ENVELOPE AND ONE STANDARD GUEST MATTRESS WAS FOUND WHILE THE ROTATED WEST-DESK AND FULL K2 KITCHEN REMAIN FIXED."
+          limitations:
+            - "This is an axis-aligned rectangular footprint scan, not a proof over all nonstandard shapes, reduced dimensions or custom mechanisms."
+            - "The kitchen working aisle is not blocked by the sofa in this scan; rejecting sofa placements for aisle interference would only reduce the tested set further."
+            - "Door leaves are represented by conservative swing-box obstacles; actual leaf geometry is not known."
         conclusion: "THE FULL K2 KITCHEN, K2 SOFA POSITION AND GUEST MATTRESS COEXIST IN THE DOCUMENTED K2 REFERENCE ONLY WITH THE DESK IN ITS 1200x800 ORIENTATION (1200 ALONG X). ROTATING THE DESK 90 DEGREES AGAINST THE WEST WALL CREATES 0.684 M² OVERLAP WITH THE K2 OPEN SOFA. A ROTATED DESK MOVED TO THE NORTH-SIDE TEST POSITION FITS THE FIXED ITEMS BUT LEAVES NO 25-MM-GRID POSITION FOR A STANDARD 1600x2000, 1400x2000 OR 2000x1600 GUEST MAT. THIS IS A TRADE-OFF, NOT A PROOF THAT ALL OTHER LAYOUTS ARE IMPOSSIBLE."
 
         conclusion: "A 100-MM NORTH SHIFT REMOVES THE ZERO-RESERVE SOFA/ BALCONY-DOOR BOUNDARY CONTACT AND ALLOWS A 700-MM STATIC ROUTE IN FOUR MODES. THE 1250-MM NORTH KITCHEN CORE REMAINS THE ONLY NON-OVERLAPPING NORTH-WALL KITCHEN TEST; 2000/2400-MM RUNS INTERSECT THE SOFA. A HALL FRIDGE FOOTPRINT IS ONLY CONDITIONAL AND DISPLACES THE PC SHELF."
