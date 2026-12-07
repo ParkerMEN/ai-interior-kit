@@ -3,7 +3,7 @@ type: "log"
 title: "Журнал проекта"
 status: "current"
 created: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-07"
 category: ["project-state"]
 sources: []
 confidence: "high"
