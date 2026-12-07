@@ -432,13 +432,15 @@ def render_interactive(builders: dict[str,K2Builder], output: Path):
     fixed_added=False
     for mode,b in builders.items():
         for mesh,color,category,label in b.items:
-            if category in ('shell','fixed','full_wall'):
+            # GLB keeps full-height walls; the browser viewer uses only the
+            # 950-mm cutaway copies so that the room interior remains visible.
+            if category == 'full_wall':
+                continue
+            if category in ('shell','fixed'):
                 if fixed_added:
                     continue
-                visible=True
                 key='FIXED'
             else:
-                visible=(mode=='DAILY_IDLE')
                 key=mode
             fig.add_trace(mesh_trace(go,mesh,color,label,key))
             trace_modes.append(key)
@@ -463,10 +465,10 @@ def render_interactive(builders: dict[str,K2Builder], output: Path):
             yaxis=dict(title='Y владельца, м (вниз)',range=[-.45,7.05],autorange='reversed',backgroundcolor='#F5F5F2',gridcolor='#D7D8D6'),
             zaxis=dict(title='Высота, м',range=[-.12,2.95],backgroundcolor='#F5F5F2',gridcolor='#D7D8D6'),
             aspectmode='manual',aspectratio=dict(x=1.0,y=1.5,z=.62),
-            camera=dict(eye=dict(x=1.55,y=-1.85,z=1.2),up=dict(x=0,y=0,z=1),projection=dict(type='orthographic')),
+            camera=dict(eye=dict(x=1.45,y=-1.75,z=1.55),up=dict(x=0,y=0,z=1),projection=dict(type='orthographic')),
             dragmode='orbit'),
         uirevision='gostinka-k2-four-modes',
-        annotations=[dict(text='Переключайте режим справа. Сцена интерактивна: вращение, панорамирование, масштабирование.',xref='paper',yref='paper',x=.01,y=.015,showarrow=False,font=dict(size=10,color='#53616A'))],
+        annotations=[dict(text='Интерактивная сцена: стены срезаны до 950 мм для обзора интерьера; GLB сохраняют полную высоту 2700 мм. Вращение, панорамирование и масштабирование доступны; двери не анимируются.',xref='paper',yref='paper',x=.01,y=.015,showarrow=False,font=dict(size=10,color='#53616A'))],
     )
     fig.write_html(output,include_plotlyjs=True,full_html=True,config={'displaylogo':False,'responsive':True,'scrollZoom':True})
 
