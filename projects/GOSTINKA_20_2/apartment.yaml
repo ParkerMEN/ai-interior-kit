@@ -631,7 +631,7 @@ planning_reservations:
         table_legs_and_crossbars: "NOT MODELED"
         movement_path: "ROLL UNDER TABLE / EXACT FRAME CLEARANCES NOT VERIFIED"
         status: "PLAN FIT ONLY / PHYSICAL CLEARANCE NOT VERIFIED"
-        route_after_chair_stow: "BENT_ROUTE_CANDIDATE AVAILABLE WHEN DESK IS IDLE AND GUEST MATTRESS IS STORED; LEGACY RECTANGULAR BAND STILL OVERLAPS TABLE"
+        route_after_chair_stow: "K1 BENT ROUTE CANDIDATE AVAILABLE WHEN DESK IS IDLE; DEPLOYED GUEST MATTRESS MAY BE CROSSED BY OWNER"
         note: "Кресло не нужно уводить в парковочную зону HALL: проверяется его задвигание под стол. Прямоугольник645×680 мм центрируется внутри столешницы1200×800 с полями277,5 и60 мм. Для стандартной спинки Karman прямой guide 2026 даёт высоту994…1111 мм; для low option954…1054, для high-back1187…1305. Совместимость с поперечиной и лотком не подтверждена."
     note: "Рабочее место — обычный подъёмный стол с цельной столешницей1200×800 мм и вертикальной регулировкой600…1030 мм. Складные секции и конверт1100×300 мм исключены. В нерабочем режиме стол поднимается, кресло задвигается под стол при достаточном просвете под рамой. Плановое пересечение столешницы с маршрутом к балкону0,3885 м² при этом сохраняется; проход не объявляется свободным. CON-G20-001 остаётся открытым."
   kitchen:
@@ -808,7 +808,7 @@ planning_reservations:
     remaining_sports_floor_with_guest_mattress_m2: 0.048
     note: "Для дневного спортивного режима оставлен контрольный резерв пола X=0…1600, Y=3310…4940 мм (2,608 м²). В K1 гостевой матрас X=0…2000, Y=3310…4910 пересекает его на2,56 м²; остаток0,048 м² не считается рабочей тренировочной площадью. Поэтому спортивный режим отключается в гостевую ночь. Габариты оборудования, безопасные отступы и хранение не проверены; CON-G20-002 остаётся открытым."
   balcony_access:
-    status: "CONDITIONAL ROUTE / CONCEPT ONLY / NOT OWNER APPROVED"
+    status: "BASELINE ROUTE RESERVATIONS / K1-SPECIFIC ROUTE IS IN coordinated_layout_candidate_01"
     target_clear_width_mm: 600
     route_segments_owner_mm:
       D_ROOM_ENTRY:
@@ -830,7 +830,7 @@ planning_reservations:
     approach_landing_area_m2: 0.8175
     route_geometry_note: "The original TRANSFER_BAND is a broad rectangular reservation that overlaps the tabletop; that overlap alone does not rule out a bent route around the desk when the workstation is idle."
     bent_route_candidate:
-      status: "GEOMETRIC CANDIDATE / NOT OWNER APPROVED / DESK MUST BE IDLE"
+      status: "LEGACY PRE-K1 BASELINE / SUPERSEDED FOR K1 BY coordinated_layout_candidate_01.balcony_route"
       shape: "L-SHAPED ROUTE WITH WIDENED TURN PAD"
       target_clear_width_mm: 600
       segments_owner_mm:
@@ -873,7 +873,7 @@ planning_reservations:
         owner_sleep_mode: "CANDIDATE ROUTE CONNECTED WHEN DESK IDLE AND GUEST MATTRESS STORED"
         active_work_mode: "NOT AVAILABLE; PATH USES THE OCCUPIED OPERATOR ZONE"
         guest_night_mode: "PASSAGE PERMITTED OVER DEPLOYED MATTRESS BY OWNER; STILL CHECK MAT PLACEMENT AGAINST FURNITURE AND DOOR OPENINGS"
-      note: "The route is only a concept-level path test. It goes left of the desk, turns through the operator floor area behind it, then joins the existing interbed corridor and balcony approach. It avoids the tabletop and open sofa envelope, but it is unavailable while the desk is in active use or while the current guest mattress rectangle is deployed. The 50-mm nominal gap from the entry lane to the desk is a tight side margin, not an additional walking width."
+      note: "Historical route test for the pre-K1 desk and mattress coordinates. Do not use these segments for K1; current K1 route geometry is stored under coordinated_layout_candidate_01.balcony_route."
     D_ROOM_open_leaf_owner_mm:
       x: 350
       y: [1710, 2610]
@@ -913,7 +913,7 @@ planning_reservations:
       guest_night_mode: "ROUTE MAY CROSS DEPLOYED GUEST MATTRESS; OWNER EXPLICITLY ACCEPTS WALK-OVER"
       active_work_mode: "NOT AVAILABLE; OPERATOR ZONE IS OCCUPIED"
       route_is_always_open: false
-      note: "The earlier straight transfer-band reservation overlapped the tabletop, but a bent route around the desk is geometrically possible when the desk is idle. It uses part of the operator zone and is blocked by the current guest-mattress position during guest night."
+      note: "Legacy connectivity statuses for the pre-K1 layout only. For K1, use coordinated_layout_candidate_01.balcony_route; the owner permits crossing the deployed guest mattress."
     projection_band_overlap:
       owner_y: [2140, 3850]
       note: "Маршрут пересекает кандидатную полосу изображения и предварительную ось Y=2850; влияние человека на проекционный луч/тень не проверено. Проектор не выбран."
@@ -939,25 +939,26 @@ planning_reservations:
     screen_wall_contact_x_mm: 0
     note: "Размеры1400×2000 и1600×2000 мм остаются справочными сценариями; текущий кандидат K1 использует повёрнутый прямоугольник2000×1600 мм в координатах X=0…2000,Y=3310…4910. Он не пересекает прямоугольник дивана или дверные swing-box, но занимает2,56 м² спортивного резерва и пересекает часть операторского резерва, который не используется в гостевую ночь. Проекционное влияние и высота матраса не проверены. Владелец допускает проход непосредственно по матрасу; он не должен перекрывать фиксированную мебель или створку двери. CON-G20-003 остаётся открытым до проверки полной гостевой компоновки."
   folded_sofa_clearances_mm:
-    basis: "Прямоугольные расстояния между контрольным корпусом сложенного дивана и существующими тестовыми резервами; это не подтверждение проходов."
+    basis: "K1 candidate rectangles; values are coarse geometric gaps/overlaps, not comfort or door-swing approval."
     folded_body_to_desk_x: 440
-    folded_body_to_operator_zone_x: 490
+    folded_body_to_operator_zone_x: 90
     folded_body_to_sport_clear_floor_x: 1340
-    folded_body_to_guest_air_mattress_x: 1340
+    folded_body_to_guest_air_mattress_x: 940
     folded_body_to_D_ROOM_swing_box_x: 1690
-    folded_body_to_D_BALCONY_swing_box_y: 290
-    access_corridor_to_open_sleep_surface_x: 190
-    access_corridor_to_folded_body_x: 590
-    access_corridor_to_guest_mattress_x: 150
+    folded_body_overlap_with_D_BALCONY_swing_box_m2: 0.009
+    interbed_corridor_to_open_sleep_surface_x: 190
+    interbed_corridor_to_folded_body_x: 590
+    K1_balcony_approach_to_open_sleep_surface_x: 40
     access_corridor_width_mm: 600
     sport_to_D_BALCONY_swing_box_x: 900
-    route_to_sports_clear_floor_x: 150
-    route_to_guest_air_mattress_x: 150
-    route_to_open_sleep_surface_x: 190
+    K1_route_overlap_with_sports_floor_m2: 0.57
+    K1_route_overlap_with_guest_mattress_m2: 1.0675
+    K1_route_uses_operator_zone_m2: 0.65
     open_sleep_surface_to_desk_x: 40
     open_sleep_surface_to_operator_zone_x: 90
     open_sleep_surface_to_sport_clear_floor_x: 940
-    open_sleep_surface_to_guest_air_mattress_x: 940
+    open_sleep_surface_to_guest_air_mattress_x: 540
+    opened_sofa_overlap_with_D_BALCONY_swing_box_m2: 0.019
     folded_body_floor_area_m2: 2.0
     opened_sleep_surface_area_m2: 2.8
     added_floor_area_when_opened_m2: 0.8
