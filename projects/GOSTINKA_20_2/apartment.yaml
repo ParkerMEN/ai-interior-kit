@@ -925,17 +925,102 @@ planning_reservations:
         coffee_machine_z_mm: [875, 1215]
         refrigerator_column_z_mm: [0, 2050]
         refrigerator_to_ceiling_gap_mm: 650
-        upper_cabinets:
-          required_top_reference_z_mm: 2700
-          bottom_z_mm: null
-          depth_mm: null
-          status: "OWNER REQUIREMENT: UPPER STORAGE TO CEILING; VERTICAL VOLUME NOT YET LAID OUT"
         microwave:
           plan_reservation_mm: [600, 400]
-          reference_device_height_mm: 260
-          visual_marker_z_mm: [1400, 1420]
-          marker_status: "THIN VISUAL FRAME ONLY; NOT A BUILT NICHE OR CONFIRMED SHELF HEIGHT"
-        note: "Base carcass, worktop, refrigerator and small-appliance heights are simplified visualization envelopes. Upper cabinet start height/depth, cooker hood, manufacturer clearances and microwave opening height require a separate kitchen elevation."
+          reference_device_mm: [442, 345, 260]
+          reference_product: "Bosch FFL020MS2 / dimensional comparator only / NOT SELECTED"
+          source_url: "https://www.bosch-home.com/de/de/product/kochen-backen/mikrowellen/mikrowellen-freistehend/FFL020MS2"
+          previous_marker_z_mm: [1400, 1420]
+          previous_marker_status: "SUPERSEDED BY kitchen_upper_elevation.microwave_open_niche"
+        note: "Base cabinet, worktop, hob, small appliances and refrigerator are visualization/reference envelopes, not selected product specifications. The upper-cabinet and hood arrangement is documented separately below."
+      kitchen_upper_elevation:
+        status: "CONCEPTUAL ELEVATION CANDIDATE / NOT OWNER APPROVED / NOT FOR PRODUCTION"
+        wall: "EAST STUDIO WALL"
+        coordinate_basis: "Owner coordinates, X right, Y down; Z from conditional studio finished floor."
+        run_owner_bounds_mm: {x: [3340, 3940], y: [1710, 4110]}
+        upper_cabinet_front_projection_bounds_owner_mm: {x: [3570, 3940]}
+        upper_cabinet_depth_reference_mm: 370
+        upper_cabinet_depth_source: "IKEA METOD 60x37 upper-cabinet dimensional reference; depth is 366 mm without suspension rail / 376 mm including rail. Reference only, not a product selection."
+        upper_cabinet_source_url: "https://www.ikea.com/de/de/p/metod-wandschrank-weiss-30205528/"
+        main_upper_band_z_mm: [1580, 2580]
+        main_upper_band_height_mm: 1000
+        top_closure_to_ceiling_z_mm: [2580, 2700]
+        top_closure_height_mm: 120
+        ceiling_reference_z_mm: 2700
+        ceiling_status: "DECLARED CONCEPT PARAMETER / NOT MEASURED"
+        upper_bay_widths_along_y_mm: [500, 600, 700, 600]
+        upper_bays:
+          - id: "SINK_STORAGE"
+            y_bounds_owner_mm: [1710, 2210]
+            bay_width_y_mm: 500
+            z_bounds_mm: [1580, 2580]
+            depth_x_mm: 370
+            function: "Closed storage above the sink-side portion; the last 100 mm beside the hob remains open."
+          - id: "INTEGRATED_HOOD"
+            y_bounds_owner_mm: [2210, 2810]
+            bay_width_y_mm: 600
+            z_bounds_mm: [1580, 2580]
+            hood_body_depth_x_mm: 350
+            hood_center_owner_y_mm: 2510
+            hob_center_owner_y_mm: 2510
+            hob_bounds_owner_y_mm: [2310, 2710]
+            hood_width_mm: 600
+            hob_module_width_y_mm: 400
+            overhang_each_side_mm: 100
+            hood_underside_z_mm: 1580
+            hob_top_reference_z_mm: 926
+            vertical_clearance_to_hob_mm: 654
+            design_clearance_reference_mm: 650
+            hood_type: "Integrated 600-mm upper-cabinet extractor envelope / NOT SELECTED"
+            hood_body_depth_source: "Bosch DHI 945 F manual shows a 600-mm cabinet, body depth293–350 mm and minimum cabinet height435 mm; this is a dimensional example, not product selection."
+            hood_body_source_url: "https://media3.bosch-home.com/Documents/5750204895_A.pdf#page=12"
+            installation_clearance_source_note: "A separate Bosch DKE 625 B / DKE 925 B manual gives 550 mm minimum above electric cooktops. Manufacturer examples vary by model; the selected hood's own installation manual controls."
+            installation_clearance_source_url: "https://media3.bosch-home.com/Documents/9000281559_A.pdf#page=30"
+            exhaust_or_recirculation: null
+            duct_route: null
+            status_detail: "The 650-mm design envelope is a conservative planning reserve, not a universal legal or manufacturer minimum. Extraction mode and route remain unresolved."
+          - id: "PREPARATION_AND_MICROWAVE"
+            y_bounds_owner_mm: [2810, 3510]
+            bay_width_y_mm: 700
+            z_bounds_mm: [1580, 2580]
+            depth_x_mm: 370
+            modular_composition_reference_mm: [300, 400]
+            function: "Upper storage with a separate open microwave cubby at its lower part."
+          - id: "REFRIGERATOR_OVERHEAD"
+            y_bounds_owner_mm: [3510, 4110]
+            bay_width_y_mm: 600
+            z_bounds_mm: [2050, 2650]
+            depth_x_mm: 370
+            top_closure_z_mm: [2650, 2700]
+            function: "Storage above the refrigerator column to the ceiling line."
+        microwave_open_niche:
+          status: "OPEN CUBBY CANDIDATE / COUNTERTOP DEVICE / NOT AN INTEGRATED BUILT-IN MICROWAVE"
+          bounds_owner_mm:
+            x: [3540, 3940]
+            y: [2860, 3460]
+          opening_z_mm: [1580, 1980]
+          clear_opening_mm: [600, 400, 400]
+          back_open: true
+          front_open: true
+          custom_depth_extension_beyond_upper_cabinet_mm: 30
+          reference_device_mm: [442, 345, 260]
+          reference_device_bounds_owner_mm:
+            x: [3595, 3940]
+            y: [2939, 3381]
+          reference_device_z_mm: [1580, 1840]
+          derived_clearances_mm:
+            side_each: 79
+            depth: 55
+            top: 140
+            to_coffee_machine_top_z_1215: 365
+            side_each_inside_700mm_bay: 50
+          ventilation_note: "Open front and open rear are presentation assumptions; exact ventilation and operating clearances must be checked against the final microwave manual. Do not box in the reference device."
+          device_source_url: "https://www.bosch-home.com/de/de/product/kochen-backen/mikrowellen/mikrowellen-freistehend/FFL020MS2"
+        unresolved:
+          - "Confirm the selected hood's own minimum distance, mounting dimensions, noise/airflow and exhaust or recirculation configuration."
+          - "Confirm allowable ventilation and working clearances for the selected microwave; the open cubby is only a dimensional fit."
+          - "Check wall substrate, fastening method, cabinet loads and safe anchoring; wall construction remains unverified."
+          - "Review practical reach to the microwave and the top storage for a 160-cm user; vertical ergonomics are not validated."
       projector:
         ceiling_reference_z_mm: 2700
         lens_center_z_mm: null
