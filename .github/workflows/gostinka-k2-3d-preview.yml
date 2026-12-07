@@ -1,0 +1,73 @@
+name: GOSTINKA K2 six-mode 3D preview
+
+on:
+  push:
+    paths:
+      - "projects/GOSTINKA_20_2/apartment.yaml"
+      - "projects/GOSTINKA_20_2/3d_preview/build_k2_modes.py"
+      - ".github/workflows/gostinka-k2-3d-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gostinka-k2-3d-preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout canonical project state
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install preview dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pyyaml shapely trimesh matplotlib plotly numpy pygltflib
+
+      - name: Build all six modes from canonical apartment.yaml
+        env:
+          MPLBACKEND: Agg
+        run: |
+          python projects/GOSTINKA_20_2/3d_preview/build_k2_modes.py \
+            projects/GOSTINKA_20_2/apartment.yaml \
+            --out-dir build/k2_modes
+
+      - name: Package preview and provenance
+        run: |
+          cat > build/k2_modes/BUILD_INFO.md <<'EOF'
+          # GOSTINKA_20_2 · K2 six-mode preview
+
+          Generated from the canonical `projects/GOSTINKA_20_2/apartment.yaml`
+          by `projects/GOSTINKA_20_2/3d_preview/build_k2_modes.py`.
+
+          This is a concept-only visual coordination model. Furniture and appliance
+          meshes are generic planning envelopes, not selected products or construction geometry.
+          Do not use for manufacture, installation, or construction.
+
+          Modes: DAILY_IDLE, ACTIVE_WORK, STANDING_WORK, OWNER_SLEEP, GUEST_NIGHT, SPORT_ONLY.
+          The HTML and PNG views use 550 mm cutaway wall copies for visibility; GLB files
+          preserve the full concept wall height from the YAML.
+          
+          Commit: ${GITHUB_SHA}
+          Built at: $(date -u +'%Y-%m-%dT%H:%M:%SZ')
+          EOF
+          cd build
+          zip -qr GOSTINKA_20_2_K2_SIX_MODES_PREVIEW.zip k2_modes
+
+      - name: Upload six-mode preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: GOSTINKA_20_2_K2_SIX_MODES_PREVIEW
+          path: build/GOSTINKA_20_2_K2_SIX_MODES_PREVIEW.zip
+          if-no-files-found: error
+          retention-days: 30
