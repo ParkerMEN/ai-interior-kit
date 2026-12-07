@@ -1711,7 +1711,7 @@ planning_reservations:
               result: "LAPTOP, KEYBOARD AND MOUSE RECTANGLES FIT WITHOUT OVERLAP IF THE 27-INCH MONITOR IS WALL-MOUNTED. SYSTEM UNIT SIDE-SHELF IS NOT INCLUDED OR LOCATED."
               limitations:
                 - "800x800-mm sit-stand frame, stability, leg/frame geometry and ergonomics for 12-18-hour daily work are not verified."
-                - "The separate PC tower shelf, cable path and monitor mounting are not placed."
+                - "The existing hall PC-shelf candidate and a wall-routed cable reserve are recorded below; power/data endpoints and the monitor mount remain unplaced."
           pc_side_shelf:
             status: "REUSE EXISTING HALL STORAGE RESERVATION / COMPACT K2 COORDINATION TEST / NOT APPROVED"
             source: "planning_reservations.sport_storage_candidates.pc_shelf_shifted_candidate"
