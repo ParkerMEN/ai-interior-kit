@@ -694,7 +694,7 @@ planning_reservations:
     note: "A 2400-mm row fits the candidate continuous wall segment. The refrigerator uses a 600-mm overall appliance reservation with a 555-mm tall-cabinet carcass reference; the three base units use the manufacturer's 455-mm depth option. This is a representative module grid, not a universal standard or selected product. Appliance countertop capacity and wet connections remain unverified."
   coordinated_layout_candidate_01:
     id: "K1_STANDARD_KITCHEN_DESK_SOFA_MATTRESS"
-    status: "FOOTPRINT PACKING TEST ONLY / NOT FUNCTIONAL KITCHEN ACCESS / NOT OWNER APPROVED"
+    status: "FOOTPRINT PACKING TEST ONLY / KITCHEN WORK AISLE BLOCKED / NOT OWNER APPROVED"
     decision_ref: "DEC-G20-STANDARD-001"
     kitchen_modules:
       run_length_mm: 2400
@@ -711,6 +711,44 @@ planning_reservations:
       size_mm: [850, 800]
       bounds_owner_mm: {x: [1600, 2450], y: [3310, 4110]}
       status: "CLEAR FLOOR RESERVATION / AVAILABLE WHEN WORKSTATION IS IDLE"
+    chair_stowed:
+      footprint_reference_mm: [645, 680]
+      bounds_owner_mm: {x: [1577.5, 2222.5], y: [2570, 3250]}
+      status: "PLAN-ONLY CHAIR ENVELOPE / MODEL NOT SELECTED / FRAME CLEARANCE DEFERRED"
+    balcony_route:
+      status: "GEOMETRIC CANDIDATE / WORKSTATION MUST BE IDLE / NOT OWNER APPROVED"
+      target_clear_width_mm: 600
+      segments_owner_mm:
+        ENTRY_LEFT_OF_DESK:
+          x: [650, 1250]
+          y: [1710, 3310]
+          clear_width_mm: 600
+        TURN_PAD_BEHIND_DESK:
+          x: [650, 2450]
+          y: [3310, 3910]
+          clear_depth_mm: 600
+        INTERBED_CORRIDOR:
+          x: [1750, 2350]
+          y: [3910, 4940]
+          clear_width_mm: 600
+        BALCONY_APPROACH:
+          x: [1750, 2500]
+          y: [3850, 4940]
+          clear_width_mm: 750
+      uses_floor_reservations:
+        operator_zone_overlap_m2: 0.65
+        guest_mattress_overlap_m2: 1.0675
+        sports_clear_floor_overlap_m2: 0.57
+      concept_clearances_mm:
+        entry_lane_to_desk_side: 50
+        interbed_corridor_to_open_sofa: 190
+        balcony_approach_to_open_sofa: 40
+      operating_conditions:
+        workstation: "TABLE NOT IN USE; CHAIR TUCKED UNDER DESK"
+        guest_night: "OWNER ACCEPTS WALKING OVER THE DEPLOYED GUEST MATTRESS"
+        sports: "EXERCISE ACTIVITY PAUSED WHILE THE SHARED FLOOR ROUTE IS USED"
+        D_ROOM: "FULLY OPEN BEFORE PASSAGE"
+      note: "The path passes left of the desk, turns through the operator floor reservation, then joins the interbed corridor and balcony approach. It shares unoccupied floor reservations with the sports zone and guest mattress; those are not fixed obstructions. It is unavailable while the owner is working at the desk. Exact door-leaf motion remains a coarse visual check."
     sofa_bed:
       folded_body_bounds_owner_mm: {x: [2940, 3940], y: [2165, 4165]}
       opened_sleeping_surface_bounds_owner_mm: {x: [2540, 3940], y: [2165, 4165]}
@@ -747,7 +785,7 @@ planning_reservations:
       status: "SCREEN SHIFT CANDIDATE TO ALIGN WITH RELOCATED SOFA; PROJECTOR/SCREEN NOT SELECTED"
       note: "The guest mattress runs close to the west wall; check its height against the lower edge of the projected image. The desk sits below the candidate projection axis in plan, but the beam height and human shadow during active work are not verified."
     overall_result: "MAIN OBJECT FOOTPRINTS DO NOT OVERLAP, BUT KITCHEN WORK AISLE IS BLOCKED: 0 MM IN FRONT OF SINK/HOB/PREP AND ONLY 200 MM IN FRONT OF FRIDGE. K1 IS NOT A FUNCTIONAL LAYOUT; REPOSITION KITCHEN AND/OR SOFA BEFORE FURTHER APPROVAL."
-    note: "Concept-level footprint packing test only. It demonstrates that the rectangular envelopes of a modular kitchen, 1200x800 desk, 1400x2000 sofa bed and rotated 2000x1600 guest mattress can be placed without overlap. However, the sofa blocks the work aisle in front of the sink, hob and prep units, and the desk blocks the refrigerator approach. K1 must not be described as a usable kitchen layout. Rework the kitchen/sofa relationship using standard dimensions before approval; exact products and millimetre adjustments remain deferred."
+    note: "Concept-level footprint packing test only. The main rectangular envelopes can be placed without overlap, and a K1-specific bent 600-mm route candidate remains available when the desk is idle; the owner permits crossing the guest mattress. However, the kitchen work aisle is blocked by the sofa and desk, so K1 is not a usable kitchen layout. Rework the kitchen/sofa relationship using standard dimensions before approval; exact products and millimetre adjustments remain deferred."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
