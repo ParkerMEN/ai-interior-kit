@@ -848,6 +848,105 @@ planning_reservations:
         active_operator_bounds_owner_mm: {x: [1377.5, 2022.5], y: [2670, 3350]}
         margins_inside_table_plan_mm: [277.5, 60]
         status: "BOTH ARE PLAN-FOOTPRINT PLACEMENTS ONLY; ROLL-IN, CASTERS, FRAME, CROSSBAR AND VERTICAL CLEARANCE NOT VERIFIED"
+      device_layout_candidate:
+        status: "RIGIDLY TRANSLATED REFERENCE GEOMETRY / PLAN FIT ONLY / NOT OWNER APPROVED"
+        source: "working_place.work_surface_layout_test (legacy table at X=1300…2500, Y=1710…2510)"
+        translation_from_legacy_table_mm: {delta_x: -1200, delta_y: 900}
+        target_table_bounds_owner_mm: {x: [100, 1300], y: [2610, 3410]}
+        monitor_panel_bounds_owner_mm: {x: [533.65, 1143.65], y: null}
+        laptop_base_bounds_owner_mm: {x: [156.35, 513.65], y: [2630, 2880.6]}
+        monitor_clamp_test_bounds_owner_mm: {x: [788.65, 888.65], y: [2610, 2710]}
+        keyboard_bounds_owner_mm: {x: [623.55, 1053.75], y: [3160, 3291.63]}
+        mouse_bounds_owner_mm: {x: [1068.75, 1153.05], y: [3160, 3284.9]}
+        derived_margins_mm:
+          laptop_left: 56.35
+          mouse_right: 146.95
+          keyboard_front: 118.37
+          mouse_front: 125.1
+          monitor_panel_right_to_screen_left_x_projection: 106.35
+        monitor_panel_plane_owner_y_mm: null
+        monitor_mount_height_z_mm: null
+        status_detail: "All translated plan rectangles fit within the 1200×800-mm K2 tabletop. Monitor panel Y plane, arm geometry, clamp edge conditions, cable route, laptop-lid sweep and vertical sightline remain unresolved."
+    vertical_coordination:
+      status: "CONCEPTUAL VERTICAL COORDINATION / VISUAL ENVELOPES ONLY / NOT OWNER APPROVED"
+      z_datum: "Conditional finished floor of studio"
+      z_datum_mm: 0
+      ceiling_reference_z_mm: 2700
+      ceiling_status: "DECLARED CONCEPT PARAMETER / NOT MEASURED"
+      screen_candidate:
+        source: "av_sports_alternative_test.screen_candidate"
+        size_mm: [1600, 900]
+        center_z_mm: 1020
+        bottom_edge_z_mm: 570
+        top_edge_z_mm: 1470
+        status: "CURRENT K2 PREVIEW CANDIDATE / NOT SELECTED"
+        alternative_general_projection_envelope_mm: [2000, 1125]
+        alternative_general_projection_edges_z_mm: [457.5, 1582.5]
+        note: "The 1600×900 screen is the K2 preview candidate used by the 3D generator. The separate 2000×1125 projection.image entry is an earlier/larger general envelope, not combined with this screen."
+      sit_stand_desk:
+        tabletop_thickness_reference_mm: 22
+        working_top_z_mm:
+          seated_personalized_starting_point: 607
+          standing_personalized_starting_point: 1002
+          adjustable_working_range: [600, 1030]
+        storage_only:
+          tabletop_top_z_mm: 1267
+          tabletop_underside_z_mm: 1245
+          is_working_preset: false
+        status: "PERSONALIZED CALCULATOR STARTING POINTS / NOT MEASURED AT OWNER'S BODY"
+      chair:
+        standard_back_overall_height_mm: [994, 1111]
+        low_option_overall_height_mm: [954, 1054]
+        standard_back_high_option_overall_height_mm: [1013, 1146]
+        high_back_overall_height_mm: [1187, 1305]
+        raw_clearance_at_stow_underdesk_mm:
+          standard_back: 251
+          low_option: 291
+          high_back: 58
+        max_downward_frame_projection_with_30mm_reserve_mm:
+          standard_back: 221
+          low_option: 261
+          high_back: 28
+        note: "Chair range depends on configuration. Actual frame drop, crossbar and cable tray geometry remain unknown."
+      monitor:
+        seated_panel_top_reference_z_mm: 1145
+        standing_panel_top_reference_z_mm: 1520
+        relation_to_screen_top_mm:
+          seated_panel_top_below_screen_top: 325
+          standing_panel_top_above_screen_top: 50
+        status: "PERSONALIZED CALCULATOR REFERENCES / MONITOR MOUNT AND SCREEN PLANE NOT COORDINATED"
+        note: "These are Z-only comparisons; they do not prove or disprove visual obstruction. Seated eye Z, monitor panel Y plane and viewing ray are not specified."
+      kitchen_visual_envelopes:
+        status: "3D PRESENTATION ASSUMPTIONS / NOT CANONICAL PRODUCT HEIGHTS"
+        base_carcass_z_mm: [0, 820]
+        worktop_z_mm: [820, 875]
+        hob_z_mm: [875, 926]
+        kettle_z_mm: [875, 1123]
+        coffee_machine_z_mm: [875, 1215]
+        refrigerator_column_z_mm: [0, 2050]
+        refrigerator_to_ceiling_gap_mm: 650
+        upper_cabinets:
+          required_top_reference_z_mm: 2700
+          bottom_z_mm: null
+          depth_mm: null
+          status: "OWNER REQUIREMENT: UPPER STORAGE TO CEILING; VERTICAL VOLUME NOT YET LAID OUT"
+        microwave:
+          plan_reservation_mm: [600, 400]
+          reference_device_height_mm: 260
+          visual_marker_z_mm: [1400, 1420]
+          marker_status: "THIN VISUAL FRAME ONLY; NOT A BUILT NICHE OR CONFIRMED SHELF HEIGHT"
+        note: "Base carcass, worktop, refrigerator and small-appliance heights are simplified visualization envelopes. Upper cabinet start height/depth, cooker hood, manufacturer clearances and microwave opening height require a separate kitchen elevation."
+      projector:
+        ceiling_reference_z_mm: 2700
+        lens_center_z_mm: null
+        model_selected: false
+        note: "Ceiling position is a reference only; projector optics, throw, lens offset and actual fixing are not coordinated."
+      unresolved:
+        - "Seated eye height and vertical viewing ray from sofa to screen."
+        - "Monitor panel Y/Z, monitor arm travel and line-of-sight obstruction."
+        - "Actual upper-cabinet depth/start height and extractor clearance above the induction hob."
+        - "Microwave niche opening height, ventilation and access after selecting a reference device."
+        - "Actual frame underside and chair roll-in clearance."
     operator_clearance:
       size_mm: [800, 850]
       bounds_owner_mm: {x: [1300, 2100], y: [2585, 3435]}
