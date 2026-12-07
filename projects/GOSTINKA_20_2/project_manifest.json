@@ -29,7 +29,8 @@
     "Synchronized the remaining YAML unresolved notes with the corrected route geometry: the former 100 mm and 140 mm sports gaps are superseded by a 150 mm sport-to-route buffer and 940 mm sport-to-open-sofa clearance; actual equipment fit remains open.",
     "Corrected active operator-zone route overlap after separate polygon intersection: 0.231 m² with the transfer band plus 0.342 m² with the interbed corridor, total 0.573 m². This confirms the route is blocked in active-work mode unless the workstation and chair are stowed.",
     "Added a test fold-away sit-stand workstation specification: 1100×700 mm active worktop, 600–1030 mm target height range, 1100×300 mm stored envelope, two synchronized vertical guides, folding VESA arm and controlled cable management. This is a custom concept, not a selected product or engineered structure.",
-    "The worktop is 80.2% of DGUV's 1200×800 mm functional home-office reference. A separate fixed ventilated PC shelf is required. The HALL north-west chair-parking test envelope is 650×650 mm; clearance to the D-BATH swing box is 530 mm when that door is fully open. No wall fixing, load path or exact chair/PC model has been approved."
+    "The worktop is 80.2% of DGUV's 1200×800 mm functional home-office reference. A separate fixed ventilated PC shelf is required. The HALL north-west chair-parking test envelope is 650×650 mm; clearance to the D-BATH swing box is 530 mm when that door is fully open. No wall fixing, load path or exact chair/PC model has been approved.",
+    "Added explicit external source URLs for the ergonomic and foldable-workstation references in the technical card and QA report; updated hot.md with the 430 mm adjustment travel and 650×650 mm chair-parking test envelope."
   ],
   "github_files": [
     {
@@ -46,11 +47,11 @@
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "f3da4805b9d297a21aa769ffc67e1686402ef7db"
+      "git_blob": "9acb50e4d63f33f6137261b4bfe47986f91b73d3"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "9e24d884f6e54b968a5bf72ca487099e7608cca8"
+      "git_blob": "7907f2298a92682f7cdf7ef342766f96778b2aa0"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -91,7 +92,7 @@
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "5f5e7e3fa93a0c8be1e22d3de3123cd31c2df8c1",
+      "git_blob": "05b6f55371cdfed03ae00c00e032f302be021ab7",
       "role": "project documentation updated with 3D preview handoff"
     },
     {

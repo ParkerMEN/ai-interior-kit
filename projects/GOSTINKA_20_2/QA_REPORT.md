@@ -360,3 +360,14 @@ Excel workbook (архив, NOT_APPLICABLE) содержит 9 листов. В 
 5. До определения несущей основы не выбирать настенное крепление или электропривод; силовая схема, анкера, устойчивость и безопасность механизма не рассчитаны.
 
 **Статус:** `CONCEPT / NOT OWNER APPROVED`. CON-G20-001 остаётся OPEN.
+
+### Источники к проверке рабочего места
+
+- DGUV, Homeoffice checklist, 06/2022: https://publikationen.dguv.de/widgets/pdf/download/article/4065.
+- Made Good Designs, высоты по росту и метод ANSUR II/OSHA: https://madegooddesigns.com/tools/desk-height-calculator/.
+- OSHA, размещение монитора: https://www.osha.gov/etools/computer-workstations/components/monitors/.
+- OSHA, компоновка и пространство для ног: https://www.osha.gov/etools/computer-workstations/components/desks/.
+- StarTech WALL-WORKSTATION-S, спецификация: https://media.startech.com/cms/pdfs/wall-workstation-s_datasheet-de.pdf.
+- Ergotron StyleView 60-593-195: https://www.ergotron.com/en-sg/products/product-details/60-593.
+
+Эти источники используются как ориентиры конструкции и эргономики; они не подтверждают пригодность неизвестной перегородки или несущей способности проектируемой рамы.
