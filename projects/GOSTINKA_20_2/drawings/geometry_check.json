@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "a3828c5595b38e0d9ca671d840de80daceebf5302bc24f0e41e913f746909a69",
+  "config_sha256": "974d186a2edbc5c572522441b0034e0fb586b93269a15c765f5f7d6924c1fb68",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -149,7 +149,7 @@
   },
   "config_sha256_scope": "SHA-256 текущего канонического apartment.yaml; базовые checks относятся к геометрии E-01, planning_scenario содержит отдельную сценарную проверку.",
   "github_apartment_yaml_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f",
-  "qa_provenance": "Базовые проверки E-01 сохранены; planning_scenario дополнен статическим резервом маршрута к балкону и пересчитанным спортивным полом 2026-12-07. config_sha256 пересчитан по текущему apartment.yaml.",
+  "qa_provenance": "Базовые проверки E-01 сохранены; planning_scenario отдельно проверяет статические резервы, контрольный диван и маршрут к балкону на 2026-12-07. config_sha256 пересчитан по текущему apartment.yaml.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -201,17 +201,29 @@
       "folded_sofa_to_desk_1100": 540,
       "folded_sofa_to_desk_1200": 440,
       "folded_sofa_to_operator_zone": 590,
-      "folded_sofa_to_sport_reservation": 540,
+      "folded_sofa_to_sport_reservation": 1190,
       "folded_sofa_to_guest_mattress": 1340,
       "folded_sofa_to_D_ROOM_swing_box": 1690,
       "folded_sofa_to_D_BALCONY_swing_box": 290,
       "open_sleep_surface_to_desk_1100": 140,
       "open_sleep_surface_to_operator_zone": 190,
-      "open_sleep_surface_to_sport_reservation": 140,
-      "open_sleep_surface_to_guest_mattress": 940
+      "open_sleep_surface_to_sport_reservation": 790,
+      "open_sleep_surface_to_guest_mattress": 940,
+      "sport_zone_to_D_BALCONY_swing_box": 750
     },
     "sports_reservation": {
       "bounds_owner_mm": {
+        "x": [
+          0,
+          1750
+        ],
+        "y": [
+          3310,
+          4940
+        ]
+      },
+      "area_m2": 2.8525,
+      "previous_bounds_owner_mm": {
         "x": [
           0,
           2400
@@ -221,9 +233,10 @@
           4940
         ]
       },
-      "area_m2": 3.912,
-      "gap_to_D_BALCONY_swing_box_mm": 100,
-      "guest_mattress_overlap_m2": 2.288
+      "previous_area_m2": 3.912,
+      "gap_to_D_BALCONY_swing_box_mm": 750,
+      "guest_mattress_overlap_m2": 2.288,
+      "remaining_area_with_guest_mattress_m2": 0.5645
     },
     "guest_mattress": {
       "bounds_owner_mm": {

@@ -22,7 +22,8 @@
     "Clarified that the rebuild command uses the generator extracted from the delivered ZIP; the generator itself is not tracked in the repository at this revision.",
     "On 2026-12-07, owner approved a planning control envelope for the folded sofa body: 1000 mm depth on X × 2000 mm length on Y × 900 mm height on Z. This is not a product selection. The open sleeping surface remains 1400×2000 mm. Static clearances to desk, operator reserve, sports floor and guest mattress were recalculated; passage to the balcony and dynamic transformation envelope remain unverified.",
     "The sofa control envelope is based on the larger of two official examples only: IKEA NYHAMN 2000×970×900 mm and Innovation Living Minimum Quiltus 2000×1000×900 mm. Do not describe 2000×1000×900 mm as a market-wide maximum.",
-    "On 2026-12-07, added a concept-only 600 mm route reserve from the operator zone to the balcony approach pad. The route avoids the open sofa sleeping surface and guest mattress in the tested positions. The exercise clear-floor envelope is reduced from 3.912 m² to 2.8525 m². The entrance-side connection from D-ROOM, door-leaf kinematics, exact sports equipment, and projection interference remain unverified."
+    "On 2026-12-07, added a concept-only 600 mm route reserve from the operator zone to the balcony approach pad. The route avoids the open sofa sleeping surface and guest mattress in the tested positions. The exercise clear-floor envelope is reduced from 3.912 m² to 2.8525 m². The entrance-side connection from D-ROOM, door-leaf kinematics, exact sports equipment, and projection interference remain unverified.",
+    "Corrected the paired geometry_check.json sports-reservation bounds and sofa-to-sports clearances to match the protected 600 mm balcony-route scenario: sports floor X=0…1750, area 2.8525 m²; gap to D-BALCONY swing box 750 mm."
   ],
   "github_files": [
     {
@@ -35,7 +36,7 @@
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "0caaef6204a176487805346f2edc26e33d2495bb"
+      "git_blob": "f3da44b424754a4ea76dfa827059c5df6d473073"
     },
     {
       "path": "Техническая_карточка_E-01.md",
@@ -51,7 +52,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "116b2093d23ae32c813e21b067866747437abb5c"
+      "git_blob": "8e4eb6f7789b1b65b14a576a02a1289029fa8a8c"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",

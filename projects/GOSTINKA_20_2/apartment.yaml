@@ -353,7 +353,7 @@ planning_reservations:
     folded_body_to_desk_x: 540
     folded_body_to_desk_1200_test_x: 440
     folded_body_to_operator_zone_x: 590
-    folded_body_to_sport_clear_floor_x: 540
+    folded_body_to_sport_clear_floor_x: 1190
     folded_body_to_guest_air_mattress_x: 1340
     folded_body_to_D_ROOM_swing_box_x: 1690
     folded_body_to_D_BALCONY_swing_box_y: 290
@@ -364,7 +364,7 @@ planning_reservations:
     sport_to_D_BALCONY_swing_box_x: 750
     open_sleep_surface_to_desk_x: 140
     open_sleep_surface_to_operator_zone_x: 190
-    open_sleep_surface_to_sport_clear_floor_x: 140
+    open_sleep_surface_to_sport_clear_floor_x: 790
     open_sleep_surface_to_guest_air_mattress_x: 940
     folded_body_floor_area_m2: 2.0
     opened_sleep_surface_area_m2: 2.8
