@@ -26,7 +26,8 @@
     "Corrected the paired geometry_check.json sports-reservation bounds and sofa-to-sports clearances to match the protected 600 mm balcony-route scenario: sports floor X=0…1750, area 2.8525 m²; gap to D-BALCONY swing box 750 mm.",
     "On 2026-12-07, corrected the earlier access-route conclusion: the previous lower passage connected only to the operator-zone boundary and did not establish continuity from D-ROOM. The revised D-ROOM-to-D-BALCONY route is a static conditional route through four connected bands and is usable only with the workstation and chair fully stowed.",
     "The workstation stow constraint is an unselected design envelope of 1100×300 mm, with 130 mm to the transfer route; chair storage remains undefined. The route is blocked while the desk/operator zone is active. The sports clear-floor reserve has been reduced to 1600×1630 mm (2.608 m²) with a 150 mm separation buffer. D-ROOM must be fully open before passage; D-BALCONY dynamics and AV interference remain schematic/unverified.",
-    "Synchronized the remaining YAML unresolved notes with the corrected route geometry: the former 100 mm and 140 mm sports gaps are superseded by a 150 mm sport-to-route buffer and 940 mm sport-to-open-sofa clearance; actual equipment fit remains open."
+    "Synchronized the remaining YAML unresolved notes with the corrected route geometry: the former 100 mm and 140 mm sports gaps are superseded by a 150 mm sport-to-route buffer and 940 mm sport-to-open-sofa clearance; actual equipment fit remains open.",
+    "Corrected active operator-zone route overlap after separate polygon intersection: 0.231 m² with the transfer band plus 0.342 m² with the interbed corridor, total 0.573 m². This confirms the route is blocked in active-work mode unless the workstation and chair are stowed."
   ],
   "github_files": [
     {
@@ -39,15 +40,15 @@
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "48030448c95be9d9acaa79f184a61658e08fbd40"
+      "git_blob": "1ac94bc564a7966c1f2fb1f98fc8f01e246018f4"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "c4b16687231436bcc281dd2f7b07daeb0cfe6635"
+      "git_blob": "c29600f87cd439336ecfc0c0cb888f66c7f52999"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "f2e06d4cbf35c7948b907a3677da29b61f95a3bb"
+      "git_blob": "f7006b89dee487349f4867948f8b204374a836a3"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -55,7 +56,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "0b152450eb80b3755828b081b76cb11f6685a91f"
+      "git_blob": "7f18ffecd1dbeacee8b06914fd977ebb372764b2"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",

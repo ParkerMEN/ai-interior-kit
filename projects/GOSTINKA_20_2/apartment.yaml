@@ -371,7 +371,9 @@ planning_reservations:
       chair_must_be_stowed_outside_route: true
       chair_storage_location: "NOT DEFINED"
       open_desk_route_overlap_m2: 0.2835
-      active_operator_zone_route_overlap_m2: 0.342
+      active_operator_zone_transfer_band_overlap_m2: 0.231
+      active_operator_zone_interbed_corridor_overlap_m2: 0.342
+      active_operator_zone_route_overlap_m2: 0.573
       route_status_when_open: "BLOCKED / NOT CONTINUOUS"
       route_status_when_fully_stowed: "CONNECTED / STATIC RECTANGLE CHECK ONLY"
       note: "Для сохранения маршрута стол и кресло должны быть полностью убраны. Контрольный закрытый конверт стола 1100×300 мм по полу оставляет 130 мм до переходной полосы. Глубина 420 мм — лишь математический предел с почти нулевым запасом, не целевой размер. Конструкция подъёмного/убираемого стола и хранение кресла не спроектированы."

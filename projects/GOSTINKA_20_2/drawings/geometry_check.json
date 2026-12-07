@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "095ae7782e9f50d5dcda014bc5142061e8e2d0fbcd545fc0bc48f2992e141f51",
+  "config_sha256": "67c25f8ec46d8832ee3ffaa946ea3784789443cc12b0f85c099f25c1160196d1",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 актуального apartment.yaml после синхронизации unresolved note; базовые геометрические checks E-01 сохранены, planning_scenario содержит отдельную сценарную проверку.",
+  "config_sha256_scope": "SHA-256 актуального apartment.yaml после синхронизации route overlap; базовая геометрия E-01 сохранена.",
   "github_apartment_yaml_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f",
-  "qa_provenance": "Базовые проверки E-01 сохранены; planning_scenario содержит условный полный маршрут от D-ROOM до D-BALCONY, ограничение на скрытую рабочую станцию и пересчитанную спортивную площадь на 2026-12-07. Текст unresolved синхронизирован, config_sha256 пересчитан по текущему YAML.",
+  "qa_provenance": "Базовые проверки E-01 сохранены; planning_scenario содержит условный полный маршрут от D-ROOM до D-BALCONY, ограничение на скрытую рабочую станцию и пересчитанную спортивную площадь на 2026-12-07. Пересечение активной операторской зоны с маршрутом скорректировано на 0,573 м² (0,231 + 0,342); config_sha256 пересчитан по текущему YAML.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -418,7 +418,9 @@
     },
     "workstation_route_constraint": {
       "open_desk_route_overlap_m2": 0.2835,
-      "active_operator_zone_route_overlap_m2": 0.342,
+      "active_operator_zone_transfer_band_overlap_m2": 0.231,
+      "active_operator_zone_interbed_corridor_overlap_m2": 0.342,
+      "active_operator_zone_route_overlap_m2": 0.573,
       "desk_depth_reduction_when_stowed_mm": 400,
       "stowed_desk_to_route_clearance_mm": 130,
       "workstation_chair_stow_required": true,
