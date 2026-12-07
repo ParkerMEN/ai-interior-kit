@@ -996,19 +996,42 @@ planning_reservations:
         mat_fit: "FITS AS A FLOOR-MAT ENVELOPE WHEN KITCHEN AND THROUGH-ROUTE ARE IDLE"
         dumbbell_use: "GENERAL FLOOR SPACE AVAILABLE IN NON-KITCHEN MODE; STORAGE AND DYNAMIC CLEARANCE NOT TESTED"
         treadmill_reference:
-          example_type: "COMPACT FOLDING WALKING/TREADMILL UNIT; DIMENSIONAL EXAMPLE ONLY"
+          example_type: "DOMYOS TS100 NON-MOTORISED WALKING TREADMILL; DIMENSIONAL/SAFETY REFERENCE ONLY, NOT SELECTED"
           example_footprint_mm: [1350, 660]
-          footprint_fit: "MACHINE FOOTPRINT FITS IN THE1067x2400 STRIP WHEN ALIGNED LENGTHWISE"
-          safety_clearance_example: "HAMMER Q.VADIS 10 MANUAL REQUIRES AT LEAST2m CLEAR SPACE BEHIND THE RUNNING SURFACE"
-          safety_clearance_fit: "NOT FITTED / 1350mm MACHINE LENGTH PLUS2000mm REAR CLEARANCE EXCEEDS THE2400mm STRIP"
-          caution: "The cited safety requirement is model-specific, not a universal rule for all walking pads. No exact treadmill or user manual is selected."
+          folded_storage_size_mm: [660, 570, 1660]
+          mass_kg: 38.8
+          foldable: true
+          vertical_storage: "MANUFACTURER STATES IT CAN BE SAFELY STORED UPRIGHT; GAS SPRING AND TWO TRANSPORT WHEELS"
+          footprint_fit: "MACHINE FOOTPRINT ALONE FITS IN THE1067x2400 STRIP WHEN ALIGNED LENGTHWISE"
+          manual_safety_clearance: "TS100 V2 MANUAL (13-02-2025), GENERAL SETUP SECTION: 2000mm CLEAR BEHIND AND 1000mm CLEAR TO THE SIDE(S)"
+          rear_clearance_fit: "FAIL; 1350mm MACHINE LENGTH + 2000mm REAR SPACE = 3350mm, WHICH EXCEEDS THE2400mm STRIP BY950mm"
+          side_clearance_fit: "NOT FITTED; THE1067mm STRIP CANNOT PROVIDE A 1000mm CLEAR BAND ON BOTH SIDES OF A660mm-WIDE MACHINE"
+          use_status: "DO NOT CLAIM SAFE OPERATION IN K2 SPORTS STRIP; AN ALTERNATE LOCATION OR DIFFERENT DEVICE WITH DOCUMENTED CLEARANCES IS REQUIRED"
+          storage_candidate_ref: "planning_reservations.sport_storage_candidates.treadmill_vertical_hall_bay"
+          sources:
+            manufacturer_product_page: "https://www.decathlon.de/p/walkingband-zusammenklappbar-mit-decathlon-garantie-ts100/339783/c382m8756473"
+            manufacturer_support_page: "https://support.decathlon.de/ts100"
+            manual_copy_reference: "https://www.manualslib.de/manual/1349625/Decathlon-Ts-100.html?page=21"
+          caveat: "The 2m rear / 1m side instruction is specific to TS100 V2. Do not generalise it to every walking pad; check the selected model's own manual."
         pullup_bar:
-          status: "WALL-MOUNTED CANDIDATE / NOT VERIFIED"
-          wall_segment_owner_mm: {x: [1800, 2700], y: [1710, 1710]}
-          width_reference_mm: 900
-          relation_to_screen: "SAME NORTH WALL AS RETRACTABLE SCREEN; ALTERNATE MODES ONLY. SCREEN MUST BE RETRACTED FOR PULL-UP USE."
-          floor_clearance_mode: "USE WHEN DESK IS IDLE; CLEAR FLOOR BELOW THE BAR IS APPROXIMATELY X=1800…2700, Y=1710…2585."
-          structural_status: "WALL SUBSTRATE AND SAFE ANCHORAGE UNKNOWN; NOT A MOUNTING APPROVAL"
+          status: "NO WALL MOUNTING APPROVED; TWO CONDITIONAL REFERENCES RECORDED"
+          wall_mounted_reference:
+            wall_segment_owner_mm: {x: [1800, 2700], y: [1710, 1710]}
+            width_reference_mm: 900
+            manufacturer_condition: "DECATHLON WALL BAR MUST BE FIXED TO A SOLID/LOAD-BEARING WALL; NOT TO HOLLOW PARTITIONS OR DOOR FRAMES"
+            structural_status: "P-HALL-STUDIO MATERIAL AND LOAD-BEARING FUNCTION UNKNOWN; DO NOT APPROVE THIS WALL FOR ANCHORAGE"
+          removable_D_ROOM_frame_reference:
+            opening_nominal_width_mm: 900
+            manufacturer_compatible_frame_width_mm: [510, 910]
+            manufacturer_frame_depth_mm: [70, 200]
+            required_frame_lip_min_mm: 10
+            max_load_without_screws_kg: 100
+            fit_status: "WIDTH IS AT THE TOP END OF THE PUBLISHED RANGE; ACTUAL FRAME WIDTH/DEPTH/LIP AND CORNER CLEARANCE ARE UNKNOWN"
+            limitation: "BAR IS REMOVABLE BUT TEMPORARILY OCCUPIES D-ROOM; CHECK DOOR LEAF, FRAME PROFILE AND WALL-RETURN DISTANCE BEFORE ACCEPTING"
+          preferred_next_check: "CHECK WHETHER D-ROOM FRAME MEETS A REMOVABLE DOOR-FRAME BAR'S PUBLISHED CONDITIONS; OTHERWISE RETAIN NO BAR LOCATION UNTIL A SOLID WALL IS CONFIRMED"
+          sources:
+            solid_wall_requirement: "https://support.decathlon.de/klimmzugstange-zur-wandbefestigung-gebrauchsanweisung-reparatur"
+            door_frame_bar_requirements: "https://support.decathlon.de/klimmzugstange-fur-turrahmen"
       overall_result: "K2 AV SCREEN CANDIDATE FOUND. AV-CENTRED SOFA OPTION GIVES ABOUT14.4-DEG OFF-AXIS BUT REDUCES SOUTHERN AISLE TO940mm; WIDE-AISLE SOFA OPTION KEEPS1067mm THROUGHOUT WITH ABOUT17.5-DEG OFF-AXIS. KETTLE/COFFEE/PREP FIT ON800-MM TOP; MICROWAVE RESERVED IN UPPER NICHE. MAT/DUMBBELL FLOOR USE POSSIBLE IN SHARED MODE; FULL TREADMILL SAFETY ZONE AND FINAL PULL-UP BAR PLACEMENT NOT VERIFIED."
       sources:
         walkingband_dimensions: "https://www.decathlon.de/p/walkingband-zusammenklappbar-mit-decathlon-garantie-ts100/339783/c382m8756473"
@@ -1024,6 +1047,17 @@ planning_reservations:
         wet_service_proximity: "GEOMETRICALLY NEAR BATHROOM; ACTUAL SERVICES UNKNOWN"
         sports: "DEDICATED 1600x1630 MM DAYTIME CLEAR-FLOOR RESERVATION; GUEST MAT DISPLACES MOST OF IT"
         projection: "WEST-WALL SCREEN CANDIDATE ALREADY EXISTS, BUT MUST BE CHECKED WITH CURRENT SOFA AND MAT"
+      K3_quick_test:
+        kitchen_location: "NORTH STUDIO WALL ADJACENT TO BATHROOM"
+        kitchen_bounds_owner_mm: {x: [1540, 3940], y: [1710, 2310]}
+        kitchen_run_length_mm: 2400
+        working_aisle_bounds_owner_mm: {x: [1540, 3940], y: [2310, 3377]}
+        working_aisle_size_mm: [2400, 1067]
+        operator_zone_overlap_with_working_aisle_m2: 0.44352
+        guest_mattress_overlap_with_kitchen_cabinets_m2: 1.056
+        screen_conflict: "A NORTH-WALL SCREEN WOULD LOWER IN FRONT OF PART OF THE KITCHEN RUN; KITCHEN ACCESS MUST BE DISABLED DURING MOVIE MODE"
+        status: "QUICK TEST REJECTED AS A BETTER BASELINE; DESK USER ZONE CUTS INTO THE KITCHEN AISLE, AND THE EXISTING K2 GUEST-MATTRESS POSITION OVERLAPS CABINETS"
+        conclusion: "K3 would require relocating the workstation or redesigning the simultaneous guest-mattress scenario; this is a larger disruption than K2 and does not create a larger exercise area. Do not develop further unless a new furniture move is explicitly explored."
       K2:
         kitchen_location: "EAST STUDIO WALL"
         kitchen_access: "1067 MM CLEAR DAILY WORK AISLE / ONE-COOK PLANNING REFERENCE"
@@ -1039,6 +1073,38 @@ planning_reservations:
       - "Check coarse countertop capacity for kettle, coffee machine, microwave and food preparation."
     K3_trigger: "Develop K3 next to test a dedicated or wider sports area while retaining a functional kitchen and viable projection; also reconsider if the K2 940-mm fridge access or north-wall screen/bar sharing is rejected."
     guest_mattress_rule: "In guest-night mode, a route may cross the deployed mattress by owner approval; no separate clear-floor corridor through it is required. The mattress must still avoid fixed furniture and door openings. Cooking while standing on the inflatable mat is not assumed."
+  sport_storage_candidates:
+    status: "HALL STORAGE TEST / NOT OWNER APPROVED / VERIFY FINAL DOOR CLEARANCES"
+    treadmill_vertical_hall_bay:
+      item: "DOMYOS TS100 FOLDED VERTICAL STORAGE ENVELOPE"
+      bounds_owner_mm: {x: [0, 660], y: [0, 570]}
+      size_mm: [660, 570, 1660]
+      mass_kg: 38.8
+      gap_to_D_ENTRY_opening_mm: 60
+      door_condition: "D-ENTRY OPENS OUTWARD; STORED ITEM DOES NOT PROJECT INTO THE OPENING IN THE PLAN"
+      corridor_residual_width_mm: 1140
+      clearance_to_D_BATH_swing_box_mm: "NO PLAN OVERLAP; ITEM IS ON THE WEST SIDE, BATH DOOR SWING IS AT THE EAST SIDE"
+      storage_condition: "VERTICAL STORAGE ONLY; CLEAN, DRY INDOOR POSITION; FINAL STABILITY/PROTECTION AND HANDLING CHECK DEFERRED"
+      fit_status: "GEOMETRIC STORAGE CANDIDATE; 60-MM GAP TO ENTRY OPENING IS TIGHT AND REQUIRES FRAME/DOOR LEAF CHECK"
+    small_sports_equipment_cabinet:
+      bounds_owner_mm: {x: [0, 650], y: [590, 940]}
+      plan_size_mm: [650, 350]
+      height_reference_mm: 1500
+      purpose: "CLOSED STORAGE RESERVATION FOR DISASSEMBLED BARBELL PARTS AND DUMBBELLS"
+      status: "FOOTPRINT PLACEHOLDER ONLY; ACTUAL WEIGHT/PLATE DIMENSIONS AND SHELF LOADS NOT CHECKED"
+    pc_shelf_shifted_candidate:
+      bounds_owner_mm: {x: [0, 650], y: [960, 1310]}
+      size_mm: [650, 350, 600]
+      shift_from_previous_candidate_mm: 60
+      corridor_residual_width_mm: 1150
+      gap_to_D_ROOM_opening_owner_y_mm: 260
+      status: "ALTERNATE POSITION TO CREATE A CONTINUOUS HALL STORAGE STRIP; NOT OWNER APPROVED"
+    combined_hall_strip_result:
+      occupied_west_wall_intervals_owner_y_mm: [[0, 570], [590, 940], [960, 1310]]
+      minimum_gap_between_items_mm: 20
+      maximum_storage_projection_x_mm: 660
+      remaining_clear_hall_width_mm: 1140
+      result: "THREE STORAGE ITEMS CAN BE ARRANGED ALONG THE WEST WALL WITHOUT PLAN OVERLAP; MAIN WALKING STRIP REMAINS ABOUT1140mm WIDE. ENTRY DOOR AND D-ROOM APPROACH STILL NEED A DYNAMIC DOOR-LEAF CHECK."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
