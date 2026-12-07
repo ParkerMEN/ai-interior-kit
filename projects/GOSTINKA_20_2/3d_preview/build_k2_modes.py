@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a concept-only, five-mode 3D preview for GOSTINKA_20_2 K2.
+"""Build a concept-only, six-mode 3D preview for GOSTINKA_20_2 K2.
 
 Reads the canonical apartment.yaml. Furniture meshes are generic visual envelopes,
 not selected products or construction geometry. Planning coordinates remain in the
