@@ -20,6 +20,7 @@
   <circle cx="2" cy="159.6" r="4" fill="#247b8c"/>
   <text x="13" y="154" font-family="DejaVu Sans, Arial" font-size="9" fill="#247b8c">Y=2850</text>
   <rect x="355.6" y="19.6" width="196" height="280" fill="#87a9bf" fill-opacity="0.28" stroke="#517b96" stroke-width="2.2"/>
+  <rect x="411.6" y="19.6" width="140" height="280" fill="none" stroke="#355b73" stroke-width="3" stroke-dasharray="8 5"/>
   <text x="453.6" y="144" font-family="DejaVu Sans, Arial" font-size="11" fill="#355b73" text-anchor="middle" font-weight="bold">ОСНОВНОЕ</text>
   <text x="453.6" y="160" font-family="DejaVu Sans, Arial" font-size="11" fill="#355b73" text-anchor="middle" font-weight="bold">СПАЛЬНОЕ МЕСТО</text>
   <text x="453.6" y="178" font-family="DejaVu Sans, Arial" font-size="10" fill="#355b73" text-anchor="middle">1400×2000</text>
@@ -40,13 +41,16 @@
   <text x="0" y="512" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Матрас ↔ D-ROOM: 130 мм до консервативного бокса</text>
   <text x="0" y="529" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Матрас ↔ D-BALCONY: 900 мм по X</text>
   <text x="0" y="546" font-family="DejaVu Sans, Arial" font-size="10" fill="#4a5962">Спортзона пересекается с гостевым матрасом: 2,288 м²</text>
+  <text x="0" y="565" font-family="DejaVu Sans, Arial" font-size="10" fill="#355b73">Пунктир: сложенный корпус 1000×2000 мм, X=2940…3940, Y=1850…3850.</text>
+  <text x="0" y="582" font-family="DejaVu Sans, Arial" font-size="10" fill="#355b73">Высота Z=900 мм; модель не выбрана. Открытая поверхность сна — 1400×2000 мм.</text>
 </g>
 <g transform="translate(710 122)" font-family="DejaVu Sans, Arial, sans-serif" fill="#23313b">
   <text x="0" y="0" font-size="16" font-weight="bold">ПРЕДВАРИТЕЛЬНЫЕ РЕЗЕРВЫ</text>
   <text x="0" y="25" font-size="12" font-weight="bold" fill="#5b4b73">РАБОЧЕЕ МЕСТО · ДОПУЩЕНИЕ</text>
   <text x="0" y="45" font-size="11">Стол 1100×700 мм: X=1300…2400, Y=1710…2410.</text>
   <text x="0" y="62" font-size="11">Зона оператора 700×900 мм: X=1650…2350,</text>
-  <text x="0" y="79" font-size="11">Y=2410…3310. До дивана остаётся 190 мм.</text>
+  <text x="0" y="79" font-size="11">Y=2410…3310. До разложенной поверхности — 190 мм;</text>
+  <text x="0" y="96" font-size="11">до сложенного корпуса — 590 мм.</text>
   <text x="0" y="96" font-size="11">При столе шириной 1200 мм зазор к спальному</text>
   <text x="0" y="113" font-size="11">месту падает до 40 мм. Скрытие и sit-stand не доказаны.</text>
   <line x1="0" y1="131" x2="450" y2="131" stroke="#d3d8db"/>

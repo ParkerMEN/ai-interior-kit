@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "generated_on": "2026-12-06",
+  "generated_on": "2026-12-07",
   "notes": [
     "The tracked apartment.yaml preserves the checked E-01 room geometry and now adds a preliminary projection-coordinate block. The original verified local snapshot predates that AV extension; its archived contents and hashes remain unchanged.",
     "The tracked 2D builder script is a shorter/earlier revision than the complete local builder in the snapshot; the full local script is listed under local_snapshot_only_files.",
@@ -19,7 +19,9 @@
     "Updated AV-01_PROJECTION_COORDINATION.svg to show the multi-function test envelopes. apartment.yaml furniture remains empty; planning_reservations is ignored by the Apartment loader.",
     "Clarified that the 2400×1630 mm sports clear-floor reserve is a separate daytime mode with the sofa folded. The 140 mm gap to the opened sofa-bed sleeping surface is not a passage; access to the balcony with the sofa open and sports equipment deployed is unverified. No exercise-equipment fit or clear passage is claimed.",
     "On 2026-12-06, by owner request, a separate concept-only 3D preview was generated from current E-01 geometry. The canonical apartment.yaml and registers were not modified; furniture remains empty. GLB, self-contained interactive HTML, PNG views, README and generator were delivered in a ZIP attachment in chat; these generated binaries and generator are not tracked in Git at this revision. See 3d_preview/README.md.",
-    "Clarified that the rebuild command uses the generator extracted from the delivered ZIP; the generator itself is not tracked in the repository at this revision."
+    "Clarified that the rebuild command uses the generator extracted from the delivered ZIP; the generator itself is not tracked in the repository at this revision.",
+    "On 2026-12-07, owner approved a planning control envelope for the folded sofa body: 1000 mm depth on X × 2000 mm length on Y × 900 mm height on Z. This is not a product selection. The open sleeping surface remains 1400×2000 mm. Static clearances to desk, operator reserve, sports floor and guest mattress were recalculated; passage to the balcony and dynamic transformation envelope remain unverified.",
+    "The sofa control envelope is based on the larger of two official examples only: IKEA NYHAMN 2000×970×900 mm and Innovation Living Minimum Quiltus 2000×1000×900 mm. Do not describe 2000×1000×900 mm as a market-wide maximum."
   ],
   "github_files": [
     {
@@ -28,19 +30,19 @@
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "cde1579189899d8184588a191e1c012a8d165693"
+      "git_blob": "318155d18270b5a945b590c4bf385a1e467db660"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "cd555990826f8f8b2776658f424fe7083d449420"
+      "git_blob": "cfd37776d14c3c2445475d7e0d0cc8b600dd3b90"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "535815ddc0a447aea9538fb7aba16c6a3c446c4c"
+      "git_blob": "1c28c511d657b99b016d2b184c7b71118fe0a15e"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "177747af5ef8ce3cf1061f981a351302da7174e4"
+      "git_blob": "ddba3aafa0705b547ccdefceae4ad2ea49d53b2e"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -48,7 +50,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "0967569598cde8cfa3913bda67583c0c04b88c02"
+      "git_blob": "faa7f7c3ffd226e313d4d44761abb6e58c58b85c"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
@@ -77,11 +79,11 @@
     },
     {
       "path": "drawings/AV-01_PROJECTION_COORDINATION.svg",
-      "git_blob": "aaace5f43645378b23ba281a0e5a551f2897027f"
+      "git_blob": "4e5341f5e3f924cacd2914b27f2ffea8c28e1754"
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "6660c7736da56ada1c670576a9b21287fafa8c4a",
+      "git_blob": "c5642691674cc593e4883afad2266dae53370646",
       "role": "project documentation updated with 3D preview handoff"
     },
     {

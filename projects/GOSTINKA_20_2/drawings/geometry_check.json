@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "5549a9f61a0d7ae052e8cc6d0959c8b0b28817b78274da5821696d058a223710",
+  "config_sha256": null,
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 of the current canonical apartment.yaml committed in this repository.",
+  "config_sha256_scope": "SHA-256 прежнего apartment.yaml, на котором выполнялась геометрическая QA; после добавления planning envelope хеш не пересчитывался. Поля checks по-прежнему относятся к базовой геометрии E-01.",
   "github_apartment_yaml_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f",
-  "qa_provenance": "Geometry was independently checked and the PDF/DXF regenerated from the full local YAML and builder on 2026-12-06. The GitHub YAML copy is structurally aligned but has a distinct source hash.",
+  "qa_provenance": "Базовая геометрия E-01 сохраняет результаты предыдущей независимой QA; новый planning_scenario рассчитан отдельно по зафиксированному контрольному габариту дивана и существующим прямоугольным резервам. Хеш исходной геометрической QA сохранён в previous_geometry_qa_config_sha256, поскольку canonical YAML дополнен документационным planning envelope.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -158,5 +158,101 @@
     "workbook_committed_to_git": false,
     "pdf_dxf_regeneration_script_committed": true,
     "note": "PDF, DXF, PNG, source WebP and workbook are in the complete local snapshot linked in this chat; the binary files are not in the repository tree."
+  },
+  "previous_geometry_qa_config_sha256": "5549a9f61a0d7ae052e8cc6d0959c8b0b28817b78274da5821696d058a223710",
+  "planning_scenario": {
+    "status": "STATIC_RECTANGLE_CHECK / CONCEPT_ONLY",
+    "sofa_bed": {
+      "folded_body_control_envelope_mm": {
+        "x_depth": 1000,
+        "y_length": 2000,
+        "z_height": 900
+      },
+      "folded_body_bounds_owner_mm": {
+        "x": [
+          2940,
+          3940
+        ],
+        "y": [
+          1850,
+          3850
+        ]
+      },
+      "folded_body_floor_area_m2": 2,
+      "open_sleeping_surface_mm": {
+        "x_depth": 1400,
+        "y_length": 2000
+      },
+      "open_sleeping_surface_bounds_owner_mm": {
+        "x": [
+          2540,
+          3940
+        ],
+        "y": [
+          1850,
+          3850
+        ]
+      },
+      "open_sleeping_surface_area_m2": 2.8,
+      "expansion_area_m2": 0.8,
+      "product_selected": false
+    },
+    "clearances_mm": {
+      "folded_sofa_to_desk_1100": 540,
+      "folded_sofa_to_desk_1200": 440,
+      "folded_sofa_to_operator_zone": 590,
+      "folded_sofa_to_sport_reservation": 540,
+      "folded_sofa_to_guest_mattress": 1340,
+      "folded_sofa_to_D_ROOM_swing_box": 1690,
+      "folded_sofa_to_D_BALCONY_swing_box": 290,
+      "open_sleep_surface_to_desk_1100": 140,
+      "open_sleep_surface_to_operator_zone": 190,
+      "open_sleep_surface_to_sport_reservation": 140,
+      "open_sleep_surface_to_guest_mattress": 940
+    },
+    "sports_reservation": {
+      "bounds_owner_mm": {
+        "x": [
+          0,
+          2400
+        ],
+        "y": [
+          3310,
+          4940
+        ]
+      },
+      "area_m2": 3.912,
+      "gap_to_D_BALCONY_swing_box_mm": 100,
+      "guest_mattress_overlap_m2": 2.288
+    },
+    "guest_mattress": {
+      "bounds_owner_mm": {
+        "x": [
+          0,
+          1600
+        ],
+        "y": [
+          2740,
+          4740
+        ]
+      },
+      "size_mm": [
+        1600,
+        2000
+      ],
+      "gap_to_folded_sofa_mm": 1340,
+      "gap_to_open_sleep_surface_mm": 940
+    },
+    "limitations": [
+      "Расстояния между прямоугольниками не означают, что это пригодные проходы.",
+      "D-BALCONY представлен консервативным прямоугольником, не точной дугой дверного полотна.",
+      "Доступ к балконной двери при размещённом спортивном оборудовании не подтверждён.",
+      "Динамическая траектория механизма трансформации дивана не моделировалась.",
+      "Спортивное оборудование, стол и матрас остаются тестовыми габаритами, а не выбранными моделями."
+    ],
+    "sources": [
+      "https://www.ikea.com/de/de/p/nyhamn-3er-bettsofa-mit-federkernmatratze-knisa-grau-beige-s89306361/",
+      "https://www.innovationliving.com/products/by-type/sofa-beds/product-details/minimum-sofa-bed-quiltus-soft-spring"
+    ]
   }
 }
