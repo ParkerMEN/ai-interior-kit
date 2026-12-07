@@ -38,23 +38,23 @@
   "github_files": [
     {
       "path": "README.md",
-      "git_blob": "b1c67cf22a5079741bac59e89fb8f6ab94194aa7"
+      "git_blob": "e75916fea3b2c1d6e56d86b083277f1eb73623d3"
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "137b41ab6211243f45c5edc5a030a045ebe164ff"
+      "git_blob": "552051b74fa9255ad2484de3a2839f191d7977ad"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "dec74f825f73b19dffde9ba92cbf755344b6a4ff"
+      "git_blob": "530cb6a5f2a6012f3f8f673628e2bc2e0efefea5"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "ac8ea14a26c950a2434a2a0d5ad351db456823ec"
+      "git_blob": "dcd867bd550e93118ae86cf09b309b36dead943c"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "08ea6d326a2ee7b785cf7c3a0ddb9868079a226f"
+      "git_blob": "d5803e13bc9d25b50abbd2d0e1b0d932b2997a12"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -62,7 +62,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "e5e85507af77366fe83cab653bb217d253851888"
+      "git_blob": "b45a914d0c54fd27e49110705ffc4a71447a57f1"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
