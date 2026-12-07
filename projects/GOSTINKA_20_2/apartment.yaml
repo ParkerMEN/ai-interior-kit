@@ -295,41 +295,96 @@ planning_reservations:
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
+      x: [0, 1600]
+      y: [3310, 4940]
+    clear_floor_size_mm: [1600, 1630]
+    clear_floor_area_m2: 2.608
+    previous_clear_floor_bounds_owner_mm:
       x: [0, 1750]
       y: [3310, 4940]
-    clear_floor_size_mm: [1750, 1630]
-    clear_floor_area_m2: 2.8525
-    previous_clear_floor_bounds_owner_mm:
-      x: [0, 2400]
+    previous_clear_floor_area_m2: 2.8525
+    original_clear_floor_area_m2: 3.912
+    access_route_buffer_bounds_owner_mm:
+      x: [1600, 1750]
       y: [3310, 4940]
-    previous_clear_floor_area_m2: 3.912
-    area_reallocated_to_balcony_access_m2: 1.0595
-    clear_floor_reduction_percent: 27.08
+    access_route_buffer_width_mm: 150
+    total_reduction_from_original_m2: 1.304
+    total_reduction_from_original_percent: 33.3333
     guest_mattress_overlap_when_deployed_m2: 2.288
-    remaining_sports_floor_with_guest_mattress_m2: 0.5645
-    note: "Для отдельной дневной спортивной зоны оставлен свободный пол X=0…1750, Y=3310…4940 мм (2,8525 м²). Полоса справа от неё передана в отдельный 600-мм маршрут к балкону и подходную площадку. По сравнению с исходным резервом 2400×1630 мм площадь уменьшена на 1,0595 м² (27,08%). При гостевом матрасе занято 2,288 м² спортивного резерва; спорт и гостевая ночёвка остаются разными режимами. Габариты оборудования, безопасные отступы и хранение не проверены; CON-G20-002 остаётся открытым."
+    remaining_sports_floor_with_guest_mattress_m2: 0.32
+    note: "Для дневного спортивного режима оставлен чистый резерв пола X=0…1600, Y=3310…4940 мм (2,608 м²). Между спортплощадкой и маршрутом к балкону зарезервирована полоса 150 мм: X=1600…1750. По сравнению с исходным прямоугольником 2400×1630 мм чистая спортивная площадь уменьшена на 1,304 м² (33,33%). При гостевом матрасе пересекаются 2,288 м²; остаток 0,320 м² не считается рабочей тренировочной площадью. Габариты оборудования, безопасные отступы и хранение не проверены; CON-G20-002 остаётся открытым."
   balcony_access:
-    status: "ROUTE RESERVATION / ASSUMPTION / NOT OWNER APPROVED"
+    status: "CONDITIONAL ROUTE / CONCEPT ONLY / NOT OWNER APPROVED"
     target_clear_width_mm: 600
-    corridor_bounds_owner_mm:
-      x: [1750, 2350]
-      y: [3310, 3850]
-    approach_landing_bounds_owner_mm:
-      x: [1750, 3300]
-      y: [3850, 4940]
-    approach_landing_area_m2: 1.6895
-    shared_boundary_with_operator_zone_mm: 600
+    route_segments_owner_mm:
+      D_ROOM_ENTRY:
+        x: [650, 1250]
+        y: [1710, 2740]
+        clear_width_mm: 600
+      TRANSFER_BAND:
+        x: [650, 2350]
+        y: [2140, 2740]
+        clear_depth_mm: 600
+      INTERBED_CORRIDOR:
+        x: [1750, 2350]
+        y: [2740, 3850]
+        clear_width_mm: 600
+      BALCONY_APPROACH:
+        x: [1750, 2500]
+        y: [3850, 4940]
+        clear_width_mm: 750
+    approach_landing_area_m2: 0.8175
+    D_ROOM_open_leaf_owner_mm:
+      x: 350
+      y: [1710, 2610]
+      note: "Схематическое положение полотна после полного открывания внутрь комнаты; проход доступен после завершения движения створки."
+    D_ROOM_clearance_to_open_leaf_mm: 300
+    D_BALCONY_open_leaf_owner_mm:
+      x: 3300
+      y: [4140, 4940]
+      note: "Схематическое положение полотна после полного открывания внутрь комнаты; подход заканчивается у границы дверного проёма X=2500."
+    D_BALCONY_swing_box_owner_mm:
+      x: [2500, 3300]
+      y: [4140, 4940]
+    D_BALCONY_swing_box_kept_clear: true
     clearances_mm:
-      corridor_to_open_sofa_sleeping_surface: 190
-      corridor_to_folded_sofa_body: 590
-      corridor_to_guest_mattress: 150
-      sport_zone_to_D_BALCONY_swing_box: 750
-    D_BALCONY_swing_box_inside_approach_landing: true
+      route_to_open_sofa_sleeping_surface: 190
+      route_to_folded_sofa_body: 590
+      route_to_guest_mattress: 150
+      route_to_sports_clear_floor: 150
+      route_to_stowed_workstation: 130
+    workstation_stow:
+      status: "DESIGN CONSTRAINT / MECHANISM NOT SELECTED"
+      open_desk_bounds_owner_mm:
+        x: [1300, 2400]
+        y: [1710, 2410]
+      active_operator_zone_bounds_owner_mm:
+        x: [1650, 2350]
+        y: [2410, 3310]
+      required_closed_envelope_bounds_owner_mm:
+        x: [1300, 2400]
+        y: [1710, 2010]
+      required_closed_envelope_size_mm: [1100, 300]
+      closed_depth_target_mm: 300
+      closed_depth_geometric_upper_limit_mm: 420
+      closed_to_route_clearance_mm: 130
+      chair_must_be_stowed_outside_route: true
+      chair_storage_location: "NOT DEFINED"
+      open_desk_route_overlap_m2: 0.2835
+      active_operator_zone_route_overlap_m2: 0.342
+      route_status_when_open: "BLOCKED / NOT CONTINUOUS"
+      route_status_when_fully_stowed: "CONNECTED / STATIC RECTANGLE CHECK ONLY"
+      note: "Для сохранения маршрута стол и кресло должны быть полностью убраны. Контрольный закрытый конверт стола 1100×300 мм по полу оставляет 130 мм до переходной полосы. Глубина 420 мм — лишь математический предел с почти нулевым запасом, не целевой размер. Конструкция подъёмного/убираемого стола и хранение кресла не спроектированы."
+    connectivity:
+      day_sports_mode: "CONNECTED WHEN DESK AND CHAIR ARE STOWED"
+      guest_night_mode: "CONNECTED WHEN DESK AND CHAIR ARE STOWED"
+      active_work_mode: "NO SEPARATE 600-MM ROUTE"
+      route_is_always_open: false
     projection_band_overlap:
-      owner_y: [3310, 3850]
-      note: "Маршрут пересекает нижнюю часть кандидатной полосы изображения по Y; возможное временное перекрытие луча/экрана не проверено, проектор не выбран."
-    entry_connection_status: "NOT VERIFIED; D-ROOM swing is only conservatively boxed and the desk has 50 mm to that box."
-    note: "Кандидатный маршрут начинается от нижней границы зоны оператора X=1650…2350, Y=2410…3310; общая граница с полосой прохода составляет 600 мм. Полоса X=1750…2350, Y=3310…3850 не пересекает разложенную поверхность сна дивана (зазор 190 мм), сложенный корпус (590 мм) или тестовый матрас (150 мм). Ниже Y=3850 маршрут расширяется до площадки X=1750…3300, Y=3850…4940, включающей консервативный бокс D-BALCONY. Это только резерв чистого пола: точная кинематика створки, связь с входом D-ROOM, а также AV-перекрытие не подтверждены."
+      owner_y: [2140, 3850]
+      note: "Маршрут пересекает кандидатную полосу изображения и предварительную ось Y=2850; влияние человека на проекционный луч/тень не проверено. Проектор не выбран."
+    entry_connection_status: "CONNECTED ONLY AFTER D-ROOM IS FULLY OPEN AND THE WORKSTATION/CHAIR ARE STOWED."
+    note: "Четыре прямоугольных сегмента образуют связный статический путь D-ROOM → D-BALCONY. Он существует только при полностью убранном рабочем месте и кресле. При открытом столе и занятой операторской зоне маршрут перекрыт. Дверь D-ROOM пересекает входной сегмент во время движения; проходить следует после полного открытия. Точная кинематика створок, динамика мебели и влияние на проекцию не проверены."
   guest_air_mattress:
     status: "TEST ENVELOPE / MODEL NOT SELECTED"
     tested_sizes_mm:
@@ -353,7 +408,7 @@ planning_reservations:
     folded_body_to_desk_x: 540
     folded_body_to_desk_1200_test_x: 440
     folded_body_to_operator_zone_x: 590
-    folded_body_to_sport_clear_floor_x: 1190
+    folded_body_to_sport_clear_floor_x: 1340
     folded_body_to_guest_air_mattress_x: 1340
     folded_body_to_D_ROOM_swing_box_x: 1690
     folded_body_to_D_BALCONY_swing_box_y: 290
@@ -361,21 +416,25 @@ planning_reservations:
     access_corridor_to_folded_body_x: 590
     access_corridor_to_guest_mattress_x: 150
     access_corridor_width_mm: 600
-    sport_to_D_BALCONY_swing_box_x: 750
+    sport_to_D_BALCONY_swing_box_x: 900
+    route_to_sports_clear_floor_x: 150
+    route_to_guest_air_mattress_x: 150
+    route_to_open_sleep_surface_x: 190
+    route_to_stowed_workstation_y: 130
     open_sleep_surface_to_desk_x: 140
     open_sleep_surface_to_operator_zone_x: 190
-    open_sleep_surface_to_sport_clear_floor_x: 790
+    open_sleep_surface_to_sport_clear_floor_x: 940
     open_sleep_surface_to_guest_air_mattress_x: 940
     folded_body_floor_area_m2: 2.0
     opened_sleep_surface_area_m2: 2.8
     added_floor_area_when_opened_m2: 0.8
   use_modes:
     - id: "DAILY_WORK_AND_SPORT"
-      note: "Рабочий стол и зона оператора зарезервированы; за нижней границей зоны оператора начинается отдельная тестовая полоса прохода 600 мм к балконной двери. Спортивная зона остаётся отдельной площадью 2,8525 м²; диван сложен, гостевой матрас убран. Конкретные модели оборудования не выбраны."
+      note: "Дневной маршрут к балкону непрерывен только при полностью убранном столе и припаркованном кресле. При активной работе отдельного 600-мм прохода нет. Чистая спортивная зона — 2,608 м²; буфер до маршрута — 150 мм; диван сложен, гостевой матрас убран."
     - id: "OWNER_SLEEP"
       note: "Используется прямоугольник основного спального места дивана 1400×2000 мм из projection.sofa_bed."
     - id: "GUEST_NIGHT"
-      note: "Основное спальное место дивана и тестовый гостевой матрас размещены одновременно без пересечения их прямоугольников; тестовая полоса прохода к балкону остаётся свободной. Спортивная площадка частично занята матрасом и не считается доступной для тренировки в этот период."
+      note: "Основное спальное место дивана и тестовый гостевой матрас размещены одновременно; маршрут между ними остаётся свободным только при полностью убранном столе и кресле. Спортивный режим отключён; матрас занимает 2,288 м² спортивного резерва."
   unresolved:
     - "Траектория и динамический габарит механизма трансформации; статические конверты сложенного корпуса и открытой поверхности сна зафиксированы отдельно."
     - "Реальные размеры двухместного воздушного матраса и его высота."
@@ -385,8 +444,10 @@ planning_reservations:
     - "Свободный подход к экрану и доступность проекции при гостевом матрасе у стены X=0."
     - "Доступ к балконной двери при размещённом спортивном оборудовании: зазор 100 мм от спортрезерва до консервативного бокса D-BALCONY и зазор 290 мм от дивана до бокса не подтверждают пригодный проход."
     - "При разложенном диване зазор 140 мм между спортрезервом и спальным прямоугольником также не является проходом."
-    - "Полный маршрут от D-ROOM до балкона: фактическая дуга/положение дверного полотна D-ROOM и 50 мм между его консервативным боксом и столом не дают окончательно подтвердить входную часть маршрута."
+    - "Проверить механизм скрытия sit-stand станции до контрольного конверта 1100×300 мм и отдельное место парковки кресла; при рабочем положении маршрут перекрыт (CON-G20-001)."
+    - "Проверить фактическую кинематику D-ROOM и D-BALCONY: проход через входной участок доступен после полного открытия створки."
     - "AV: полоса прохода X=1750…2350, Y=3310…3850 пересекает кандидатную полосу изображения; возможная тень или временная помеха во время просмотра не оценена."
+    - "Маршрут пересекает кандидатную полосу изображения и ось Y=2850; проверить тень/помеху проекционному лучу без выбора проектора на этом этапе."
     - "Доступ к балконной двери и эргономика проходов при полной расстановке."
 
 # Допущения намеренно хранятся отдельно от существующей геометрии.

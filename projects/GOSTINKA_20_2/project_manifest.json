@@ -23,28 +23,30 @@
     "On 2026-12-07, owner approved a planning control envelope for the folded sofa body: 1000 mm depth on X × 2000 mm length on Y × 900 mm height on Z. This is not a product selection. The open sleeping surface remains 1400×2000 mm. Static clearances to desk, operator reserve, sports floor and guest mattress were recalculated; passage to the balcony and dynamic transformation envelope remain unverified.",
     "The sofa control envelope is based on the larger of two official examples only: IKEA NYHAMN 2000×970×900 mm and Innovation Living Minimum Quiltus 2000×1000×900 mm. Do not describe 2000×1000×900 mm as a market-wide maximum.",
     "On 2026-12-07, added a concept-only 600 mm route reserve from the operator zone to the balcony approach pad. The route avoids the open sofa sleeping surface and guest mattress in the tested positions. The exercise clear-floor envelope is reduced from 3.912 m² to 2.8525 m². The entrance-side connection from D-ROOM, door-leaf kinematics, exact sports equipment, and projection interference remain unverified.",
-    "Corrected the paired geometry_check.json sports-reservation bounds and sofa-to-sports clearances to match the protected 600 mm balcony-route scenario: sports floor X=0…1750, area 2.8525 m²; gap to D-BALCONY swing box 750 mm."
+    "Corrected the paired geometry_check.json sports-reservation bounds and sofa-to-sports clearances to match the protected 600 mm balcony-route scenario: sports floor X=0…1750, area 2.8525 m²; gap to D-BALCONY swing box 750 mm.",
+    "On 2026-12-07, corrected the earlier access-route conclusion: the previous lower passage connected only to the operator-zone boundary and did not establish continuity from D-ROOM. The revised D-ROOM-to-D-BALCONY route is a static conditional route through four connected bands and is usable only with the workstation and chair fully stowed.",
+    "The workstation stow constraint is an unselected design envelope of 1100×300 mm, with 130 mm to the transfer route; chair storage remains undefined. The route is blocked while the desk/operator zone is active. The sports clear-floor reserve has been reduced to 1600×1630 mm (2.608 m²) with a 150 mm separation buffer. D-ROOM must be fully open before passage; D-BALCONY dynamics and AV interference remain schematic/unverified."
   ],
   "github_files": [
     {
       "path": "README.md",
-      "git_blob": "2e4e901cc16bc3c1c7b0977eef5a003d89866838"
+      "git_blob": "5941d52e1930fc60b8068bbadd23cc1711b4030d"
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "fbde6670cc3461d6b379ea7c4321cda99fbb4ee9"
+      "git_blob": "38fd6cb6a725b16572a308781e143ed0b6ebb1b1"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "f3da44b424754a4ea76dfa827059c5df6d473073"
+      "git_blob": "73e82869ad46b4dabe537fe3ee398011adb717fa"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "6b218d91920cc7426c038f29a1235061d20d60a1"
+      "git_blob": "c4b16687231436bcc281dd2f7b07daeb0cfe6635"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "345e5bfad10089920412321fb96400c28932938c"
+      "git_blob": "f2e06d4cbf35c7948b907a3677da29b61f95a3bb"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -52,7 +54,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "8e4eb6f7789b1b65b14a576a02a1289029fa8a8c"
+      "git_blob": "f3ccec3ffe140a09b28796252ea06f6776de69e5"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
@@ -81,11 +83,11 @@
     },
     {
       "path": "drawings/AV-01_PROJECTION_COORDINATION.svg",
-      "git_blob": "797bb2d2c5be5633265a5f41444e41e33817a5cd"
+      "git_blob": "62683b06ce698c728dc5219b4d4b65ad6e125c0d"
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "af3656bd1bce672741ae3ec03915fc4c54a42396",
+      "git_blob": "5175bf23b0df7cbaaf30d9037817eda0c333f314",
       "role": "project documentation updated with 3D preview handoff"
     },
     {

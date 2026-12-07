@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "974d186a2edbc5c572522441b0034e0fb586b93269a15c765f5f7d6924c1fb68",
+  "config_sha256": "88b5a3f5a48a4aedc727b1c81822192815122b974de5130d0e0d101ee319fef5",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 текущего канонического apartment.yaml; базовые checks относятся к геометрии E-01, planning_scenario содержит отдельную сценарную проверку.",
+  "config_sha256_scope": "SHA-256 текущего канонического apartment.yaml; базовые геометрические checks E-01 сохранены, planning_scenario содержит отдельную сценарную проверку.",
   "github_apartment_yaml_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f",
-  "qa_provenance": "Базовые проверки E-01 сохранены; planning_scenario отдельно проверяет статические резервы, контрольный диван и маршрут к балкону на 2026-12-07. config_sha256 пересчитан по текущему apartment.yaml.",
+  "qa_provenance": "Базовые проверки E-01 сохранены; planning_scenario содержит условный полный маршрут от D-ROOM до D-BALCONY, ограничение на скрытую рабочую станцию и пересчитанную спортивную площадь на 2026-12-07. config_sha256 пересчитан по текущему apartment.yaml.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -215,6 +215,21 @@
       "bounds_owner_mm": {
         "x": [
           0,
+          1600
+        ],
+        "y": [
+          3310,
+          4940
+        ]
+      },
+      "size_mm": [
+        1600,
+        1630
+      ],
+      "area_m2": 2.608,
+      "previous_bounds_owner_mm": {
+        "x": [
+          0,
           1750
         ],
         "y": [
@@ -222,21 +237,23 @@
           4940
         ]
       },
-      "area_m2": 2.8525,
-      "previous_bounds_owner_mm": {
+      "previous_area_m2": 2.8525,
+      "original_area_m2": 3.912,
+      "buffer_bounds_owner_mm": {
         "x": [
-          0,
-          2400
+          1600,
+          1750
         ],
         "y": [
           3310,
           4940
         ]
       },
-      "previous_area_m2": 3.912,
-      "gap_to_D_BALCONY_swing_box_mm": 750,
+      "buffer_width_mm": 150,
+      "total_reduction_from_original_m2": 1.304,
+      "total_reduction_from_original_percent": 33.3333,
       "guest_mattress_overlap_m2": 2.288,
-      "remaining_area_with_guest_mattress_m2": 0.5645
+      "remaining_sports_floor_with_guest_mattress_m2": 0.32
     },
     "guest_mattress": {
       "bounds_owner_mm": {
@@ -268,65 +285,144 @@
       "https://www.innovationliving.com/products/by-type/sofa-beds/product-details/minimum-sofa-bed-quiltus-soft-spring"
     ],
     "balcony_access_route": {
-      "status": "ROUTE_RESERVATION / CONCEPT_ONLY / NOT OWNER_APPROVED",
+      "status": "CONDITIONAL / STATIC RECTANGLE CHECK / NOT OWNER APPROVED",
       "target_clear_width_mm": 600,
-      "corridor_bounds_owner_mm": {
-        "x": [
-          1750,
-          2350
-        ],
-        "y": [
-          3310,
-          3850
-        ]
-      },
-      "approach_landing_bounds_owner_mm": {
-        "x": [
-          1750,
-          3300
-        ],
-        "y": [
-          3850,
-          4940
-        ]
-      },
-      "approach_landing_area_m2": 1.6895,
-      "shared_boundary_with_operator_zone_mm": 600,
-      "clearances_mm": {
-        "corridor_to_open_sofa_sleep_surface": 190,
-        "corridor_to_folded_sofa_body": 590,
-        "corridor_to_guest_mattress": 150,
-        "sport_zone_to_D_BALCONY_swing_box": 750
-      },
-      "sport_reservation_after_route": {
-        "bounds_owner_mm": {
+      "route_segments_owner_mm": {
+        "D_ROOM_ENTRY": {
           "x": [
-            0,
-            1750
+            650,
+            1250
           ],
           "y": [
-            3310,
+            1710,
+            2740
+          ],
+          "clear_width_mm": 600
+        },
+        "TRANSFER_BAND": {
+          "x": [
+            650,
+            2350
+          ],
+          "y": [
+            2140,
+            2740
+          ],
+          "clear_depth_mm": 600
+        },
+        "INTERBED_CORRIDOR": {
+          "x": [
+            1750,
+            2350
+          ],
+          "y": [
+            2740,
+            3850
+          ],
+          "clear_width_mm": 600
+        },
+        "BALCONY_APPROACH": {
+          "x": [
+            1750,
+            2500
+          ],
+          "y": [
+            3850,
             4940
+          ],
+          "clear_width_mm": 750
+        }
+      },
+      "approach_area_m2": 0.8175,
+      "clearances_mm": {
+        "route_to_open_sofa_sleep_surface": 190,
+        "route_to_folded_sofa_body": 590,
+        "route_to_guest_mattress": 150,
+        "route_to_sports_clear_floor": 150,
+        "route_to_stowed_workstation": 130
+      },
+      "workstation_stow": {
+        "open_desk_bounds_owner_mm": {
+          "x": [
+            1300,
+            2400
+          ],
+          "y": [
+            1710,
+            2410
           ]
         },
-        "size_mm": [
-          1750,
-          1630
+        "active_operator_bounds_owner_mm": {
+          "x": [
+            1650,
+            2350
+          ],
+          "y": [
+            2410,
+            3310
+          ]
+        },
+        "stowed_envelope_bounds_owner_mm": {
+          "x": [
+            1300,
+            2400
+          ],
+          "y": [
+            1710,
+            2010
+          ]
+        },
+        "stowed_envelope_mm": [
+          1100,
+          300
         ],
-        "area_m2": 2.8525,
-        "previous_area_m2": 3.912,
-        "reallocated_area_m2": 1.0595,
-        "reduction_percent": 27.08,
-        "guest_mattress_overlap_m2": 2.288,
-        "remaining_area_with_guest_mattress_m2": 0.5645
+        "target_closed_depth_mm": 300,
+        "geometric_upper_limit_mm": 420,
+        "chair_must_be_stowed": true,
+        "route_when_open": "BLOCKED",
+        "route_when_stowed": "CONNECTED"
+      },
+      "overlaps_m2": {
+        "open_desk_with_transfer_band": 0.2835,
+        "operator_zone_with_interbed_corridor": 0.342
+      },
+      "connectivity": {
+        "day_sports_mode": "CONNECTED WHEN DESK AND CHAIR ARE STOWED",
+        "guest_night_mode": "CONNECTED WHEN DESK AND CHAIR ARE STOWED",
+        "active_work_mode": "NO SEPARATE 600-MM ROUTE"
+      },
+      "door_leaf_open_positions_owner_mm": {
+        "D_ROOM": {
+          "x": 350,
+          "y": [
+            1710,
+            2610
+          ]
+        },
+        "D_BALCONY": {
+          "x": 3300,
+          "y": [
+            4140,
+            4940
+          ]
+        }
       },
       "limitations": [
-        "Маршрут подтверждён только от нижней границы зоны оператора до подходной площадки, не от D-ROOM.",
-        "D-BALCONY находится в подходной площадке, но точная дуга полотна не смоделирована.",
-        "Ширина 600 мм — планировочный ориентир, не утверждение о нормативном соответствии.",
-        "Маршрут пересекает кандидатную полосу изображения Y=3310…3850; влияние на проекцию не оценено.",
-        "Реальные габариты спортоборудования, хранение и безопасные отступы неизвестны."
+        "D-ROOM entry band intersects the door sweep while the leaf is moving; pass only after the door is fully open.",
+        "Route is not independent while the desk is extended or operator/chair envelope is occupied.",
+        "Desk stowage to 1100×300 mm and chair parking are design constraints, not a selected or proven mechanism.",
+        "Route crosses the candidate screen image band and provisional projection axis Y=2850; AV interference is not assessed.",
+        "D-BALCONY swing is schematic; the approach strip ends at the door opening threshold.",
+        "Sports equipment, storage and required safety margins remain unselected."
       ]
+    },
+    "workstation_route_constraint": {
+      "open_desk_route_overlap_m2": 0.2835,
+      "active_operator_zone_route_overlap_m2": 0.342,
+      "desk_depth_reduction_when_stowed_mm": 400,
+      "stowed_desk_to_route_clearance_mm": 130,
+      "workstation_chair_stow_required": true,
+      "storage_location_unresolved": true
     }
   }
 }
