@@ -21,7 +21,8 @@
     "On 2026-12-06, by owner request, a separate concept-only 3D preview was generated from current E-01 geometry. The canonical apartment.yaml and registers were not modified; furniture remains empty. GLB, self-contained interactive HTML, PNG views, README and generator were delivered in a ZIP attachment in chat; these generated binaries and generator are not tracked in Git at this revision. See 3d_preview/README.md.",
     "Clarified that the rebuild command uses the generator extracted from the delivered ZIP; the generator itself is not tracked in the repository at this revision.",
     "On 2026-12-07, owner approved a planning control envelope for the folded sofa body: 1000 mm depth on X × 2000 mm length on Y × 900 mm height on Z. This is not a product selection. The open sleeping surface remains 1400×2000 mm. Static clearances to desk, operator reserve, sports floor and guest mattress were recalculated; passage to the balcony and dynamic transformation envelope remain unverified.",
-    "The sofa control envelope is based on the larger of two official examples only: IKEA NYHAMN 2000×970×900 mm and Innovation Living Minimum Quiltus 2000×1000×900 mm. Do not describe 2000×1000×900 mm as a market-wide maximum."
+    "The sofa control envelope is based on the larger of two official examples only: IKEA NYHAMN 2000×970×900 mm and Innovation Living Minimum Quiltus 2000×1000×900 mm. Do not describe 2000×1000×900 mm as a market-wide maximum.",
+    "On 2026-12-07, added a concept-only 600 mm route reserve from the operator zone to the balcony approach pad. The route avoids the open sofa sleeping surface and guest mattress in the tested positions. The exercise clear-floor envelope is reduced from 3.912 m² to 2.8525 m². The entrance-side connection from D-ROOM, door-leaf kinematics, exact sports equipment, and projection interference remain unverified."
   ],
   "github_files": [
     {
@@ -30,19 +31,19 @@
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "318155d18270b5a945b590c4bf385a1e467db660"
+      "git_blob": "fbde6670cc3461d6b379ea7c4321cda99fbb4ee9"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "cfd37776d14c3c2445475d7e0d0cc8b600dd3b90"
+      "git_blob": "0caaef6204a176487805346f2edc26e33d2495bb"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "1c28c511d657b99b016d2b184c7b71118fe0a15e"
+      "git_blob": "6b218d91920cc7426c038f29a1235061d20d60a1"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "ddba3aafa0705b547ccdefceae4ad2ea49d53b2e"
+      "git_blob": "345e5bfad10089920412321fb96400c28932938c"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -50,7 +51,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "faa7f7c3ffd226e313d4d44761abb6e58c58b85c"
+      "git_blob": "116b2093d23ae32c813e21b067866747437abb5c"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
@@ -79,11 +80,11 @@
     },
     {
       "path": "drawings/AV-01_PROJECTION_COORDINATION.svg",
-      "git_blob": "4e5341f5e3f924cacd2914b27f2ffea8c28e1754"
+      "git_blob": "797bb2d2c5be5633265a5f41444e41e33817a5cd"
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "c5642691674cc593e4883afad2266dae53370646",
+      "git_blob": "af3656bd1bce672741ae3ec03915fc4c54a42396",
       "role": "project documentation updated with 3D preview handoff"
     },
     {

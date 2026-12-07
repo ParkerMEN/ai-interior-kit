@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": null,
+  "config_sha256": "a3828c5595b38e0d9ca671d840de80daceebf5302bc24f0e41e913f746909a69",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 прежнего apartment.yaml, на котором выполнялась геометрическая QA; после добавления planning envelope хеш не пересчитывался. Поля checks по-прежнему относятся к базовой геометрии E-01.",
+  "config_sha256_scope": "SHA-256 текущего канонического apartment.yaml; базовые checks относятся к геометрии E-01, planning_scenario содержит отдельную сценарную проверку.",
   "github_apartment_yaml_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f",
-  "qa_provenance": "Базовая геометрия E-01 сохраняет результаты предыдущей независимой QA; новый planning_scenario рассчитан отдельно по зафиксированному контрольному габариту дивана и существующим прямоугольным резервам. Хеш исходной геометрической QA сохранён в previous_geometry_qa_config_sha256, поскольку canonical YAML дополнен документационным planning envelope.",
+  "qa_provenance": "Базовые проверки E-01 сохранены; planning_scenario дополнен статическим резервом маршрута к балкону и пересчитанным спортивным полом 2026-12-07. config_sha256 пересчитан по текущему apartment.yaml.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -253,6 +253,67 @@
     "sources": [
       "https://www.ikea.com/de/de/p/nyhamn-3er-bettsofa-mit-federkernmatratze-knisa-grau-beige-s89306361/",
       "https://www.innovationliving.com/products/by-type/sofa-beds/product-details/minimum-sofa-bed-quiltus-soft-spring"
-    ]
+    ],
+    "balcony_access_route": {
+      "status": "ROUTE_RESERVATION / CONCEPT_ONLY / NOT OWNER_APPROVED",
+      "target_clear_width_mm": 600,
+      "corridor_bounds_owner_mm": {
+        "x": [
+          1750,
+          2350
+        ],
+        "y": [
+          3310,
+          3850
+        ]
+      },
+      "approach_landing_bounds_owner_mm": {
+        "x": [
+          1750,
+          3300
+        ],
+        "y": [
+          3850,
+          4940
+        ]
+      },
+      "approach_landing_area_m2": 1.6895,
+      "shared_boundary_with_operator_zone_mm": 600,
+      "clearances_mm": {
+        "corridor_to_open_sofa_sleep_surface": 190,
+        "corridor_to_folded_sofa_body": 590,
+        "corridor_to_guest_mattress": 150,
+        "sport_zone_to_D_BALCONY_swing_box": 750
+      },
+      "sport_reservation_after_route": {
+        "bounds_owner_mm": {
+          "x": [
+            0,
+            1750
+          ],
+          "y": [
+            3310,
+            4940
+          ]
+        },
+        "size_mm": [
+          1750,
+          1630
+        ],
+        "area_m2": 2.8525,
+        "previous_area_m2": 3.912,
+        "reallocated_area_m2": 1.0595,
+        "reduction_percent": 27.08,
+        "guest_mattress_overlap_m2": 2.288,
+        "remaining_area_with_guest_mattress_m2": 0.5645
+      },
+      "limitations": [
+        "Маршрут подтверждён только от нижней границы зоны оператора до подходной площадки, не от D-ROOM.",
+        "D-BALCONY находится в подходной площадке, но точная дуга полотна не смоделирована.",
+        "Ширина 600 мм — планировочный ориентир, не утверждение о нормативном соответствии.",
+        "Маршрут пересекает кандидатную полосу изображения Y=3310…3850; влияние на проекцию не оценено.",
+        "Реальные габариты спортоборудования, хранение и безопасные отступы неизвестны."
+      ]
+    }
   }
 }
