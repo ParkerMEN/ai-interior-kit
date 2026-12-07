@@ -433,7 +433,7 @@ def render_interactive(builders: dict[str,K2Builder], output: Path):
     for mode,b in builders.items():
         for mesh,color,category,label in b.items:
             # GLB keeps full-height walls; the browser viewer uses only the
-            # 950-mm cutaway copies so that the room interior remains visible.
+            # 550-mm cutaway copies so that the room interior remains visible.
             if category == 'full_wall':
                 continue
             if category in ('shell','fixed'):
