@@ -788,7 +788,7 @@ planning_reservations:
     note: "Concept-level footprint packing test only. The main rectangular envelopes can be placed without overlap, and a K1-specific bent 600-mm route candidate remains available when the desk is idle; the owner permits crossing the guest mattress. However, the kitchen work aisle is blocked by the sofa and desk, so K1 is not a usable kitchen layout. Rework the kitchen/sofa relationship using standard dimensions before approval; exact products and millimetre adjustments remain deferred."
   coordinated_layout_candidate_02:
     id: "K2_EAST_KITCHEN_WEST_DESK_SOUTH_SOFA"
-    status: "LEADING CONCEPT CANDIDATE FOR SPORTS AND AV CHECKS / NOT OWNER APPROVED"
+    status: "LEADING KITCHEN CANDIDATE / AV GEOMETRY CANDIDATE FOUND / FULL SPORTS FIT NOT VERIFIED / NOT OWNER APPROVED"
     decision_ref: "DEC-G20-STANDARD-001"
     kitchen_modules:
       wall: "EAST STUDIO WALL"
@@ -988,16 +988,16 @@ planning_reservations:
         kitchen_location: "EAST STUDIO WALL"
         kitchen_access: "1067 MM CLEAR DAILY WORK AISLE / ONE-COOK PLANNING REFERENCE"
         wet_service_proximity: "SINK-FIRST ORDER PLACES SINK NEXT TO UNVERIFIED SHAFT-CANDIDATE-B; NO SERVICES ROUTE PROVEN"
-        sports: "1067x2400 MM SHARED STRIP, 2.5608 M2; ABOUT 1.8 PERCENT LESS AREA THAN K1, BUT NARROWER AND SHARED WITH KITCHEN/PASSAGE"
-        projection: "SCREEN WALL AND VIEWING GEOMETRY NOT YET COORDINATED"
-    current_leading_candidate: "K2 FOR THE NEXT ROUND OF CONCEPT CHECKS; NOT SELECTED OR OWNER APPROVED"
+        sports: "1067x2400 MM SHARED STRIP, 2.5608 M2 BEFORE AV SOFA SHIFT; ABOUT 1.8 PERCENT LESS AREA THAN K1. AV SOFA SHIFT REDUCES EFFECTIVE CLEAR FLOOR TO ABOUT2.49 M2 AND MINIMUM WIDTH TO940 MM AT SOUTH END; FULL TREADMILL SAFETY ZONE NOT VERIFIED"
+        projection: "NORTH-WALL SCREEN ABOUT1600x900 MM (~72 IN) FITS GEOMETRICALLY IN A SOFA-SHIFT SUBCANDIDATE; VIEW AXIS ABOUT14 DEGREES OFF-CENTRE; PROJECTOR AND WALL MOUNT NOT SELECTED"
+    current_leading_candidate: "K2 FOR KITCHEN AND MAIN FURNITURE / AV CANDIDATE FOUND / FULL SPORTS FIT NOT VERIFIED; NOT SELECTED OR OWNER APPROVED"
     reason: "K2 solves K1's zero-width kitchen working-front problem without overlapping the main furniture envelopes; its wet-service concern may be reduced by sink-first module order."
     remaining_gates_before_any_choice:
-      - "Check whether the K2 shared sports strip can support the owner's likely exercise use; do not assume area alone proves suitability."
-      - "Check a screen location and viewing direction for the rotated K2 sofa without blocking essential circulation."
+      - "Check whether the K2 shared strip can support all required exercise types; the floor mat fits, but the treadmill safety zone and pull-up bar anchorage remain unverified."
+      - "K2 north-wall 72-inch screen candidate is only a geometry test: check whether its retractable screen can coexist with a wall pull-up bar in alternating modes."
       - "Keep actual risers, drains and ventilation unverified; the candidate shaft-B proximity is only a plan relation."
       - "Check coarse countertop capacity for kettle, coffee machine, microwave and food preparation."
-    K3_trigger: "Only develop K3 if K2 fails the sports or projection concept checks, or if the sink-first position is incompatible with the eventual service layout."
+    K3_trigger: "Develop K3 next to test a dedicated or wider sports area while retaining a functional kitchen and viable projection; also reconsider if the K2 940-mm fridge access or north-wall screen/bar sharing is rejected."
     guest_mattress_rule: "In guest-night mode, a route may cross the deployed mattress by owner approval; no separate clear-floor corridor through it is required. The mattress must still avoid fixed furniture and door openings. Cooking while standing on the inflatable mat is not assumed."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
