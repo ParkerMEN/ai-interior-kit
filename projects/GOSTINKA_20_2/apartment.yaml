@@ -1522,6 +1522,65 @@ planning_reservations:
             - "The approach to the 900-mm D-ROOM opening is reduced to an approximately650-mm west-side clear band at the threshold; leaf and body clearance require further checking."
             - "Fridge-door opening direction and its interaction with the 1200-mm hall strip are model-specific and unresolved."
             - "This is a separated fridge-in-hall concept, not an integrated kitchen solution."
+      kitchen_core_depth_555_test:
+        status: "DEEPER PARTIAL CORE / 700-MM STATIC ROUTE TEST PASSES / FRIDGE AND COUNTERTOP CAPACITY UNRESOLVED / NOT OWNER APPROVED"
+        bounds_owner_mm: {x: [1250, 2500], y: [1710, 2265]}
+        size_mm: [1250, 555]
+        module_widths_mm: [400, 400, 450]
+        module_roles: ["SINK", "TWO-ZONE HOB", "PREP / APPLIANCE SURFACE"]
+        working_aisle_bounds_owner_mm: {x: [1250, 2500], y: [2265, 3332]}
+        working_aisle_depth_mm: 1067
+        dimensional_reason: "The current reference Domino hob is 306x527 mm with an approximate cutout depth of 490-500 mm; the earlier 455-mm cabinet-depth core is not a verified fit. A 555-mm depth reservation is the first tested standard envelope that can contain that cutout dimensionally; exact support and final appliance model remain unresolved."
+        limitations:
+          - "The 450-mm preparation module is substantially smaller than the K2 800-mm preparation surface."
+          - "K2's combined kettle + coffee machine + 300x400-mm board arrangement (742-mm total width) is not preserved on this core."
+          - "No full-size refrigerator is included."
+          - "The 700-mm route passes through the shared kitchen working aisle; cooking and through-traffic must be alternate uses."
+          - "In guest mode the path crosses the deployed mattress by owner approval; work and cooking are off."
+        route_700mm:
+          status: "CONNECTED IN FOUR STATIC MODES / 25-MM GRID / DOOR LEAF DYNAMICS UNVERIFIED"
+          nominal_clear_width_mm: 700
+          method: "Manhattan centerline screened with 350-mm buffers around fixed rectangles; guest mattress is treated as walkable only in guest mode; doors assumed fully open."
+          common_centerline_waypoints_owner_mm: [[800, 2060], [800, 2635], [2100, 2635], [2100, 4585], [2900, 4585]]
+          clearances_mm:
+            north_kitchen_buffer_extra: 20
+            active_operator_buffer_extra: 80
+            open_sofa_buffer_extra: 70
+            D_ROOM_opening_side_margin_each: 100
+            D_BALCONY_opening_side_margin_each: 50
+            south_room_boundary_buffer_extra_at_threshold: 5
+          mode_conditions:
+            day_idle: "FOLDED SOFA; MAT STORED; ROUTE USES THE KITCHEN AISLE WHEN NOT COOKING"
+            active_work: "FOLDED SOFA; OPERATOR ZONE OCCUPIED; ROUTE PASSES EAST OF OPERATOR ZONE; COOKING PAUSED"
+            owner_sleep: "OPEN SOFA; ROUTE PASSES WEST OF SLEEPING ENVELOPE"
+            guest_night: "OPEN SOFA; ROUTE CROSSES MATTRESS BY OWNER APPROVAL; WORK AND COOKING OFF"
+        result: "THE 1250x555-MM CORE HAS NO PHYSICAL OVERLAP WITH THE SHIFTED SOFA AND A CONNECTED 700-MM STATIC ROUTE IS FOUND IN FOUR MODES; THIS REMAINS A PARTIAL KITCHEN, NOT A FULL KITCHEN PASS."
+      hall_fridge_east_test:
+        status: "CONDITIONAL GEOMETRIC RESERVE / TIGHT DOOR AND STORAGE CONFLICTS / NOT A FIT PASS"
+        footprint_mm: [600, 600]
+        bounds_owner_mm: {x: [1200, 1800], y: [960, 1560]}
+        clearances_mm:
+          to_D_BATH_swing_box_y: 10
+          to_hall_studio_partition_y: 10
+          clear_approach_to_D_ROOM_opening_if_PC_shelf_relocated: 850
+          aisle_between_existing_PC_shelf_and_fridge: 550
+        notes:
+          - "The existing PC shelf at X=0..650,Y=960..1310 leaves only550 mm between shelf and this east-side fridge."
+          - "Relocating the PC shelf would leave approximately850 mm of approach aligned with the D-ROOM opening, but the fridge remains only10 mm from the conservative D-BATH swing box and the studio partition."
+          - "Fridge-door sweep, handle projection and ventilation clearances are not modeled."
+      hall_fridge_width_550_sensitivity:
+        status: "EXACT-700-MM APPROACH ONLY / NO RESERVE / PRODUCT AND DOOR SWEEP UNVERIFIED"
+        footprint_mm: [550, 600]
+        bounds_owner_mm: {x: [0, 550], y: [950, 1550]}
+        approach_width_to_D_ROOM_opening_mm: 700
+        clearances_mm:
+          to_small_sports_equipment_cabinet_y: 10
+          to_hall_studio_partition_y: 20
+        notes:
+          - "The PC shelf still overlaps this footprint and must move."
+          - "A 700-mm approach is achieved only as an exact geometric width; no margin remains for handles, door leaf, body clearance or local protrusions."
+          - "A suitable full-size refrigerator envelope and its hinge geometry have not been verified."
+      kitchen_and_fridge_screening_conclusion: "WITH THE C2 SOFA AND DESK RETAINED, THE 1250x555-MM PARTIAL KITCHEN CORE IS THE BEST CURRENT NORTH-WALL TEST. IT CAN ACCOMMODATE THE REFERENCE HOB CUTOUT DIMENSIONALLY AND RETAINS A 700-MM STATIC ROUTE, BUT IT HAS ONLY 450 MM OF PREP WIDTH AND NO FRIDGE. TESTED HALL FRIDGE POSITIONS EITHER REDUCE THE D-ROOM APPROACH BELOW 700 MM, LEAVE EXACTLY 700 MM WITH NO RESERVE, OR CREATE 10-MM DOOR/PARTITION CLEARANCES AND DISPLACE THE PC SHELF. NO FULL KITCHEN + FULL-SIZE FRIDGE OPTION HAS PASSED WITHOUT A FURTHER LAYOUT CHANGE."
         conclusion: "A 100-MM NORTH SHIFT REMOVES THE ZERO-RESERVE SOFA/ BALCONY-DOOR BOUNDARY CONTACT AND ALLOWS A 700-MM STATIC ROUTE IN FOUR MODES. THE 1250-MM NORTH KITCHEN CORE REMAINS THE ONLY NON-OVERLAPPING NORTH-WALL KITCHEN TEST; 2000/2400-MM RUNS INTERSECT THE SOFA. A HALL FRIDGE FOOTPRINT IS ONLY CONDITIONAL AND DISPLACES THE PC SHELF."
   kitchen_layout_comparison:
     status: "CONCEPTUAL COMPARISON / NO LAYOUT OWNER-APPROVED"
