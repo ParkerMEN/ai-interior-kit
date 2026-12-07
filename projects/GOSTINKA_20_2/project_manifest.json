@@ -30,28 +30,30 @@
     "Corrected active operator-zone route overlap after separate polygon intersection: 0.231 m² with the transfer band plus 0.342 m² with the interbed corridor, total 0.573 m². This confirms the route is blocked in active-work mode unless the workstation and chair are stowed.",
     "Added a test fold-away sit-stand workstation specification: 1100×700 mm active worktop, 600–1030 mm target height range, 1100×300 mm stored envelope, two synchronized vertical guides, folding VESA arm and controlled cable management. This is a custom concept, not a selected product or engineered structure.",
     "The worktop is 80.2% of DGUV's 1200×800 mm functional home-office reference. A separate fixed ventilated PC shelf is required. The HALL north-west chair-parking test envelope is 650×650 mm; clearance to the D-BATH swing box is 530 mm when that door is fully open. No wall fixing, load path or exact chair/PC model has been approved.",
-    "Added explicit external source URLs for the ergonomic and foldable-workstation references in the technical card and QA report; updated hot.md with the 430 mm adjustment travel and 650×650 mm chair-parking test envelope."
+    "Added explicit external source URLs for the ergonomic and foldable-workstation references in the technical card and QA report; updated hot.md with the 430 mm adjustment travel and 650×650 mm chair-parking test envelope.",
+    "On 2026-12-07, revised the active workstation test from 1100×700 to 1200×800 mm, with 850×800 mm legroom, while retaining a 1100×300 mm stored envelope through two conceptual 100 mm folding leaves. The personalized 600–1030 mm height estimate is not represented as compliant with the generic DGUV 680–1180 mm product range.",
+    "Added a reference-device layout test for a 16-inch open laptop, 27-inch monitor, full keyboard and mouse; separate HALL PC shelf candidate 650×350×600 mm; and chair bay 660×700 mm. Route overlap is recalculated: open desk 0.3885 m²; operator zone 0.1725 m² on transfer band plus 0.342 m² on interbed corridor, total 0.5145 m². No furniture, device model, support system or storage solution is owner-approved."
   ],
   "github_files": [
     {
       "path": "README.md",
-      "git_blob": "eb67cac9ad6c7b95662038c708799b44d92359d4"
+      "git_blob": "b1c67cf22a5079741bac59e89fb8f6ab94194aa7"
     },
     {
       "path": "HANDOFF.md",
-      "git_blob": "95900f8cefba43c7319e8d732cb1c593bc9a669e"
+      "git_blob": "137b41ab6211243f45c5edc5a030a045ebe164ff"
     },
     {
       "path": "apartment.yaml",
-      "git_blob": "639af2963712ec43e1ed23189e75d3c74add1552"
+      "git_blob": "dec74f825f73b19dffde9ba92cbf755344b6a4ff"
     },
     {
       "path": "Техническая_карточка_E-01.md",
-      "git_blob": "9acb50e4d63f33f6137261b4bfe47986f91b73d3"
+      "git_blob": "ac8ea14a26c950a2434a2a0d5ad351db456823ec"
     },
     {
       "path": "QA_REPORT.md",
-      "git_blob": "7907f2298a92682f7cdf7ef342766f96778b2aa0"
+      "git_blob": "08ea6d326a2ee7b785cf7c3a0ddb9868079a226f"
     },
     {
       "path": "scripts/build_e01_concept.py",
@@ -59,7 +61,7 @@
     },
     {
       "path": "drawings/geometry_check.json",
-      "git_blob": "5f71855597cb609c4ca5c66417d16793898ba38b"
+      "git_blob": "e5e85507af77366fe83cab653bb217d253851888"
     },
     {
       "path": "drawings/АР-01_E01_CONCEPT.svg",
@@ -88,11 +90,11 @@
     },
     {
       "path": "drawings/AV-01_PROJECTION_COORDINATION.svg",
-      "git_blob": "62683b06ce698c728dc5219b4d4b65ad6e125c0d"
+      "git_blob": "8b2daa3e2473a626b770bb6b2c2fe5f48ee82a16"
     },
     {
       "path": "knowledge/hot.md",
-      "git_blob": "05b6f55371cdfed03ae00c00e032f302be021ab7",
+      "git_blob": "128378cca019850fa8a35eb6af9fde9cd27db240",
       "role": "project documentation updated with 3D preview handoff"
     },
     {

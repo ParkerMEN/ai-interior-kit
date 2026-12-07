@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "c1e04813ddc9ce60ddf1fc0599233b67480bcf793dc6d965eb010b5d5ba6cd09",
+  "config_sha256": "e1ec3c125c4d4a3de1090e22ffb61e078a548e09c8db5a3836d283940eec5c58",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 актуального apartment.yaml после добавления концепции складываемой sit-stand станции и кандидатной парковки кресла.",
+  "config_sha256_scope": "SHA-256 актуального apartment.yaml после пересмотра рабочего места на активную столешницу 1200×800 мм, legroom 850×800 мм, статической раскладки устройств, полки ПК и парковки кресла; notes синхронизированы.",
   "github_apartment_yaml_blob": "8cba2d9c110ad0cfa2ede45498a6453a08f1b34f",
-  "qa_provenance": "Базовые проверки E-01 сохранены; workstation_concept и chair_parking_candidate добавлены как сценарные/неутверждённые резервы на 2026-12-07. config_sha256 пересчитан по текущему YAML.",
+  "qa_provenance": "Базовая геометрия E-01 сохранена; добавлены целевая активная поверхность 1200×800 мм, legroom 850×800 мм, статическая раскладка устройств, полка ПК, парковка кресла и корректировка перекрытий маршрута. Notes синхронизированы; config_sha256 пересчитан по текущему YAML.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -345,11 +345,11 @@
         "open_desk_bounds_owner_mm": {
           "x": [
             1300,
-            2400
+            2500
           ],
           "y": [
             1710,
-            2410
+            2510
           ]
         },
         "active_operator_bounds_owner_mm": {
@@ -380,7 +380,36 @@
         "geometric_upper_limit_mm": 420,
         "chair_must_be_stowed": true,
         "route_when_open": "BLOCKED",
-        "route_when_stowed": "CONNECTED"
+        "route_when_stowed": "CONNECTED",
+        "active_operator_zone_bounds_owner_mm": {
+          "x": [
+            1600,
+            2450
+          ],
+          "y": [
+            2510,
+            3310
+          ]
+        },
+        "open_desk_route_overlap_m2": 0.3885,
+        "active_operator_zone_transfer_band_overlap_m2": 0.1725,
+        "active_operator_zone_interbed_corridor_overlap_m2": 0.342,
+        "active_operator_zone_route_overlap_m2": 0.5145,
+        "chair_storage_location": "HALL_NW_CANDIDATE_660x700 / NOT APPROVED",
+        "chair_storage_bounds_owner_mm": {
+          "x": [
+            0,
+            660
+          ],
+          "y": [
+            0,
+            700
+          ]
+        },
+        "chair_storage_size_mm": [
+          660,
+          700
+        ]
       },
       "overlaps_m2": {
         "open_desk_with_transfer_band": 0.2835,
@@ -417,23 +446,53 @@
       ]
     },
     "workstation_route_constraint": {
-      "open_desk_route_overlap_m2": 0.2835,
-      "active_operator_zone_transfer_band_overlap_m2": 0.231,
+      "open_desk_route_overlap_m2": 0.3885,
+      "active_operator_zone_transfer_band_overlap_m2": 0.1725,
       "active_operator_zone_interbed_corridor_overlap_m2": 0.342,
-      "active_operator_zone_route_overlap_m2": 0.573,
-      "desk_depth_reduction_when_stowed_mm": 400,
+      "active_operator_zone_route_overlap_m2": 0.5145,
+      "desk_depth_reduction_when_stowed_mm": 500,
       "stowed_desk_to_route_clearance_mm": 130,
       "workstation_chair_stow_required": true,
-      "storage_location_unresolved": true
+      "chair_storage_candidate_bounds_owner_mm": {
+        "x": [
+          0,
+          660
+        ],
+        "y": [
+          0,
+          700
+        ]
+      },
+      "chair_storage_candidate_size_mm": [
+        660,
+        700
+      ],
+      "chair_storage_candidate_gap_to_D_BATH_swing_box_mm": 520,
+      "chair_storage_candidate_status": "NOT APPROVED / NO CHAIR SELECTED"
     }
   },
   "workstation_concept": {
     "status": "PREFERRED CONCEPT TO TEST / NOT APPROVED / NO MODEL SELECTED",
     "deployed_surface_mm": [
+      1200,
+      800
+    ],
+    "deployed_area_m2": 0.96,
+    "compact_fallback_surface_mm": [
       1100,
       700
     ],
-    "deployed_area_m2": 0.77,
+    "compact_fallback_area_m2": 0.77,
+    "deployed_bounds_owner_mm": {
+      "x": [
+        1300,
+        2500
+      ],
+      "y": [
+        1710,
+        2510
+      ]
+    },
     "closed_envelope_mm": [
       1100,
       300
@@ -448,93 +507,355 @@
         2010
       ]
     },
+    "auxiliary_leaves_mm": {
+      "side_width": 100,
+      "depth": 100
+    },
     "target_height_range_mm": [
       600,
       1030
     ],
     "required_vertical_travel_mm": 430,
-    "initial_work_heights_mm": {
-      "seated": 610,
-      "standing": 1000,
-      "chair_seat": 410
+    "personalized_height_estimate_mm": {
+      "seated_desk": 607,
+      "standing_desk": 1002,
+      "chair_seat": 411
     },
-    "monitor_top_initial_mm": {
-      "seated": 1145,
-      "standing": 1520
-    },
-    "nominal_27_in_16_9_active_image_mm": [
-      597,
-      336
+    "generic_DGUV_315_411_sit_stand_range_mm": [
+      680,
+      1180
     ],
-    "DGUV_reference_mm": {
-      "functional": [
-        1200,
-        800
+    "generic_DGUV_315_411_tabletop_mm": [
+      1200,
+      800
+    ],
+    "generic_DGUV_315_411_legroom_mm": [
+      850,
+      800
+    ],
+    "generic_DGUV_exception": "Smaller tabletop and legroom may be used for occasional/short-term work with few tools; this 12–18 h/day workstation does not assume that exception.",
+    "personalized_height_status": "Anthropometric starting estimate; generic DGUV product range is not personalized; no compliance claim.",
+    "operator_clearance_bounds_owner_mm": {
+      "x": [
+        1600,
+        2450
       ],
-      "minimal": [
-        800,
-        600
+      "y": [
+        2510,
+        3310
       ]
     },
-    "area_ratio_to_DGUV_functional_percent": 80.2083,
-    "proposed_architecture": "Two synchronized vertical guides/carriage, fold-up worktop, folding monitor arm, retained peripheral storage, flexible cable chain.",
-    "pc_side_shelf": "Separate fixed ventilated shelf, exact position/size TBD; not under the desk and not within the folded envelope.",
-    "structural_support": "Not selected; partition P-HALL-STUDIO material/load capacity unknown. No cantilever wall fixing to be assumed.",
+    "operator_clearance_size_mm": [
+      850,
+      800
+    ],
+    "device_layout_test": {
+      "status": "STATIC FIT / REFERENCE DEVICES ONLY",
+      "worktop_bounds_owner_mm": {
+        "x": [
+          1300,
+          2500
+        ],
+        "y": [
+          1710,
+          2510
+        ]
+      },
+      "laptop": {
+        "reference": "Dell 16 DC16250",
+        "body_mm": [
+          357.3,
+          250.6
+        ],
+        "open_base_bounds_owner_mm": {
+          "x": [
+            1356.35,
+            1713.65
+          ],
+          "y": [
+            1730,
+            1980.6
+          ]
+        }
+      },
+      "monitor": {
+        "reference": "Dell P2719HC",
+        "active_image_mm": [
+          597.89,
+          336.31
+        ],
+        "overall_width_reference_mm": 609.9,
+        "conservative_panel_width_mm": 610,
+        "bounds_x_owner_mm": [
+          1733.65,
+          2343.65
+        ],
+        "center_x_owner_mm": 2038.65
+      },
+      "gap_laptop_to_monitor_mm": 20,
+      "combined_laptop_monitor_width_mm": 987.3,
+      "side_margins_mm": [
+        56.35,
+        156.35
+      ],
+      "keyboard": {
+        "reference": "Logitech MX Keys for Business",
+        "size_mm": [
+          430.2,
+          131.63
+        ],
+        "bounds_owner_mm": {
+          "x": [
+            1823.55,
+            2253.75
+          ],
+          "y": [
+            2260,
+            2391.63
+          ]
+        }
+      },
+      "mouse": {
+        "reference": "Logitech MX Master 3S for Business",
+        "footprint_mm": [
+          84.3,
+          124.9
+        ],
+        "bounds_owner_mm": {
+          "x": [
+            2268.75,
+            2353.05
+          ],
+          "y": [
+            2260,
+            2384.9
+          ]
+        }
+      },
+      "clearances_mm": {
+        "keyboard_mouse_gap": 15,
+        "keyboard_to_front_edge": 118.37,
+        "mouse_to_front_edge": 125.1,
+        "mouse_to_right_edge": 146.95,
+        "monitor_to_operator_axis_x": 13.65
+      },
+      "monitor_to_operator_axis_offset_mm": 13.65,
+      "eye_to_screen_distance_test_mm": 960,
+      "eye_point_status": "ASSUMED / NOT MAPPED"
+    },
+    "pc_side_shelf": {
+      "status": "TEST / NOT APPROVED / NO PC CASE SELECTED",
+      "bounds_owner_mm": {
+        "x": [
+          0,
+          650
+        ],
+        "y": [
+          900,
+          1250
+        ]
+      },
+      "size_mm": [
+        650,
+        350,
+        600
+      ],
+      "area_m2": 0.2275,
+      "case_reference": {
+        "model": "Fractal Design Pop Air 44L reference only",
+        "size_mm": [
+          473.5,
+          215,
+          454
+        ],
+        "empty_case_mass_kg": 6.8
+      },
+      "clearances_mm": {
+        "to_D_BATH_swing_box_x": 530,
+        "to_D_ROOM_opening_y": 460,
+        "to_HALL_STUDIO_boundary_y": 320,
+        "to_chair_bay_y": 200
+      },
+      "residual_hall_width_mm": 1150,
+      "straight_line_to_worktop_center_mm": 1885,
+      "airflow": "OPEN FRONT MESH AND TOP/REAR EXHAUST",
+      "cable_route": "ALONG WALL OR SKIRTING; NO FLOOR CROSSING; NOT LAID OUT",
+      "load_capacity": "NOT CALCULATED; EMPTY CASE MASS ONLY"
+    },
+    "support_options": {
+      "wall_mounted_twin_rails": {
+        "floor_footprint": "LOW",
+        "advantage": "Preserves legroom",
+        "dependency": "Verified structural substrate and anchors",
+        "blocker": "P-HALL-STUDIO material and load capacity unknown"
+      },
+      "self_supporting_portal_frame": {
+        "floor_footprint": "MEDIUM / FOLDING OUTRIGGERS MAY BE REQUIRED",
+        "advantage": "Does not rely on unverified partition",
+        "dependency": "Anti-tip base/ballast and positive lock",
+        "blocker": "Base/legs may intrude into legroom or route; folded fit not demonstrated"
+      }
+    },
     "limitations": [
-      "The 1100×700 mm work surface is compact and smaller than DGUV's functional 1200×800 mm reference; ergonomics and simultaneous device layout require a dedicated fit check.",
-      "StarTech/Ergotron examples demonstrate foldable sit-stand monitor/keyboard mechanisms but do not provide the required 1100×700 mm worktop.",
-      "No structural load path, actuator sizing, stability, anti-pinch or cable-chain design has been calculated.",
-      "PC side-shelf dimensions and position remain unresolved until the PC case is selected."
+      "The 1200×800 mm active target is a conceptual size benchmark, not a selected product.",
+      "Two fold-out 100 mm leaves are required to keep the 1100×300 mm stored target; hinge geometry and locking have not been designed.",
+      "Device fit is static; laptop lid sweep, connector protrusion, elbow space and monitor arm travel are not modelled.",
+      "Personalized height estimates are not anthropometric measurements and do not establish conformity to the generic 680–1180 mm product range.",
+      "PC shelf, airflow, full-system mass, cable route, actuator sizing, stability, anti-pinch and structural load path are not engineered."
     ]
   },
   "chair_parking_candidate": {
-    "status": "TEST ENVELOPE / NOT APPROVED / CHAIR MODEL NOT SELECTED",
+    "status": "TEST ENVELOPE / NOT APPROVED / NO CHAIR SELECTED",
     "location": "HALL NORTH-WEST CORNER",
+    "bounds_owner_mm": {
+      "x": [
+        0,
+        660
+      ],
+      "y": [
+        0,
+        700
+      ]
+    },
+    "size_mm": [
+      660,
+      700
+    ],
+    "area_m2": 0.462,
+    "previous_bounds_owner_mm": {
+      "x": [
+        0,
+        650
+      ],
+      "y": [
+        0,
+        650
+      ]
+    },
+    "previous_area_m2": 0.4225,
+    "fit_tests": [
+      {
+        "reference": "Steelcase Karman",
+        "size_mm": [
+          645,
+          680
+        ],
+        "seat_height_mm": [
+          410,
+          515
+        ],
+        "fits_static_bay": true,
+        "margins_mm": [
+          15,
+          20
+        ]
+      },
+      {
+        "reference": "IKEA MARKUS",
+        "size_mm": [
+          620,
+          600
+        ],
+        "seat_height_mm": [
+          460,
+          570
+        ],
+        "fits_static_bay": true,
+        "margins_mm": [
+          40,
+          100
+        ]
+      },
+      {
+        "reference": "IKEA JÄRVFJÄLLET",
+        "size_mm": [
+          680,
+          680
+        ],
+        "seat_height_mm": [
+          450,
+          560
+        ],
+        "fits_static_bay": false,
+        "width_overrun_mm": 20
+      }
+    ],
+    "clearances_mm": {
+      "to_D_ENTRY_opening_x": 60,
+      "to_D_BATH_swing_box_x": 520,
+      "to_HALL_STUDIO_boundary_y": 870,
+      "to_D_ROOM_opening_y": 1010
+    },
+    "residual_hall_width_mm": 1140,
+    "movement_clearance_status": "NOT VERIFIED / STATIC PARKING BOX ONLY",
+    "limitations": [
+      "Only static chair envelopes were checked; rolling and turning clearance not tested.",
+      "Steelcase Karman margins are only 15×20 mm around the overall chair envelope.",
+      "IKEA MARKUS minimum seat height 460 mm is above the personalized 411 mm starting estimate."
+    ]
+  },
+  "workstation_route_constraint": {
+    "open_desk_route_overlap_m2": 0.3885,
+    "active_operator_zone_transfer_band_overlap_m2": 0.1725,
+    "active_operator_zone_interbed_corridor_overlap_m2": 0.342,
+    "active_operator_zone_route_overlap_m2": 0.5145,
+    "desk_depth_reduction_when_stowed_mm": 500,
+    "stowed_desk_to_route_clearance_mm": 130,
+    "workstation_chair_stow_required": true,
+    "chair_storage_candidate_bounds_owner_mm": {
+      "x": [
+        0,
+        660
+      ],
+      "y": [
+        0,
+        700
+      ]
+    },
+    "chair_storage_candidate_size_mm": [
+      660,
+      700
+    ],
+    "chair_storage_candidate_gap_to_D_BATH_swing_box_mm": 520,
+    "chair_storage_candidate_status": "NOT APPROVED / NO CHAIR SELECTED"
+  },
+  "pc_shelf_candidate": {
+    "status": "TEST / NOT APPROVED / NO PC CASE SELECTED",
     "bounds_owner_mm": {
       "x": [
         0,
         650
       ],
       "y": [
-        0,
-        650
+        900,
+        1250
       ]
     },
     "size_mm": [
       650,
-      650
+      350,
+      600
     ],
-    "area_m2": 0.4225,
-    "clearances_mm": {
-      "to_D_ENTRY_opening_x": 70,
-      "to_D_BATH_swing_box_x": 530,
-      "to_D_ROOM_opening_y": 920
-    },
-    "no_static_overlap_with_known_door_openings_and_swing_boxes": true,
-    "residual_hall_width_with_D_BATH_closed_mm": 1150,
-    "gap_to_D_BATH_swing_box_when_open_mm": 530,
-    "limitations": [
-      "Chair body dimensions are not yet selected.",
-      "With D-BATH fully open, only 530 mm remains between the candidate parking box and the conservative D-BATH swing envelope.",
-      "This is a static rectangle check, not an ergonomic or access approval."
-    ]
-  },
-  "workstation_route_constraint": {
-    "chair_storage_candidate_bounds_owner_mm": {
-      "x": [
-        0,
-        650
+    "area_m2": 0.2275,
+    "case_reference": {
+      "model": "Fractal Design Pop Air 44L reference only",
+      "size_mm": [
+        473.5,
+        215,
+        454
       ],
-      "y": [
-        0,
-        650
-      ]
+      "empty_case_mass_kg": 6.8
     },
-    "chair_storage_candidate_size_mm": [
-      650,
-      650
-    ],
-    "chair_storage_candidate_gap_to_D_BATH_swing_box_mm": 530,
-    "chair_storage_candidate_status": "NOT APPROVED / MODEL NOT SELECTED"
+    "clearances_mm": {
+      "to_D_BATH_swing_box_x": 530,
+      "to_D_ROOM_opening_y": 460,
+      "to_HALL_STUDIO_boundary_y": 320,
+      "to_chair_bay_y": 200
+    },
+    "residual_hall_width_mm": 1150,
+    "straight_line_to_worktop_center_mm": 1885,
+    "airflow": "OPEN FRONT MESH AND TOP/REAR EXHAUST",
+    "cable_route": "ALONG WALL OR SKIRTING; NO FLOOR CROSSING; NOT LAID OUT",
+    "load_capacity": "NOT CALCULATED; EMPTY CASE MASS ONLY"
   }
 }

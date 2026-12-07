@@ -272,65 +272,137 @@ planning_reservations:
   status: "CONCEPT_SCENARIO / NOT OWNER APPROVED"
   coordinate_system: "Система координат владельца: X вправо, Y вниз; все размеры в мм."
   working_place:
-    status: "TEST ENVELOPE / ASSUMPTION"
-    desk_top_size_mm: [1100, 700]
-    desk_top_area_m2: 0.77
+    status: "DEVELOPMENT TEST / NOT OWNER APPROVED"
+    desk_top_size_mm: [1200, 800]
+    desk_top_area_m2: 0.96
     desk_body_bounds_owner_mm:
+      x: [1300, 2500]
+      y: [1710, 2510]
+    compact_fallback_size_mm: [1100, 700]
+    compact_fallback_area_m2: 0.77
+    compact_fallback_bounds_owner_mm:
       x: [1300, 2400]
       y: [1710, 2410]
-    operator_clearance_size_mm: [700, 900]
+    operator_clearance_size_mm: [850, 800]
     operator_clearance_bounds_owner_mm:
-      x: [1650, 2350]
-      y: [2410, 3310]
-    alternative_desk_width_test_mm: 1200
-    alternative_desk_bounds_owner_mm:
-      x: [1300, 2500]
-      y: [1710, 2410]
+      x: [1600, 2450]
+      y: [2510, 3310]
     clearances_mm:
       desk_to_D_ROOM_conservative_swing_box: 50
-      desk_to_folded_sofa_body: 540
-      desk_to_open_sofa_sleeping_surface: 140
-      operator_zone_to_folded_sofa_body: 590
-      operator_zone_to_open_sofa_sleeping_surface: 190
+      desk_to_folded_sofa_body: 440
+      desk_to_open_sofa_sleeping_surface: 40
+      operator_zone_to_folded_sofa_body: 490
+      operator_zone_to_open_sofa_sleeping_surface: 90
     ergonomic_starting_points:
       owner_stature_cm: 160
-      seated_desk_height_mm: 610
-      standing_desk_height_mm: 1000
-      chair_seat_height_mm: 410
+      seated_desk_height_mm: 607
+      standing_desk_height_mm: 1002
+      chair_seat_height_mm: 411
       target_adjustment_range_mm: [600, 1030]
       minimum_vertical_travel_mm: 430
+      generic_DGUV_product_range_mm: [680, 1180]
+      DGUV_tabletop_reference_mm: [1200, 800]
+      DGUV_legroom_reference_mm: [850, 800]
       seated_monitor_top_height_mm: 1145
       standing_monitor_top_height_mm: 1520
-      note: "Стартовые расчётные ориентиры по антропометрическому калькулятору, использующему ANSUR II и правила OSHA; это не замеры тела и не окончательная персональная настройка. Подгонять положение по расслабленным плечам, локтям около 90°, опоре стоп и верхней кромке экрана на уровне глаз или ниже."
+      status: "PERSONALIZED ESTIMATE / NOT MEASURED / NOT A COMPLIANCE CLAIM"
+      note: "Для роста160 см Made Good Designs calculator на базе ANSUR II даёт ориентиры: стол607 мм сидя,1002 мм стоя, высота сиденья411 мм. Это расчётная оценка, а не измерение локтей. Общий диапазон DGUV 680…1180 мм не персонализирован; тестовый диапазон600…1030 мм должен быть проверен по фактической посадке, локтям, плечам и опоре стоп. Не называть его соответствующим общему диапазону DGUV."
     work_surface_layout_test:
-      monitor:
-        size_in: 27
-        aspect_ratio: "16:9 assumption"
-        nominal_active_image_mm: [597, 336]
-        mount: "ARTICULATING VESA ARM / MODEL NOT SELECTED"
-        target_eye_to_screen_distance_mm: [500, 800]
-      laptop:
-        usage: "SIMULTANEOUS WITH EXTERNAL DISPLAY"
-        support: "SIDE STAND / ANGLED CRADLE TEST"
-        exact_footprint: "TBD AFTER LAPTOP MODEL"
-      keyboard_mouse:
-        placement: "FRONT WORK ZONE"
-        keyboard_front_edge_gap_mm: [100, 150]
-        mouse_zone: "ADJACENT TO KEYBOARD; EXACT LAYOUT NOT MODELLED"
-      system_unit:
-        placement: "SEPARATE FIXED VENTILATED SIDE SHELF"
-        shelf_location: "NOT COORDINATED"
-        shelf_size: "TBD AFTER CASE MODEL"
-        under_desk_storage: false
-        inside_folded_envelope: false
-      note: "1100×700 мм — компактный тестовый формат. 27-дюймовый экран и клавиатура/мышь размещаются на подвижной поверхности; ноутбук предполагается поставить в боковую подставку. Системный блок не входит в габарит стола и не ставится под столешницу. Реальная совместимость зависит от размеров ноутбука, клавиатуры, мыши и корпуса ПК."
+      status: "STATIC FIT / REFERENCE DEVICES ONLY / NO MODELS SELECTED"
+      coordinate_basis: "Owner coordinates; deployed top X=1300…2500, Y=1710…2510."
+      references:
+        monitor:
+          model: "Dell P2719HC / dimensional reference only"
+          diagonal_in: 27
+          active_image_mm: [597.89, 336.31]
+          overall_width_reference_mm: 609.9
+          conservative_panel_width_mm: 610
+        laptop:
+          model: "Dell 16 DC16250 / dimensional reference only"
+          diagonal_in: 16
+          body_mm: [357.3, 250.6]
+        keyboard:
+          model: "Logitech MX Keys for Business / dimensional reference only"
+          size_mm: [430.2, 131.63]
+        mouse:
+          model: "Logitech MX Master 3S for Business / dimensional reference only"
+          footprint_mm: [84.3, 124.9]
+      deployed_device_bounds_owner_mm:
+        laptop_open_base:
+          x: [1356.35, 1713.65]
+          y: [1730, 1980.6]
+        monitor_panel_vertical_plane:
+          x: [1733.65, 2343.65]
+          y: null
+          width_mm: 610
+        monitor_vesa_clamp_test:
+          x: [1988.65, 2088.65]
+          y: [1710, 1810]
+          size_mm: [100, 100]
+          status: "ASSUMED CLAMP RESERVATION / EXACT ARM NOT SELECTED"
+        keyboard:
+          x: [1823.55, 2253.75]
+          y: [2260, 2391.63]
+        mouse:
+          x: [2268.75, 2353.05]
+          y: [2260, 2384.9]
+      compact_fallback_device_bounds_owner_mm:
+        keyboard_y: [2160, 2291.63]
+        mouse_y: [2160, 2284.9]
+      derived_clearances_mm:
+        combined_laptop_and_monitor_width: 987.3
+        side_margin_left: 56.35
+        side_margin_right: 156.35
+        gap_laptop_to_monitor: 20
+        keyboard_to_mouse_side_gap: 15
+        keyboard_to_front_edge: 118.37
+        mouse_to_front_edge: 125.1
+        mouse_to_right_edge: 146.95
+        monitor_center_x: 2038.65
+        operator_axis_x: 2025
+        monitor_to_operator_axis_offset_x: 13.65
+        eye_to_screen_distance_test_mm: 960
+        eye_point_status: "ASSUMED / NOT MAPPED IN ROOM GEOMETRY"
+      note: "Открытый16-дюймовый ноутбук слева и27-дюймовый экран справа занимают987,3 мм по ширине; на столешнице1200 мм остаются поля56,35 и156,35 мм. Центр основного экрана X=2038,65, всего на13,65 мм правее тестовой оси пользователя X=2025. Клавиатура и мышь помещаются спереди с зазорами118 и125 мм до передней кромки. В компактном fallback1100×700 для сохранения тех же зазоров клавиатуру/мышь нужно сдвигать на100 мм назад к краю: это отдельный тестовый режим. Статическая геометрия не проверяет крышку ноутбука, локти, порты, провода, VESA-кинематику и реальную точку глаз."
+    pc_side_shelf_candidate:
+      status: "TEST LOCATION / NOT APPROVED / PC CASE NOT SELECTED"
+      location: "HALL SOUTH-WEST SIDE WALL"
+      bounds_owner_mm:
+        x: [0, 650]
+        y: [900, 1250]
+      size_mm: [650, 350, 600]
+      area_m2: 0.2275
+      case_reference:
+        model: "Fractal Design Pop Air / dimensional reference only"
+        volume_l: 44
+        case_size_mm: [473.5, 215, 454]
+        empty_case_mass_kg: 6.8
+      clearances_mm:
+        to_D_BATH_swing_box_x: 530
+        to_D_ROOM_opening_y: 460
+        to_HALL_STUDIO_boundary_y: 320
+        to_chair_parking_bay_y: 200
+      residual_hall_width_mm: 1150
+      straight_line_distance_to_worktop_center_mm: 1885
+      airflow: "OPEN FRONT MESH AND TOP/REAR EXHAUST / NOT AN ENCLOSED CABINET"
+      cable_route: "ALONG WALL OR SKIRTING; DO NOT CROSS WALKING FLOOR; NOT YET LAID OUT"
+      load_capacity: "NOT CALCULATED; 6.8 KG IS EMPTY CASE MASS ONLY"
+      note: "Неподвижная открытая полка вне студии и не под столом. Корпусный ориентир473,5×215×454 мм fits in650×350×600; переднюю сетку и верхний/задний выдув не закрывать. Полная масса ПК с комплектующими и нагрузка полки не рассчитаны. Кабельный путь вдоль стены длиннее1885 мм по прямой и пока не проложен. Это кандидат, не выбранное место."
     foldaway_concept:
       status: "PREFERRED CONCEPT TO TEST / NOT APPROVED / NO MODEL SELECTED"
-      type: "Синхронизированная вертикальная каретка с двумя направляющими и столешницей, складывающейся вверх"
-      deployed_surface_mm: [1100, 700]
+      type: "Синхронизированная вертикальная каретка с двумя направляющими и складываемой вверх столешницей с двумя откидными расширениями"
+      deployed_surface_mm: [1200, 800]
       deployed_bounds_owner_mm:
+        x: [1300, 2500]
+        y: [1710, 2510]
+      compact_fallback_surface_mm: [1100, 700]
+      compact_fallback_bounds_owner_mm:
         x: [1300, 2400]
         y: [1710, 2410]
+      auxiliary_leaves_to_test:
+        side_leaf_width_mm: 100
+        depth_leaf_mm: 100
+        folding_target: "LEAVES FOLD WITHIN STORED ENVELOPE / HINGE GEOMETRY NOT DESIGNED"
       closed_envelope_bounds_owner_mm:
         x: [1300, 2400]
         y: [1710, 2010]
@@ -340,31 +412,60 @@ planning_reservations:
       monitor_moves_with_worktop: true
       monitor_arm_folds_flat_for_storage: true
       worktop_has_positive_open_position_lock: true
-      laptop_has_retained_side_dock: "CONCEPT / DETAILS TBD"
       keyboard_mouse_storage: "INTEGRATED RETAINER / TRAY REQUIRED"
-      cable_management: "FLEXIBLE CABLE CHAIN OR CONTROLLED LOOP; NO DAILY DISCONNECTION"
-      support_mode: "NOT DECIDED: WALL FIXING ONLY AFTER STRUCTURAL VERIFICATION; ALTERNATIVE IS A SELF-SUPPORTING FRAME WITH FOLDING SUPPORTS"
-      daily_disassembly_required: false
+      laptop_storage: "CLOSE LID AND SECURE BEFORE FOLDING / LID SWEEP NOT MODELLED"
+      cable_management: "FLEXIBLE CABLE CHAIN OR CONTROLLED LOOP / NO DAILY DISCONNECTION"
+      support_options:
+        wall_mounted_twin_rails:
+          floor_footprint: "LOW"
+          advantage: "Preserves legroom"
+          dependency: "Verified structural substrate and appropriate anchors"
+          blocker: "P-HALL-STUDIO material and load capacity unknown"
+        self_supporting_portal_frame:
+          floor_footprint: "MEDIUM / FOLDING OUTRIGGERS MAY BE REQUIRED"
+          advantage: "Does not rely on unverified partition capacity"
+          dependency: "Anti-tip base/ballast, stiffness and secure open-position lock"
+          blocker: "Base/legs may intrude into legroom or transfer corridor; closed fit not demonstrated"
       structural_load_path: "NOT DESIGNED / NOT CALCULATED"
-      note: "Это не готовая мебельная схема. Требуются две синхронизированные направляющие, фиксация столешницы в рабочем горизонтальном положении, складывание экрана/кронштейна, удержание периферии и безопасная кабельная петля. Нельзя крепить консольную конструкцию к перегородке P-HALL-STUDIO только на основании её условной толщины 140 мм: материал, стойки/армирование и несущая способность неизвестны. Нужен проверенный путь передачи нагрузки — к подтверждённой стене либо к самостоятельной раме; расчёт нагрузок и устойчивости в проект не входит."
+      note: "DGUV reference supports active desktop1200×800 and legroom850×800. The initial compact desk1100×700 is below that functional reference. Two fold-out100-mm leaves (one side, one depth) are a conceptual way to expand active use while retaining the1100×300 stored target; folding geometry is unproven. Wall rails and freestanding frame remain alternatives; neither is selected or structurally calculated."
     chair_parking_candidate:
-      status: "TEST ENVELOPE / NOT APPROVED / CHAIR MODEL NOT SELECTED"
+      status: "TEST ENVELOPE / NOT APPROVED / NO CHAIR SELECTED"
       location: "HALL NORTH-WEST CORNER"
       bounds_owner_mm:
+        x: [0, 660]
+        y: [0, 700]
+      size_mm: [660, 700]
+      area_m2: 0.462
+      previous_bounds_owner_mm:
         x: [0, 650]
         y: [0, 650]
-      size_mm: [650, 650]
-      area_m2: 0.4225
+      previous_area_m2: 0.4225
+      fit_tests:
+        STEELCASE_KARMAN_REFERENCE:
+          size_mm: [645, 680]
+          seat_height_range_mm: [410, 515]
+          fits_static_bay: true
+          bay_margins_mm: [15, 20]
+        IKEA_MARKUS_REFERENCE:
+          size_mm: [620, 600]
+          seat_height_range_mm: [460, 570]
+          fits_static_bay: true
+          bay_margins_mm: [40, 100]
+        IKEA_JARVFJALLET_REFERENCE:
+          size_mm: [680, 680]
+          seat_height_range_mm: [450, 560]
+          fits_static_bay: false
+          width_overrun_mm: 20
       clearances_mm:
-        to_D_ENTRY_opening_x: 70
-        to_D_BATH_swing_box_x: 530
-        to_D_ROOM_opening_y: 920
-      no_static_overlap_with_known_door_openings_and_swing_boxes: true
-      residual_hall_width_with_D_BATH_closed_mm: 1150
-      gap_to_D_BATH_swing_box_when_open_mm: 530
-      note: "Кандидатная парковка стандартного офисного кресла в северо-западном углу прихожей/коридора, вне маршрута внутри студии. Прямоугольник 650×650 мм не пересекается с проёмами D-ENTRY, D-ROOM или консервативным боксом D-BATH. При полностью открытой двери D-BATH между парковкой и её сектором остаётся только 530 мм; поэтому удобство прохода при одновременно открытой D-BATH не подтверждено. Размер самого кресла не выбран; место не утверждено."
-    note: "1100×700 мм — компактная тестовая столешница, а не утверждённый размер. По DGUV functional reference 1200×800 мм больше на 100 мм по каждой стороне; текущая поверхность составляет около 80,2% этой площади. Для сохранения компактности предварительно тестируется монитор на VESA-руке, ноутбук в боковой подставке и системный блок на отдельной вентилируемой полке. Скрытие выполняется складыванием столешницы вверх и укладкой экрана в конверт 1100×300 мм; ход 600…1030 мм. Все узлы и хранение кресла остаются допущениями; CON-G20-001 открыт."
-  sport:
+        to_D_ENTRY_opening_x: 60
+        to_D_BATH_swing_box_x: 520
+        to_HALL_STUDIO_boundary_y: 870
+        to_D_ROOM_opening_y: 1010
+      residual_hall_width_with_bay_mm: 1140
+      gap_to_D_BATH_swing_box_when_open_mm: 520
+      movement_clearance_status: "NOT VERIFIED / STATIC PARKING BOX ONLY"
+      note: "Парковочный резерв660×700 мм статически вмещает Karman645×680 мм (поля15/20) и MARKUS620×600 мм (40/100), но JÄRVFJÄLLET680×680 мм не помещается по ширине на20 мм. Karman — только габаритный и высотный референс; 15/20 мм поля слишком малы, чтобы подтвердить манёвр колёс и подлокотников. У MARKUS нижняя высота сиденья460 мм выше персонального стартового ориентира411 мм; нужна проверка опоры стоп или подножка. Ни одна модель не выбирается."
+    note: "Вместо прежнего компактного рабочего размера1100×700 теперь проверяется целевая активная поверхность1200×800 мм с двумя складными расширениями100 мм, при сохранении закрытого конверта1100×300 мм. Это лучше соответствует общему эргономическому ориентиру DGUV для постоянной работы, но механизм и интеграция в комнату не подтверждены. Кресло и ПК проверяются отдельно в HALL. Ни одна мебель или конструкция не утверждена; CON-G20-001 остаётся открытым."  sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
       x: [0, 1600]
@@ -428,11 +529,11 @@ planning_reservations:
     workstation_stow:
       status: "DESIGN CONSTRAINT / MECHANISM NOT SELECTED"
       open_desk_bounds_owner_mm:
-        x: [1300, 2400]
-        y: [1710, 2410]
+        x: [1300, 2500]
+        y: [1710, 2510]
       active_operator_zone_bounds_owner_mm:
-        x: [1650, 2350]
-        y: [2410, 3310]
+        x: [1600, 2450]
+        y: [2510, 3310]
       required_closed_envelope_bounds_owner_mm:
         x: [1300, 2400]
         y: [1710, 2010]
@@ -441,20 +542,20 @@ planning_reservations:
       closed_depth_geometric_upper_limit_mm: 420
       closed_to_route_clearance_mm: 130
       chair_must_be_stowed_outside_route: true
-      chair_storage_location: "HALL_NW_CANDIDATE / NOT APPROVED"
+      chair_storage_location: "HALL_NW_CANDIDATE_660x700 / NOT APPROVED"
       chair_storage_bounds_owner_mm:
-        x: [0, 650]
-        y: [0, 650]
-      chair_storage_size_mm: [650, 650]
-      chair_storage_candidate_gap_to_D_BATH_swing_box_mm: 530
+        x: [0, 660]
+        y: [0, 700]
+      chair_storage_size_mm: [660, 700]
+      chair_storage_candidate_gap_to_D_BATH_swing_box_mm: 520
       chair_storage_status: "STATIC FIT ONLY / CHAIR MODEL NOT SELECTED"
-      open_desk_route_overlap_m2: 0.2835
-      active_operator_zone_transfer_band_overlap_m2: 0.231
+      open_desk_route_overlap_m2: 0.3885
+      active_operator_zone_transfer_band_overlap_m2: 0.1725
       active_operator_zone_interbed_corridor_overlap_m2: 0.342
-      active_operator_zone_route_overlap_m2: 0.573
+      active_operator_zone_route_overlap_m2: 0.5145
       route_status_when_open: "BLOCKED / NOT CONTINUOUS"
       route_status_when_fully_stowed: "CONNECTED / STATIC RECTANGLE CHECK ONLY"
-      note: "Для сохранения маршрута стол должен складываться вверх в контрольный конверт 1100×300 мм, а кресло перемещаться в кандидатную парковку HALL X=0…650, Y=0…650. От закрытого стола до переходной полосы — 130 мм. Парковка кресла не утверждена: при открытой D-BATH до её swing-box остаётся 530 мм; габарит и конструкция стола ещё не выбраны."
+      note: "Для сохранения маршрута активная столешница 1200×800 мм должна складываться в контрольный конверт 1100×300 мм, а кресло перемещаться в кандидатную парковку HALL X=0…660, Y=0…700. От закрытого стола до переходной полосы — 130 мм. Парковка кресла не утверждена: при открытой D-BATH до её swing-box остаётся 520 мм; габарит кресла, механизм стола и динамическое движение не проверены."
     connectivity:
       day_sports_mode: "CONNECTED WHEN DESK AND CHAIR ARE STOWED"
       guest_night_mode: "CONNECTED WHEN DESK AND CHAIR ARE STOWED"
@@ -479,15 +580,15 @@ planning_reservations:
       to_D_BALCONY_conservative_swing_box_in_x: 900
       to_folded_sofa_body_in_x: 1340
       to_open_sofa_sleeping_surface_in_x: 940
-      to_operator_clearance_in_x: 50
+      to_operator_clearance_in_x: 0
     overlaps_sport_clear_floor_area_m2: 2.288
     screen_wall_contact_x_mm: 0
     note: "Размеры 1400×2000 и 1600×2000 мм — сценарные тесты, не заявленный размер конкретного двухместного матраса. Консервативный прямоугольник размещён у стены X=0; он не перекрывает по площади спальное место дивана или консервативные прямоугольники дверных зон, но занимает часть свободной спортивной площадки. Развёртывание полотна/экрана и проекция при накачанном матрасе не проверены; высота матраса неизвестна. CON-G20-003 остаётся открытым."
   folded_sofa_clearances_mm:
     basis: "Прямоугольные расстояния между контрольным корпусом сложенного дивана и существующими тестовыми резервами; это не подтверждение проходов."
-    folded_body_to_desk_x: 540
-    folded_body_to_desk_1200_test_x: 440
-    folded_body_to_operator_zone_x: 590
+    folded_body_to_desk_x: 440
+    folded_body_to_desk_1100_fallback_x: 540
+    folded_body_to_operator_zone_x: 490
     folded_body_to_sport_clear_floor_x: 1340
     folded_body_to_guest_air_mattress_x: 1340
     folded_body_to_D_ROOM_swing_box_x: 1690
@@ -501,8 +602,8 @@ planning_reservations:
     route_to_guest_air_mattress_x: 150
     route_to_open_sleep_surface_x: 190
     route_to_stowed_workstation_y: 130
-    open_sleep_surface_to_desk_x: 140
-    open_sleep_surface_to_operator_zone_x: 190
+    open_sleep_surface_to_desk_x: 40
+    open_sleep_surface_to_operator_zone_x: 90
     open_sleep_surface_to_sport_clear_floor_x: 940
     open_sleep_surface_to_guest_air_mattress_x: 940
     folded_body_floor_area_m2: 2.0
@@ -518,8 +619,8 @@ planning_reservations:
   unresolved:
     - "Траектория и динамический габарит механизма трансформации; статические конверты сложенного корпуса и открытой поверхности сна зафиксированы отдельно."
     - "Реальные размеры двухместного воздушного матраса и его высота."
-    - "Реальные размеры регулируемого стола; проверка свободной поверхности для 27-дюймового монитора, ноутбука, клавиатуры и мыши."
-    - "Конструкция, скрытие и полный диапазон регулировки рабочего места."
+    - "Механическая реализация активной столешницы1200×800 мм с двумя складными расширениями; статическое расположение устройств проверено, динамика крышки/кронштейна и положение локтей — нет."
+    - "Персональная проверка высоты сидя/стоя: ориентиры607/1002 мм — расчёт по пропорциям тела, не замер; согласовать диапазон механизма с фактической посадкой."
     - "Габариты спортивного оборудования, рабочие отступы и место хранения."
     - "Свободный подход к экрану и доступность проекции при гостевом матрасе у стены X=0."
     - "При размещении спортинвентаря проверить реальные габариты, безопасные отступы и свободный подход к D-BALCONY; резерв 1600×1630 мм и буфер 150 мм — только геометрические зоны, не проверка фактического оборудования."

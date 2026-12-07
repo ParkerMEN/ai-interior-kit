@@ -1,93 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="960" viewBox="0 0 1480 960">
-<title>GOSTINKA_20_2 — AV-01 conditional full route from room entry to balcony</title>
-<desc>Conceptual plan in owner coordinates. The full 600 mm route works only when the sit-stand workstation and chair are fully stowed into a target 1100 by 300 mm envelope. It is blocked while the workstation is open. The sports clear-floor reserve is 1600 by 1630 mm with a 150 mm buffer to the route.</desc>
-<rect width="1480" height="960" fill="#ffffff"/>
-<g font-family="DejaVu Sans, Arial, sans-serif" fill="#23313b">
- <text x="40" y="46" font-size="26" font-weight="bold">GOSTINKA_20_2 · AV-01</text>
- <text x="40" y="76" font-size="14" fill="#64717a">ПОЛНЫЙ МАРШРУТ D-ROOM → D-BALCONY · ТОЛЬКО ПРИ СКРЫТОМ РАБОЧЕМ МЕСТЕ · CONCEPT ONLY</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1080" viewBox="0 0 1540 1080">
+<title>GOSTINKA_20_2 — AV-01 route and sit-stand workstation layout</title>
+<desc>Conceptual plan in owner coordinates. Shows the conditional route, active desk 1200 by 800 mm, compact fallback 1100 by 700 mm, hidden envelope 1100 by 300 mm, computer shelf and chair parking candidates. All are assumptions and are not owner-approved.</desc>
+<rect width="1540" height="1080" fill="#ffffff"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#24323a">
+<text x="36" y="42" font-size="25" font-weight="bold">GOSTINKA_20_2 · AV-01</text>
+<text x="36" y="68" font-size="13" fill="#67757c">МАРШРУТ К БАЛКОНУ + РАБОЧЕЕ МЕСТО SIT-STAND · TEST ENVELOPES · NOT OWNER APPROVED</text>
 </g>
-<g transform="translate(90 145)" font-family="DejaVu Sans, Arial, sans-serif">
- <text x="0" y="-22" font-size="15" font-weight="bold" fill="#23313b">ПЛАН · СИСТЕМА ВЛАДЕЛЬЦА · X →, Y ↓ · мм</text>
- <rect x="0" y="0" width="551.6" height="452.2" fill="#fafaf8" stroke="#394852" stroke-width="3.5"/>
- <rect x="49" y="0" width="126" height="126" fill="#d0a15a" fill-opacity="0.08" stroke="#b57b35" stroke-width="1.5" stroke-dasharray="6 4"/>
- <text x="112" y="118" font-size="9" fill="#925b26" text-anchor="middle">D-ROOM swing</text>
- <line x1="49" y1="0" x2="49" y2="126" stroke="#9a5c1a" stroke-width="4"/>
- <text x="58" y="14" font-size="8" fill="#925b26">leaf open</text>
- <rect x="350" y="340.2" width="112" height="112" fill="#d0a15a" fill-opacity="0.08" stroke="#b57b35" stroke-width="1.5" stroke-dasharray="6 4"/>
- <line x1="462" y1="340.2" x2="462" y2="452.2" stroke="#9a5c1a" stroke-width="4"/>
- <text x="406" y="354" font-size="8" fill="#925b26" text-anchor="middle">D-BALCONY</text>
- <rect x="0" y="224" width="224" height="228.2" fill="#78a06a" fill-opacity="0.18" stroke="#5d8654" stroke-width="1.8" stroke-dasharray="7 4"/>
- <text x="112" y="424" font-size="10" fill="#426d3f" text-anchor="middle" font-weight="bold">СПОРТЗОНА</text>
- <text x="112" y="441" font-size="10" fill="#426d3f" text-anchor="middle">1600×1630</text>
- <rect x="224" y="224" width="21" height="228.2" fill="#b9b9b9" fill-opacity="0.25" stroke="#888888" stroke-width="1" stroke-dasharray="4 4"/>
- <text x="234.5" y="350" font-size="7" fill="#626262" text-anchor="middle" transform="rotate(-90 234.5 350)">BUFFER 150</text>
- <rect x="91" y="0" width="84" height="144.2" fill="#4a91a1" fill-opacity="0.14" stroke="#247b8c" stroke-width="1.8"/>
- <rect x="91" y="60.2" width="238" height="84" fill="#4a91a1" fill-opacity="0.18" stroke="#247b8c" stroke-width="2.2"/>
- <rect x="245" y="144.2" width="84" height="155.4" fill="#4a91a1" fill-opacity="0.18" stroke="#247b8c" stroke-width="2.2"/>
- <rect x="245" y="299.6" width="105" height="152.6" fill="#4a91a1" fill-opacity="0.14" stroke="#247b8c" stroke-width="2.2"/>
- <text x="133" y="38" font-size="8" fill="#1e6978" text-anchor="middle" font-weight="bold">D-ROOM</text>
- <text x="133" y="52" font-size="8" fill="#1e6978" text-anchor="middle">600</text>
- <text x="210" y="99" font-size="10" fill="#1e6978" text-anchor="middle" font-weight="bold">ПЕРЕХОД</text>
- <text x="210" y="115" font-size="9" fill="#1e6978" text-anchor="middle">600 мм</text>
- <text x="287" y="204" font-size="9" fill="#1e6978" text-anchor="middle" font-weight="bold">МЕЖДУ</text>
- <text x="287" y="218" font-size="9" fill="#1e6978" text-anchor="middle" font-weight="bold">СПАЛЬНЫМИ</text>
- <text x="287" y="232" font-size="8" fill="#1e6978" text-anchor="middle">600 мм</text>
- <text x="297.5" y="380" font-size="9" fill="#1e6978" text-anchor="middle" font-weight="bold">ПОДХОД</text>
- <text x="297.5" y="394" font-size="8" fill="#1e6978" text-anchor="middle">750 мм</text>
- <line x1="1.5" y1="19.6" x2="1.5" y2="299.6" stroke="#247b8c" stroke-width="6" stroke-linecap="round"/>
- <text x="-10" y="13" font-size="9" fill="#247b8c" text-anchor="end" font-weight="bold">ЭКРАН X=0</text>
- <rect x="355.6" y="19.6" width="196" height="280" fill="#87a9bf" fill-opacity="0.25" stroke="#517b96" stroke-width="2.2"/>
- <rect x="411.6" y="19.6" width="140" height="280" fill="none" stroke="#355b73" stroke-width="3" stroke-dasharray="8 5"/>
- <text x="453.6" y="139" font-size="10" fill="#355b73" text-anchor="middle" font-weight="bold">ДИВАН</text>
- <text x="453.6" y="156" font-size="9" fill="#355b73" text-anchor="middle">1400×2000</text>
- <text x="481.6" y="206" font-size="8" fill="#355b73" text-anchor="middle">пунктир —</text>
- <text x="481.6" y="219" font-size="8" fill="#355b73" text-anchor="middle">сложенный</text>
- <rect x="0" y="144.2" width="224" height="280" fill="#d58a70" fill-opacity="0.18" stroke="#b5684a" stroke-width="2" stroke-dasharray="7 4"/>
- <text x="112" y="285" font-size="10" fill="#985138" text-anchor="middle" font-weight="bold">ГОСТЕВОЙ</text>
- <text x="112" y="301" font-size="10" fill="#985138" text-anchor="middle" font-weight="bold">МАТРАС</text>
- <text x="112" y="319" font-size="9" fill="#985138" text-anchor="middle">1600×2000</text>
- <rect x="182" y="0" width="154" height="42" fill="#8d7aa6" fill-opacity="0.24" stroke="#75618f" stroke-width="2"/>
- <rect x="182" y="0" width="154" height="98" fill="none" stroke="#bd4b4b" stroke-width="2" stroke-dasharray="5 4"/>
- <rect x="231" y="98" width="98" height="126" fill="none" stroke="#bd4b4b" stroke-width="1.5" stroke-dasharray="5 4"/>
- <text x="259" y="18" font-size="8" fill="#5b4b73" text-anchor="middle" font-weight="bold">ШКАФ /</text>
- <text x="259" y="31" font-size="8" fill="#5b4b73" text-anchor="middle" font-weight="bold">СТОЯНКА 300</text>
- <text x="259" y="69" font-size="8" fill="#bd4b4b" text-anchor="middle">открытый стол</text>
- <text x="280" y="148" font-size="8" fill="#bd4b4b" text-anchor="middle">операторская</text>
- <text x="280" y="161" font-size="8" fill="#bd4b4b" text-anchor="middle">зона / кресло</text>
- <text x="0" y="478" font-size="9" fill="#4a5962">Спорт: 2,608 м²; буфер до маршрута — 150 мм</text>
- <text x="0" y="495" font-size="9" fill="#4a5962">Матрас ↔ маршрут: 150 мм · маршрут ↔ диван: 190 мм</text>
- <text x="0" y="512" font-size="9" fill="#4a5962">D-ROOM открыть полностью до входа в проход</text>
- <text x="0" y="529" font-size="9" fill="#4a5962">Подход заканчивается перед сектором D-BALCONY</text>
- <text x="0" y="546" font-size="9" fill="#4a5962">Стол и кресло должны быть убраны</text>
+<g transform="translate(70 130) scale(0.11)" font-family="DejaVu Sans, Arial, sans-serif">
+<text x="0" y="-35" font-size="112" font-weight="bold" fill="#24323a">ПЛАН · OWNER X →, Y ↓ · мм</text>
+<rect x="0" y="0" width="1800" height="1570" fill="#f3f1ec" stroke="#66747c" stroke-width="12"/>
+<rect x="1960" y="0" width="1980" height="1570" fill="#eceeeb" stroke="#66747c" stroke-width="12"/>
+<rect x="0" y="1710" width="3940" height="3230" fill="#faf9f6" stroke="#394852" stroke-width="16"/>
+<text x="900" y="760" font-size="135" fill="#778087" text-anchor="middle">HALL</text>
+<text x="2950" y="760" font-size="135" fill="#778087" text-anchor="middle">BATH</text>
+<text x="1970" y="1950" font-size="125" fill="#778087" text-anchor="middle">STUDIO</text>
+<rect x="720" y="0" width="900" height="25" fill="#a76b3d"/>
+<text x="1170" y="115" font-size="90" fill="#8b542f" text-anchor="middle">D-ENTRY</text>
+<rect x="1180" y="250" width="700" height="700" fill="#c28c54" fill-opacity="0.08" stroke="#ad793f" stroke-width="10" stroke-dasharray="34 22"/>
+<text x="1530" y="600" font-size="80" fill="#98662f" text-anchor="middle">D-BATH box</text>
+<rect x="350" y="1710" width="900" height="900" fill="#c28c54" fill-opacity="0.06" stroke="#ad793f" stroke-width="10" stroke-dasharray="34 22"/>
+<text x="800" y="2550" font-size="80" fill="#98662f" text-anchor="middle">D-ROOM swing</text>
+<rect x="2500" y="4140" width="800" height="800" fill="#c28c54" fill-opacity="0.06" stroke="#ad793f" stroke-width="10" stroke-dasharray="34 22"/>
+<text x="2900" y="4550" font-size="80" fill="#98662f" text-anchor="middle">D-BALCONY</text>
+<rect x="0" y="0" width="660" height="700" fill="#7d90ac" fill-opacity="0.25" stroke="#536f96" stroke-width="12"/>
+<text x="330" y="280" font-size="80" text-anchor="middle" fill="#3e5b7f" font-weight="bold">CHAIR</text>
+<text x="330" y="385" font-size="70" text-anchor="middle" fill="#3e5b7f">660×700</text>
+<rect x="0" y="900" width="650" height="350" fill="#9d87b0" fill-opacity="0.28" stroke="#7b6393" stroke-width="12"/>
+<text x="325" y="1060" font-size="70" text-anchor="middle" fill="#5f4b77" font-weight="bold">PC SHELF</text>
+<text x="325" y="1160" font-size="66" text-anchor="middle" fill="#5f4b77">650×350</text>
+<rect x="1300" y="1710" width="1200" height="800" fill="#82739b" fill-opacity="0.16" stroke="#76648f" stroke-width="12"/>
+<text x="1900" y="2440" font-size="85" fill="#5f5076" text-anchor="middle" font-weight="bold">СТОЛ 1200×800</text>
+<rect x="1300" y="1710" width="1100" height="700" fill="none" stroke="#76648f" stroke-width="12" stroke-dasharray="42 28"/>
+<text x="1850" y="2330" font-size="70" fill="#5f5076" text-anchor="middle">compact 1100×700</text>
+<rect x="1300" y="1710" width="1100" height="300" fill="none" stroke="#5d4c77" stroke-width="12" stroke-dasharray="28 22"/>
+<text x="1850" y="1915" font-size="64" fill="#5d4c77" text-anchor="middle">CLOSED 1100×300</text>
+<rect x="1600" y="2510" width="850" height="800" fill="#9c7d61" fill-opacity="0.10" stroke="#9c7d61" stroke-width="12" stroke-dasharray="32 24"/>
+<text x="2025" y="3210" font-size="74" fill="#795d45" text-anchor="middle">НОГИ 850×800</text>
+<rect x="2540" y="1850" width="1400" height="2000" fill="#7898b0" fill-opacity="0.19" stroke="#4c728f" stroke-width="12"/>
+<rect x="2940" y="1850" width="1000" height="2000" fill="none" stroke="#335a78" stroke-width="12" stroke-dasharray="40 26"/>
+<text x="3240" y="2850" font-size="90" fill="#355b77" text-anchor="middle" font-weight="bold">ДИВАН / СПАЛЬНОЕ</text>
+<text x="3240" y="2980" font-size="80" fill="#355b77" text-anchor="middle">1400×2000</text>
+<rect x="0" y="2740" width="1600" height="2000" fill="#c4836d" fill-opacity="0.12" stroke="#b56e56" stroke-width="12" stroke-dasharray="35 25"/>
+<text x="800" y="3750" font-size="90" fill="#965a48" text-anchor="middle" font-weight="bold">МАТРАС 1600×2000</text>
+<rect x="0" y="3310" width="1600" height="1630" fill="#80a476" fill-opacity="0.17" stroke="#63895a" stroke-width="12" stroke-dasharray="38 24"/>
+<rect x="1600" y="3310" width="150" height="1630" fill="#aaaaaa" fill-opacity="0.16" stroke="#888888" stroke-width="8" stroke-dasharray="24 20"/>
+<text x="800" y="4800" font-size="78" fill="#4d7745" text-anchor="middle" font-weight="bold">СПОРТ 2,608 м²</text>
+<rect x="650" y="1710" width="600" height="1030" fill="#4e9aa4" fill-opacity="0.16" stroke="#277f8c" stroke-width="12"/>
+<rect x="650" y="2140" width="1700" height="600" fill="#4e9aa4" fill-opacity="0.20" stroke="#277f8c" stroke-width="14"/>
+<rect x="1750" y="2740" width="600" height="1110" fill="#4e9aa4" fill-opacity="0.20" stroke="#277f8c" stroke-width="14"/>
+<rect x="1750" y="3850" width="750" height="1090" fill="#4e9aa4" fill-opacity="0.16" stroke="#277f8c" stroke-width="12"/>
+<text x="950" y="2450" font-size="74" fill="#1d6d79" text-anchor="middle" font-weight="bold">600</text>
+<text x="2100" y="2650" font-size="78" fill="#1d6d79" text-anchor="middle" font-weight="bold">600 мм</text>
+<text x="2050" y="3400" font-size="78" fill="#1d6d79" text-anchor="middle" font-weight="bold">600 мм</text>
+<text x="2125" y="4550" font-size="78" fill="#1d6d79" text-anchor="middle" font-weight="bold">750 мм</text>
 </g>
-<g transform="translate(710 135)" font-family="DejaVu Sans, Arial, sans-serif" fill="#23313b">
- <text x="0" y="0" font-size="16" font-weight="bold">УСЛОВИЯ СВЯЗНОГО МАРШРУТА</text>
- <text x="0" y="30" font-size="12" font-weight="bold" fill="#5b4b73">РАБОЧЕЕ МЕСТО</text>
- <text x="0" y="52" font-size="11">Открытый стол 1100×700 мм — маршрут перекрывает.</text>
- <text x="0" y="71" font-size="11">Оператор/кресло 700×900 мм — маршрут перекрывает.</text>
- <text x="0" y="90" font-size="11">Скрытый контур 1100×300 мм; зазор до прохода 130 мм.</text>
- <text x="0" y="109" font-size="11">Кресло должно парковаться вне прохода; место пока не задано.</text>
- <line x1="0" y1="128" x2="620" y2="128" stroke="#d3d8db"/>
- <text x="0" y="155" font-size="12" font-weight="bold" fill="#426d3f">СПОРТ И ХРАНЕНИЕ</text>
- <text x="0" y="177" font-size="11">Чистая зона 1600×1630 = 2,608 м².</text>
- <text x="0" y="196" font-size="11">Полоса 150 мм отделяет спорт от маршрута.</text>
- <text x="0" y="215" font-size="11">Гостевой матрас занимает 2,288 м² спортрезерва;</text>
- <text x="0" y="234" font-size="11">спорт и ночёвка гостей — разные режимы.</text>
- <line x1="0" y1="254" x2="620" y2="254" stroke="#d3d8db"/>
- <text x="0" y="281" font-size="12" font-weight="bold" fill="#1e6978">МАРШРУТ D-ROOM → D-BALCONY</text>
- <text x="0" y="303" font-size="11">Вход 600 мм; переходная полоса 600 мм.</text>
- <text x="0" y="322" font-size="11">Между спальнями 600 мм; подход к двери 750 мм.</text>
- <text x="0" y="341" font-size="11">До матраса — 150 мм; до открытого дивана — 190 мм.</text>
- <text x="0" y="360" font-size="11">D-ROOM открыть до прохода; сектор D-BALCONY свободен.</text>
- <line x1="0" y1="381" x2="620" y2="381" stroke="#d3d8db"/>
- <text x="0" y="408" font-size="12" font-weight="bold">ПО РЕЖИМАМ</text>
- <text x="0" y="430" font-size="11">День и гости: проход связен при скрытой станции.</text>
- <text x="0" y="449" font-size="11">Работа: отдельный маршрут блокируется открытым столом.</text>
- <text x="0" y="468" font-size="11">AV: маршрут пересекает ось Y=2850; луч не проверен.</text>
- <text x="0" y="487" font-size="11">Спортивное оборудование и хранение не выбраны.</text>
- <line x1="0" y1="509" x2="620" y2="509" stroke="#d3d8db"/>
- <text x="0" y="536" font-size="11" fill="#8b4b1d">CON-G20-001 / 002 / 003 остаются OPEN.</text>
- <text x="0" y="557" font-size="10" fill="#8b4b1d">600 мм — планировочный ориентир, не нормативное заключение.</text>
+<g transform="translate(650 135)" font-family="DejaVu Sans, Arial, sans-serif" fill="#24323a">
+<text x="0" y="0" font-size="21" font-weight="bold">РАСКЛАДКА СТОЛЕШНИЦЫ 1200×800</text>
+<text x="0" y="24" font-size="12" fill="#64717a">Ноутбук16″ + монитор27″ + клавиатура + мышь · размеры референсов</text>
+<g transform="translate(0 45) scale(0.5)">
+<rect x="0" y="0" width="1200" height="800" rx="8" fill="#faf9f6" stroke="#3b4851" stroke-width="7"/>
+<rect x="56.35" y="20" width="357.3" height="250.6" rx="12" fill="#c7cdd2" stroke="#71808a" stroke-width="5"/>
+<rect x="75" y="39" width="320" height="210" rx="7" fill="#e1e6e9"/>
+<text x="235" y="138" font-size="36" text-anchor="middle" fill="#586771" font-weight="bold">DELL 16</text>
+<text x="235" y="180" font-size="28" text-anchor="middle" fill="#586771">357×251</text>
+<rect x="433.65" y="10" width="610" height="42" rx="6" fill="#4e5e68" stroke="#2f3d45" stroke-width="5"/>
+<text x="738.65" y="39" font-size="30" text-anchor="middle" fill="#ffffff">27″ MONITOR / VESA</text>
+<rect x="688.65" y="0" width="100" height="95" fill="#6d7f89" stroke="#38464f" stroke-width="5"/>
+<text x="738.65" y="115" font-size="26" text-anchor="middle" fill="#4f5b62">ARM BASE</text>
+<rect x="523.55" y="550" width="430.2" height="131.63" rx="8" fill="#b5bec4" stroke="#697983" stroke-width="5"/>
+<text x="738.65" y="625" font-size="32" text-anchor="middle" fill="#33444f" font-weight="bold">KEYBOARD 430×132</text>
+<rect x="968.75" y="550" width="84.3" height="124.9" rx="28" fill="#9eacb4" stroke="#65757e" stroke-width="5"/>
+<text x="1010.9" y="715" font-size="24" text-anchor="middle" fill="#40515b">MOUSE</text>
+<line x1="725" y1="-12" x2="725" y2="800" stroke="#b56b4f" stroke-width="4" stroke-dasharray="14 12"/>
+<text x="725" y="835" font-size="28" text-anchor="middle" fill="#9a543b">ОСЬ ОПЕРАТОРА</text>
 </g>
-<text x="40" y="900" font-family="DejaVu Sans, Arial" font-size="10" fill="#7b5a36">CONCEPT ONLY · маршрут непрерывен только при скрытом столе и припаркованном кресле; устройство такой станции не выбрано.</text>
+<text x="0" y="470" font-size="12">Ряд ноутбук + 20 мм + монитор: 987,3 мм.</text>
+<text x="0" y="492" font-size="12">Поля по ширине: 56,35 и 156,35 мм; смещение монитора13,65 мм.</text>
+<text x="0" y="514" font-size="12">Клавиатура до передней кромки118 мм; мышь125 мм; боковой зазор15 мм.</text>
+<text x="0" y="550" font-size="12" font-weight="bold">ДОПОЛНИТЕЛЬНЫЕ РЕЗЕРВЫ HALL</text>
+<text x="0" y="572" font-size="12">Кресло: 660×700 мм; Karman645×680 — поля15/20 мм.</text>
+<text x="0" y="594" font-size="12">Полка ПК: 650×350×600 мм; корпусный референс44 л.</text>
+<text x="0" y="616" font-size="12">Прямое расстояние до центра стола около1885 мм; кабельная трасса не проложена.</text>
+<text x="0" y="650" font-size="11" fill="#925b26">При раскрытом столе независимый600-мм маршрут к балкону перекрыт.</text>
+<text x="0" y="672" font-size="11" fill="#925b26">Для сна/прохода стол складывается в1100×300 мм, кресло убирается в HALL.</text>
+<text x="0" y="694" font-size="11" fill="#925b26">Все места и конструкции остаются допущениями; динамика и силовая схема не проверены.</text>
+</g>
+<text x="36" y="1050" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#7a5b3e">CONCEPT ONLY · 600 мм — планировочный ориентир, не нормативное заключение · техника, кресло, полка и механизм не выбраны</text>
 </svg>
