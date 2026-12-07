@@ -927,6 +927,14 @@ planning_reservations:
         minimum_kitchen_aisle_width_at_southern_fridge_module_mm: 940
         normal_kitchen_aisle_width_elsewhere_mm: 1067
         gap_to_D_BALCONY_swing_box_mm: 100
+      route_after_sofa_shift:
+        status: "CONNECTED CONCEPT CANDIDATE / MINIMUM WIDTH REDUCED"
+        working_aisle_width_before_sink_hob_prep_mm: 1067
+        working_aisle_width_before_southern_fridge_mm: 940
+        minimum_clear_width_to_balcony_approach_mm: 900
+        overlap_sofa_with_original_shared_aisle_m2: 0.07239
+        gap_to_D_BALCONY_swing_box_mm: 100
+        guest_mattress_rule: "WALK-OVER ACCEPTED; NO CLEAR CORRIDOR THROUGH MAT REQUIRED"
       screen_candidate:
         wall: "NORTH PARTITION / P-HALL-STUDIO WALL, Y=1710"
         bounds_owner_mm: {x: [1250, 2850], y: [1710, 1710]}
