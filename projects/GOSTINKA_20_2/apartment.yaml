@@ -555,7 +555,7 @@ planning_reservations:
         fit_status: "PLAN FIT YES; VERTICAL FIT CONDITIONAL; FRAME MEMBER DROP AND ROLL-IN NOT VERIFIED"
         operator_zone_when_chair_is_tucked: "FLOOR AREA OUTSIDE TABLETOP IS RELEASED"
         desk_route_overlap_when_chair_is_tucked_m2: 0.3885
-        route_status_when_chair_is_tucked: "STILL BLOCKED BY FIXED TABLETOP XY FOOTPRINT"
+        route_status_when_chair_is_tucked: "LEGACY RECTANGULAR TRANSFER_BAND OVERLAPS TABLE; BENT_ROUTE_CANDIDATE IS OPEN WHEN DESK IS IDLE AND GUEST MATTRESS IS STORED"
         note: "Стандартная спинка Steelcase Karman по руководству2026 имеет полную высоту994…1111 мм; low option954…1054 мм, high-back1187…1305 мм. При верхе монтажной плоскости1245 мм запас до standard-back min994 равен251 мм до нижней грани рамы; для30-мм резерва допустимое падение поперечины/лотка —221 мм. Реальная нижняя грань рамы не размерена. При рабочей высоте1030 мм запас без рамы всего14 мм для standard-back, поэтому задвигание рассматривается только в отдельном верхнем положении."
       monitor_arm_sweep:
         monitor_panel_x_owner_mm: [1733.65, 2343.65]
@@ -631,7 +631,7 @@ planning_reservations:
         table_legs_and_crossbars: "NOT MODELED"
         movement_path: "ROLL UNDER TABLE / EXACT FRAME CLEARANCES NOT VERIFIED"
         status: "PLAN FIT ONLY / PHYSICAL CLEARANCE NOT VERIFIED"
-        route_after_chair_stow: "STILL BLOCKED BY TABLETOP / 0.3885 M2 OVERLAP"
+        route_after_chair_stow: "BENT_ROUTE_CANDIDATE AVAILABLE WHEN DESK IS IDLE AND GUEST MATTRESS IS STORED; LEGACY RECTANGULAR BAND STILL OVERLAPS TABLE"
         note: "Кресло не нужно уводить в парковочную зону HALL: проверяется его задвигание под стол. Прямоугольник645×680 мм центрируется внутри столешницы1200×800 с полями277,5 и60 мм. Для стандартной спинки Karman прямой guide 2026 даёт высоту994…1111 мм; для low option954…1054, для high-back1187…1305. Совместимость с поперечиной и лотком не подтверждена."
     note: "Рабочее место — обычный подъёмный стол с цельной столешницей1200×800 мм и вертикальной регулировкой600…1030 мм. Складные секции и конверт1100×300 мм исключены. В нерабочем режиме стол поднимается, кресло задвигается под стол при достаточном просвете под рамой. Плановое пересечение столешницы с маршрутом к балкону0,3885 м² при этом сохраняется; проход не объявляется свободным. CON-G20-001 остаётся открытым."
   kitchen:
@@ -781,10 +781,10 @@ planning_reservations:
       operator_zone_transfer_band_overlap_m2: 0.1725
       operator_zone_interbed_corridor_overlap_m2: 0.342
       active_operator_zone_route_overlap_m2: 0.5145
-      route_status_when_user_works: "BLOCKED BY TABLETOP AND OPERATOR ZONE"
-      route_status_when_chair_tucked_under_raised_table: "BLOCKED BY TABLETOP / 0.3885 M2 OVERLAP REMAINS"
+      route_status_when_user_works: "NO BENT ROUTE; OPERATOR ZONE IS OCCUPIED"
+      route_status_when_chair_tucked_under_raised_table: "BENT ROUTE CANDIDATE AVAILABLE IF DESK IDLE AND GUEST MATTRESS STORED; LEGACY BAND OVERLAP REMAINS"
       route_status_if_table_is_relocated: "NOT TESTED / NO RELOCATION MECHANISM IN CURRENT CONCEPT"
-      note: "Подъём стола и задвигание кресла под него не освобождают плановый прямоугольник столешницы. Пересечение выделенной переходной полосы0,3885 м² остаётся; внешняя операторская зона освобождается, но непрерывный проход к балкону не подтверждён."
+      note: "Подъём стола не меняет его XY. Пересечение0,3885 м² относится к первоначальной широкой прямоугольной TRANSFER_BAND. Отдельный bent_route_candidate обходит стол в нерабочем режиме через свободную операторскую зону; при активной работе этот участок занят, а гостевой матрас блокирует поворот."
     connectivity:
       day_sports_mode: "BENT 600-MM ROUTE CANDIDATE CONNECTED WHEN DESK IS IDLE AND CHAIR IS TUCKED"
       owner_sleep_mode: "BENT 600-MM ROUTE CANDIDATE CONNECTED WHEN DESK IS IDLE AND GUEST MATTRESS IS STORED"
