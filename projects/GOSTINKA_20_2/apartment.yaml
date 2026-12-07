@@ -837,30 +837,55 @@ planning_reservations:
       walking_over_mattress: "OWNER ACCEPTED; PASSAGE MAY CROSS MATTRESS"
       operating_restriction: "DURING GUEST NIGHT, THE MAT COVERS PART OF THE KITCHEN AISLE; WALK-OVER IS ACCEPTED, BUT COOKING/STANDING ON AN INFLATABLE MAT IS NOT ASSUMED"
     balcony_route:
-      status: "GEOMETRIC ROUTE CANDIDATE / NOT OWNER APPROVED"
-      route_bounds_owner_mm: {x: [2273, 3340], y: [1710, 4940]}
-      clear_width_mm: 1067
-      path: "ALONG THE CLEAR KITCHEN WORK AISLE TO THE BALCONY DOOR APPROACH"
-      guest_night: "ROUTE PASSES OVER DEPLOYED MAT WHERE THE MAT COVERS THE AISLE; OWNER ACCEPTS WALK-OVER"
+      status: "GEOMETRIC ROUTE CANDIDATE / SHARED KITCHEN AISLE / NOT OWNER APPROVED"
+      segments_owner_mm:
+        ENTRY_TRANSFER:
+          x: [1250, 2273]
+          y: [1710, 2585]
+          clear_width_mm: 1023
+          note: "Open floor north of the desk/operator zone; starts immediately to the right of D_ROOM opening."
+        KITCHEN_AISLE_SHARED:
+          x: [2273, 3340]
+          y: [1710, 4110]
+          clear_width_mm: 1067
+          note: "Same clear strip serves kitchen work aisle and passage to the balcony; do not assume simultaneous cooking and through-traffic."
+        BALCONY_APPROACH:
+          x: [2273, 3300]
+          y: [4110, 4940]
+          clear_width_mm: 1027
+          note: "Approaches the 800-mm D_BALCONY opening from the west; the leaf must complete its opening movement before passage."
+      guest_night: "ROUTE MAY CROSS DEPLOYED MAT; OWNER ACCEPTS WALK-OVER. MAT ALSO COVERS PART OF THE KITCHEN AISLE, SO COOKING/STANDING ON THE INFLATABLE MAT IS NOT ASSUMED."
       D_BALCONY_swing_box_owner_mm: {x: [2500, 3300], y: [4140, 4940]}
+      D_BALCONY_open_leaf_owner_mm: {x: [3300, 4100], y: [4140, 4940]}
       sofa_clear_of_D_BALCONY_swing_box: true
       D_ROOM: "FULLY OPEN BEFORE PASSAGE"
+      workstation: "DESK/OPERATOR RESERVATIONS ARE LEFT OF THE ROUTE; NO ROUTE INTERSECTION IN THE DAILY MODE"
     derived_clearances:
       kitchen_aisle_width_mm: 1067
       operator_zone_to_kitchen_aisle_gap_mm: 173
-      desk_to_sofa_longitudinal_gap_mm: 100
-      operator_zone_to_sofa_longitudinal_gap_mm: 75
+      desk_to_sofa_longitudinal_gap_mm: 130
+      operator_zone_to_sofa_longitudinal_gap_mm: 105
       sofa_to_D_BALCONY_swing_box_x_gap_mm: 500
-      mattress_to_sofa_longitudinal_gap_mm: 200
+      mattress_to_sofa_longitudinal_gap_mm: 230
+      mattress_to_D_ROOM_swing_box_x_gap_mm: 50
+      mattress_to_kitchen_aisle_overlap_m2: 1.6432
+      mattress_to_operator_clearance_overlap_m2: 0.58
+      entry_transfer_width_mm: 1023
+      balcony_door_opening_width_mm: 800
       mattress_to_D_ROOM_swing_box_x_gap_mm: 50
     sports:
-      status: "NOT YET RESERVED / EQUIPMENT NOT SELECTED"
-      note: "The former 1600x1630-mm sports reservation is not preserved as a dedicated clear rectangle in K2. The 1067x2400-mm kitchen aisle is shared floor and cannot be treated as a dedicated exercise zone while the kitchen is in use. Need a separate coarse sport-mode check."
+      status: "NOT YET RESERVED / SHARED-USE FLOOR CANDIDATE ONLY / EQUIPMENT NOT SELECTED"
+      shared_floor_candidate:
+        bounds_owner_mm: {x: [2273, 3340], y: [1710, 4110]}
+        size_mm: [1067, 2400]
+        area_m2: 2.5608
+        availability: "ONLY WHEN KITCHEN IS NOT IN USE AND AISLE IS KEPT CLEAR"
+      note: "K2 does not preserve the previous 1600x1630-mm dedicated sports rectangle. Its 1067x2400-mm kitchen aisle is a possible shared clear-floor strip when the kitchen is idle, but exercise equipment and safe operating clearances are not verified. Guest mattress covers1.6432 m² of this strip, so sport is disabled in guest-night mode."
     projection:
       status: "NOT COORDINATED / SCREEN WALL AND THROW NOT SELECTED"
       note: "The sofa is rotated to the south-west and faces toward the room; do not assume the previous west-wall screen position remains valid. Re-check the screen wall and viewing distance at concept level."
-    overall_result: "KITCHEN WORK AISLE IS AVAILABLE IN DAILY MODE; MAIN FURNITURE ENVELOPES DO NOT OVERLAP. GUEST MATTRESS SHARES THE KITCHEN AISLE TEMPORARILY; SERVICE PROXIMITY, SPORTS RESERVATION AND PROJECTION REMAIN OPEN."
-    note: "K2 is a functional-access alternative to K1, not a selected layout. It moves the kitchen to the east wall, which may conflict with the requirement to stay near existing wet services; actual risers and drains are unknown. During guest night the mat covers part of the aisle, but the owner accepts walking over it. No cooking or exercise while standing on the inflatable mat is assumed. The sports zone and AV arrangement must be checked before approval."
+    overall_result: "KITCHEN WORK AISLE 1067 MM IS AVAILABLE IN DAILY MODE; MAIN FURNITURE ENVELOPES DO NOT OVERLAP. GUEST MATTRESS SHARES PART OF THE AISLE TEMPORARILY; COOKING DURING GUEST NIGHT IS NOT ASSUMED. EAST-WALL SERVICE PROXIMITY, SPORTS RESERVATION AND PROJECTION REMAIN OPEN."
+    note: "K2 is a functional-access alternative to K1, not a selected layout. It moves the kitchen to the east wall, which may be farther from the bathroom and actual wet services; risers and drains are unknown. In daily mode the 1067-mm kitchen aisle is unobstructed. During guest night the mat covers1.6432 m² of the aisle; the owner accepts walking over it, but no cooking while standing on the inflatable mat is assumed. K2 does not reserve a dedicated sports rectangle, and the AV arrangement remains open."
   sport:
     status: "CLEAR_FLOOR_RESERVATION / EQUIPMENT NOT SELECTED"
     clear_floor_bounds_owner_mm:
