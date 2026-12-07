@@ -793,29 +793,39 @@ planning_reservations:
     kitchen_modules:
       wall: "EAST STUDIO WALL"
       total_run_length_mm: 2400
-      module_widths_mm: [600, 600, 600, 600]
+      module_widths_mm: [600, 400, 800, 600]
       cabinet_depth_reference_mm: 555
       overall_depth_reservation_mm: 600
       bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
       sequence_along_y:
-        refrigerator_column: {y: [1710, 2310], width_mm: 600}
-        sink_base: {y: [2310, 2910], width_mm: 600}
-        two_zone_hob_base: {y: [2910, 3510], width_mm: 600}
-        prep_base: {y: [3510, 4110], width_mm: 600}
-      service_priority_order_test:
-        status: "ALTERNATE MODULE ORDER / SAME K2 FOOTPRINT / NOT OWNER APPROVED"
-        proposed_sequence_along_y:
-          sink_base: {y: [1710, 2310], width_mm: 600}
-          refrigerator_column: {y: [2310, 2910], width_mm: 600}
-          two_zone_hob_base: {y: [2910, 3510], width_mm: 600}
-          prep_base: {y: [3510, 4110], width_mm: 600}
-        sink_bounds_owner_mm: {x: [3340, 3940], y: [1710, 2310]}
-        nearest_unverified_service_candidate: "SHAFT-CANDIDATE-B"
-        relation_to_candidate_B: "SINK MODULE IS DIRECTLY BELOW THE CANDIDATE SHAFT ZONE ACROSS THE BATHROOM/STUDIO PARTITION; HORIZONTAL X-RANGES OVERLAP"
-        edge_gap_to_candidate_B_mm: 140
-        edge_gap_to_candidate_A_mm: 1310
-        interpretation: "PLAN PROXIMITY ONLY; BOTH SHAFT POSITIONS ARE UNVERIFIED ASSUMPTIONS AND NO PIPE, DRAIN OR VENT ROUTE IS PROVEN"
-        layout_effect: "NO CHANGE TO KITCHEN ROW, 1067-MM WORK AISLE, DESK, SOFA OR GUEST-MATTRESS ENVELOPE"
+        sink_base: {y: [1710, 2310], width_mm: 600}
+        two_zone_hob_base: {y: [2310, 2710], width_mm: 400}
+        preparation_base: {y: [2710, 3510], width_mm: 800}
+        refrigerator_column: {y: [3510, 4110], width_mm: 600}
+      module_width_logic: "600 sink + 400 two-zone domino hob + 800 preparation/appliance worktop + 600 full-size refrigerator = 2400 mm total. Widths are standard modular increments; no brand selected."
+      nearest_unverified_service_candidate: "SHAFT-CANDIDATE-B"
+      sink_relation_to_candidate_B: "SINK MODULE IS DIRECTLY BELOW THE CONDITIONAL SHAFT ZONE ACROSS THE BATHROOM/STUDIO PARTITION; PLAN PROXIMITY ONLY."
+      appliance_countertop_test:
+        status: "STANDARD APPLIANCE ENVELOPES FIT ON 800-MM PREP TOP / MICROWAVE USES SEPARATE UPPER SHELF OR NICHE"
+        preparation_top_bounds_owner_mm: {x: [3340, 3940], y: [2710, 3510]}
+        top_reference_size_mm: [800, 555]
+        electric_kettle_reference_mm: [212, 150, 248]
+        fully_automatic_coffee_machine_reference_mm: [230, 430, 340]
+        combined_kettle_and_coffee_width_mm: 442
+        combined_max_depth_mm: 430
+        remaining_width_next_to_both_appliances_mm: 358
+        chopping_board_reference_mm: [300, 400]
+        appliances_plus_board_combined_width_mm: 742
+        side_by_side_fit: "KETTLE + COFFEE MACHINE + 300x400 PREP BOARD FIT WITHIN 800x555 TOP ENVELOPE; FINAL CORD, STEAM AND USER CLEARANCES DEFERRED"
+        microwave_reference_mm: [442, 345, 260]
+        microwave_location: "SEPARATE UPPER SHELF / OPEN NICHE RESERVATION ABOUT 600x400 MM; NOT ON THE 800-MM COUNTERTOP AT THE SAME TIME AS THE OTHER TWO APPLIANCES"
+        microwave_fit: "APPLIANCE FOOTPRINT FITS 600x400 MM REFERENCE NICHE; MANUFACTURER VENTILATION AND ACCESS GAPS MUST BE CHECKED AT FINAL SELECTION"
+        two_zone_induction_hob_reference_mm: [306, 527, 51]
+        hob_cabinet_width_mm: 400
+        hob_cutout_reference_mm: [270, 490, 500]
+        hob_fit: "306-MM-WIDE 2-ZONE DOMINO HOB IS COMPATIBLE WITH 400-MM MODULE AS A DIMENSIONAL ENVELOPE; EXACT CUTOUT AND SUPPORT ARE FINAL-SELECTION WORK"
+        calculation_note: "Kettle footprint212x150 and coffee machine230x430 occupy about442mm combined width; a300mm prep board beside them uses742mm of the800mm prep top. The microwave is reserved separately in an upper/open niche, not counted as sharing the same counter footprint."
+      service_note: "Actual risers, drain and ventilation remain unknown. Sink adjacency to SHAFT-CANDIDATE-B is only a plan relation, not an approved service route."
       working_aisle:
         bounds_owner_mm: {x: [2273, 3340], y: [1710, 4110]}
         clear_width_mm: 1067
@@ -911,13 +921,34 @@ planning_reservations:
         status: "ALTERNATE ORDER TO KEEP SINK/HOB/PREP ACCESS IN THE FULL-WIDTH AISLE / NOT OWNER APPROVED"
         sequence_along_y:
           sink_base: {y: [1710, 2310], width_mm: 600}
-          two_zone_hob_base: {y: [2310, 2910], width_mm: 600}
-          preparation_base: {y: [2910, 3510], width_mm: 600}
+          two_zone_hob_base: {y: [2310, 2710], width_mm: 400}
+          preparation_base: {y: [2710, 3510], width_mm: 800}
           refrigerator_column: {y: [3510, 4110], width_mm: 600}
         rationale: "The sofa shift narrows the aisle only beside the southernmost module; place the refrigerator there and keep sink, hob and preparation modules in the full 1067-mm section."
         aisle_width_before_refrigerator_mm: 1067
         aisle_width_before_refrigerator_after_sofa_shift_mm: 940
         aisle_width_before_sink_hob_prep_mm: 1067
+      sofa_wide_aisle_option:
+        status: "ALTERNATE SOFA POSITION / BETTER KITCHEN-PASSAGE WIDTH / SLIGHTLY MORE OFF-CENTRE SCREEN VIEW"
+        opened_sleeping_surface_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+        folded_body_bounds_owner_mm: {x: [250, 2250], y: [3540, 4540]}
+        seated_eye_reference_owner_mm: {x: 1250, y: 4240}
+        fit: "NO OVERLAP WITH DESK, OPERATOR RESERVATION, KITCHEN CABINETS OR D-BALCONY SWING BOX"
+        kitchen_aisle_overlap_m2: 0.0
+        kitchen_aisle_width_mm: 1067
+        gap_to_D_BALCONY_swing_box_mm: 250
+        screen_plane_view_distance_mm: 2530
+        direct_eye_to_screen_center_distance_mm: 2653
+        horizontal_view_angle_deg: 33.5
+        horizontal_off_axis_angle_deg: 17.5
+        note: "Moves the sofa about150mm farther west than the AV-centred option. It restores the full1067mm kitchen aisle along the entire row; the same1600x900mm north-wall screen remains possible, with a modest increase in horizontal off-axis angle."
+      route_after_wide_aisle_sofa:
+        status: "CONNECTED CONCEPT CANDIDATE / FULL KITCHEN AISLE MAINTAINED"
+        working_aisle_width_mm: 1067
+        minimum_clear_width_to_balcony_approach_mm: 900
+        overlap_sofa_with_original_shared_aisle_m2: 0.0
+        gap_to_D_BALCONY_swing_box_mm: 250
+        guest_mattress_rule: "WALK-OVER ACCEPTED; NO CLEAR CORRIDOR THROUGH MAT REQUIRED"
       sofa_shifted_for_north_screen:
         opened_sleeping_surface_bounds_owner_mm: {x: [400, 2400], y: [3540, 4940]}
         folded_body_bounds_owner_mm: {x: [400, 2400], y: [3540, 4540]}
@@ -960,6 +991,7 @@ planning_reservations:
         shared_strip_bounds_owner_mm: {x: [2273, 3340], y: [1710, 4110]}
         nominal_size_mm: [1067, 2400]
         sofa_shifted_effective_area_m2: 2.48841
+        wide_aisle_sofa_effective_area_m2: 2.5608
         exercise_mat_reference_mm: [600, 1800]
         mat_fit: "FITS AS A FLOOR-MAT ENVELOPE WHEN KITCHEN AND THROUGH-ROUTE ARE IDLE"
         dumbbell_use: "GENERAL FLOOR SPACE AVAILABLE IN NON-KITCHEN MODE; STORAGE AND DYNAMIC CLEARANCE NOT TESTED"
@@ -977,7 +1009,7 @@ planning_reservations:
           relation_to_screen: "SAME NORTH WALL AS RETRACTABLE SCREEN; ALTERNATE MODES ONLY. SCREEN MUST BE RETRACTED FOR PULL-UP USE."
           floor_clearance_mode: "USE WHEN DESK IS IDLE; CLEAR FLOOR BELOW THE BAR IS APPROXIMATELY X=1800…2700, Y=1710…2585."
           structural_status: "WALL SUBSTRATE AND SAFE ANCHORAGE UNKNOWN; NOT A MOUNTING APPROVAL"
-      overall_result: "K2 AV SCREEN CANDIDATE FOUND; MAT/DUMBBELL FLOOR USE POSSIBLE IN SHARED MODE; FULL TREADMILL SAFETY ZONE AND FINAL PULL-UP BAR PLACEMENT NOT VERIFIED. SOFA SHIFT REDUCES AISLE TO940mm IN FRONT OF SOUTHERN FRIDGE MODULE."
+      overall_result: "K2 AV SCREEN CANDIDATE FOUND. AV-CENTRED SOFA OPTION GIVES ABOUT14.4-DEG OFF-AXIS BUT REDUCES SOUTHERN AISLE TO940mm; WIDE-AISLE SOFA OPTION KEEPS1067mm THROUGHOUT WITH ABOUT17.5-DEG OFF-AXIS. KETTLE/COFFEE/PREP FIT ON800-MM TOP; MICROWAVE RESERVED IN UPPER NICHE. MAT/DUMBBELL FLOOR USE POSSIBLE IN SHARED MODE; FULL TREADMILL SAFETY ZONE AND FINAL PULL-UP BAR PLACEMENT NOT VERIFIED."
       sources:
         walkingband_dimensions: "https://www.decathlon.de/p/walkingband-zusammenklappbar-mit-decathlon-garantie-ts100/339783/c382m8756473"
         treadmill_safety_manual: "https://manuals.hammer.de/5163.pdf#page=3"
