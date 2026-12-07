@@ -51,6 +51,13 @@
 - Встроенная СВЧ оставлена как отклонённая альтернатива: размерный компаратор Bosch BFL520MB0 требует шкаф/нишу глубиной не менее550 мм. При глубине верхних шкафов370 мм выступ составил бы180 мм и локальный проход сократился бы с1067 до887 мм. Это не выбранный вариант.
 - Платформа СВЧ остаётся кандидатом: материал стены, крепления, анкеры, допустимая нагрузка, розетка и кабельная трасса не рассчитаны. Доступность полки и верхних шкафов для пользователя ростом160 см не проверена.
 
+Источники размерных примеров:
+- IKEA METOD60×37 upper cabinet: https://www.ikea.com/de/de/p/metod-wandschrank-weiss-30205528/
+- Bosch DHI945F hood installation dimensions (600mm cabinet width,293…350mm depth, minimum435mm cabinet height): https://media3.bosch-home.com/Documents/5750204895_A.pdf#page=12
+- Bosch DKE625B/925B manual, model-specific hood clearances: https://media3.bosch-home.com/Documents/9000281559_A.pdf#page=2
+- Bosch FFL020MS2 freestanding microwave manual, prohibition on built-in installation and page6 clearance diagram: https://media3.bosch-home.com/Documents/9001625721_C.pdf
+- Bosch BFL520MB0 built-in microwave technical sheet: https://media3.bosch-home.com/Documents/specsheet/de-DE/BFL520MB0.pdf#page=3
+
 Вертикальная линия взгляда на экран также не проверена: высота глаз сидящего, положение монитора поY и оптическая ось проектора не заданы.
 
 ## Визуальные упрощения и допущения
