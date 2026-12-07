@@ -1402,6 +1402,27 @@ planning_reservations:
         - "A full-size refrigerator is not included or located in this candidate."
         - "In guest mode the deployed mattress overlaps part of the working aisle; cooking is disabled."
       status: "PARTIAL KITCHEN CORE ONLY / NOT A FUNCTIONAL KITCHEN PASS"
+    balcony_route:
+      status: "PRELIMINARY 600-MM CONNECTED ROUTE IN FOUR MODES / GRID TEST / DOOR LEAF DYNAMICS UNVERIFIED"
+      method: "25-MM PLAN GRID; ROUTE CENTERLINE KEPT APPROXIMATELY 300 MM FROM FIXED OBSTACLE RECTANGLES AND ROOM BOUNDARIES; KITCHEN AISLE TREATED AS PASSABLE ONLY WHEN COOKING IS PAUSED; GUEST MATTRESS IS WALKABLE BY OWNER APPROVAL"
+      nominal_clear_width_mm: 600
+      doors: "D-ROOM AND D-BALCONY MUST BE FULLY OPEN BEFORE PASSAGE"
+      route_waypoints_owner_mm:
+        day_idle: [[662.5, 2072.5], [662.5, 2472.5], [2812.5, 4622.5]]
+        active_work: [[662.5, 2072.5], [662.5, 2372.5], [1937.5, 3647.5], [1962.5, 3772.5], [2812.5, 4622.5]]
+        owner_sleep: [[662.5, 2072.5], [662.5, 2697.5], [2362.5, 4397.5], [2487.5, 4422.5], [2812.5, 4622.5]]
+        guest_night: [[662.5, 2072.5], [662.5, 2697.5], [2362.5, 4397.5], [2487.5, 4422.5], [2812.5, 4622.5]]
+      mode_conditions:
+        day_idle: "FOLDED SOFA; CHAIR STOWED; MAT STORED; KITCHEN AISLE MAY BE USED FOR TRANSIT WHEN NOT COOKING"
+        active_work: "FOLDED SOFA; OPERATOR ZONE OCCUPIED; ROUTE PASSES EAST OF OPERATOR ZONE; COOKING PAUSED DURING TRANSIT"
+        owner_sleep: "OPEN SOFA; MAT STORED; ROUTE PASSES WEST OF OPEN SLEEPING ENVELOPE"
+        guest_night: "OPEN SOFA; MAT DEPLOYED AND CROSSED ON FOOT BY OWNER APPROVAL; WORK AND COOKING OFF"
+      result: "CONNECTED IN ALL FOUR STATIC MODE TESTS AT APPROXIMATELY 600-MM ROUTE ENVELOPE"
+      limitations:
+        - "Grid test does not model body sway, furniture protrusions, floor-level obstacles, door handles or actual leaf kinematics."
+        - "Open sofa sleeping envelope touches the conservative D-BALCONY swing-box boundary at Y=4140; no geometric reserve remains at that boundary."
+        - "The route uses the shared kitchen aisle; cooking and through-traffic must not be simultaneous."
+        - "In guest-night mode the route explicitly crosses the deployed mattress; no independent clear-floor corridor is provided."
     projection:
       status: "WEST-WALL SCREEN ALTERNATIVE / GEOMETRY ONLY / NOT SELECTED"
       screen_wall_owner_x_mm: 0
