@@ -271,6 +271,13 @@ projection:
 planning_reservations:
   status: "CONCEPT_SCENARIO / NOT OWNER APPROVED"
   coordinate_system: "Система координат владельца: X вправо, Y вниз; все размеры в мм."
+  fit_precision_policy:
+    decision_ref: "DEC-G20-STANDARD-001"
+    status: "OWNER APPROVED / STANDARD-ENVELOPE CONCEPT PLANNING"
+    principle: "Use ordinary serial-market dimensions and rounded representative envelopes; verify overall spatial fit, not millimetre-level coordination."
+    applies_to: "Desks, office chairs, kitchen units, dining tables, sofas, and other furniture/equipment."
+    defer_until_final_selection: "Exact brackets, crossbars, cable trays, mechanisms, fasteners, model-specific gaps, and local dimensional adjustments."
+    failure_rule: "If an item does not appear to fit even with a typical envelope, flag the layout conflict; do not claim fit."
   working_place:
     status: "DEVELOPMENT TEST / NOT OWNER APPROVED"
     desk_top_size_mm: [1200, 800]
@@ -488,7 +495,7 @@ planning_reservations:
         maximum_frame_drop_low_option_mm: 261
         maximum_frame_drop_high_back_mm: 28
         underframe_geometry_review:
-          status: "PARTIALLY CHECKED / LOWER FRAME PROJECTION NOT DIMENSIONED"
+          status: "DEFERRED AT CONCEPT STAGE / LOWER FRAME PROJECTION NOT DIMENSIONED"
           manual_version: "Desktopia Pro X V8.4 / 07-2026"
           documented_frame_components:
             - "Two central rails (Zentralschienen, part 4) slide into the side frame sections."
@@ -518,7 +525,7 @@ planning_reservations:
             assembly_manual_v84: "https://s3.eu-central-1.amazonaws.com/info.ergotopia/anleitungen/Montageanleitung-Desktopia-Pro-X-DE.pdf"
             dimension_sheet: "https://info.ergotopia.de/anleitungen/Datenblatt-Desktopia-Pro-X.pdf"
         actual_frame_member_drop_mm: null
-        status: "CONDITIONAL VERTICAL BUDGET ONLY / FRAME BEAM AND CABLE TRAY DROP NOT PUBLISHED"
+        status: "DEFERRED AT CONCEPT STAGE / STANDARD CHAIR AND DESK ENVELOPES TO BE USED"
         note: "Ergotopia manual specifies the frame without tabletop at598–1245 mm; with a22 mm custom top the approximate top surface is1267 mm and the underside/mounting plane1245 mm. At this underside height the Steelcase standard-back chair at994 mm leaves251 mm raw space, low option at954 mm leaves291 mm, high-back at1187 mm leaves58 mm. With30 mm reserve the frame/crossbar/cable tray may project down no more than221/261/28 mm respectively. Actual lower-face geometry is not dimensioned."
       full_chair_height_mm: [994, 1111]
       underframe_clear_height_mm: null
