@@ -2394,6 +2394,29 @@ planning_reservations:
               clean_usage_modes:
                 laptop_only: "OPEN LAPTOP AS THE ONLY DISPLAY; EXTERNAL KEYBOARD AND MOUSE; 27-INCH MONITOR REMOVED"
                 external_monitor_primary: "27-INCH MONITOR AS PRIMARY DISPLAY; LAPTOP CLOSED OR STORED; VERTICAL DOCK SIZE NOT VERIFIED"
+              single_screen_mode_geometry:
+                user_eye_proxy_owner_xy_mm: [1850, 3850]
+                laptop_only:
+                  laptop_base_bounds_owner_mm: {x: [1671.35, 2028.65], y: [4200, 4450.6]}
+                  screen_hinge_plane_owner_y_mm: 4450.6
+                  estimated_eye_to_screen_plane_mm: 600.6
+                  keyboard_bounds_owner_mm: {x: [1634.9, 2065.1], y: [4000, 4131.63]}
+                  mouse_bounds_owner_mm: {x: [2085.1, 2169.4], y: [4003.4, 4128.3]}
+                  result: "ALL THREE PLAN FOOTPRINTS FIT; SCREEN HEIGHT/RISER AND PERSONALISED POSTURE NOT VERIFIED"
+                external_monitor_primary:
+                  monitor_panel_x_bounds_mm: [1545, 2155]
+                  monitor_plane_owner_y_mm: 4700
+                  monitor_center_owner_x_mm: 1850
+                  estimated_eye_to_panel_mm: 850
+                  off_axis_angle_deg: 0
+                  monitor_side_margins_mm: [95, 95]
+                  closed_laptop_bounds_owner_mm: {x: [1450, 1807.3], y: [4200, 4450.6]}
+                  closed_laptop_to_panel_plane_gap_y_mm: 249.4
+                  closed_laptop_to_VESA_clamp_gap_y_mm: 159.4
+                  keyboard_bounds_owner_mm: {x: [1634.9, 2065.1], y: [4000, 4131.63]}
+                  mouse_bounds_owner_mm: {x: [2085.1, 2169.4], y: [4003.4, 4128.3]}
+                  result: "CLOSED LAPTOP CAN STAY IN REAR-LEFT TABLE ZONE IN PLAN; VESA ARM SWEEP, MONITOR HEIGHT AND VERTICAL OCCLUSION NOT VERIFIED"
+                shared_daylight_issue: "MONITOR FACES NORTH AND REMAINS PARALLEL TO THE SOUTH GLAZING; WINDOW GLARE/SHADING STILL UNCHECKED"
           workstation_service_route:
             status: "CONCEPTUAL CEILING/PERIMETER CORRIDOR ONLY / NOT AN INSTALLATION ROUTE"
             low_voltage_source_owner_xyz_mm: [0, 1430, 850]
@@ -2463,9 +2486,32 @@ planning_reservations:
                 chair_depth_excess_over_opening_mm: 175
                 rotated_chair_depth_mm: 645
                 rotated_chair_depth_excess_over_opening_mm: 140
-                result: "NEITHER 645x680 NOR ROTATED 680x645 CHAIR RECTANGLE FITS FULLY INSIDE INNER U-OPENING; PARTIAL ENTRY/ROLL-OVER NOT VERIFIED"
-              result: "COMPACT SINGLE-COLUMN TYPE CAN ACCEPT UP TO800x800, BUT BASE/CHAIR INTERACTION AND LATERAL STABILITY ARE OPEN"
-            overall_result: "NO FRAME + CHAIR-STOW PASS FOR EITHER DESK OPTION"
+                result: "NEITHER 645x680 NOR ROTATED 680x645 CHAIR RECTANGLE FITS FULLY INSIDE INNER U-OPENING; THIS TEST ALONE DOES NOT PROVE THAT PARTIAL ENTRY THROUGH THE OPEN SIDE IS IMPOSSIBLE"
+                conditional_open_north_entry:
+                  status: "CONDITIONAL 2D PLAN INSERTION / U-MOUTH ORIENTATION NOT SHOWN IN DIMENSIONED PLAN"
+                  tabletop_bounds_owner_mm: {x: [1450, 2250], y: [3910, 4710]}
+                  assumed_centered_foot_outer_bounds_owner_mm: {x: [1450, 2250], y: [4010, 4610]}
+                  assumed_inner_opening_bounds_owner_mm: {x: [1475, 2225], y: [4010, 4515]}
+                  assumed_closed_crossbar_bounds_owner_mm: {x: [1450, 2250], y: [4515, 4610]}
+                  assumed_entry_side: "NORTH / OPERATOR APPROACH"
+                  chair_unrotated_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3835, 4515]}
+                  chair_side_margin_in_opening_mm: 52.5
+                  chair_protrusion_beyond_table_front_mm: 75
+                  chair_operator_reservation_overlap_m2: 0.048375
+                  chair_to_guest_mattress_clearance_mm: 125
+                  chair_to_open_sofa_clearance_mm: 127.5
+                  chair_to_D_BALCONY_swing_box_clearance_mm: 327.5
+                  chair_to_700mm_route_clearance_mm: 377.5
+                  rotated_chair_bounds_owner_mm: {x: [1510, 2190], y: [3870, 4515]}
+                  rotated_chair_side_margin_in_opening_mm: 35
+                  rotated_chair_protrusion_beyond_table_front_mm: 40
+                  rotated_chair_operator_reservation_overlap_m2: 0.0272
+                  result: "IF THE U-MOUTH FACES NORTH, THE CHAIR CAN PARTIALLY ENTER THE OPENING IN PLAN; IT PROTRUDES75 MM BEYOND THE TOP FRONT EDGE. ROTATED ENTRY REDUCES PROTRUSION TO40 MM BUT SIDE MARGINS FALL TO35 MM."
+                  limitations:
+                    - "THE SELLER DESCRIBES CHAIR STORAGE BUT DOES NOT PUBLISH A TOP VIEW THAT FIXES THE U-MOUTH ORIENTATION RELATIVE TO THE OPERATOR."
+                    - "BASE/POST, WHEELS, ARMRESTS, CROSSBAR DETAILS AND VERTICAL CLEARANCE ARE NOT DIMENSIONED; NO PHYSICAL PASS."
+                result: "COMPACT SINGLE-COLUMN TYPE CAN ACCEPT UP TO800x800; CONDITIONAL U-MOUTH CHAIR INSERTION IS POSSIBLE IN PLAN ONLY IF THE OPEN SIDE FACES THE OPERATOR; BASE ORIENTATION, HEIGHT AND LATERAL STABILITY REMAIN OPEN"
+            overall_result: "NO UNCONDITIONAL FRAME + CHAIR-STOW PASS; POPS MAX HAS CONDITIONAL PLAN INSERTION ONLY IF ITS U-MOUTH FACES THE OPERATOR; HEIGHT AND BASE ORIENTATION STILL REQUIRE CONFIRMATION"
           AV:
             status: "NEW EAST-FACING SOFA / RETRACTABLE SCREEN CONCEPT / NOT OWNER APPROVED"
             sofa_seated_eye_reference_owner_mm: [1000, 3710]
@@ -2496,6 +2542,46 @@ planning_reservations:
               desk_bounds_owner_mm: {x: [20, 820], y: [2670, 3470]}
               full_K2_kitchen_access_preserved: true
               tradeoff: "REQUIRES ALTERNATE SOFA ORIENTATION AND WEST-WALL DESK; STATIC TEST ALREADY EXISTS IN SECTION22.17, NOT OWNER APPROVED"
+            four_mode_comparison:
+              north_wall_2217:
+                sofa_orientation_mm: [2000, 1400]
+                sofa_bounds_open_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+                desk_bounds_owner_mm: {x: [20, 820], y: [2670, 3470]}
+                screen_bounds_owner_mm: {x: [1250, 2850]}
+                screen_wall_owner_y_mm: 1710
+                sofa_eye_owner_xy_mm: [1250, 4240]
+                viewing_distance_mm: 2653
+                image_angle_deg: 33.5
+                off_axis_deg: 17.5
+                kitchen_aisle_width_mm: 1067
+                sofa_to_D_BALCONY_swing_box_gap_mm: 250
+                modes:
+                  day_idle: "SOFA FOLDED; SCREEN UP; FULL K2 FRONT ACCESS; TRANSIT AND COOKING STILL SHARE THE 1067-MM AISLE"
+                  active_work: "WEST DESK ACTIVE; VIEWING LINE TO NORTH SCREEN CROSSES OPERATOR ZONE; DO NOT RUN CINEMA AND ACTIVE WORK TOGETHER"
+                  owner_sleep: "SOFA OPEN FACING NORTH; SCREEN USABLE; FULL K2 ACCESS AND 1067-MM AISLE REMAIN; ROUTE CONNECTED"
+                  guest_night: "MAT 2000x1600; NO OVERLAP WITH TABLE OR SOFA; MAT OVERLAPS1.6432 M2 OF KITCHEN AISLE AND0.2368 M2 OF OPERATOR RESERVATION; WORK/COOKING OFF; OWNER WALK-OVER ACCEPTED; VERTICAL SCREEN SIGHTLINE NOT CHECKED"
+              east_wall_2222:
+                sofa_orientation_mm: [1400, 2000]
+                sofa_bounds_open_owner_mm: {x: [0, 1400], y: [2710, 4710]}
+                desk_bounds_owner_mm: {x: [1450, 2250], y: [3910, 4710]}
+                screen_plane_owner_x_mm: 3340
+                screen_bounds_owner_mm: {y: [2910, 4510], z: [570, 1470]}
+                sofa_eye_owner_xy_mm: [1000, 3710]
+                viewing_distance_mm: 2340
+                image_angle_deg: 37.7
+                off_axis_deg: 0
+                modes:
+                  day_idle: "SOFA FOLDED; SCREEN UP; FULL K2 ACCESS; TRANSIT AND COOKING STILL SHARE THE KITCHEN AISLE"
+                  active_work: "SOUTH DESK ACTIVE; SCREEN STOWED; K2 ACCESS REMAINS; TRANSIT AND COOKING ARE ALTERNATE USES"
+                  owner_sleep: "SOFA OPEN FACING EAST; SCREEN DOWN; 600 MM PREP FRONT AND600 MM FRIDGE FRONT COVERED; KITCHEN OFF-LIMITS IN CINEMA"
+                  guest_night: "MAT X1450..3050/Y1710..3710; 50 MM TO SOFA AND200 MM TO TABLE; MAT OVERLAPS1.70 M2 OF ROUTE AND0.495 M2 OF OPERATOR RESERVATION; WORK/COOKING OFF; OWNER WALK-OVER ACCEPTED; SCREEN DOWN ALSO BLOCKS PREP/FRIDGE"
+              shifted_north_screen_sensitivity:
+                sofa_bounds_open_owner_mm: {x: [400, 2400], y: [3540, 4940]}
+                off_axis_deg: 14.4
+                kitchen_aisle_width_at_fridge_mm: 940
+                sofa_overlap_with_shared_aisle_m2: 0.07239
+                sofa_to_D_BALCONY_swing_box_gap_mm: 100
+                status: "BETTER SCREEN CENTRING / TIGHTER FRIDGE AISLE AND BALCONY-DOOR BUFFER"
             same_control_sofa_nonblocking_screen_found: false
             simple_kitchen_front_projection_surface:
               continuous_plane: false
