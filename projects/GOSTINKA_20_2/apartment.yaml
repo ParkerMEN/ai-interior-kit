@@ -2193,6 +2193,53 @@ planning_reservations:
               basic_plan_result: "PROJECTION AXIS CROSSES THE OPEN SOFA ENVELOPE IN PLAN; THE CONCEPT IS AN ABOVE-SOFA BEAM, NOT A FLOOR-LEVEL CLEAR CORRIDOR."
               west_wall_result: "THE LENS REFERENCE POINT IS ON THE SAME WEST-WALL Y SEGMENT AS THE SOFA. AVAILABLE MOUNTING SPACE ABOVE THE SOFA AND BEAM HEIGHT ARE NOT VERIFIED."
               status: "BASIC ENVELOPE ONLY / NO OPTICAL OR WALL-CLEARANCE PASS."
+          basic_room_fit_precheck_22_31:
+            status: "BASIC 2D ENVELOPE CHECK / PARTIAL FIT / NOT OWNER APPROVED"
+            checked_control_envelopes:
+              kitchen_K2: [2400, 600]
+              sofa_open_sleeping_surface: [1400, 2000]
+              sofa_folded_body: [1000, 2000]
+              worktop: [800, 800]
+              guest_mattress: [1600, 2000]
+              operator_zone: [850, 800]
+              chair: [645, 680]
+            main_rectangle_overlaps:
+              sofa_to_guest_mattress_m2: 0
+              sofa_to_desk_m2: 0
+              sofa_to_K2_cabinets_m2: 0
+              mattress_to_desk_m2: 0
+              mattress_to_K2_cabinets_m2: 0
+              mattress_to_D_ROOM_swing_box_m2: 0
+              mattress_to_D_BALCONY_swing_box_m2: 0
+              desk_to_K2_cabinets_m2: 0
+              desk_to_D_BALCONY_swing_box_m2: 0
+            close_adjacencies_mm:
+              open_sofa_to_guest_mattress: 50
+              open_sofa_to_desk: 50
+              desk_to_K2_aisle_boundary: 23
+              note: "THE MAIN RECTANGLES DO NOT OVERLAP, BUT THE SOFA/MATTRESS AND SOFA/DESK GAPS ARE TIGHT. THE 23-MM VALUE IS THE GAP FROM THE TABLE EDGE TO THE START OF THE 1067-MM SHARED K2 AISLE; IT DOES NOT REDUCE THE AISLE WIDTH."
+            passage_and_modes:
+              base_K2_working_aisle_mm: 1067
+              connected_balcony_route_mm: 700
+              route_status: "CONNECTED STATIC PLAN ROUTE IN DAY-IDLE, ACTIVE-WORK, OWNER-SLEEP AND GUEST-NIGHT TESTS; THE ROUTE SHARES THE K2 AISLE."
+              day_idle: "MAIN FOOTPRINTS FIT; KITCHEN AISLE IS ALSO THE TRANSIT ROUTE; COOKING AND THROUGH-TRAFFIC ARE ALTERNATE USES."
+              active_work: "CHAIR AND OPERATOR ZONE DO NOT INTERSECT THE 700-MM ROUTE; COOKING AND TRANSIT REMAIN ALTERNATE USES."
+              owner_sleep: "OPEN SOFA DOES NOT OVERLAP K2 CABINETS; ROUTE PASSES TO THE EAST THROUGH THE SHARED K2 AISLE."
+              guest_night: "MATTRESS DOES NOT OVERLAP SOFA, TABLE, KITCHEN CABINETS OR DOOR SWING BOXES; ROUTE MAY CROSS THE MATTRESS BY OWNER APPROVAL; WORK, COOKING AND SPORTS ARE OFF."
+            chair_and_guest_sequence:
+              active_chair_to_deployed_mattress_overlap_m2: 0.3483
+              partial_stow_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3850, 4530]}
+              partial_stow_protrusion_beyond_table_mm: 60
+              final_stow_to_mattress_gap_mm: 140
+              required_sequence: "STOW CHAIR BEFORE DEPLOYING THE GUEST MATTRESS; STORE/DEFLATE THE MATTRESS BEFORE RETURNING THE CHAIR TO WORK POSITION."
+            sports_area:
+              shared_strip_mm: [1067, 2400]
+              area_m2: 2.5608
+              status: "SHARED WITH KITCHEN WORKING AISLE AND TRANSIT ROUTE; NOT A DEDICATED SPORTS AREA OR EQUIPMENT FIT PASS."
+            limitations:
+              - "AXIS-ALIGNED PLAN RECTANGLES ONLY; REAL SOFA MECHANISM, UPHOLSTERY BULGE, CHAIR SHAPE AND DOOR-LEAF DYNAMICS ARE NOT MODELED."
+              - "TIGHT GAPS ARE NOT BUILDING OR INSTALLATION CLEARANCES; FINAL PRODUCT DIMENSIONS MAY CHANGE THE RESULT."
+              - "NO GLOBAL FUNCTIONAL, ERGONOMIC OR PHYSICAL FIT PASS IS CLAIMED."
           common_geometry:
             kitchen_bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
             kitchen_modules_mm: [600, 400, 800, 600]
