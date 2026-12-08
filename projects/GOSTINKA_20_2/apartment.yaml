@@ -2289,7 +2289,7 @@ planning_reservations:
               - "D-ROOM AND D-BALCONY MUST BE FULLY OPEN BEFORE PASSAGE; LEAF THICKNESS, HANDLES AND DYNAMIC SWEEPS ARE NOT MODELED."
               - "THE 5-MM SOUTH THRESHOLD RESERVE IS AN ENDPOINT AT THE OPEN DOORWAY, NOT A STANDING AREA."
           av_alternative_review:
-            status: "NORTH AND EAST WALL SCREENS PLUS CENTRAL CEILING-SCREEN CANDIDATE / NO OWNER APPROVAL"
+            status: "NEW EAST-FACING SOFA / RETRACTABLE SCREEN CONCEPT / NOT OWNER APPROVED"
             sofa_seated_eye_reference_owner_mm: [1000, 3710]
             eye_point_status: "PROVISIONAL / NOT MEASURED"
             screen_plane_owner_x_mm: 3340
@@ -2555,7 +2555,7 @@ planning_reservations:
                   - "CHAIR PARKING, FEET SPAN AND VERTICAL CLEARANCE ARE UNKNOWN."
             overall_result: "NO READY-MADE FRAME + CHAIR-STOW PASS; WINI AND KOSMAZ MISS THE600-MM HEIGHT TARGET; CUSTOM2xLINAK DL16 IS A DESIGN PATH ONLY; POPS MAX U-MOUTH AND HEIGHT DATUM REMAIN UNCONFIRMED"
           AV:
-            status: "NEW EAST-FACING SOFA / RETRACTABLE SCREEN CONCEPT / NOT OWNER APPROVED"
+            status: "NORTH AND EAST WALL SCREENS PLUS CENTRAL CEILING-SCREEN CANDIDATE / NO OWNER APPROVAL"
             sofa_seated_eye_reference_owner_mm: [1000, 3710]
             eye_point_status: "PROVISIONAL / NOT MEASURED"
             screen_plane_owner_x_mm: 3340
