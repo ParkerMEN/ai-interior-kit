@@ -8,6 +8,40 @@ from __future__ import annotations
 import argparse, json, math, hashlib
 from pathlib import Path
 import yaml
+
+class UniqueKeyLoader(yaml.SafeLoader):
+    """Safe YAML loader that rejects duplicate mapping keys."""
+
+
+def _construct_unique_mapping(loader, node, deep=False):
+    mapping = {}
+    for key_node, value_node in node.value:
+        key = loader.construct_object(key_node, deep=deep)
+        try:
+            duplicate = key in mapping
+        except TypeError as exc:
+            raise yaml.constructor.ConstructorError(
+                "while constructing a mapping",
+                node.start_mark,
+                f"unhashable mapping key: {key!r}",
+                key_node.start_mark,
+            ) from exc
+        if duplicate:
+            raise yaml.constructor.ConstructorError(
+                "while constructing a mapping",
+                node.start_mark,
+                f"found duplicate key {key!r}",
+                key_node.start_mark,
+            )
+        mapping[key] = loader.construct_object(value_node, deep=deep)
+    return mapping
+
+
+UniqueKeyLoader.add_constructor(
+    yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG,
+    _construct_unique_mapping,
+)
+
 from shapely.geometry import LineString, Polygon, box
 from shapely.ops import unary_union
 import ezdxf
@@ -368,14 +402,16 @@ def make_check(cfg, pdf_path, dxf_path):
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('config',type=Path);ap.add_argument('--out-dir',type=Path,required=True)
-    a=ap.parse_args();cfg=yaml.safe_load(a.config.read_text(encoding='utf-8'));cfg['_source']=str(a.config)
+    a=ap.parse_args();cfg=yaml.load(a.config.read_text(encoding='utf-8'), Loader=UniqueKeyLoader);cfg['_source']=str(a.config)
     a.out_dir.mkdir(parents=True,exist_ok=True)
     pdf=a.out_dir/'АР-01_E01_CONCEPT.pdf';dxf=a.out_dir/'АР-01_E01_CONCEPT.dxf';preview=a.out_dir/'АР-01_E01_CONCEPT_preview.png'
     build_pdf(cfg,pdf,preview);dxf_info=build_dxf(cfg,dxf)
     qa=make_check(cfg,pdf,dxf);qa['checks']['dxf_audit_result']=dxf_info
     qa['checks']['pdf_written']=pdf.exists() and pdf.stat().st_size>0
-    (a.out_dir/'geometry_check.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2)+'
-',encoding='utf-8')
+    (a.out_dir/'geometry_check.json').write_text(
+        json.dumps(qa, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
     print(json.dumps({'pdf':str(pdf),'dxf':str(dxf),'qa':qa['checks']},ensure_ascii=False,indent=2))
 
 if __name__=='__main__': main()

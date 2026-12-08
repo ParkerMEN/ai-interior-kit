@@ -2,7 +2,7 @@
   "project": "GOSTINKA_20_2",
   "model": "E-01",
   "status": "CONCEPT_ONLY",
-  "config_sha256": "a473658f0165b30c8e3d8b99d08b5516554c451245b652cb402162203aed8473",
+  "config_sha256": "c4a3b4edf81b42a7141b9d71e9a9a0d26328a5e05a1b52750d4bdba0eba7e382",
   "rooms": {
     "STUDIO": {
       "area_m2": 12.7262,
@@ -147,9 +147,9 @@
     "pdf_pages": 1,
     "dxf_units": "mm"
   },
-  "config_sha256_scope": "SHA-256 of current apartment.yaml after correcting height reference bases: Ergotopia manual separates frame-only height598..1245 mm from complete desk height623..1270 mm; a22 mm custom tabletop implies approximately620..1267 mm. FlexiSpot E7 Pro frame-only635..1285 mm; with22 mm top approximately657..1307 mm. Steelcase October2026 guide gives configuration-specific overall chair height. Actual lower crossbar/cable-tray face and roll-in remain NOT VERIFIED.",
-  "github_apartment_yaml_blob": "15e7fcbd44e63ba2587c5e78e341e50b5531d776",
-  "qa_provenance": "Base E-01 geometry retained. Owner's sit-stand clarification remains controlling. Manufacturer reference frames compared; Ergotopia manual distinguishes frame-only height598..1245 mm from complete desk height623..1270 mm, with a22 mm custom board estimated at620..1267. FlexiSpot E7 Pro frame-only635..1285 mm; with22 mm top approximately657..1307. Steelcase October2026 specification guide supplies configuration-specific overall chair heights. Upper-stow chair clearance remains conditional on crossbar/cable-tray lower face; chair roll-in, actual chair variant and full frame collision remain NOT VERIFIED. Fixed XY tabletop route overlap remains0.3885 m² when chair is tucked. Base room geometry QA remains static only.",
+  "config_sha256_scope": "SHA-256 of the current apartment.yaml byte content. The PR-only E-01 2D workflow rebuilt the base geometry from this exact file and confirmed the hash. Planning-reservation ergonomics, route connectivity, equipment selection and AV optics are not validated by make_check().",
+  "github_apartment_yaml_blob": "692ae3404bafc810d1aa2019f78bdad168dafe05",
+  "qa_provenance": "Base E-01 geometry was regenerated from the current apartment.yaml by GitHub Actions workflow GOSTINKA E-01 2D QA (run 48114513685; PR #1). Strict YAML parsing passed with duplicate-key rejection; Python compilation passed; 2D PDF/DXF/JSON generation passed; YAML SHA-256 matched; base geometry checks passed; DXF audit reported 0 errors. These checks cover base room polygons, opening placement, area reconciliation and empty furniture/light/point arrays only. Planning-reservation blocks below remain scenario records and are not certified by checks.all_passed.",
   "artifact_availability": {
     "pdf_committed_to_git": false,
     "dxf_committed_to_git": false,
@@ -1005,5 +1005,18 @@
       "Foot positions and complete chair wheelbase roll-in path",
       "Clear knee/legroom envelope850x800 under the selected frame"
     ]
-  }
+  },
+  "qa_execution": {
+    "workflow": "GOSTINKA E-01 2D QA",
+    "run_id": 48114513685,
+    "run_url": "https://github.com/ParkerMEN/ai-interior-kit/actions/runs/48114513685",
+    "pull_request": 1,
+    "head_commit": "e786fc46aa69bfdcef001d53821abad4d939d28f",
+    "result": "PASSED",
+    "artifact_name": "GOSTINKA_E01_2D_QA",
+    "artifact_id": 16191133343,
+    "artifact_expires": "2026-12-22",
+    "scope": "Base 2D geometry generation and QA only; not a validation of planning-reservation ergonomics, route dynamics, product fit or AV optics."
+  },
+  "planning_scenario_scope": "Retained scenario/history data; not covered by the regenerated base-geometry checks above. Use the current planning_reservations blocks in apartment.yaml and current technical card for scenario review."
 }
