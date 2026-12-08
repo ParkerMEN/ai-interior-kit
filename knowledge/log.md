@@ -249,3 +249,12 @@ confidence: "high"
 - Сопоставлены четыре режима north-wall22.17 и east-wall22.22. Северный экран не закрывает кухню, но требует альтернативного дивана и стола у западной стены; восточный экран сохраняет контрольную ориентацию дивана, но блокирует600 мм подготовки и600 мм холодильника в Cinema.
 - Источники: HSE https://www.hse.gov.uk/msd/dse/good-posture.htm ; OSHA https://www.osha.gov/etools/computer-workstations/components/monitors/ ; POPS MAX https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564 .
 - Обновлены техническая карточка22.25, apartment.yaml, HANDOFF, README, hot.md и журнал. Реестры, мебель и каноническая геометрия не менялись;3D не запускался.
+
+## 2026-12-08 · рамы800×800 и третий AV-кандидат (этап22.26)
+
+- POPS MAX: подтверждены размеры листинга (основание800×600, U-окно750×505, высота610…1260), но не найден размерный план с направлением U-устья и высотным datum; парковка кресла не получила PASS.
+- WINI WINEA FLOW: каталог содержит квадратные800×800 T-foot/A-foot исполнения, минимум650 мм — выше целевых600 на50 мм. Kosmaz 2×LINAK DL16 заявлен для800×800, но минимум630 мм и внутренний пролёт544 мм; контрольное кресло645 мм шириной превышает пролёт на101 мм.
+- Официальный datasheet LINAK DL16: монтаж560 мм, ход650 мм, до800 Н/колонну, синхронное применение двух колонн, пример высоты столешницы600…1250 мм; привод рассчитан на столы без поперечины. Это только основа отдельной инженерной конструкции, не готовая рама.
+- Добавлен центральный потолочный экран X=2400, изображение1000×562,5, дистанция1400 мм, угол≈39,3°. Контрольный диван и стол сохраняются; до фасадов K2 остаётся940 мм вместо1067, подход идёт вокруг северного края. Маршрут, вертикальная коллизия и оптика не проверены; при гостевом матрасе экран должен быть убран.
+- Источники: POPS MAX https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564 ; WINI https://www.wini.de/en/discover-office-furniture/desks/winea-flow/ ; каталог WINI https://www.wini.de/index.php?eID=dumpFile&f=1496&t=f&token=b9282fd07246123dbf66e7e40c93f25d42c60129 ; Kosmaz https://kosmaz.pl/pl/sklep/produkty/nogi-podstawy-stelaze-do-stolow-i-biurek/stelaz-biurka-z-elektryczna-regulacja-wysokosci-dla-blatow-o-wymiarach-800x800-mm-bialy-skladany%2C51%2C60555 ; LINAK https://cdn.linak.com/-/media/files/data-sheet-source/en/lifting-column-dl16-data-sheet-eng.pdf .
+- Обновлены техническая карточка22.26, apartment.yaml, HANDOFF, README и hot.md. Реестры, furniture[] и базовая геометрия не менялись;3D не запускался.
