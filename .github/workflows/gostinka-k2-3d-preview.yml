@@ -1,11 +1,7 @@
 name: GOSTINKA K2 six-mode 3D preview
 
 on:
-  push:
-    paths:
-      - "projects/GOSTINKA_20_2/apartment.yaml"
-      - "projects/GOSTINKA_20_2/3d_preview/build_k2_modes.py"
-      - ".github/workflows/gostinka-k2-3d-preview.yml"
+  # Deliberately manual: E-01 2D agreement must precede any 3D build.
   workflow_dispatch:
 
 permissions:
