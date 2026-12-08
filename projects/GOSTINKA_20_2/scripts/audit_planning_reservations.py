@@ -323,10 +323,10 @@ def main() -> int:
         "x": route_vertical["x"],
         "y": route_vertical["y"],
     }
-    close("D_ROOM_opening_side_margin_mm", door_room["x"][0] - route_entry_cross_section["x"][0], 100)
-    close("D_ROOM_opening_other_side_margin_mm", route_entry_cross_section["x"][1] - door_room["x"][1], 100)
-    close("D_BALCONY_opening_side_margin_mm", door_balcony["x"][0] - route_balcony_cross_section["x"][0], 50)
-    close("D_BALCONY_opening_other_side_margin_mm", route_balcony_cross_section["x"][1] - door_balcony["x"][1], 50)
+    close("D_ROOM_opening_side_margin_mm", route_entry_cross_section["x"][0] - door_room["x"][0], 100)
+    close("D_ROOM_opening_other_side_margin_mm", door_room["x"][1] - route_entry_cross_section["x"][1], 100)
+    close("D_BALCONY_opening_side_margin_mm", route_balcony_cross_section["x"][0] - door_balcony["x"][0], 50)
+    close("D_BALCONY_opening_other_side_margin_mm", door_balcony["x"][1] - route_balcony_cross_section["x"][1], 50)
     close("route_to_K2_cabinet_front_mm", kitchen["x"][0] - route_vertical["x"][1], 90)
     compact_table = rect(desk_search["compact_800x800"]["selected_test_bounds_owner_mm"], "compact 800x800 tabletop")
     rotated_table = rect(desk_search["rotated_800x1200"]["selected_test_bounds_owner_mm"], "rotated 800x1200 tabletop")
