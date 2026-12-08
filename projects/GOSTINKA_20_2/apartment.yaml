@@ -1747,6 +1747,36 @@ planning_reservations:
             chair_example_bounds_owner_mm: {x: [922.5, 1567.5], y: [2730, 3410]}
             margins_mm: {x_each: 102.5, y_each: 60}
             status: "ACTIVE-WORK MODE / FOOTPRINT ONLY; CHAIR STOW UNDER TOP IN OTHER MODES IS NOT VERIFIED AGAINST A FRAME"
+          chair_stow_maneuver:
+            chair_reference_footprint_mm: [645, 680]
+            active_bounds_owner_mm: {x: [922.5, 1567.5], y: [2730, 3410]}
+            stowed_bounds_owner_mm: {x: [97.5, 742.5], y: [2730, 3410]}
+            movement: "STRAIGHT WESTWARD TRANSLATION UNDER THE RAISED 800x800-MM DESK"
+            centerline_start_owner_mm: [1245, 3070]
+            centerline_end_owner_mm: [420, 3070]
+            travel_distance_mm: 825
+            swept_bounds_owner_mm: {x: [97.5, 1567.5], y: [2730, 3410]}
+            clearances_mm:
+              to_D_ROOM_swing_box_y: 120
+              to_open_sofa_north_edge_y: 130
+              to_route_horizontal_band_y: 180
+              to_route_vertical_band_x: 982.5
+            mattress_interaction:
+              swept_overlap_if_mattress_already_deployed_m2: 0.15515
+              stowed_chair_clear_gap_to_mattress_x: 557.5
+              required_sequence: "STOW CHAIR UNDER RAISED DESK BEFORE DEPLOYING GUEST MATTRESS; REMOVE OR DEFLATE MATTRESS BEFORE ROLLING CHAIR BACK TO ACTIVE POSITION"
+            vertical_storage:
+              desktop_top_z_mm: 1267
+              desktop_underside_z_mm: 1245
+              chair_reference_max_height_z_mm: 1111
+              raw_vertical_clearance_mm: 134
+              status: "REFERENCE ENVELOPE ONLY; DESK FRAME, CROSSBARS, MOTORS AND CABLE TRAY MAY REDUCE THIS CLEARANCE"
+            status: "PLAN-FOOTPRINT PASS / SEQUENCE DEPENDENT / UNDERFRAME, WHEEL, ARMREST AND VERTICAL CLEARANCE UNVERIFIED"
+            limitations:
+              - "The 645x680-mm chair is a reference footprint, not a selected model."
+              - "The movement is a straight plan translation; wheel swivel, armrests, table legs and the actual underframe are not modelled."
+              - "A deployed guest mattress blocks part of the chair sweep; the chair must be stowed before mattress deployment."
+
           sofa:
             open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
             folded_bounds_owner_mm: {x: [250, 2250], y: [3940, 4940]}
