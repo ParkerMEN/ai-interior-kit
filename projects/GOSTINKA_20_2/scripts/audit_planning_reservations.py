@@ -369,8 +369,8 @@ def main() -> int:
 
     av = candidate["AV"]
     central_screen = av["central_aisle_screen_candidate"]
-    close("central_screen_remaining_kitchen_clearance_mm", central_screen["screen_to_K2_cabinet_front_mm"], 940)
-    close("central_screen_reduction_from_K2_aisle_mm", central_screen["base_K2_aisle_width_mm"] - central_screen["screen_to_K2_cabinet_front_mm"], 127)
+    close("central_screen_remaining_kitchen_clearance_mm", central_screen["screen_to_K2_cabinet_front_clearance_mm"], 940)
+    close("central_screen_reduction_from_K2_aisle_mm", central_screen["base_K2_aisle_width_mm"] - central_screen["screen_to_K2_cabinet_front_clearance_mm"], 127)
     equal("nonblocking_screen_found_for_control_sofa", av["same_control_sofa_nonblocking_screen_found"], False)
 
     sport = candidate["sports"]
@@ -408,7 +408,7 @@ def main() -> int:
         },
         "av_status": {
             "east_screen_down_blocks_prep_and_fridge": True,
-            "central_screen_kitchen_clearance_mm": central_screen["screen_to_K2_cabinet_front_mm"],
+            "central_screen_kitchen_clearance_mm": central_screen["screen_to_K2_cabinet_front_clearance_mm"],
             "same_control_sofa_nonblocking_screen_found": av["same_control_sofa_nonblocking_screen_found"],
         },
         "sports_status": {
