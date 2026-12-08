@@ -2168,6 +2168,31 @@ planning_reservations:
         owner_control_sofa_full_K2_desk_search:
           status: "NEW GEOMETRIC CANDIDATE / FULL K2 + OWNER-CONTROL SOFA ORIENTATION + GUEST MATTRESS / NOT OWNER APPROVED"
           search_method: "25-MM GRID FOR DESK PLACEMENT AFTER FIXING THE CONTROL-SIZE SOFA AND A 1600x2000-MM GUEST MAT. DESKS TESTED: 1200x800, 800x1200, 800x800. DESK MUST NOT OVERLAP SOFA SLEEP ENVELOPE, MAT, FULL K2 CABINETS OR CONSERVATIVE DOOR SWING BOXES. A NORTH-SIDE 850x800-MM OPERATOR ZONE MUST FIT WITHOUT OVERLAP WITH KITCHEN CABINETS, DOOR BOXES OR FOLDED SOFA BODY. THIS IS A BOUNDED PLACEMENT SEARCH, NOT A PROOF OVER ALL ROOM TRANSFORMATIONS."
+          av_basic_dimension_precheck_22_30:
+            status: "BASIC DIMENSION CHECK / CONCEPT ONLY / NOT OWNER APPROVED"
+            monitor:
+              panel_reference: "27-INCH CLASS"
+              reference_width_mm: 610
+              desk_top_size_mm: [800, 800]
+              centered_side_margin_each_mm: 95
+              use_mode: "EXTERNAL MONITOR PRIMARY; LAPTOP CLOSED OR STORED"
+              dual_open_side_by_side:
+                combined_width_mm: 967.3
+                excess_over_desk_width_mm: 167.3
+                fits: false
+              conclusion: "ONE MONITOR FITS THE TOP BY OVERALL WIDTH; SIDE-BY-SIDE OPEN MONITOR AND LAPTOP DO NOT. CLOSED LAPTOP CAN USE THE SEPARATE REAR DESK AREA IN THE EXISTING PLAN REFERENCE."
+              mount_status: "FRAME/ARM/BASE NOT SELECTED; DETAILED MOUNTING AND DL16 MAGNETIC COMPATIBILITY DEFERRED."
+            projector_P_W:
+              lens_reference_owner_xyz_mm: [0, 3710, 1400]
+              screen_plane_owner_x_mm: 2400
+              image_size_mm: [1000, 562.5]
+              horizontal_throw_mm: 2400
+              target_throw_ratio: 2.4
+              projection_axis_owner_y_mm: 3710
+              open_sofa_bounds_owner_mm: {x: [0, 1400], y: [2710, 4710]}
+              basic_plan_result: "PROJECTION AXIS CROSSES THE OPEN SOFA ENVELOPE IN PLAN; THE CONCEPT IS AN ABOVE-SOFA BEAM, NOT A FLOOR-LEVEL CLEAR CORRIDOR."
+              west_wall_result: "THE LENS REFERENCE POINT IS ON THE SAME WEST-WALL Y SEGMENT AS THE SOFA. AVAILABLE MOUNTING SPACE ABOVE THE SOFA AND BEAM HEIGHT ARE NOT VERIFIED."
+              status: "BASIC ENVELOPE ONLY / NO OPTICAL OR WALL-CLEARANCE PASS."
           common_geometry:
             kitchen_bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
             kitchen_modules_mm: [600, 400, 800, 600]
