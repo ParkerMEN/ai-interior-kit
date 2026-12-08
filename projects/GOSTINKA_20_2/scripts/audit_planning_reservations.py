@@ -330,8 +330,8 @@ def main() -> int:
     close("route_to_K2_cabinet_front_mm", kitchen["x"][0] - route_vertical["x"][1], 90)
     compact_table = rect(desk_search["compact_800x800"]["selected_test_bounds_owner_mm"], "compact 800x800 tabletop")
     rotated_table = rect(desk_search["rotated_800x1200"]["selected_test_bounds_owner_mm"], "rotated 800x1200 tabletop")
-    close("route_to_800x800_table_mm", axis_gap(route_vertical, compact_table, "x"), 300)
-    close("route_to_800x1200_table_mm", axis_gap(route_vertical, rotated_table, "x"), 300)
+    close("route_to_800x800_table_mm", axis_gap_mm(route_vertical, compact_table, "x"), 300)
+    close("route_to_800x1200_table_mm", axis_gap_mm(route_vertical, rotated_table, "x"), 300)
     close("route_to_compact_operator_zone_mm", route_vertical["x"][0] - desk_search["compact_800x800"]["operator_zone_bounds_owner_mm"]["x"][1], 275)
     close("route_south_threshold_reserve_mm", south_boundary_y - route_vertical["y"][1], 5)
 
