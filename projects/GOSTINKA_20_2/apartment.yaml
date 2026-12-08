@@ -2375,7 +2375,7 @@ planning_reservations:
                 clamp_test_bounds_owner_mm: {x: [1800, 1900], y: [4610, 4710]}
                 user_eye_proxy_owner_xy_mm: [1850, 3850]
                 horizontal_center_offset_mm: 95
-                estimated_eye_to_panel_center_distance_mm: 854.2
+                estimated_eye_to_panel_center_distance_mm: 855.3
                 estimated_horizontal_off_axis_deg: 6.4
                 lower_edge_z_mm: null
                 status: "POSITION REFERENCE ONLY; ARM, HEIGHT, VIEWING POSTURE AND GLARE NOT VERIFIED"
