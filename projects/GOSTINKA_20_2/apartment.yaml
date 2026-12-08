@@ -1763,7 +1763,7 @@ planning_reservations:
               to_route_vertical_band_x: 982.5
             mattress_interaction:
               swept_overlap_if_mattress_already_deployed_m2: 0.15515
-              stowed_chair_clear_gap_to_mattress_x: 557.5
+              stowed_chair_clear_gap_to_mattress_x_mm: 557.5
               required_sequence: "STOW CHAIR UNDER RAISED DESK BEFORE DEPLOYING GUEST MATTRESS; REMOVE OR DEFLATE MATTRESS BEFORE ROLLING CHAIR BACK TO ACTIVE POSITION"
             vertical_storage:
               desktop_top_z_mm: 1267
