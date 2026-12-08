@@ -232,3 +232,10 @@ confidence: "high"
 - Повторно сопоставлен AV: северный экран22.17 не закрывает K2, но требует альтернативной ориентации дивана и стола у западной стены. Восточный экран сохраняет контрольную ориентацию дивана, но блокирует подготовку и холодильник.
 - Источники: HSE https://www.hse.gov.uk/msd/dse/good-posture.htm ; OSHA https://www.osha.gov/etools/computer-workstations/components/monitors/ ; Spacetronik https://spacetronik.store/en/products/adjustable-furniture/electrically-adjustable-frames/standard-desk-frames/1-motor-2-column-segments/spacetronik-ergoline-spe-114eg-electric-desk-frame-12098.html ; POPS MAX https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564 ; QT https://www.vesalainen.fi/en_US/shop/desk-frames-49/1-leg-adjustable-electric-frame-jc35qt-d8-561 .
 - Обновлены техническая карточка22.24, apartment.yaml, HANDOFF, README, hot.md и журнал. Решения, реестры, furniture[] и базовая геометрия не менялись;3D не запускался.
+
+
+## 2026-12-08 · дополнительная проверка типовой низкой двухстоечной рамы
+
+- Добавлен TC Basic 2: опубликованная высота590–1240 мм близка к целевой, но минимальная длина столешницы1000 мм исключает квадрат800×800 по габариту на200 мм. Источник: https://www.topcousinsb2b.fi/en/products/tc-basic-2-electric-desk-frame-grey .
+- Повторно проверен POPS MAX с поворотом кресла645×680: в альтернативной ориентации глубина645 мм всё ещё превышает внутреннее окно основания505 мм на140 мм. Ни одна ориентация целого прямоугольника кресла не помещается.
+- Решения, реестры, furniture[] и каноническая геометрия не менялись.
