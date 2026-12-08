@@ -2272,6 +2272,60 @@ planning_reservations:
               - "THIS IS A SYNTHESIS OF EXISTING RECTANGLE AND DIMENSION CHECKS, NOT A NEW PHYSICAL, ERGONOMIC OR FUNCTIONAL TEST."
               - "NO OWNER APPROVAL OR GLOBAL PASS IS IMPLIED; SELECTED PRODUCT DIMENSIONS MAY CHANGE THE RESULT."
               - "NO ROOM GEOMETRY, FURNITURE ARRAY, REGISTERS OR GENERATORS ARE MODIFIED."
+          mode_transition_review_22_33:
+            status: "SEQUENCE REVIEW / PLAN-ONLY / DYNAMIC TRANSITIONS NOT VERIFIED"
+            basis: "RECONCILES THE EXISTING STATIC FOUR-MODE ROUTE, STAGE 22.29 CHAIR TRANSLATION AND STAGE 22.31 GUEST-MATTRESS OVERLAP; NO NEW PRODUCT OR MOTION MODEL."
+            fixed_reference_states:
+              chair_active_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3170, 3850]}
+              chair_partial_stow_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3850, 4530]}
+              chair_plan_translation_active_to_stow_mm: 680
+              chair_swept_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3170, 4530]}
+              guest_mattress_bounds_owner_mm: {x: [1450, 3050], y: [1710, 3710]}
+              chair_swept_path_overlap_with_deployed_mattress_m2: 0.3483
+              sofa_open_bounds_owner_mm: {x: [0, 1400], y: [2710, 4710]}
+              sofa_folded_body_bounds_owner_mm: {x: [0, 1000], y: [2710, 4710]}
+              assumed_sofa_extension_bounds_owner_mm: {x: [1000, 1400], y: [2710, 4710]}
+              sofa_extension_direction: "EASTWARD ASSUMPTION ONLY; PRODUCT MECHANISM AND DEPLOYMENT SWEEP NOT VERIFIED"
+            ordered_transitions:
+              active_work_to_guest_night:
+                required_order:
+                  - "STOP ACTIVE WORK AND LEAVE THE WORKSTATION; GUEST-NIGHT SCENARIO HAS WORK OFF."
+                  - "ENSURE THE GUEST MATTRESS IS STILL STORED / NOT DEPLOYED."
+                  - "MOVE THE CHAIR SOUTHWARD 680 MM IN PLAN FROM ACTIVE BOUNDS TO REVISED PARTIAL-STOW BOUNDS."
+                  - "ONLY AFTER THE CHAIR IS STOWED, DEPLOY THE GUEST MATTRESS."
+                  - "KEEP COOKING AND SPORTS OFF; THE OWNER-PERMITTED ROUTE MAY CROSS THE DEPLOYED MATTRESS."
+                reason: "THE CHAIR'S 680-MM PLAN SWEPT BOUNDS OVERLAP A DEPLOYED MATTRESS BY 0.3483 M2; MOVING THE CHAIR AFTER MAT DEPLOYMENT IS NOT CLEAR IN PLAN."
+              guest_night_to_active_work:
+                required_order:
+                  - "DEFLATE / FOLD AND STORE THE GUEST MATTRESS COMPLETELY."
+                  - "ONLY AFTER THE MATTRESS IS CLEAR, MOVE THE CHAIR NORTHWARD 680 MM IN PLAN TO ACTIVE BOUNDS."
+                  - "RESUME WORK ONLY AFTER THE CHAIR IS BACK IN THE ACTIVE POSITION."
+                reason: "THE REVERSE CHAIR TRANSLATION USES THE SAME SWEPT PLAN ENVELOPE AND WOULD INTERSECT A DEPLOYED MATTRESS."
+              day_idle_to_owner_sleep:
+                required_order:
+                  - "DEPLOY THE SOFA TO THE OPEN 1400x2000-MM REFERENCE ENVELOPE."
+                  - "KEEP THE TRANSIT ROUTE EAST OF THE OPEN SOFA THROUGH THE SHARED K2 AISLE."
+                reason: "THE OPEN-SOFA STATIC FOOTPRINT CLEARS THE K2 CABINETS; THE 400-MM EASTWARD DEPLOYMENT IS AN ASSUMPTION, NOT A VERIFIED MECHANISM."
+              owner_sleep_to_day_idle:
+                required_order:
+                  - "FOLD THE SOFA TO THE 1000x2000-MM FOLDED-BODY REFERENCE ENVELOPE BEFORE TREATING THE ROOM AS DAY-IDLE."
+                reason: "THE REVERSE MECHANISM AND FULL FOLDING SWEEP HAVE NOT BEEN MODELED."
+              cooking_to_through_route:
+                required_order:
+                  - "PAUSE KITCHEN WORK BEFORE USING THE ROUTE THROUGH THE SHARED K2 AISLE."
+                  - "USE THE ROUTE WITH THE DOOR LEAVES FULLY OPEN."
+                reason: "KITCHEN WORKING AISLE AND TRANSIT ROUTE SHARE THE SAME FLOOR STRIP; DOOR-LEAF DYNAMICS ARE NOT MODELED."
+              transition_to_sports_only:
+                required_order:
+                  - "LEAVE KITCHEN USE AND THROUGH-TRAFFIC IDLE BEFORE USING THE SHARED STRIP."
+                  - "DO NOT ASSUME A TREADMILL OR OTHER TRAINER FITS; EQUIPMENT AND SAFE OPERATING CLEARANCE ARE NOT APPROVED."
+                reason: "THE 1067x2400-MM SPORTS RESERVATION IS THE SAME STRIP AS KITCHEN AND TRANSIT; NO EQUIPMENT SAFETY FIT PASS EXISTS."
+            transition_limitations:
+              - "THE 680-MM CHAIR MOVE IS A STRAIGHT PLAN TRANSLATION ENVELOPE, NOT A PHYSICAL MANOEUVRING OR VERTICAL-CLEARANCE TEST."
+              - "SOFA OPEN / FOLD SWEEP, MAT UNFOLDING SWEEP, HUMAN BODY CLEARANCES AND DOOR-LEAF SWEEPS ARE NOT MODELED."
+              - "TABLE HEIGHT ADJUSTMENT, UNDER-TABLE CLEARANCE, DL16 COMPONENTS, RAILS, FEET AND CABLES ARE NOT VERIFIED THROUGH MOTION."
+              - "NO DURATIONS, FORCE, ACCESSIBILITY OR ONE-PERSON HANDLING CLAIMS ARE MADE."
+              - "THESE ARE ORDERING RULES FOR THE EXISTING CONCEPT ENVELOPES, NOT A GENERAL OPERATIONAL PASS."
           common_geometry:
             kitchen_bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
             kitchen_modules_mm: [600, 400, 800, 600]
