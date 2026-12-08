@@ -269,3 +269,13 @@ confidence: "high"
 - Исправлена путаница дат DL16: страница LINAK помечает загрузку2D drawing03.09.2026, но PDF title block имеет дату06.10.2023.
 - Источники: LINAK DL16 https://www.linak.com/products/lifting-columns/dl16 ; datasheet https://assets.linak.com/asset/590184044899/document_c5so9q8ftt2s77qhd7647h892r?content-disposition=inline ; user manual https://assets.linak.com/asset/590184044899/document_i2ptgah84t1sbe9jk7pr4hn844?content-disposition=inline ; Epson lens shift https://files.support.epson.com/docid/cpd6/cpd64932/source/projectors/source/basic_use/tasks/image_position_adjusting_lens_shift_no_dial.html .
 - Обновлены техническая карточка22.27, apartment.yaml, HANDOFF, README, hot.md и журнал. Реестры, furniture[] и базовая геометрия не менялись;3D не запускался.
+
+## 2026-12-08 · две DL16 под столом800×800 и альтернативный проектор (этап22.28)
+
+- План A: моторные корпуса177×97×46 по задней полосеY=4593…4690, центрыX=1575/2125; колонки50×80 с теми же осями; CBD6S300W265×96×38 в середине с54-мм боковыми полями. CBD6S200W210×96×38 оставил бы81,5 мм.
+- Кресло645×680, сохранённый планX=1527,5…2172,5/Y=3835…4515, остаётся78 мм до моторных корпусов и86,5 мм до колонн; это plan-only, ножки/рельсы/кабели/вертикаль не проверены.
+- План B с корпусами97×177 и разносом660 мм оставляет18 мм до кресла и21,5 мм по сторонам стола; не предпочтён.
+- LINAK предупреждает о потенциальных магнитных помехах монитору над моторным корпусом. В план A X-проекции перекрываются237 мм, но панельY=4700 отстоит от края корпусаY=4690 на10 мм; фактическая интерференция не доказана, требуется тест/экранирование или перенос монитора. Руководство: все6 верхних M6, CBD6S не изолировать, моторный кабель радиусом не менее30 мм.
+- P-W: линза на западной стенеX=0,Y=3710,Z=1400; до экрана2400 мм, ratio2,40, вертикальный lens shift67,6% для1000×562,5 изображения. P-C приX=1100 имеет ratio1,30, но требует1300-мм подвеса от потолка. Beam path над диваном не проверен.
+- Источники: LINAK product/manual https://www.linak.com/products/lifting-columns/dl16 ; user manual https://cdn.linak.com/-/media/files/user-manual-source/en/deskline-dl15-dl16-cbd6s-user-manual-eng.pdf ; Epson lens shift https://files.support.epson.com/docid/cpd6/cpd64932/source/projectors/source/basic_use/tasks/image_position_adjusting_lens_shift_no_dial.html ; RTINGS throw ratio https://www.rtings.com/projector/learn/throw-distance-calculator .
+- Обновлены техническая карточка22.28, apartment.yaml, HANDOFF, README, hot.md и журнал. Реестры, furniture[] и базовая геометрия не менялись;3D не запускался.
