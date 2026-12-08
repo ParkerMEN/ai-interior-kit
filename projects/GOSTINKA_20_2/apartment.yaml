@@ -2165,6 +2165,105 @@ planning_reservations:
                 - "Power points, low-voltage points and control points remain planning reservations, not members of the top-level sockets/switches/lights arrays."
                 - "Final locations depend on chosen desk frame, monitor mount, projector, screen motor, hood, hob, refrigerator, microwave shelf and curtain track."
           result: "THE FULL K2 KITCHEN, GUEST MATTRESS, AND ALTERNATE 2000x1400 SOFA ORIENTATION HAVE NO FIXED-FOOTPRINT OVERLAP WITH AN 800x800 WEST-WALL DESK. THIS TRADE-OFF DOES NOT PRESERVE THE 1200x800 TABLE, ITS NEAR-WINDOW POSITION, OR THE OWNER-CONTROL SOFA ORIENTATION."
+        compact_rectangular_desk_full_K2_test_22_31:
+          status: "1000x800 STATIC PLAN FIT / POPS MAX UNDER-TOP CHAIR PARKING CONDITIONAL / P-WN NOT PAIRED WITH THIS SOFA ORIENTATION / NOT OWNER APPROVED"
+          source_baseline: "compact_square_desk_full_K2_test / TECHNICAL_CARD_22.17"
+          desk:
+            size_mm: [1000, 800]
+            orientation: "1000 MM ALONG OWNER X FROM THE WEST WALL; 800 MM ALONG OWNER Y"
+            bounds_owner_mm: {x: [20, 1020], y: [2670, 3470]}
+            area_m2: 0.8
+            area_increase_vs_800x800_percent: 25.0
+            area_reduction_vs_1200x800_percent: 16.6667
+            clearances_mm:
+              to_D_ROOM_swing_box_y: 60
+              to_open_sofa_y: 70
+              to_guest_mattress_x: 280
+              north_edge_to_route_horizontal_band: 120
+              east_edge_to_PWN_screen_plane_x: 1380
+            result: "TABLETOP EXTENDS EAST ONLY; NO PLAN OVERLAP WITH K2 CABINETS, GUEST MAT, OPEN SOFA OR CONSERVATIVE DOOR SWING-BOXES"
+          operator_clearance:
+            bounds_owner_mm: {x: [1020, 1870], y: [2670, 3470]}
+            size_mm: [850, 800]
+            chair_reference_mm: [645, 680]
+            chair_active_bounds_owner_mm: {x: [1122.5, 1767.5], y: [2730, 3410]}
+            chair_active_margins_mm: {x_each: 102.5, y_each: 60}
+            clearance_to_K2_working_aisle_mm: 403
+            clearance_to_PWN_screen_plane_mm: 530
+            guest_mattress_overlap_with_operator_reservation_m2: 0.3648
+            status: "ACTIVE CHAIR FOOTPRINT FITS IN THE SHIFTED 850x800-MM OPERATOR RESERVATION; GUEST-NIGHT OVERLAP IS MODE-DEPENDENT AND WORK IS OFF"
+          chair_stow_sequence:
+            chair_reference_mm: [645, 680]
+            active_bounds_owner_mm: {x: [1122.5, 1767.5], y: [2730, 3410]}
+            conditional_stowed_bounds_owner_mm: {x: [325, 970], y: [2730, 3410]}
+            movement: "STRAIGHT WESTWARD TRANSLATION UNDER THE RAISED TOP"
+            centerline_start_owner_xy_mm: [1445, 3070]
+            centerline_end_owner_xy_mm: [647.5, 3070]
+            travel_distance_mm: 797.5
+            swept_bounds_owner_mm: {x: [325, 1767.5], y: [2730, 3410]}
+            clearances_mm:
+              active_chair_to_D_ROOM_swing_box: 120
+              active_chair_to_open_sofa: 130
+              swept_chair_to_horizontal_route_band: 180
+              swept_chair_to_vertical_route_band: 782.5
+              stowed_chair_to_guest_mattress_x: 330
+            mattress_interaction:
+              chair_sweep_overlap_if_mattress_already_deployed_m2: 0.27115
+              required_sequence: "STOW CHAIR BEFORE DEPLOYING THE GUEST MAT; REMOVE/DEFLATE THE MAT BEFORE RETURNING THE CHAIR TO ACTIVE POSITION"
+            status: "PLAN-ONLY MANEUVER; WHEELS, ARMRESTS AND ACTUAL FRAME/RAIL/COLUMN CLEARANCE NOT VERIFIED"
+          pops_max_candidate:
+            source_url: "https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564"
+            published_max_tabletop_mm: [1000, 800]
+            published_height_range_mm: [610, 1260]
+            stroke_mm: 650
+            lift_capacity_kg: 80
+            foot_external_mm: [800, 600]
+            foot_internal_mm: [750, 505]
+            height_shortfall_vs_600_mm: 10
+            difference_vs_sitting_preset_607_mm: 3
+            height_datum: "SELLER PAGE DOES NOT EXPLICITLY DEFINE THE TABLETOP-TOP DATUM"
+            conditional_foot_orientation:
+              status: "PLAN HYPOTHESIS ONLY; 800-MM FOOT AXIS ALONG Y, 600-MM AXIS ALONG X; U-MOUTH FACES EAST TOWARD OPERATOR"
+              outer_foot_bounds_owner_mm: {x: [220, 820], y: [2670, 3470]}
+              inner_opening_bounds_owner_mm: {x: [315, 820], y: [2695, 3445]}
+              stowed_chair_bounds_owner_mm: {x: [325, 970], y: [2730, 3410]}
+              chair_margin_inside_inner_opening_y_mm: 35
+              chair_gap_to_closed_crossbar_mm: 10
+              chair_extension_beyond_U_mouth_mm: 150
+              chair_to_table_east_edge_mm: 50
+              chair_full_footprint_within_tabletop_projection: true
+              chair_full_footprint_within_U_opening: false
+              result: "THE FULL645x680 RECTANGLE CAN BE RESERVED UNDER THE1000x800 TOP IN PLAN IF THE U IS EAST-FACING; IT EXTENDS150 MM BEYOND THE INTERNAL OPENING INTO THE200-MM TABLETOP OVERHANG"
+            unresolved:
+              - "SELLER PAGE HAS NO DIMENSIONED TOP VIEW CONFIRMING THE U-MOUTH DIRECTION OR ROTATION OF THE FOOT RELATIVE TO THE COLUMN."
+              - "CENTRAL COLUMN/POST, CONTROL BOX, FRAME PROJECTIONS AND CHAIR ARMREST/WHEEL ENVELOPES ARE NOT DRAWN IN THIS INSERTION TEST."
+              - "VERTICAL CHAIR PARKING AND THE FRAME/CHAIR CLEARANCE THROUGH THE FULL HEIGHT RANGE ARE UNKNOWN."
+              - "610-MM MINIMUM IS ABOVE THE600-MM TARGET; PRODUCT HEIGHT DATUM MUST BE CONFIRMED."
+          screen_alignment_audit:
+            PWN_screen_center_owner_xy_mm: [2400, 3300]
+            compact_K2_sofa_eye_reference_owner_xy_mm: [1250, 4240]
+            compact_K2_sofa_open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+            PWN_center_distance_mm: 1485.29
+            PWN_off_axis_to_screen_normal_deg: 39.26
+            PWN_apparent_horizontal_image_angle_deg: 30.45
+            compact_K2_north_wall_screen_off_axis_deg: 17.5
+            compact_K2_north_wall_screen_view_angle_deg: 33.5
+            PWN_beam_slice_at_x_1250:
+              y_bounds_mm: [3039.58, 3560.42]
+              z_bounds_mm: [1055.60, 1348.57]
+              viewer_reference_y_mm: 4240
+              viewer_to_beam_edge_clearance_mm: 679.58
+            PWN_beam_sofa_plan_check:
+              beam_reaches_sofa_north_edge_at_x_mm: 1152
+              max_y_overlap_at_sofa_east_edge_mm: 228.75
+              beam_z_bounds_at_x_2250_mm: [780.08, 1307.42]
+              result: "SIMPLIFIED BEAM ENVELOPE ENTERS THE SOFA PLAN FOOTPRINT NEAR ITS NORTH EDGE; SOFA BACK AND OCCUPANT ENVELOPES ARE NOT MODELLED"
+            table_to_screen_separation_mm:
+              800x800_baseline: 1580
+              1000x800_candidate: 1380
+              note: "The186.01-mm diagonal in P-WN22.30 belongs to the separate south-desk22.28 layout, not this compact west-wall desk."
+            status: "P-WN CALCULATION IN22.30 USED A DIFFERENT SOFA EYE REFERENCE; IT IS NOT AN AV PASS FOR COMPACT K2. CONTINUE NORTH-WALL22.17 SCREEN CHECK FOR THIS SOFA ORIENTATION."
+          overall_result: "1000x800 IS A STATIC FOOTPRINT FIT; POPS MAX CHAIR PARKING IS A CONDITIONAL TOP-PROJECTION FIT; NO PHYSICAL FRAME OR AV PASS"
         owner_control_sofa_full_K2_desk_search:
           status: "NEW GEOMETRIC CANDIDATE / FULL K2 + OWNER-CONTROL SOFA ORIENTATION + GUEST MATTRESS / NOT OWNER APPROVED"
           search_method: "25-MM GRID FOR DESK PLACEMENT AFTER FIXING THE CONTROL-SIZE SOFA AND A 1600x2000-MM GUEST MAT. DESKS TESTED: 1200x800, 800x1200, 800x800. DESK MUST NOT OVERLAP SOFA SLEEP ENVELOPE, MAT, FULL K2 CABINETS OR CONSERVATIVE DOOR SWING BOXES. A NORTH-SIDE 850x800-MM OPERATOR ZONE MUST FIT WITHOUT OVERLAP WITH KITCHEN CABINETS, DOOR BOXES OR FOLDED SOFA BODY. THIS IS A BOUNDED PLACEMENT SEARCH, NOT A PROOF OVER ALL ROOM TRANSFORMATIONS."
@@ -2918,6 +3017,28 @@ planning_reservations:
                     guest_night: "SCREEN MUST BE STOWED; THE X=2400 SCREEN PLANE STILL INTERSECTS THE GUEST-MATTRESS RESERVATION"
                     status: "NORTH/EAST 2D ROUTE MARGINS ARE GEOMETRIC ONLY; 940-MM KITCHEN CORRIDOR REMAINS; SCREEN CASING, BOTTOM BAR, USER MOVEMENT AND REAL BEAM ARE NOT VERIFIED"
                   status: "PROMISING OFF-AXIS GEOMETRY ONLY; REFERENCE POINT OUTSIDE TEST BEAM SLICE; NO HEAD-CLEARANCE OR OPTICAL PASS; PROJECTOR/SCREEN NOT SELECTED"
+                compact_K2_22_17_alignment_check:
+                  compact_sofa_eye_reference_owner_xy_mm: [1250, 4240]
+                  compact_sofa_open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+                  compact_sofa_orientation: "2000 MM ALONG X; 1400 MM ALONG Y; SEATED SIDE FACES NORTH"
+                  PWN_screen_center_owner_xy_mm: [2400, 3300]
+                  PWN_view_distance_mm: 1485.29
+                  PWN_off_axis_deg: 39.26
+                  PWN_apparent_horizontal_angle_deg: 30.45
+                  existing_north_wall_2217_off_axis_deg: 17.5
+                  existing_north_wall_2217_image_angle_deg: 33.5
+                  PWN_beam_slice_at_x_1250:
+                    y_bounds_mm: [3039.58, 3560.42]
+                    z_bounds_mm: [1055.60, 1348.57]
+                    viewer_reference_y_mm: 4240
+                    clearance_to_south_beam_edge_mm: 679.58
+                  PWN_beam_sofa_plan_test:
+                    first_x_intersection_with_sofa_north_edge_mm: 1152
+                    max_y_overlap_at_x_2250_mm: 228.75
+                    z_bounds_at_x_2250_mm: [780.08, 1307.42]
+                    result: "SIMPLIFIED CONE ENVELOPE ENTERS SOFA PLAN FOOTPRINT NEAR THE NORTH EDGE; ACTUAL BACK/HEAD GEOMETRY UNKNOWN"
+                  result: "22.30 PWN VIEWER REFERENCE (1000,3710) BELONGS TO A DIFFERENT SOFA ORIENTATION; FOR COMPACT K2 THE OFF-AXIS IS39.26 DEG, VERSUS17.5 DEG FOR THE EXISTING NORTH-WALL SCREEN22.17. DO NOT PAIR PWN WITH THE COMPACT SOFA WITHOUT REPLANNING."
+                  status: "GEOMETRIC COMPARISON ONLY; NO HUMAN OR OPTICAL PASS"
                 lens_shift_reference:
                   image_height_mm: 562.5
                   epson_examples_percent: [64, 75]
