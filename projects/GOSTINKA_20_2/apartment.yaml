@@ -2316,13 +2316,84 @@ planning_reservations:
             size_mm: [1067, 2400]
             area_m2: 2.5608
             availability: "ONLY WHEN KITCHEN AND THROUGH-ROUTE ARE IDLE; TS100/WALKINGPAD SAFE OPERATING ENVELOPES DO NOT FIT"
+          workstation_ergonomic_precheck:
+            status: "PARTIAL PRECHECK / NOT ERGONOMIC PASS / NOT OWNER APPROVED"
+            references:
+              - "https://www.osha.gov/etools/computer-workstations/components/monitors/"
+              - "https://www.hse.gov.uk/msd/dse/good-posture.htm"
+              - "https://www.hse.gov.uk/pubns/ck1.htm"
+            general_guidance:
+              preferred_monitor_distance_mm: [500, 1000]
+              monitor_position: "DIRECTLY IN FRONT; TOP EDGE AT OR BELOW EYE LEVEL; PERPENDICULAR TO WINDOW AS GENERAL GUIDANCE"
+              keyboard: "AT OR JUST BELOW ELBOW HEIGHT; STRAIGHT WRISTS"
+              mouse: "IN LINE WITH ELBOW; WITHIN EASY REACH"
+              status_note: "GENERAL WORKSTATION GUIDANCE, NOT A BUILDING STANDARD OR PERSONAL ERGONOMIC ASSESSMENT"
+            rotated_800x1200:
+              area_m2: 0.96
+              mattress_clearance_mm: 0
+              south_boundary_clearance_mm: 30
+              sofa_clearance_mm: 50
+              kitchen_aisle_clearance_mm: 23
+              depth_advantage: "1200-MM DEPTH CAN SEPARATE MONITOR, KEYBOARD/MOUSE AND LAPTOP BY DEPTH"
+              result: "SURFACE AREA RETAINED, BUT ZERO MAT CLEARANCE AND30-MM SOUTH RESERVE MAKE THE PLACEMENT FRAGILE"
+              full_device_layout_verified: false
+            compact_800x800:
+              area_m2: 0.64
+              worktop_area_reduction_percent: 33.3
+              mattress_clearance_mm: 200
+              south_boundary_clearance_mm: 230
+              sofa_clearance_mm: 50
+              kitchen_aisle_clearance_mm: 23
+              centered_monitor_width_mm: 610
+              monitor_side_margins_mm: [95, 95]
+              active_chair_size_mm: [645, 680]
+              chair_side_margins_under_table_mm: [77.5, 77.5]
+              previous_keyboard_plan_xy_mm: [131.63, 430.2]
+              corrected_keyboard_plan_xy_mm: [430.2, 131.63]
+              previous_mouse_plan_xy_mm: [124.9, 84.3]
+              corrected_mouse_plan_xy_mm: [84.3, 124.9]
+              device_layout_status: "PREVIOUS KEYBOARD AND MOUSE FOOTPRINTS WERE ROTATED90-DEGREES; REPACK AND RECHECK BEFORE ERGONOMIC CLAIM"
+              panel_plane_owner_y_mm: null
+              monitor_view_distance_status: "NOT VERIFIED"
+              result: "BETTER SPATIAL MARGINS, BUT OPEN LAPTOP + MONITOR + KEYBOARD/MOUSE WORKFLOW AND LONG-DURATION ERGONOMICS ARE NOT VERIFIED"
+            shared_daylight_issue: "BOTH DESKS LIE IN THE SOUTH WINDOW PROJECTION; MONITOR PLANE IS PARALLEL TO THE GLAZING, NOT PERPENDICULAR. DAYLIGHT REFLECTIONS, SHADING AND WINDOW ACCESS ARE NOT TESTED."
+          workstation_service_route:
+            status: "CONCEPTUAL CEILING/PERIMETER CORRIDOR ONLY / NOT AN INSTALLATION ROUTE"
+            low_voltage_source_owner_xyz_mm: [0, 1430, 850]
+            desk_drop_owner_xyz_mm_at_max_height: [2180, 4680, 1030]
+            route_waypoints_owner_xyz_mm:
+              - [0, 1430, 850]
+              - [0, 1430, 2700]
+              - [0, 4250, 2700]
+              - [2180, 4250, 2700]
+              - [2180, 4680, 2700]
+              - [2180, 4680, 1030]
+            route_segment_lengths_mm: [1850, 2820, 2180, 430, 1670]
+            centerline_length_to_max_desk_height_mm: 8950
+            centerline_length_to_min_desk_height_mm: 9380
+            desk_height_range_mm: [600, 1030]
+            required_flexible_travel_mm: 430
+            projector_cone_min_plan_clearance_mm: 154
+            projector_cone_clearance_status: "HORIZONTAL PLAN CHECK ONLY; LENS HEIGHT AND VERTICAL BEAM NOT VERIFIED"
+            endpoint_position_note: "INSIDE 800x800 TOP;70 MM FROM EAST EDGE,30 MM FROM SOUTH EDGE,260 MM FROM SOUTH GLAZING LINE"
+            low_voltage_use: "VIDEO/USB RESERVE FROM PC SHELF; CABLE COUNT, CONNECTORS AND BEND RADII NOT SELECTED"
+            ethernet: "STAYS AT STATIONARY PC IN HALL; NO NEW RJ45 DESK POINT ASSUMED"
+            power_endpoint: "RESERVE FOUR ORDINARY OUTLETS IN A MOVABLE UNDER-DESK/FRAME MODULE; NOT AN ELECTRICAL DESIGN"
+            mains_route: "SEPARATE ROUTE FROM FUTURE DISTRIBUTION BOARD; ORIGIN AND LENGTH UNRESOLVED"
+            separation: "KEEP MAINS AND LOW-VOLTAGE PATHS SEPARATE UNLESS THE ELECTRICAL DESIGNER SPECIFIES AN APPROVED SEPARATION METHOD"
+            limitations:
+              - "THE 1900-MM WALL ROUTE TO THE OLD WEST-WALL DESK DOES NOT REACH THIS SOUTH DESK."
+              - "WEST-WALL/CEILING TRANSITION ACROSS P-HALL-STUDIO, CEILING SUBSTRATE, CURTAIN TRACK AND BLACKOUT MOVEMENT ARE NOT VERIFIED."
+              - "CABLE SPINE MUST STAY INSIDE THE TABLE ENVELOPE AND ACCOMMODATE430-MM SIT-STAND TRAVEL; NO PRODUCT OR FIXING SELECTED."
+              - "NO FLOOR CABLE ROUTE, DRILLING OR CHASING IS APPROVED."
           unresolved:
             - "THE SOFA MUST BE ABLE TO OPEN EASTWARD FROM A WEST-SIDE FOLDED BODY; THE ACTUAL TRANSFORMATION SIDE IS MODEL-DEPENDENT."
             - "THE SCREEN DOWN BLOCKS ACCESS TO THE PREP MODULE AND FULL-SIZE FRIDGE; A DIFFERENT AV WALL OR AN ACCEPTABLE MODE SEPARATION IS REQUIRED."
             - "THE DESK IS NEAR THE SOUTH GLAZING; MONITOR BACKLIGHT/GLARE, CURTAINS AND DAILY VISIBILITY ARE NOT CHECKED."
             - "THE PREVIOUS HALL-TO-WEST-WALL POWER/DATA POINT AND 1900-MM CABLE ROUTE DO NOT REACH THIS TABLE POSITION. A NEW PERIMETER/CEILING ROUTE AND POWER/DATA ENDPOINTS MUST BE COORDINATED."
             - "THE ROTATED 800x1200 DESK HAS ZERO MAT-EDGE RESERVE AND ONLY30 MM TO THE SOUTH ROOM BOUNDARY; THE COMPACT 800x800 OPTION HAS BETTER MARGINS BUT LOSES33.3% OF WORKTOP AREA."
-            - "A HEIGHT-ADJUSTABLE SIT-STAND FRAME COMPATIBLE WITH EITHER THE ROTATED 800x1200 OR COMPACT 800x800 TOP HAS NOT BEEN SELECTED; LEG/FOOT/CROSSBAR GEOMETRY AND STABILITY ARE NOT VERIFIED."\n            - "CHAIR STOW CLEARANCE AGAINST THE ACTUAL SIT-STAND FRAME, VESA ARM DYNAMICS, LAPTOP LID SWEEP, ERGONOMICS FOR12-18-HOUR WORK AND DEVICE PORT ACCESS ARE NOT VERIFIED."
+            - "A HEIGHT-ADJUSTABLE SIT-STAND FRAME COMPATIBLE WITH EITHER THE ROTATED 800x1200 OR COMPACT 800x800 TOP HAS NOT BEEN SELECTED; LEG/FOOT/CROSSBAR GEOMETRY AND STABILITY ARE NOT VERIFIED."
+            - "CHAIR STOW CLEARANCE AGAINST THE ACTUAL SIT-STAND FRAME, VESA ARM DYNAMICS, LAPTOP LID SWEEP, ERGONOMICS FOR12-18-HOUR WORK AND DEVICE PORT ACCESS ARE NOT VERIFIED."
             - "THE ACTUAL DOOR-LEAF DYNAMICS, KITCHEN SERVICES, WALL/CEILING SUBSTRATE AND PROJECTION BEAM ARE NOT VERIFIED."
         conclusion: "THE FULL K2 KITCHEN, K2 SOFA POSITION AND GUEST MATTRESS COEXIST IN THE DOCUMENTED K2 REFERENCE ONLY WITH THE DESK IN ITS 1200x800 ORIENTATION (1200 ALONG X). ROTATING THE DESK 90 DEGREES AGAINST THE WEST WALL CREATES 0.684 M² OVERLAP WITH THE K2 OPEN SOFA. A ROTATED DESK MOVED TO THE NORTH-SIDE TEST POSITION FITS THE FIXED ITEMS BUT LEAVES NO 25-MM-GRID POSITION FOR A STANDARD 1600x2000, 1400x2000 OR 2000x1600 GUEST MAT. THIS IS A TRADE-OFF, NOT A PROOF THAT ALL OTHER LAYOUTS ARE IMPOSSIBLE."
 
