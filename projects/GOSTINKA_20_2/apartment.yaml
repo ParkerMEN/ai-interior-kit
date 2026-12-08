@@ -2613,6 +2613,15 @@ planning_reservations:
                       motor_housing_rear_y_mm: 4690
                       nominal_y_gap_to_monitor_panel_plane_mm: 10
                       status: "X PROJECTIONS OVERLAP; PANEL PLANE IS10 MM SOUTH OF THE HOUSING REAR EDGE; ACTUAL MAGNETIC INTERFERENCE DEPENDS ON PANEL DEPTH, VESA BRACKET AND TEST"
+                      manufacturer_magnetic_shield_guidance:
+                        suggested_material: "IRON PLATE/TUBE OR ANOTHER MAGNETIC MATERIAL"
+                        suggested_position: "BETWEEN MOTOR HOUSING AND DESKTOP"
+                        size_relation: "SOMEWHAT LARGER THAN MOTOR HOUSING"
+                        numeric_oversize_mm: null
+                        plate_thickness_mm: null
+                        published_minimum_monitor_distance_mm: null
+                        tested_attenuation_or_guarantee: null
+                        status: "NO NUMERIC SHIELD DIMENSIONS OR SAFE DISTANCE PUBLISHED"
                   alternative_layout_B:
                     orientation: "97-MM MOTOR-HOUSING AXIS ACROSS TABLE WIDTH X; 177-MM DEPTH ALONG Y"
                     housing_centres_owner_xy_mm: [[1520, 4621.5], [2180, 4621.5]]
@@ -2635,6 +2644,17 @@ planning_reservations:
                     - "Cable route and connector space must allow the manual's30-MM minimum cable bend radius."
                     - "The LINAK example includes a pair of parallel rails and floor-support feet; their dimensions are absent from this test."
                     - "The 177x97-mm DL16 bottom plate is a column interface, not the overall floor-support foot."
+                  lower_support_geometry_audit:
+                    column_bottom_mounting_interface_mm: [177, 97]
+                    bottom_mounting_hole_pattern_mm: [45, 20]
+                    low_height_plate_thickness_example_mm: [6, 8]
+                    manual_illustrates_separate_floor_feet: true
+                    manual_illustrates_parallel_top_rails: true
+                    published_full_foot_dimensions: false
+                    published_parallel_rail_dimensions: false
+                    chair_gap_from_motor_housings_mm: 78
+                    chair_gap_includes_foot_and_rail: false
+                    status: "NO DIMENSIONED FLOOR FOOT / RAIL ENVELOPE; NO COMPLETE FRAME + CHAIR PASS"
                   overall_result: "LAYOUT A IS THE BEST CURRENT PLAN RESERVATION; NO FRAME+CHAIR PHYSICAL PASS; MONITOR MAGNETIC COMPATIBILITY, FEET, RAILS AND STRUCTURAL STABILITY REMAIN OPEN"
                 result: "TECHNICALLY PLAUSIBLE LOW-HEIGHT ACTUATOR BASIS; NOT A COMPLETE READY-MADE 800x800 FRAME"
                 limitations:
@@ -2783,8 +2803,24 @@ planning_reservations:
                   required_vertical_lens_shift_percent_image_height: 67.56
                   conditional_ceiling_drop_mm: 1300
                   horizontal_axis_alignment: "CENTRED ON SCREEN; NO HORIZONTAL LENS SHIFT ASSUMED"
-                  beam_path: "CROSSES THE OPEN SOFA/SEATING ZONE FROM WEST WALL TO CENTRAL SCREEN; SOFA BACK, SEATED HEAD AND ACTUAL OBSTRUCTIONS NOT MODELLED"
-                  status: "GEOMETRICALLY PLAUSIBLE IF SELECTED LENS PROVIDES AT LEAST67.6% VERTICAL SHIFT IN REQUIRED DIRECTION AND THROW RANGE INCLUDES2.4:1; WALL SUBSTRATE, SHELF AND BEAM CLEARANCE UNVERIFIED"
+                  beam_path: "STRAIGHT RAY TO IMAGE CENTRE CROSSES THE XY PROJECTION OF THE PROVISIONAL SEATED-EYE REFERENCE; SEATED EYE Z AND HEAD ENVELOPE NOT MODELLED"
+                  viewer_line_check:
+                    method: "STRAIGHT CENTRE RAY FROM LENS TO IMAGE CENTRE; GEOMETRIC REFERENCE ONLY, NOT A FULL OPTICAL CONE MODEL"
+                    seated_eye_reference_owner_xy_mm: [1000, 3710]
+                    centre_ray_z_at_eye_reference_xy_mm: 1241.67
+                    calculation: "1400 + (1020 - 1400) * 1000 / 2400"
+                    centre_ray_intersects_eye_reference_xy: true
+                    seated_eye_z_mm: null
+                    seated_head_envelope_z_mm: null
+                    result: "NO BEAM CLEARANCE PASS; CENTRE RAY CROSSES EYE-REFERENCE XY AT Z≈1242; HEAD INTERSECTION UNKNOWN"
+                  west_wall_mounting_check:
+                    wall_id: "W-WEST"
+                    opening_registered_on_wall: false
+                    wall_thickness_mm: 500
+                    wall_material_and_structure: "UNVERIFIED / ASSUMPTION"
+                    anchoring_capacity_and_hidden_services: null
+                    result: "GEOMETRICALLY FREE AT THE STATION IN THE SCHEMATIC; PHYSICAL MOUNTING UNVERIFIED"
+                  status: "THROW/LENS-SHIFT GEOMETRY ONLY; CENTRE RAY CROSSES EYE-REFERENCE XY; HEAD CLEARANCE, WALL SUBSTRATE AND ANCHORING UNVERIFIED; NOT A PASS"
                 lowered_ceiling_mount_PC:
                   lens_owner_xyz_mm: [1100, 3710, 1400]
                   screen_owner_xyz_mm: [2400, 3710, 1020]

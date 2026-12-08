@@ -279,3 +279,11 @@ confidence: "high"
 - P-W: линза на западной стенеX=0,Y=3710,Z=1400; до экрана2400 мм, ratio2,40, вертикальный lens shift67,6% для1000×562,5 изображения. P-C приX=1100 имеет ratio1,30, но требует1300-мм подвеса от потолка. Beam path над диваном не проверен.
 - Источники: LINAK product/manual https://www.linak.com/products/lifting-columns/dl16 ; user manual https://cdn.linak.com/-/media/files/user-manual-source/en/deskline-dl15-dl16-cbd6s-user-manual-eng.pdf ; Epson lens shift https://files.support.epson.com/docid/cpd6/cpd64932/source/projectors/source/basic_use/tasks/image_position_adjusting_lens_shift_no_dial.html ; RTINGS throw ratio https://www.rtings.com/projector/learn/throw-distance-calculator .
 - Обновлены техническая карточка22.28, apartment.yaml, HANDOFF, README, hot.md и журнал. Реестры, furniture[] и базовая геометрия не менялись;3D не запускался.
+
+## 2026-12-09 · аудит опор DL16, монитора и луча P-W (этап22.29)
+
+- Официальное руководство LINAK показывает нижний интерфейс колонны и схему двухколонной системы с отдельными опорами/параллельными рельсами, но не публикует полный габарит опор и рельсов. Запас78 мм до моторного корпуса нельзя считать зазором до полной рамы.
+- Руководство LINAK предупреждает о потенциальных магнитных помехах монитору над мотором и предлагает экран немного больше корпуса; численные размеры/минимальная дистанция не заданы. 10-мм плановый разрыв не подтверждает совместимость.
+- На W-WEST в текущей модели нет зарегистрированного проёма у точки P-W; материал стены и крепление не подтверждены. Центральный луч проходит через XY-точку глаз(1000,3710) наZ≈1241,7 мм. Z глаз/головы неизвестна; beam-clearance PASS нет.
+- furniture[], реестры и базовая геометрия не менялись; 3D не запускался. Следующий этап — общегабаритное сравнение готовых рам и альтернативный луч проектора, обходящий точку зрителя.
+- Источники: LINAK https://www.linak.com/products/lifting-columns/dl16 ; руководство https://cdn.linak.com/-/media/files/user-manual-source/en/deskline-dl15-dl16-cbd6s-user-manual-eng.pdf ; чертёж https://cdn.linak.com/-/media/files/products/2d-drawings/lifting-columns/dl16/dl16-column.pdf .
