@@ -309,3 +309,4 @@ confidence: "high"
 - В `coordinated_layout_candidate_03` исправлен лишний уровень отступа в блоке от `sofa_north_shift_test_100` до `kitchen_layout_comparison`; весь блок сдвинут на2 пробела влево. Координаты и числа не менялись.
 - GitHub Actions переработан: push выполняет только PyYAML parse-check; генерация шести 3D-режимов запускается только при ручном `workflow_dispatch`. Ручная сборка не вызывалась.
 - Источник ошибки: run#61, job147914643569, `yaml.parser.ParserError`; родительский run#60 также завершился failure на том же parse-step.
+- YAML parse-check после исправления завершился успешно: GitHub Actions run#62, job `validate-config`, вывод `apartment.yaml: YAML syntax OK`. 3D-job в push-run не запускался.
