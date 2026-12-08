@@ -1961,8 +1961,8 @@ planning_reservations:
                 route: "ALONG THE WEST WALL; PROVIDE A DRAWABLE LOW-VOLTAGE PATH FOR VIDEO/USB FROM THE PC ON THE HALL SHELF TO THE MONITOR AT THE DESK. ETHERNET TERMINATES AT THE PC SHELF; OPTIONAL RJ45 AT THE DESK IS ONLY FOR A DOCK/DEVICE."
                 status: "WALL ROUTE RESERVATION; NO FLOOR CROSSING"
               hall_pc_to_projector:
-                route_waypoints_owner_xy_mm: [[0, 1430], [0, 4040], [1550, 4040], [1550, 4240], [1700, 4240]]
-                rectilinear_route_length_mm_before_service_loops: 4510
+                route_waypoints_owner_xy_mm: [[0, 1310], [0, 4040], [1550, 4040], [1550, 4240], [1700, 4240]]
+                rectilinear_route_length_mm_before_service_loops: 4630
                 route_type: "CEILING/PERIMETER LOW-VOLTAGE CONDUIT FROM THE HALL WEST WALL; APPROACH PROJECTOR COMPARTMENT FROM ITS WEST SIDE."
                 separation: "KEEP MAINS SUPPLY AND HDMI/ETHERNET/CONTROL IN SEPARATE APPROVED ROUTES; DO NOT ASSUME THEY MAY SHARE A CONDUIT."
                 optical_clearance: "KEEP THE APPROACH WEST OF THE PRELIMINARY PROJECTOR BEAM CONE; DO NOT CROSS THE LENS-TO-SCREEN AXIS."
