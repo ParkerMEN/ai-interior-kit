@@ -222,3 +222,13 @@ confidence: "high"
 - Для компактного южного стола проложен только предварительный потолочный коридор видео/USB:8,95 м до верхней и9,38 м до нижней высоты стола без сервисных петель. Питание остаётся отдельной трассой от неизвестного места щита.
 - Источники: OSHA https://www.osha.gov/etools/computer-workstations/components/monitors/ ; HSE https://www.hse.gov.uk/msd/dse/good-posture.htm ; HSE checklist https://www.hse.gov.uk/pubns/ck1.htm .
 - Обновлены apartment.yaml, техническая карточка22.23, HANDOFF, README, hot.md и журнал. Реестры, мебель и базовая геометрия не менялись;3D не запускался.
+
+
+## 2026-12-08 · исправленная раскладка устройств, подъёмные рамы и AV-альтернатива
+
+- Исправлена ориентация ноутбука, клавиатуры и мыши для стола800×800:357,3×250,6;430,2×131,63;84,3×124,9 мм. Плановые зоны устройств не пересекаются; зазоры между клавиатурой и мышью20 мм, клавиатурой и ноутбуком68,37 мм.
+- Для внешнего27″ монитора шириной610 мм получена плановая дистанция около855 мм от предварительной точки взгляда, угол6,4°. Сумма ширины панели и открытого ноутбука967,3 мм превышает стол800 мм на167,3 мм; два чистых side-by-side дисплея не помещаются.
+- Сравнены типовые подъёмные конструкции: Spacetronik SPE-114EG (две колонны,710…1210 мм) подходит к столешнице800×1200 по габариту, но не к целевой сидячей высоте600 мм; POPS MAX (одна колонна, верх до1000×800, база с внутренним проёмом750×505) подходит к пределам800×800, но не принимает целиком кресло645×680 по глубине — превышение175 мм.
+- Повторно сопоставлен AV: северный экран22.17 не закрывает K2, но требует альтернативной ориентации дивана и стола у западной стены. Восточный экран сохраняет контрольную ориентацию дивана, но блокирует подготовку и холодильник.
+- Источники: HSE https://www.hse.gov.uk/msd/dse/good-posture.htm ; OSHA https://www.osha.gov/etools/computer-workstations/components/monitors/ ; Spacetronik https://spacetronik.store/en/products/adjustable-furniture/electrically-adjustable-frames/standard-desk-frames/1-motor-2-column-segments/spacetronik-ergoline-spe-114eg-electric-desk-frame-12098.html ; POPS MAX https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564 ; QT https://www.vesalainen.fi/en_US/shop/desk-frames-49/1-leg-adjustable-electric-frame-jc35qt-d8-561 .
+- Обновлены техническая карточка22.24, apartment.yaml, HANDOFF, README, hot.md и журнал. Решения, реестры, furniture[] и базовая геометрия не менялись;3D не запускался.
