@@ -2356,6 +2356,64 @@ planning_reservations:
               panel_plane_owner_y_mm: null
               monitor_view_distance_status: "NOT VERIFIED"
               result: "BETTER SPATIAL MARGINS, BUT OPEN LAPTOP + MONITOR + KEYBOARD/MOUSE WORKFLOW AND LONG-DURATION ERGONOMICS ARE NOT VERIFIED"
+              chair_stow_under_DL16_A_candidate:
+                status: "PARTIAL STOW CANDIDATE / PLAN CLEAR OF DL16 A COMPONENT ENVELOPES / VERTICAL AND PHYSICAL FIT CONDITIONAL / NOT OWNER APPROVED"
+                basis: "CONTROL CHAIR ENVELOPE 645x680 MM; DESK 800x800 AT X=1450…2250/Y=3910…4710; DL16 LAYOUT A COMPONENT PLAN ENVELOPES FROM TECHNICAL CARD 22.28."
+                original_centered_stow_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3970, 4650]}
+                revised_stow_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3850, 4530]}
+                shift_from_original_stow_north_owner_y_mm: 120
+                active_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3170, 3850]}
+                movement: "STRAIGHT SOUTHWARD TRANSLATION 680 MM FROM ACTIVE POSITION TO REVISED PARTIAL-STOW POSITION; PLAN PATH ONLY."
+                swept_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3170, 4530]}
+                tabletop_relationship:
+                  tabletop_bounds_owner_mm: {x: [1450, 2250], y: [3910, 4710]}
+                  chair_depth_mm: 680
+                  chair_depth_overlapped_by_tabletop_mm: 620
+                  chair_protrusion_beyond_north_table_edge_mm: 60
+                  intrusion_into_operator_reservation_mm: 60
+                  note: "CHAIR IS PARTLY UNDER THE RAISED TOP, NOT FULLY CONCEALED; ITS STOWED STATE OCCUPIES THE NORTH 60-MM STRIP OF THE OPERATOR RESERVATION, WHICH IS INACTIVE WHILE THE CHAIR IS STORED."
+                DL16_A_plan_clearances_mm:
+                  motor_heads_to_chair_rear_edge: 63
+                  CBD6S_to_chair_rear_edge: 64
+                  vertical_column_profiles_to_chair_rear_edge: 71.5
+                  note: "CLEARANCES ARE AXIS-ALIGNED PLAN GAPS FROM THE REVISED CHAIR ENVELOPE TO THE REPORTED 22.28 A COMPONENT RECTANGLES; THEY ARE NOT INSTALLATION OR ERGONOMIC CLEARANCES."
+                original_centered_stow_plan_overlaps:
+                  motor_head_overlap_mm: {x_each: 136, y: 57}
+                  CBD6S_overlap_mm: {x: 265, y: 56}
+                  vertical_column_profile_overlap_mm_each: {x: 50, y: 48.5}
+                other_plan_relationships:
+                  final_gap_to_guest_mattress_y_mm: 140
+                  gap_to_open_sofa_x_mm: 127.5
+                  gap_to_D_BALCONY_swing_box_x_mm: 327.5
+                  gap_to_700mm_route_vertical_band_x_mm: 377.5
+                  status: "RECTANGLE CHECK ONLY; DOOR LEAF DYNAMICS AND ACTUAL CHAIR SHAPE NOT MODELLED"
+                vertical_reference_if_table_is_at_stow_height:
+                  tabletop_top_z_mm: 1267
+                  tabletop_underside_z_mm: 1245
+                  chair_standard_back_height_range_mm: [994, 1111]
+                  chair_low_option_height_range_mm: [954, 1054]
+                  chair_high_back_height_range_mm: [1187, 1305]
+                  raw_underside_clearance_standard_back_max_mm: 134
+                  motor_head_height_mm: 46
+                  assumed_motor_head_lower_face_z_mm: 1199
+                  conditional_standard_back_clearance_to_motor_head_mm: 88
+                  controller_height_mm: 38
+                  assumed_controller_lower_face_z_mm: 1207
+                  conditional_standard_back_clearance_to_controller_mm: 96
+                  conditional_low_option_clearance_to_motor_head_mm: 145
+                  high_back_overrun_below_tabletop_underside_mm: 60
+                  assumption: "MOTOR HEAD (46 MM) AND CBD6S (38 MM) ARE ASSUMED TO BE ATTACHED DIRECTLY UNDER THE TABLETOP WITH THEIR HEIGHT DIMENSION VERTICAL; THEIR ACTUAL MOUNTING Z, BRACKETS, FASTENERS, CABLES AND ANY RAILS ARE NOT DEFINED."
+                  status: "ARITHMETICALLY CONDITIONAL ONLY / NO VERTICAL ASSEMBLY OR PRODUCT FIT VERIFIED"
+                guest_mattress_sequence:
+                  mattress_bounds_owner_mm: {x: [1450, 3050], y: [1710, 3710]}
+                  final_chair_to_mattress_gap_y_mm: 140
+                  chair_swept_path_overlap_with_deployed_mattress_m2: 0.3483
+                  required_sequence: "MOVE CHAIR TO REVISED STOW POSITION BEFORE DEPLOYING THE GUEST MATTRESS; REMOVE OR DEFLATE THE MATTRESS BEFORE MOVING THE CHAIR BACK TO THE ACTIVE POSITION."
+                limitations:
+                  - "This is a plan-envelope relocation test, not a physical chair/frame verification."
+                  - "The revised stow is partial: 60 mm of chair depth remains north of the tabletop edge and within the inactive operator reservation."
+                  - "Vertical clearances assume component bodies are attached directly to the tabletop underside; lower supports, rails, mounts, cables and actual chair shape are not included."
+                  - "The standard-back chair envelope is the control reference. The high-back reference exceeds the stow underside and cannot be treated as compatible."
             shared_daylight_issue: "BOTH DESKS LIE IN THE SOUTH WINDOW PROJECTION; MONITOR PLANE IS PARALLEL TO THE GLAZING, NOT PERPENDICULAR. DAYLIGHT REFLECTIONS, SHADING AND WINDOW ACCESS ARE NOT TESTED."
             corrected_device_layout_800x800:
               status: "REPACKED REFERENCE FOOTPRINTS ONLY / NOT ERGONOMIC PASS"
