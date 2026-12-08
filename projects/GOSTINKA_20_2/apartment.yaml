@@ -1985,11 +1985,26 @@ planning_reservations:
               hall_pc_to_desk:
                 source_owner_xyz_mm: [0, 1430, 850]
                 destination_owner_xyz_mm: [0, 2580, 450]
-                horizontal_wall_run_mm: 1150
+                endpoint_delta_y_mm: 1150
                 vertical_wall_drop_mm: 400
-                rectilinear_wall_route_mm_before_service_loops: 1550
-                route: "ALONG THE WEST WALL; PROVIDE A DRAWABLE LOW-VOLTAGE PATH FOR VIDEO/USB FROM THE PC ON THE HALL SHELF TO THE MONITOR AT THE DESK. ETHERNET TERMINATES AT THE PC SHELF; OPTIONAL RJ45 AT THE DESK IS ONLY FOR A DOCK/DEVICE."
-                status: "WALL ROUTE RESERVATION; NO FLOOR CROSSING"
+                partition_crossing:
+                  wall_id: "P-HALL-STUDIO"
+                  owner_y_bounds_mm: [1570, 1710]
+                  planning_thickness_mm: 140
+                  D_ROOM_opening_x_bounds_owner_mm: [350, 1250]
+                  west_return_x_bounds_owner_mm: [0, 350]
+                  west_return_clear_width_mm: 350
+                  crossing_center_owner_xyz_mm: [175, 1640, 850]
+                  center_offset_to_west_return_edges_mm: 175
+                  center_offset_to_D_ROOM_opening_edge_mm: 175
+                  feedthrough_diameter_mm: null
+                  status: "CONCEPTUAL ROUTE RESERVATION ONLY; WALL MATERIAL/STRUCTURAL ROLE UNKNOWN; NO DRILLING OR PENETRATION APPROVED"
+                rectilinear_route_segments_mm_before_service_loops: [140, 175, 140, 175, 870, 400]
+                rectilinear_wall_route_mm_before_service_loops: 1900
+                previous_coordinate_delta_only_mm: 1550
+                dogleg_added_by_partition_crossing_mm: 350
+                route: "LOW-VOLTAGE VIDEO/USB ONLY: FOLLOW THE HALL-SIDE WEST WALL TO THE WEST RETURN OF P-HALL-STUDIO, CROSS AT THE CENTRE OF THE 350-MM RETURN (X=175), THEN FOLLOW THE STUDIO-SIDE WEST WALL TO THE DESK POINT. KEEP THE D-ROOM OPENING CLEAR. ETHERNET TERMINATES AT THE PC SHELF; OPTIONAL RJ45 AT THE DESK IS ONLY FOR A DOCK/DEVICE. MAINS POWER IS A SEPARATE ROUTE."
+                status: "CONCEPTUAL WALL ROUTE WITH UNAPPROVED PARTITION FEEDTHROUGH CANDIDATE; NO FLOOR CROSSING; ACTUAL WALL CONSTRUCTION AND DOOR-LEAF DYNAMICS UNVERIFIED"
               hall_pc_to_projector:
                 route_waypoints_owner_xy_mm: [[0, 1310], [0, 4040], [1550, 4040], [1550, 4240], [1700, 4240]]
                 rectilinear_route_length_mm_before_service_loops: 4630
