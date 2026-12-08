@@ -1856,6 +1856,189 @@ planning_reservations:
               - "D-ROOM AND D-BALCONY ARE ASSUMED FULLY OPEN; leaf thickness, handles and dynamic sweep are unresolved."
               - "The route occupies part of the 1067-mm kitchen aisle; it is not concurrent with cooking."
               - "The 5-mm south threshold reserve is an endpoint at the doorway, not a standing area."
+          electrical_lighting_coordination:
+            status: "CONCEPT-LEVEL RESERVATIONS / NOT ELECTRICAL DESIGN / NOT OWNER APPROVED / TOP-LEVEL lights,switches,sockets ARRAYS REMAIN EMPTY"
+            coordinate_basis:
+              owner_xy: "X RIGHT, Y DOWN; ALL WALL POINTS ARE ON THE NAMED WALL PLANE"
+              z_datum: "CONDITIONAL STUDIO FINISHED FLOOR = 0; CEILING REFERENCE Z=2700 IS AN ASSUMPTION"
+              note: "Coordinates are planning anchors, not installation heights, conductor routes, circuit design or code compliance."
+            superseded_power_requirement:
+              decision_ref: "DEC-G20-UPS-002"
+              previous_decision_ref: "DEC-G20-UPS-001"
+              status: "UPS DECLINED / ORDINARY MAINS SUPPLY AND ETHERNET RETAINED"
+            power_points:
+              hall_pc_shelf:
+                wall: "WEST HALL WALL / X=0"
+                owner_xyz_mm: [0, 1340, 850]
+                serves: ["PC", "ROUTER_OR_NETWORK_SWITCH", "SPARE"]
+                reservation: "4 ORDINARY MAINS SOCKETS; NO UPS SOCKET OR UPS FOOTPRINT"
+                data: "2X RJ45 / ETHERNET TERMINATIONS; ONE FOR THE PC, ONE SPARE OR ROUTER/ONT AS THE FINAL NETWORK TOPOLOGY REQUIRES"
+                relation_to_shelf: "POINT IS 30 MM NORTH OF SHELF END Y=1310 AND 250 MM ABOVE THE 600-MM SHELF TOP; PLACE ON ACCESSIBLE WALL PATCH, NOT BEHIND THE PC CASE."
+                status: "PROVISIONAL WALL POINT"
+              compact_desk:
+                wall: "WEST STUDIO WALL / X=0"
+                owner_xyz_mm: [0, 2700, 1150]
+                serves: ["27-INCH MONITOR", "LAPTOP_OR_DOCK", "SIT_STAND_FRAME", "TASK_LAMP"]
+                reservation: "4 ORDINARY MAINS SOCKETS; ONE SEPARATE LOW-VOLTAGE DATA/EMPTY-CONDUIT RESERVE OPTIONAL"
+                height_logic: "Z=1150 IS A PRELIMINARY POINT ABOVE THE PROPOSED MAXIMUM DESK TOP Z=1030; FINAL POSITION MUST CLEAR THE WALL-MOUNTED MONITOR, BRACKET AND CABLE DROP."
+                cable_to_desk: "SHORT WALL-TO-TABLE FLEXIBLE SERVICE LOOP / PROTECTED CABLE DROP; DO NOT RUN ACROSS THE FLOOR OR THROUGH THE CHAIR ZONE."
+                status: "PROVISIONAL WALL POINT"
+              sofa_side:
+                wall: "WEST STUDIO WALL / X=0"
+                owner_xyz_mm: [0, 4300, 300]
+                serves: ["PHONE_CHARGING", "OPTIONAL_FLOOR_LAMP"]
+                reservation: "2 ORDINARY MAINS SOCKETS"
+                relation: "AT THE WEST SIDE OF THE OPEN SOFA, OUTSIDE THE FIXED SOFA FOOTPRINT; KEEP ACCESSIBLE WITHOUT ROUTING CABLES ACROSS THE FLOOR."
+                status: "OPTIONAL CONVENIENCE POINT"
+              kitchen_prep_1:
+                wall: "EAST STUDIO WALL / X=3940"
+                owner_xyz_mm: [3940, 2860, 1100]
+                serves: ["KETTLE_OR_COFFEE_MACHINE"]
+                reservation: "2 ORDINARY COUNTERTOP SOCKETS"
+                relation: "WITHIN THE 800-MM PREPARATION MODULE Y=2710..3510; OUTSIDE THE SINK AND HOB MODULES."
+                status: "PROVISIONAL WALL POINT"
+              kitchen_prep_2:
+                wall: "EAST STUDIO WALL / X=3940"
+                owner_xyz_mm: [3940, 3260, 1100]
+                serves: ["COFFEE_MACHINE_OR_SMALL_APPLIANCE"]
+                reservation: "2 ORDINARY COUNTERTOP SOCKETS"
+                relation: "WITHIN THE 800-MM PREPARATION MODULE; KEEP THE SOCKETS ABOVE THE SPLASHBACK AND OUT OF THE SINK/HOB ZONES."
+                status: "PROVISIONAL WALL POINT"
+              kitchen_hob:
+                wall: "EAST STUDIO WALL / X=3940"
+                owner_xyz_mm: [3940, 2510, 650]
+                serves: ["TWO_ZONE_INDUCTION_HOB"]
+                reservation: "DEDICATED APPLIANCE CONNECTION POINT; NOT A GENERAL COUNTERTOP SOCKET"
+                status: "LOCATION RESERVATION ONLY / LOAD, CONNECTION TYPE AND CIRCUIT BY ELECTRICAL DESIGNER"
+              kitchen_hood:
+                wall: "EAST STUDIO WALL / X=3940"
+                owner_xyz_mm: [3940, 2510, 2250]
+                serves: ["INTEGRATED_HOOD"]
+                reservation: "ACCESSIBLE CONNECTION IN THE HOOD/UPPER-CABINET SERVICE ZONE"
+                status: "LOCATION RESERVATION ONLY / FINAL HOOD AND MOUNTING NOT SELECTED"
+              kitchen_microwave:
+                wall: "EAST STUDIO WALL / X=3940"
+                owner_y_range_mm: [2810, 3510]
+                z_range_mm: [1800, 2250]
+                serves: ["FREESTANDING_MICROWAVE_ON_SEPARATE_OPEN_PLATFORM"]
+                reservation: "ONE SOCKET ACCESSIBLE AT THE OPEN PLATFORM; KEEP THE APPLIANCE VENTILATION OPENINGS AND MANUFACTURER CLEARANCES CLEAR."
+                exact_point: "TBD WITH FINAL OPEN-SHELF ELEVATION; DO NOT PLACE INSIDE A SEALED BUILT-IN CUBBY."
+              kitchen_refrigerator:
+                wall: "EAST KITCHEN / FRIDGE COLUMN Y=3510..4110"
+                owner_y_range_mm: [3510, 4110]
+                z_range_mm: [1800, 2500]
+                serves: ["FULL_SIZE_REFRIGERATOR"]
+                reservation: "ONE ACCESSIBLE SUPPLY POINT IN AN ADJACENT OR SERVICEABLE UPPER/SIDE ZONE; NOT DIRECTLY BEHIND THE APPLIANCE WHERE THE PLUG WOULD PREVENT PUSH-BACK."
+                exact_point: "TBD WITH FINAL FRIDGE DOOR HINGE AND CABINET LAYOUT."
+              projector:
+                surface: "CEILING / INSIDE WEST SERVICE EDGE OF CONCEALABLE PROJECTOR COMPARTMENT"
+                owner_xyz_mm: [1600, 4240, 2400]
+                serves: ["PROJECTOR"]
+                reservation: "2 ORDINARY MAINS SOCKETS WITH ACCESS FROM THE SERVICE HATCH"
+                relation: "WEST SIDE OF THE PROJECTOR AXIS X=2050; WITHIN THE CURRENT MAXIMUM 1000-MM-WIDE COMPARTMENT RESERVATION AND OUTSIDE THE 700-MM FLOOR ROUTE."
+                status: "PROVISIONAL SERVICE POINT / ACTUAL HEIGHT DEPENDS ON CEILING BOX AND PROJECTOR BODY"
+              screen_motor:
+                surface: "NORTH WALL / SCREEN RIGHT-HAND SERVICE END"
+                owner_xyz_mm: [2880, 1710, 1550]
+                serves: ["MOTORIZED_PROJECTION_SCREEN"]
+                reservation: "1 POWER POINT AND SEPARATE CONTROL/LOW-VOLTAGE ROUTE"
+                status: "PROVISIONAL / SCREEN MOTOR SIDE AND HOUSING DIMENSIONS NOT SELECTED"
+              blackout_track_motor:
+                surface: "SOUTH CEILING / RIGHT END OF GLAZING TRACK"
+                owner_xyz_mm: [3320, 4860, 2600]
+                serves: ["MOTORIZED_BLACKOUT_TRACK"]
+                reservation: "1 POWER POINT AND CONTROL ROUTE; FINAL MOTOR SIDE TO FOLLOW CURTAIN TRACK SUPPLIER."
+                status: "PROVISIONAL / CURTAIN TRACK GEOMETRY NOT SELECTED"
+            data_and_cable_routes:
+              hall_pc_to_desk:
+                source_owner_xy_mm: [0, 1340]
+                destination_owner_xy_mm: [0, 2700]
+                wall_route_length_mm_before_service_loops: 1360
+                route: "ALONG THE CONTINUOUS WEST WALL / SKIRTING; RJ45 AT PC SHELF, OPTIONAL RJ45 OR DRAWABLE LOW-VOLTAGE CONDUIT AT DESK."
+                status: "WALL ROUTE RESERVATION; NO FLOOR CROSSING"
+              hall_pc_to_projector:
+                route_waypoints_owner_xy_mm: [[0, 1310], [0, 4040], [1550, 4040], [1550, 4240]]
+                route_type: "CEILING/PERIMETER LOW-VOLTAGE CONDUIT FROM THE HALL WEST WALL; APPROACH PROJECTOR COMPARTMENT FROM ITS WEST SIDE."
+                separation: "KEEP MAINS SUPPLY AND HDMI/ETHERNET/CONTROL IN SEPARATE APPROVED ROUTES; DO NOT ASSUME THEY MAY SHARE A CONDUIT."
+                optical_clearance: "KEEP THE APPROACH WEST OF THE PRELIMINARY PROJECTOR BEAM CONE; DO NOT CROSS THE LENS-TO-SCREEN AXIS."
+                signal: "DRAWABLE HIGH-BANDWIDTH VIDEO CABLE OR FIBRE/HDMI ROUTE PLUS OPTIONAL CAT6; FINAL TYPE AND BEND RADIUS AFTER MODEL/RESOLUTION SELECTION."
+                status: "CONCEPTUAL CEILING ROUTE / NO FLOOR CROSSING / EXACT CONDUIT SIZE NOT SET"
+              projector_power:
+                route: "SEPARATE MAINS FEED ALONG CEILING/PERIMETER TO THE PROJECTOR SERVICE POINT; NO POWER CABLE THROUGH THE LOW-VOLTAGE CONDUIT."
+                status: "CONCEPT ONLY / CIRCUIT AND PROTECTION NOT CALCULATED"
+              curtain_and_screen_controls:
+                route: "CONTROL CABLE OR APPROVED WIRELESS CONTROL; PROVIDE A DRAWABLE PATH TO THE ENTRY AND SOFA CONTROL POINTS."
+                status: "DEVICE PROTOCOL AND CABLE TYPE NOT SELECTED"
+              distribution_board:
+                location_owner_xy_mm: null
+                supply_routes: "NOT PLACED; HOME RUNS AND CIRCUIT GROUPING WAIT FOR THE DISTRIBUTION-BOARD LOCATION AND APPLIANCE LOADS."
+            manual_controls:
+              room_entry:
+                wall: "WEST STUDIO WALL / X=0"
+                owner_xyz_mm: [0, 1850, 1050]
+                controls: ["GENERAL_WEST", "GENERAL_EAST", "KITCHEN_TASK", "SCENES", "BLACKOUT"]
+                requirement: "CONVENTIONAL MANUAL SWITCHING FOR THE MAIN LIGHT; SCENE CONTROL MAY BE SMART BUT MUST NOT BE THE ONLY WAY TO SWITCH THE LIGHT."
+                status: "PROVISIONAL SWITCH BANK"
+              sofa_side:
+                wall: "WEST STUDIO WALL / X=0"
+                owner_xyz_mm: [0, 4050, 1050]
+                controls: ["SOFA_AMBIENT", "CINEMA_PRESET", "BLACKOUT", "SCREEN_UP_DOWN"]
+                status: "PROVISIONAL LOCAL CONTROL; ACCESSIBLE FROM THE SOFA SIDE"
+              kitchen_task:
+                wall: "EAST KITCHEN / ACCESSIBLE END OF PREP ZONE"
+                owner_y_range_mm: [2710, 3510]
+                z_range_mm: [1000, 1200]
+                controls: ["UNDER_CABINET_TASK"]
+                status: "PROVISIONAL MANUAL CONTROL; EXACT POINT TO AVOID SINK SPLASH AND UPPER-CABINET DOOR SWINGS"
+            lighting:
+              status: "LAYERED LOW-GLARE CONCEPT / PHOTOMETRIC CALCULATION NOT PERFORMED"
+              target_cct_K: 3000
+              cct_note: "One consistent warm-white target across the room is a design hypothesis based on the lighting knowledge page, not a code requirement; final CCT and CRI remain selectable."
+              ceiling_general:
+                type: "LOW_PROFILE DIFFUSED / FLUSH OR SURFACE-MOUNTED; DIMMABLE; NO LOW PENDANTS"
+                ceiling_reference_z_mm: 2700
+                point_grid_owner_xy_mm: [[1100, 2300], [3000, 2300], [1100, 3300], [3000, 3300], [1100, 4300], [3000, 4300]]
+                control_zones: ["WEST_ROW", "EAST_ROW"]
+                glare_rule: "SHIELDED / DIFFUSED SOURCES; DO NOT PUT EXPOSED BRIGHT EMITTERS IN THE SEATED FIELD OF VIEW OR ON THE SCREEN WALL."
+                projection_clearance:
+                  axis_owner_x_mm: 2050
+                  projector_owner_y_mm: 4240
+                  screen_owner_y_mm: 1710
+                  beam_envelope_at_y2300_owner_x_mm: [1437, 2663]
+                  nearest_ceiling_point_center_clearance_mm: 337
+                  rule: "NO PENDANT, TRACK HEAD OR DROPPED LUMINAIRE IN THE BEAM CORRIDOR; THE SIX PROPOSED POINT CENTRES ARE OUTSIDE THE PRELIMINARY BEAM CONE. PHYSICAL FIXTURE SIZE AND SPILL MUST BE CHECKED AFTER SELECTION."
+              kitchen_task:
+                type: "CONCEALED DIFFUSED LINEAR LED UNDER UPPER CABINETS"
+                wall: "EAST"
+                owner_y_range_mm: [1710, 3510]
+                z_reference_mm: 1580
+                control: "INDEPENDENT DIMMABLE ZONE"
+                glare_rule: "RECESS BEHIND A FRONT LIP / DIFFUSER SO THE LED DOTS AND PROFILE ARE NOT DIRECTLY VISIBLE FROM THE SOFA OR OPERATOR POSITION."
+              desk_task:
+                type: "ADJUSTABLE DIFFUSED TASK LIGHT / LOCAL DESK LIGHT"
+                location: "AT THE DESK EDGE, OFFSET FROM THE MONITOR CENTRELINE; USE THE WORKTOP POWER GROUP."
+                control: "INDEPENDENT; OFF OR REDUCED WHEN THE MONITOR IS THE PRIMARY VIEWING SURFACE."
+                glare_rule: "DO NOT AIM THE BEAM AT THE MONITOR OR LAPTOP SCREEN; VERIFY REFLECTIONS FROM SEATED AND STANDING EYE POSITIONS."
+              sofa_ambient:
+                type: "INDIRECT / SHIELDED WALL OR COVE LIGHT; NOT A VISIBLE POINT SOURCE"
+                location: "WEST-SIDE SOFA ZONE, OUTSIDE THE NORTH-WALL PROJECTION SCREEN AND OPTICAL AXIS."
+                control: "INDEPENDENT DIMMABLE ZONE; OFF IN CINEMA PRESET EXCEPT OPTIONAL VERY LOW LEVEL GUIDANCE."
+                glare_rule: "AVOID HARD WALL-GRAZING LIGHT AGAINST UNVERIFIED WALL SURFACES."
+              night_guidance:
+                type: "LOW_LEVEL INDIRECT OR SHIELDED ORIENTATION LIGHT"
+                location: "WEST WALL NEAR SOFA SIDE / LOW ZONE; DO NOT PROJECT DIRECTLY INTO THE SCREEN."
+                control: "SEPARATE LOW-LEVEL SCENE"
+              scenes:
+                morning: "BRIGHT GENERAL WEST/EAST ROWS; KITCHEN TASK AVAILABLE; BLACKOUT OPEN; WARM-WHITE CCT CONSISTENT."
+                day: "GENERAL LIGHT AS NEEDED WITH DAYLIGHT; DESK AND KITCHEN TASKS INDEPENDENT."
+                evening: "DIMMED GENERAL ROWS; SOFA INDIRECT AND KITCHEN TASK SEPARATE; NO MIXED CCT GROUPS."
+                night: "GENERAL OFF; ONLY LOW-LEVEL ORIENTATION LIGHT ON A VERY LOW DIMMER."
+                cinema_overlay: "BLACKOUT CLOSED; SCREEN DOWN; CEILING, DESK AND KITCHEN TASK LIGHTS OFF; PROJECTOR ENABLED; OPTIONAL VERY LOW GUIDANCE LIGHT OUTSIDE THE IMAGE/BEAM."
+              limitations:
+                - "No lux, uniformity, glare-rating, circuit-load, conductor-section, breaker or protective-device calculations are included."
+                - "The ceiling height and all point heights are concept references, not verified building dimensions."
+                - "Power points, low-voltage points and control points remain planning reservations, not members of the top-level sockets/switches/lights arrays."
+                - "Final locations depend on chosen desk frame, monitor mount, projector, screen motor, hood, hob, refrigerator, microwave shelf and curtain track."
           result: "THE FULL K2 KITCHEN, GUEST MATTRESS, AND ALTERNATE 2000x1400 SOFA ORIENTATION HAVE NO FIXED-FOOTPRINT OVERLAP WITH AN 800x800 WEST-WALL DESK. THIS TRADE-OFF DOES NOT PRESERVE THE 1200x800 TABLE, ITS NEAR-WINDOW POSITION, OR THE OWNER-CONTROL SOFA ORIENTATION."
         conclusion: "THE FULL K2 KITCHEN, K2 SOFA POSITION AND GUEST MATTRESS COEXIST IN THE DOCUMENTED K2 REFERENCE ONLY WITH THE DESK IN ITS 1200x800 ORIENTATION (1200 ALONG X). ROTATING THE DESK 90 DEGREES AGAINST THE WEST WALL CREATES 0.684 M² OVERLAP WITH THE K2 OPEN SOFA. A ROTATED DESK MOVED TO THE NORTH-SIDE TEST POSITION FITS THE FIXED ITEMS BUT LEAVES NO 25-MM-GRID POSITION FOR A STANDARD 1600x2000, 1400x2000 OR 2000x1600 GUEST MAT. THIS IS A TRADE-OFF, NOT A PROOF THAT ALL OTHER LAYOUTS ARE IMPOSSIBLE."
 
