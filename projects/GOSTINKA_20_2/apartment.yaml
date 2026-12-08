@@ -2541,7 +2541,8 @@ planning_reservations:
               custom_two_linak_dl16:
                 source_url: "https://www.linak.com/products/lifting-columns/dl16"
                 current_2d_drawing_url: "https://assets.linak.com/asset/590184044899/document_sddgh5d1pt77309uicahjiek5p?content-disposition=inline"
-                current_2d_drawing_date: "2026-09-03"
+                current_2d_drawing_page_listing_date: "2026-09-03"
+                drawing_document_date_in_title_block: "2023-10-06"
                 datasheet_url: "https://assets.linak.com/asset/590184044899/document_c5so9q8ftt2s77qhd7647h892r?content-disposition=inline"
                 datasheet_footer_copyright: "2018.01; PDF is currently linked from LINAK's product page"
                 outer_profile_length_mm: 498
@@ -2555,6 +2556,23 @@ planning_reservations:
                 published_example_tabletop_height_mm: [600, 1250]
                 crossbar: "DESIGNED FOR DESKS WITHOUT CROSSBAR"
                 duty_cycle_percent: 10
+                max_dynamic_bending_moment_my_nm_per_column: 150
+                parallel_equal_load_note: "2-column datasheet curves are for equally loaded columns and centrally placed load; at moment load, column friction rises and lifting force decreases. Do not treat 2x800 N as a guaranteed application load."
+                motor_housing_orientation: "MOTOR HOUSINGS UPWARD; FOR TWO-COLUMN SYSTEM THEY NORMALLY POINT TOWARDS EACH OTHER"
+                motor_housing_top_mount:
+                  threaded_holes: 6
+                  recommended_M6_screws: 6
+                  max_screw_intrusion_mm: 10
+                  max_thrust_moment_nm: 7.5
+                lower_foot_mount:
+                  threaded_holes_M6: 4
+                  hole_spacing_mm: [45, 20]
+                  minimum_fastener_grade: "8.8"
+                  max_screw_intrusion_mm: 20
+                  max_thrust_moment_nm: 10
+                  low_height_bottom_plate_thickness_mm: [6, 8]
+                  plate_fixing: "4 countersunk M6 screws, minimum grade8.8"
+                final_application_responsibility: "LINAK assigns suitability/performance verification under actual load, vibration and application conditions to the manufacturer of the end-use product."
                 result: "TECHNICALLY PLAUSIBLE LOW-HEIGHT ACTUATOR BASIS; NOT A COMPLETE READY-MADE 800x800 FRAME"
                 limitations:
                   - "FOOT/BASE DESIGN, TOP ATTACHMENT AND ANTI-RACKING STIFFNESS ARE NOT ENGINEERED."
@@ -2633,7 +2651,7 @@ planning_reservations:
                 status: "BETTER SCREEN CENTRING / TIGHTER FRIDGE AISLE AND BALCONY-DOOR BUFFER"
             same_control_sofa_nonblocking_screen_found: false
             central_aisle_screen_candidate:
-              status: "CONDITIONAL CENTRAL CEILING SCREEN / CONTROL SOFA AND SOUTH DESK RETAINED / KITCHEN ROUTE NARROWED / NOT OWNER APPROVED"
+              status: "CONDITIONAL 2D ROUTE CONNECTED / KITCHEN AISLE REDUCED / PROJECTOR OPTICS NOT VERIFIED / NOT OWNER APPROVED"
               screen_plane_owner_x_mm: 2400
               image_size_mm: [1000, 562.5]
               aspect_ratio: "16:9"
@@ -2649,19 +2667,56 @@ planning_reservations:
               base_K2_aisle_width_mm: 1067
               aisle_width_reduction_mm: 127
               kitchen_fronts_physically_covered: false
-              kitchen_access: "CONDITIONAL; APPROACH TO SOUTHERN PREP/FRIDGE ZONE MUST GO AROUND THE NORTH END OF THE SCREEN (Y<3210), THEN USE THE940-MM LANE; FULL ROUTE NOT VERIFIED"
+              kitchen_access: "CONDITIONAL; EXISTING 700-MM K2 ROUTE CONNECTS AROUND THE NORTH EDGE AND CONTINUES EAST OF SCREEN; LOCAL SCREEN-TO-CABINET WIDTH940 MM REMAINS BELOW THE BASE1067-MM WORK-AISLE REFERENCE; COOKING AND TRANSIT ARE ALTERNATE USES"
+              central_screen_route_check:
+                source_route_section: "TECHNICAL_CARD_22.17.4"
+                centerline_owner_xy_mm: [[800, 2200], [2900, 2200], [2900, 4585]]
+                route_horizontal_bounds_owner_mm: {x: [450, 3250], y: [1850, 2550]}
+                route_vertical_bounds_owner_mm: {x: [2550, 3250], y: [2550, 4935]}
+                route_clear_width_mm: 700
+                screen_to_route_west_edge_margin_mm: 150
+                route_east_edge_to_K2_cabinet_front_mm: 90
+                screen_to_K2_cabinet_front_mm: 940
+                baseline_K2_work_aisle_mm: 1067
+                work_aisle_reduction_mm: 127
+                plan_rectangles_overlap: false
+                route_status: "CONNECTED 2D RECTANGLE ROUTE; SCREEN CASING/WEIGHT BAR AND DOOR SWINGS NOT CHECKED; SHARED K2 COOKING/PASSAGE ZONE"
+              vertical_collision_check:
+                screen_top_z_mm: 1301.25
+                microwave_open_shelf_board_bottom_z_mm: 1430
+                vertical_gap_to_microwave_shelf_mm: 128.75
+                microwave_platform_min_x_mm: 3390
+                screen_to_microwave_platform_plan_gap_mm: 990
+                upper_cabinet_lower_z_mm: 1580
+                vertical_gap_to_upper_cabinets_mm: 278.75
+                upper_cabinet_front_min_x_mm: 3570
+                screen_to_upper_cabinet_plan_gap_mm: 1170
+                desk_east_edge_x_mm: 2250
+                screen_to_desk_plan_gap_mm: 150
+                result: "NO DIRECT XY/Z ENVELOPE COLLISION WITH CURRENT UPPER CABINET OR OPEN MICROWAVE PLATFORM RESERVATIONS; SCREEN CASING, BOTTOM BAR AND USER MOVEMENT CLEARANCES NOT VERIFIED"
               projector_axis_owner_xy_mm: [1100, 3710]
-              projector_to_screen_throw_mm: 1300
-              target_throw_ratio_for_1000mm_image: 1.3
-              projector_lens_and_mount: "NOT SELECTED / NOT VERIFIED"
+              projector_plan_distance_to_screen_mm: 1300
+              horizontal_plan_ratio_only: 1.3
+              screen_center_z_mm: 1020
+              conditional_ceiling_z_mm: 2700
+              ceiling_lens_vertical_offset_mm: 1680
+              image_height_mm: 562.5
+              required_vertical_shift_percent_image_height: 298.67
+              downward_axis_angle_if_no_lens_shift_deg: 52.27
+              epson_vertical_lens_shift_examples_percent: [64, 75]
+              max_lens_center_z_at_64_percent_mm: 1380
+              max_lens_center_z_at_75_percent_mm: 1441.875
+              required_projector_drop_from_ceiling_mm_at_64_to_75_percent: [1320, 1258.125]
+              epson_reference_url: "https://files.support.epson.com/docid/cpd6/cpd64932/source/projectors/source/basic_use/tasks/image_position_adjusting_lens_shift_no_dial.html"
+              projector_status: "CURRENT CEILING LENS HEIGHT IS NOT SUPPORTED BY THE REFERENCE LENS-SHIFT RANGES; MODEL-SPECIFIC OPTICS OR LOWER PROJECTOR POSITION REQUIRED; NOT SELECTED"
               modes:
                 day_idle: "SCREEN STOWED; BASE K2 AISLE1067 MM"
                 active_work: "SCREEN STOWED; SOUTH 800x800 DESK ACTIVE"
-                owner_sleep_cinema: "SCREEN DOWN; CABINET FRONTS NOT PHYSICALLY COVERED; ROUTE TO SOUTHERN KITCHEN ZONE DETOURS AROUND NORTH EDGE AND NARROWS TO940 MM; NO ROUTE PASS"
+                owner_sleep_cinema: "SCREEN DOWN; EXISTING 700-MM ROUTE CONNECTS EAST OF SCREEN VIA NORTH EDGE; LOCAL SCREEN-TO-KITCHEN WIDTH940 MM INSTEAD OF BASE1067 MM; COOKING AND TRANSIT ARE ALTERNATE USES; NOT A FULL KITCHEN-AISLE PASS"
                 guest_night: "SCREEN MUST BE STOWED; ITS X=2400 PLANE INTERSECTS GUEST MAT X1450..3050/Y1710..3710 OVER Y3210..3710"
               limitations:
                 - "SCREEN WIDTH/THICKNESS, BOTTOM BAR, CEILING FIXINGS AND RETRACTION ENVELOPE ARE NOT SELECTED."
-                - "VERTICAL COLLISION WITH UPPER CABINETS, MICROWAVE SHELF AND THE PROJECTOR BEAM IS NOT CHECKED."
+                - "SCREEN CASING/BOTTOM BAR MAY REDUCE THE NOMINAL150-MM SCREEN-TO-ROUTE MARGIN; ACTUAL PRODUCT DIMENSIONS ARE REQUIRED."\n                - "THE PROJECTOR CEILING LENS OFFSET WOULD BE298.67 PERCENT OF IMAGE HEIGHT; NO MODEL OR LENS-SHIFT PASS."
                 - "ROUTE AROUND NORTH SCREEN EDGE, DOOR SWINGS AND ACTUAL KITCHEN ACCESS ARE NOT VERIFIED."
                 - "1000x562.5 MM IS A GEOMETRY-TEST IMAGE SIZE, NOT A SCREEN SELECTION."
 
