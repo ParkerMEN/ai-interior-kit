@@ -2168,6 +2168,504 @@ planning_reservations:
         owner_control_sofa_full_K2_desk_search:
           status: "NEW GEOMETRIC CANDIDATE / FULL K2 + OWNER-CONTROL SOFA ORIENTATION + GUEST MATTRESS / NOT OWNER APPROVED"
           search_method: "25-MM GRID FOR DESK PLACEMENT AFTER FIXING THE CONTROL-SIZE SOFA AND A 1600x2000-MM GUEST MAT. DESKS TESTED: 1200x800, 800x1200, 800x800. DESK MUST NOT OVERLAP SOFA SLEEP ENVELOPE, MAT, FULL K2 CABINETS OR CONSERVATIVE DOOR SWING BOXES. A NORTH-SIDE 850x800-MM OPERATOR ZONE MUST FIT WITHOUT OVERLAP WITH KITCHEN CABINETS, DOOR BOXES OR FOLDED SOFA BODY. THIS IS A BOUNDED PLACEMENT SEARCH, NOT A PROOF OVER ALL ROOM TRANSFORMATIONS."
+          av_basic_dimension_precheck_22_30:
+            status: "BASIC DIMENSION CHECK / CONCEPT ONLY / NOT OWNER APPROVED"
+            monitor:
+              panel_reference: "27-INCH CLASS"
+              reference_width_mm: 610
+              desk_top_size_mm: [800, 800]
+              centered_side_margin_each_mm: 95
+              use_mode: "EXTERNAL MONITOR PRIMARY; LAPTOP CLOSED OR STORED"
+              dual_open_side_by_side:
+                combined_width_mm: 967.3
+                excess_over_desk_width_mm: 167.3
+                fits: false
+              conclusion: "ONE MONITOR FITS THE TOP BY OVERALL WIDTH; SIDE-BY-SIDE OPEN MONITOR AND LAPTOP DO NOT. CLOSED LAPTOP CAN USE THE SEPARATE REAR DESK AREA IN THE EXISTING PLAN REFERENCE."
+              mount_status: "FRAME/ARM/BASE NOT SELECTED; DETAILED MOUNTING AND DL16 MAGNETIC COMPATIBILITY DEFERRED."
+            projector_P_W:
+              lens_reference_owner_xyz_mm: [0, 3710, 1400]
+              screen_plane_owner_x_mm: 2400
+              image_size_mm: [1000, 562.5]
+              horizontal_throw_mm: 2400
+              target_throw_ratio: 2.4
+              projection_axis_owner_y_mm: 3710
+              open_sofa_bounds_owner_mm: {x: [0, 1400], y: [2710, 4710]}
+              basic_plan_result: "PROJECTION AXIS CROSSES THE OPEN SOFA ENVELOPE IN PLAN; THE CONCEPT IS AN ABOVE-SOFA BEAM, NOT A FLOOR-LEVEL CLEAR CORRIDOR."
+              west_wall_result: "THE LENS REFERENCE POINT IS ON THE SAME WEST-WALL Y SEGMENT AS THE SOFA. AVAILABLE MOUNTING SPACE ABOVE THE SOFA AND BEAM HEIGHT ARE NOT VERIFIED."
+              status: "BASIC ENVELOPE ONLY / NO OPTICAL OR WALL-CLEARANCE PASS."
+          basic_room_fit_precheck_22_31:
+            status: "BASIC 2D ENVELOPE CHECK / PARTIAL FIT / NOT OWNER APPROVED"
+            checked_control_envelopes:
+              kitchen_K2: [2400, 600]
+              sofa_open_sleeping_surface: [1400, 2000]
+              sofa_folded_body: [1000, 2000]
+              worktop: [800, 800]
+              guest_mattress: [1600, 2000]
+              operator_zone: [850, 800]
+              chair: [645, 680]
+            main_rectangle_overlaps:
+              sofa_to_guest_mattress_m2: 0
+              sofa_to_desk_m2: 0
+              sofa_to_K2_cabinets_m2: 0
+              mattress_to_desk_m2: 0
+              mattress_to_K2_cabinets_m2: 0
+              mattress_to_D_ROOM_swing_box_m2: 0
+              mattress_to_D_BALCONY_swing_box_m2: 0
+              desk_to_K2_cabinets_m2: 0
+              desk_to_D_BALCONY_swing_box_m2: 0
+            close_adjacencies_mm:
+              open_sofa_to_guest_mattress: 50
+              open_sofa_to_desk: 50
+              desk_to_K2_aisle_boundary: 23
+              note: "THE MAIN RECTANGLES DO NOT OVERLAP, BUT THE SOFA/MATTRESS AND SOFA/DESK GAPS ARE TIGHT. THE 23-MM VALUE IS THE GAP FROM THE TABLE EDGE TO THE START OF THE 1067-MM SHARED K2 AISLE; IT DOES NOT REDUCE THE AISLE WIDTH."
+            passage_and_modes:
+              base_K2_working_aisle_mm: 1067
+              connected_balcony_route_mm: 700
+              route_status: "CONNECTED STATIC PLAN ROUTE IN DAY-IDLE, ACTIVE-WORK, OWNER-SLEEP AND GUEST-NIGHT TESTS; THE ROUTE SHARES THE K2 AISLE."
+              day_idle: "MAIN FOOTPRINTS FIT; KITCHEN AISLE IS ALSO THE TRANSIT ROUTE; COOKING AND THROUGH-TRAFFIC ARE ALTERNATE USES."
+              active_work: "CHAIR AND OPERATOR ZONE DO NOT INTERSECT THE 700-MM ROUTE; COOKING AND TRANSIT REMAIN ALTERNATE USES."
+              owner_sleep: "OPEN SOFA DOES NOT OVERLAP K2 CABINETS; ROUTE PASSES TO THE EAST THROUGH THE SHARED K2 AISLE."
+              guest_night: "MATTRESS DOES NOT OVERLAP SOFA, TABLE, KITCHEN CABINETS OR DOOR SWING BOXES; ROUTE MAY CROSS THE MATTRESS BY OWNER APPROVAL; WORK, COOKING AND SPORTS ARE OFF."
+            chair_and_guest_sequence:
+              active_chair_to_deployed_mattress_overlap_m2: 0.3483
+              partial_stow_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3850, 4530]}
+              partial_stow_protrusion_beyond_table_mm: 60
+              final_stow_to_mattress_gap_mm: 140
+              required_sequence: "STOW CHAIR BEFORE DEPLOYING THE GUEST MATTRESS; STORE/DEFLATE THE MATTRESS BEFORE RETURNING THE CHAIR TO WORK POSITION."
+            sports_area:
+              shared_strip_mm: [1067, 2400]
+              area_m2: 2.5608
+              status: "SHARED WITH KITCHEN WORKING AISLE AND TRANSIT ROUTE; NOT A DEDICATED SPORTS AREA OR EQUIPMENT FIT PASS."
+            limitations:
+              - "AXIS-ALIGNED PLAN RECTANGLES ONLY; REAL SOFA MECHANISM, UPHOLSTERY BULGE, CHAIR SHAPE AND DOOR-LEAF DYNAMICS ARE NOT MODELED."
+              - "TIGHT GAPS ARE NOT BUILDING OR INSTALLATION CLEARANCES; FINAL PRODUCT DIMENSIONS MAY CHANGE THE RESULT."
+              - "NO GLOBAL FUNCTIONAL, ERGONOMIC OR PHYSICAL FIT PASS IS CLAIMED."
+          candidate_summary_22_32:
+            status: "CANDIDATE SYNTHESIS / PARTIAL PLAN FIT / NOT OWNER APPROVED"
+            scope: "DOCUMENTARY RECONCILIATION OF STAGES 22.29-22.31 AND AV BASIC DIMENSION CHECK 22.30; NO NEW PRODUCT OR CONSTRUCTION VALIDATION."
+            plan_level_findings:
+              fixed_footprints: "THE CONTROL RECTANGLES FOR FULL K2, OPEN SOFA, 800x800 WORKTOP AND 1600x2000 GUEST MATTRESS HAVE NO RECORDED PLAN OVERLAP IN THE CURRENT CANDIDATE; DOOR SWING BOXES WERE INCLUDED IN THE MAT CHECK."
+              kitchen: "K2 RESERVES A 2400-MM EASTERN RUN WITH 600/400/800/600-MM MODULES AND A 1067-MM WORKING AISLE; SERVICES AND UTILITY CONNECTIONS ARE NOT VERIFIED."
+              route: "THE 700-MM CONNECTED ROUTE IS STATICALLY PRESENT IN FOUR TESTED MODES BUT SHARES THE K2 AISLE; IT IS NOT AN INDEPENDENT CORRIDOR."
+              worktop: "800x800 MM RETAINS 0.64 M2 VERSUS 0.96 M2 FOR 1200x800 MM, A 33.3-PERCENT AREA REDUCTION."
+              monitor: "ONE 610-MM-WIDE 27-INCH-CLASS PANEL FITS THE 800-MM TOP BY PANEL WIDTH; TWO OPEN DISPLAYS SIDE BY SIDE REQUIRE 967.3 MM AND DO NOT FIT."
+              projector: "P-W HAS A 2.40 CONTROL THROW RATIO; ITS ASSUMED ABOVE-SOFA BEAM, WEST-WALL MOUNTING SPACE AND VERTICAL CLEARANCE ARE NOT VERIFIED."
+            mode_conditions:
+              day_idle: "KITCHEN USE AND THROUGH-TRAFFIC SHARE THE SAME AISLE AND MUST BE ALTERNATED."
+              active_work: "THE ACTIVE CHAIR AND OPERATOR RECTANGLE CLEAR THE STATIC 700-MM ROUTE; COOKING AND THROUGH-TRAFFIC REMAIN ALTERNATIVE USES."
+              owner_sleep: "THE OPEN SOFA RECTANGLE CLEARS THE K2 CABINETS; THE ROUTE PASSES EAST THROUGH THE SHARED K2 AISLE."
+              guest_night: "STOW THE CHAIR BEFORE DEPLOYING THE MATTRESS; PASSAGE OVER THE MATTRESS IS OWNER-PERMITTED; WORK, COOKING AND SPORTS ARE OFF."
+              sports_only: "THE 1067x2400-MM STRIP IS SHARED WITH KITCHEN AND TRANSIT; NOT A DEDICATED SPORTS AREA OR EQUIPMENT FIT PASS."
+            main_compromises:
+              - "APPROXIMATELY 50-MM PLAN GAPS BETWEEN OPEN SOFA AND MATTRESS / WORKTOP; THESE ARE NOT PRODUCT OR INSTALLATION CLEARANCES."
+              - "THE WORKTOP EDGE IS 23 MM FROM THE START OF THE SHARED K2 AISLE; THIS DOES NOT REDUCE THE 1067-MM AISLE WIDTH."
+              - "CHAIR STORAGE IS PARTIAL: 60 MM PROJECT BEYOND THE TABLETOP EDGE; PHYSICAL AND VERTICAL FIT ARE NOT VERIFIED."
+              - "THE SPORTS STRIP IS NOT INDEPENDENT OF KITCHEN AND TRANSIT."
+            open_verification_items:
+              - "ACTUAL SOFA BODY, OPENING SIDE AND 400-MM DEPLOYMENT MECHANISM."
+              - "SELECTED TABLE FRAME, CHAIR SHAPE, UNDER-TABLE SPACE, CABLES AND DL16 / MONITOR MAGNETIC COMPATIBILITY."
+              - "REAL MATTRESS / UPHOLSTERY ENVELOPES AND DYNAMIC DOOR-LEAF MOVEMENT."
+              - "K2 WATER, DRAIN, VENTILATION, POWER AND APPLIANCE SERVICE ROUTES."
+              - "ACTUAL SPORTS EQUIPMENT CLEARANCES AND SAFE OPERATING SPACE."
+              - "P-W PROJECTOR OPTICS, WEST-WALL AVAILABILITY AND VERTICAL BEAM CLEARANCE."
+            limitations:
+              - "THIS IS A SYNTHESIS OF EXISTING RECTANGLE AND DIMENSION CHECKS, NOT A NEW PHYSICAL, ERGONOMIC OR FUNCTIONAL TEST."
+              - "NO OWNER APPROVAL OR GLOBAL PASS IS IMPLIED; SELECTED PRODUCT DIMENSIONS MAY CHANGE THE RESULT."
+              - "NO ROOM GEOMETRY, FURNITURE ARRAY, REGISTERS OR GENERATORS ARE MODIFIED."
+          mode_transition_review_22_33:
+            status: "SEQUENCE REVIEW / PLAN-ONLY / DYNAMIC TRANSITIONS NOT VERIFIED"
+            basis: "RECONCILES THE EXISTING STATIC FOUR-MODE ROUTE, STAGE 22.29 CHAIR TRANSLATION AND STAGE 22.31 GUEST-MATTRESS OVERLAP; NO NEW PRODUCT OR MOTION MODEL."
+            fixed_reference_states:
+              chair_active_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3170, 3850]}
+              chair_partial_stow_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3850, 4530]}
+              chair_plan_translation_active_to_stow_mm: 680
+              chair_swept_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3170, 4530]}
+              guest_mattress_bounds_owner_mm: {x: [1450, 3050], y: [1710, 3710]}
+              chair_swept_path_overlap_with_deployed_mattress_m2: 0.3483
+              sofa_open_bounds_owner_mm: {x: [0, 1400], y: [2710, 4710]}
+              sofa_folded_body_bounds_owner_mm: {x: [0, 1000], y: [2710, 4710]}
+              assumed_sofa_extension_bounds_owner_mm: {x: [1000, 1400], y: [2710, 4710]}
+              sofa_extension_direction: "EASTWARD ASSUMPTION ONLY; PRODUCT MECHANISM AND DEPLOYMENT SWEEP NOT VERIFIED"
+              guest_mode_sofa_state: "GUEST-NIGHT STATIC MODE ASSUMES SOFA OPEN; IF ENTERING FROM A FOLDED STATE, OPENING IS REQUIRED, BUT ITS ORDER RELATIVE TO CHAIR MOVEMENT IS NOT VERIFIED."
+            ordered_transitions:
+              active_work_to_guest_night:
+                required_order:
+                  - "STOP ACTIVE WORK AND LEAVE THE WORKSTATION; GUEST-NIGHT SCENARIO HAS WORK OFF."
+                  - "ENSURE THE GUEST MATTRESS IS STILL STORED / NOT DEPLOYED."
+                  - "MOVE THE CHAIR SOUTHWARD 680 MM IN PLAN FROM ACTIVE BOUNDS TO REVISED PARTIAL-STOW BOUNDS."
+                  - "ONLY AFTER THE CHAIR IS STOWED, DEPLOY THE GUEST MATTRESS."
+                  - "KEEP COOKING AND SPORTS OFF; THE OWNER-PERMITTED ROUTE MAY CROSS THE DEPLOYED MATTRESS."
+                reason: "THE CHAIR'S 680-MM PLAN SWEPT BOUNDS OVERLAP A DEPLOYED MATTRESS BY 0.3483 M2; MOVING THE CHAIR AFTER MAT DEPLOYMENT IS NOT CLEAR IN PLAN."
+              guest_night_to_active_work:
+                required_order:
+                  - "DEFLATE / FOLD AND STORE THE GUEST MATTRESS COMPLETELY."
+                  - "ONLY AFTER THE MATTRESS IS CLEAR, MOVE THE CHAIR NORTHWARD 680 MM IN PLAN TO ACTIVE BOUNDS."
+                  - "RESUME WORK ONLY AFTER THE CHAIR IS BACK IN THE ACTIVE POSITION."
+                reason: "THE REVERSE CHAIR TRANSLATION USES THE SAME SWEPT PLAN ENVELOPE AND WOULD INTERSECT A DEPLOYED MATTRESS."
+              day_idle_to_owner_sleep:
+                required_order:
+                  - "DEPLOY THE SOFA TO THE OPEN 1400x2000-MM REFERENCE ENVELOPE."
+                  - "KEEP THE TRANSIT ROUTE EAST OF THE OPEN SOFA THROUGH THE SHARED K2 AISLE."
+                reason: "THE OPEN-SOFA STATIC FOOTPRINT CLEARS THE K2 CABINETS; THE 400-MM EASTWARD DEPLOYMENT IS AN ASSUMPTION, NOT A VERIFIED MECHANISM."
+              owner_sleep_to_day_idle:
+                required_order:
+                  - "FOLD THE SOFA TO THE 1000x2000-MM FOLDED-BODY REFERENCE ENVELOPE BEFORE TREATING THE ROOM AS DAY-IDLE."
+                reason: "THE REVERSE MECHANISM AND FULL FOLDING SWEEP HAVE NOT BEEN MODELED."
+              cooking_to_through_route:
+                required_order:
+                  - "PAUSE KITCHEN WORK BEFORE USING THE ROUTE THROUGH THE SHARED K2 AISLE."
+                  - "USE THE ROUTE WITH THE DOOR LEAVES FULLY OPEN."
+                reason: "KITCHEN WORKING AISLE AND TRANSIT ROUTE SHARE THE SAME FLOOR STRIP; DOOR-LEAF DYNAMICS ARE NOT MODELED."
+              transition_to_sports_only:
+                required_order:
+                  - "LEAVE KITCHEN USE AND THROUGH-TRAFFIC IDLE BEFORE USING THE SHARED STRIP."
+                  - "DO NOT ASSUME A TREADMILL OR OTHER TRAINER FITS; EQUIPMENT AND SAFE OPERATING CLEARANCE ARE NOT APPROVED."
+                reason: "THE 1067x2400-MM SPORTS RESERVATION IS THE SAME STRIP AS KITCHEN AND TRANSIT; NO EQUIPMENT SAFETY FIT PASS EXISTS."
+            transition_limitations:
+              - "THE 680-MM CHAIR MOVE IS A STRAIGHT PLAN TRANSLATION ENVELOPE, NOT A PHYSICAL MANOEUVRING OR VERTICAL-CLEARANCE TEST."
+              - "SOFA OPEN / FOLD SWEEP, MAT UNFOLDING SWEEP, HUMAN BODY CLEARANCES AND DOOR-LEAF SWEEPS ARE NOT MODELED."
+              - "THE ACTIVE-WORK SOFA STATE IS NOT EXPLICITLY FIXED; TRANSITIONING FROM A FOLDED SOFA INTO THE OPEN GUEST-NIGHT STATE REQUIRES A MODEL-SPECIFIC SEQUENCE REVIEW."
+              - "TABLE HEIGHT ADJUSTMENT, UNDER-TABLE CLEARANCE, DL16 COMPONENTS, RAILS, FEET AND CABLES ARE NOT VERIFIED THROUGH MOTION."
+              - "NO DURATIONS, FORCE, ACCESSIBILITY OR ONE-PERSON HANDLING CLAIMS ARE MADE."
+              - "THESE ARE ORDERING RULES FOR THE EXISTING CONCEPT ENVELOPES, NOT A GENERAL OPERATIONAL PASS."
+          mode_compatibility_matrix_22_34:
+            status: "MODE COMPATIBILITY MATRIX / STATIC SCENARIO RECONCILIATION / NOT OWNER APPROVED"
+            basis: "RECONCILES THE EXISTING FOUR STATIC MODES, SPORTS-ONLY RESERVATION, AV ALTERNATIVE, AND OWNER-APPROVED GUEST-MAT PASS RULE. NO NEW GEOMETRY OR PHYSICAL TEST."
+            legend:
+              static_plan_compatible: "NO RECORDED OVERLAP IN THE REFERENCED PLAN RECTANGLES; NOT A PHYSICAL OR ERGONOMIC PASS."
+              time_separated: "USES THE SAME FLOOR STRIP OR IS EXPLICITLY PAUSED DURING THE OTHER ACTIVITY."
+              off_by_scenario: "THE EXISTING SCENARIO EXPLICITLY DISABLES THIS FUNCTION."
+              not_verified: "THE SOURCE DATA DOES NOT ESTABLISH SIMULTANEOUS OPERATION."
+            scenario_states:
+              day_idle: "SOFA FOLDED; GUEST MAT STORED; WORKSTATION NOT OCCUPIED; KITCHEN AVAILABLE; THROUGH-ROUTE USES THE SHARED K2 AISLE WHEN KITCHEN IS IDLE."
+              active_work: "WORKSTATION AND CHAIR ACTIVE; GUEST MAT STORED; THE STATIC 700-MM ROUTE CLEARS THE OPERATOR AND CHAIR RECTANGLES; KITCHEN COOKING IS PAUSED DURING THROUGH-TRAFFIC; SOFA STATE IS NOT FIXED."
+              owner_sleep: "SOFA OPEN; ROUTE RUNS EAST OF SOFA THROUGH THE K2 AISLE; COOKING IS PAUSED DURING THROUGH-TRAFFIC; WORK AND OTHER FUNCTIONS ARE NOT ESTABLISHED AS CONCURRENT."
+              guest_night: "SOFA OPEN; MAT DEPLOYED; CHAIR IN PARTIAL STOW; WORK, COOKING AND SPORTS OFF; OWNER-PERMITTED ROUTE MAY CROSS THE MAT."
+              sports_only: "SPORTS RESERVATION USES THE SAME 1067x2400-MM STRIP AS KITCHEN AND TRANSIT; KITCHEN AND THROUGH-TRAFFIC MUST BE IDLE; NO SPECIFIC EQUIPMENT SAFETY FIT IS VERIFIED."
+              cinema_overlay_alternative: "SEPARATE NOT-APPROVED RETRACTABLE-SCREEN ALTERNATIVE; WHEN SCREEN IS DOWN, PREP AND REFRIGERATOR ACCESS ARE BLOCKED BY 600 MM EACH; KITCHEN OFF-LIMITS; CEILING, DESK AND KITCHEN TASK LIGHTS OFF; BLACKOUT CLOSED AND PROJECTOR ENABLED."
+            pair_compatibility:
+              kitchen_cooking_and_through_route: "TIME_SEPARATED / SAME K2 AISLE STRIP."
+              kitchen_cooking_and_active_work: "NOT_VERIFIED FOR SIMULTANEOUS OPERATION; STATIC CABINET/TABLE FOOTPRINTS DO NOT OVERLAP, BUT ONLY THE COOKING-VERSUS-TRANSIT PAUSE IS EXPLICITLY TESTED."
+              kitchen_cooking_and_owner_sleep: "CONDITIONAL / NOT VERIFIED; OPEN SOFA CLEARS K2 CABINETS, BUT COOKING PAUSES DURING ROUTE USE AND NO NOISE/OPERATION TEST EXISTS."
+              kitchen_cooking_and_guest_night: "OFF_BY_SCENARIO."
+              kitchen_cooking_and_sports: "TIME_SEPARATED / SPORTS STRIP IS THE KITCHEN AISLE."
+              kitchen_cooking_and_cinema_overlay_alternative: "OFF_BY_SCENARIO / SCREEN BLOCKS PREP AND REFRIGERATOR ACCESS."
+              workstation_and_through_route: "STATIC_PLAN_COMPATIBLE / ROUTE CLEARS ACTIVE CHAIR AND OPERATOR RECTANGLES; DOOR DYNAMICS NOT VERIFIED."
+              workstation_and_guest_night: "OFF_BY_SCENARIO."
+              workstation_and_owner_sleep: "NOT_VERIFIED / SIMULTANEOUS WORK DURING OWNER SLEEP IS NOT A DEFINED MODE."
+              workstation_and_kitchen_cooking: "NOT_VERIFIED / NO SIMULTANEOUS TASK/USE VALIDATION; DO NOT INFER FROM NON-OVERLAPPING RECTANGLES."
+              monitor_and_laptop_requirement: "NOT_VERIFIED / ONE 610-MM MONITOR PANEL FITS THE 800-MM TOP; TWO OPEN SCREENS REQUIRE 967.3 MM AND DO NOT FIT. THE CLOSED/STORED-LAPTOP REFERENCE DOES NOT BY ITSELF PROVE REQ-G20-WORK-003 SIMULTANEOUS DEVICE USE."
+              owner_sleep_and_guest_mattress: "STATIC_PLAN_COMPATIBLE / OPEN SOFA AND 1600x2000-MM MAT HAVE NO RECORDED PLAN OVERLAP; PHYSICAL SOFT ENVELOPES AND SETUP SWEEPS NOT VERIFIED."
+              guest_mattress_and_through_route: "OWNER_PERMITTED / ROUTE OVERLAPS THE MAT BY THE EXISTING 1.70-M2 PLAN CHECK; THIS IS NOT A CLEAR DRY-FLOOR CORRIDOR."
+              guest_night_and_sports: "OFF_BY_SCENARIO."
+              sports_and_through_route: "TIME_SEPARATED / THROUGH-ROUTE MUST BE IDLE WHILE SPORTS RESERVATION IS IN USE."
+              sports_and_active_work: "NOT_VERIFIED / NO JOINT USE TEST; SPORTS EQUIPMENT AND SAFE WORKING ENVELOPE NOT SELECTED."
+              cinema_overlay_and_current_primary_candidate: "ALTERNATIVE_ONLY / RETRACTABLE-SCREEN AV REVIEW IS NOT AN APPROVED ADDITION TO THE CURRENT OWNER-CONTROL SOFA CANDIDATE."
+            requirement_gaps:
+              REQ_G20_SPACE_001: "SIMULTANEOUS COEXISTENCE OF REST, WORK, KITCHEN AND SPORTS IS NOT DEMONSTRATED; THE CURRENT SCENARIOS RELY ON TIME-SEPARATION FOR SEVERAL PAIRS."
+              REQ_G20_WORK_003: "SIMULTANEOUS MONITOR AND LAPTOP USE IS NOT CLOSED BY THE 610-MM PANEL WIDTH CHECK; THE CLOSED-LAPTOP/EXTERNAL-MONITOR WORKFLOW REQUIRES CLARIFICATION OR A SEPARATE DEVICE LAYOUT."
+              REQ_G20_SPORT_001: "A SPORTS STRIP IS RESERVED, BUT ITS SAFE EQUIPMENT ENVELOPE AND REPEATABLE TWO-TO-THREE-TIMES-WEEKLY USE ARE NOT VERIFIED."
+              REQ_G20_KITCHEN_001: "THE KITCHEN REMAINS A STRONG SPATIAL CANDIDATE, BUT INTENSIVE PREPARATION SURFACE/USE AND ITS COEXISTENCE WITH TRANSIT HAVE NOT RECEIVED A FUNCTIONAL PASS."
+            limitations:
+              - "MATRIX LABELS ARE BASED ON RECORDED SCENARIO ASSUMPTIONS AND STATIC PLAN ENVELOPES; THEY ARE NOT HUMAN-FACTOR, ACOUSTIC OR OPERATIONAL TESTS."
+              - "CINEMA SCREEN ALTERNATIVE IS KEPT SEPARATE FROM THE CURRENT MAIN CANDIDATE AND IS NOT OWNER APPROVED."
+              - "NO REQUIREMENT OR CONFLICT REGISTER STATUS IS CHANGED BY THIS MATRIX."
+              - "NO ROOM GEOMETRY, FURNITURE ARRAY, REGISTERS OR GENERATORS ARE MODIFIED."
+          requirement_coverage_audit_22_35:
+            status: "REQUIREMENT COVERAGE AUDIT / CANDIDATE ONLY / NOT OWNER APPROVED"
+            scope: "ALL 48 GOSTINKA_20_2 REQUIREMENT RECORDS IN ROOT registers/requirements.csv; CLASSIFICATION IS AGAINST THE CURRENT owner_control_sofa_full_K2_desk_search CANDIDATE AND ITS DOCUMENTED CONCEPT-LEVEL RESERVATIONS."
+            registry_snapshot:
+              project_requirement_records: 48
+              confirmed_records: 45
+              superseded_records: 1
+              proposed_records: 2
+              confirmed_must_records: 36
+              confirmed_should_records: 8
+              confirmed_unspecified_priority_records: 1
+            assessment_counts:
+              covered_at_concept_level: 5
+              partially_covered: 23
+              not_confirmed: 17
+              superseded: 1
+              proposed_not_verified: 2
+            coverage_status_meaning:
+              COVERED_AT_CONCEPT_LEVEL: "THE ACCEPTANCE BASIS IS REPRESENTED IN THE CONCEPT MODEL OR GOVERNING PROJECT ASSUMPTION; NOT AN AS-BUILT OR PHYSICAL PASS."
+              PARTIALLY_COVERED: "SOME PLANNING RESERVATION OR PRECHECK EXISTS, BUT ONE OR MORE ACCEPTANCE CRITERIA REMAIN OPEN."
+              NOT_CONFIRMED: "NO ADEQUATE EVIDENCE IN THE CURRENT CANDIDATE TO CLAIM THE REQUIREMENT IS MET."
+              SUPERSEDED: "THE REQUIREMENT WAS REPLACED BY A LATER OWNER DECISION; DO NOT TREAT AS ACTIVE."
+              PROPOSED_NOT_VERIFIED: "UNVERIFIED ASSUMPTION; NOT OWNER-CONFIRMED AND NOT A FACT."
+            assessment_basis:
+              - id: "REQ-G20-BASE-001"
+                registry_status: "confirmed"
+                coverage: "COVERED_AT_CONCEPT_LEVEL"
+                basis: "Площади, координатная система, полигоны помещений и балкона, а также разница площадей 0,17204 м² зафиксированы и не подгоняются."
+                remaining: "Это концептуальная исходная модель, не натурный обмер или as-built."
+              - id: "REQ-G20-LIFE-001"
+                registry_status: "confirmed"
+                coverage: "COVERED_AT_CONCEPT_LEVEL"
+                basis: "Весь текущий сценарный бриф и размещение рассчитаны на одного постоянного жильца."
+                remaining: "Это исходная предпосылка, не самостоятельная пространственная проверка."
+              - id: "REQ-G20-SPACE-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Основные прямоугольники кандидата не пересекаются; зафиксированы маршруты и свободные полосы."
+                remaining: "Одновременная работа кухни, отдыха, длительной работы и спорта не доказана; часть зон используется поочерёдно."
+              - id: "REQ-G20-ENTRY-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "В текущем кандидате нет полной компоновки обувницы, шкафа одежды/сумок, крючков и места переодевания."
+                remaining: "Нужна отдельная планировка прихожей и проверка доступа к входу/санузлу."
+              - id: "REQ-G20-STORE-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Нет полного перечня вещей и распределения объёмов хранения по квартире."
+                remaining: "Нужна инвентаризация категорий хранения и проверка суммарного объёма."
+              - id: "REQ-G20-STORE-002"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Предусмотрены отдельные закрытые резервы для спортинвентаря и скрываемого оборудования."
+                remaining: "Основная система хранения квартиры и соотношение закрытых/открытых мест не разработаны."
+              - id: "REQ-G20-STORE-003"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Минимальный объём вещей принят как принцип, но перечень и объём хранения не проверены."
+                remaining: "Нужен список хранимых вещей и подтверждение достаточности мест."
+              - id: "REQ-G20-KITCHEN-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "K2 задаёт линию 2400 мм, модули 600/400/800/600, мойку, двухзонную панель, подготовку и холодильник; предусмотрены верхние шкафы и отдельная полка СВЧ."
+                remaining: "Не подтверждены реальные подключения, доступность фасадов и достаточность поверхности для интенсивной готовки без постоянного освобождения."
+              - id: "REQ-G20-KITCHEN-002"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Типовые чайник и кофемашина помещаются рядом на подготовительном участке; для СВЧ предусмотрена отдельная открытая полка."
+                remaining: "Точные модели, постоянные места, доступ к питанию, вентиляционные зазоры и рабочие операции не проверены."
+              - id: "REQ-G20-KITCHEN-003"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Модульная длина K2 задана, но внутренние объёмы для посуды и недельного запаса продуктов не рассчитаны."
+                remaining: "Нужна ведомость хранения по шкафам/ящикам и объёмам."
+              - id: "REQ-G20-DINING-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Текущая столешница 800×800 является концептом подъёмного рабочего места; отдельный стол около700×700 и два компактных стула в кандидате не размещены как отдельная функция."
+                remaining: "Не считать рабочую столешницу автоматическим выполнением обеденного требования; нужна отдельная проверка сценария еды одному/вдвоём."
+              - id: "REQ-G20-SLEEP-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Зафиксированы контрольное спальное место 1400×2000 и сложенный корпус 1000×2000×900."
+                remaining: "Модель, механизм ежедневного раскладывания, внешние мягкие габариты и хранение белья не подтверждены."
+              - id: "REQ-G20-SLEEP-002"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Есть резерв питания и локального управления у диванной стороны."
+                remaining: "Прикроватная полка, доступность зарядки и света из положения лёжа и отсутствие помех механизму не проверены."
+              - id: "REQ-G20-GUEST-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Контрольный матрас 1600×2000 размещается рядом с открытым диваном в статической модели; проход по матрасу разрешён DEC-G20-GUEST-PASS-001."
+                remaining: "Не подтверждены фактическая модель/мягкий контур, хранение сдутого матраса и динамика раскладки; CON-G20-003 открыт."
+              - id: "REQ-G20-WORK-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Постоянное место с подъёмной столешницей 800×800 предусмотрено в основном кандидате."
+                remaining: "Пригодность поверхности и посадки для 12–18-часового режима не подтверждена; физическая и эргономическая проверка отсутствует."
+              - id: "REQ-G20-WORK-002"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Принцип подъёмного стола и контрольный диапазон высот 600–1030 мм заданы."
+                remaining: "Рама не выбрана; диапазон, устойчивость, нижняя высота и совместимость кресла/кабелей через весь ход не подтверждены; CON-G20-001 открыт."
+              - id: "REQ-G20-WORK-003"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Панель 27-дюймового класса шириной610 мм помещается; ПК имеет отдельный резерв в прихожей; существуют раскладки отдельных устройств."
+                remaining: "Требуемое одновременное использование монитора и ноутбука на столе не доказано: два открытых экрана требуют967,3 мм при ширине800 мм."
+              - id: "REQ-G20-WORK-004"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Идея визуально скрываемой рабочей зоны и подъёмной поверхности отражена в предыдущих кандидатах и требованиях."
+                remaining: "Единый механизм, скрывающий всю периферию и сохраняющий полный ход подъёмного стола, не выбран и не проверен; CON-G20-001 открыт."
+              - id: "REQ-G20-NET-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Предусмотрены Ethernet у стационарного ПК и концептуальные слаботочные трассы к столу/AV."
+                remaining: "Точка ввода провайдера, полный маршрут, Wi-Fi-оборудование и конкретные кабельные типы/длины не подтверждены."
+              - id: "REQ-G20-POWER-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Есть предварительные резервные точки у ПК, стола, кухни и AV."
+                remaining: "Фактическое место щита, ввод, нагрузки, группы, сечения, защиты и окончательные точки не рассчитаны."
+              - id: "REQ-G20-UPS-001"
+                registry_status: "superseded"
+                coverage: "SUPERSEDED"
+                basis: "Отказ от ИБП закреплён DEC-G20-UPS-002; сохраняется обычное питание и Ethernet."
+                remaining: "Не является действующим требованием текущего кандидата."
+              - id: "REQ-G20-SPORT-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Резерв свободного пола 1067×2400 мм (2,5608 м²) выделен для sports-only."
+                remaining: "Он совпадает с кухонным проходом и транзитом; безопасный рабочий envelope для конкретного оборудования не подтверждён; CON-G20-002 открыт."
+              - id: "REQ-G20-SPORT-002"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "В прихожей есть ранние резервы вертикального хранения дорожки и закрытого шкафа для разобранного инвентаря."
+                remaining: "Фактические габариты и хранение штанги/гантелей/дорожки не подтверждены полностью; хранение не доказывает безопасную эксплуатацию; CON-G20-002 открыт."
+              - id: "REQ-G20-PROJ-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Есть несколько экранных/проекционных альтернатив, P-W с отношением2,40, резервы питания/сигнала, затемнения и скрытого отсека."
+                remaining: "Проектор/экран не выбраны; западная стена и луч над диваном не подтверждены; альтернативный Cinema экран блокирует доступ к кухне."
+              - id: "REQ-G20-BATH-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "В текущем кандидате зафиксирована геометрия санузла, но расположение душа, WC, раковины, тумбы и зеркального шкафа не разработано."
+                remaining: "Нужна отдельная функциональная планировка санузла и проверка доступов."
+              - id: "REQ-G20-BATH-002"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Резерва стиральной машины и складной сушилки с местом хранения в доступных кандидатных записях не найдено."
+                remaining: "Нужна отдельная компоновка техники, слива, доступа и хранения сушилки."
+              - id: "REQ-G20-BATH-003"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Доступ к счётчикам, запорным кранам, сифону и подключениям машины не разработан."
+                remaining: "Нужна схема сервисных люков/панелей и проверка доступа без разборки отделки."
+              - id: "REQ-G20-BATH-004"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Координация полотенцесушителя, тёплого пола, датчиков протечки и автоматического перекрытия воды отсутствует."
+                remaining: "Нужны сантехническая/электрическая схемы и проверка специалистами."
+              - id: "REQ-G20-LIGHT-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Заданы четыре световые сцены и слои общего, кухонного, рабочего, диванного и ночного света."
+                remaining: "Светильники и фотометрия не рассчитаны; верхнеуровневые массивы lights/switches/sockets остаются пустыми."
+              - id: "REQ-G20-LIGHT-002"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Есть принципы рассеянного света, Blackout и запрета прямых источников в поле зрения/проекционном луче."
+                remaining: "Блики на мониторе и ноутбуке, солнечный нагрев, освещённость и фактическая система затемнения не проверены."
+              - id: "REQ-G20-LIGHT-003"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Есть резерв обычных ручных выключателей у входа и локальных кнопок у дивана."
+                remaining: "Управление со смартфона, совместимость платформы и доступ к управлению у рабочего/спального места не подтверждены."
+              - id: "REQ-G20-HVAC-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Климатическая система и расчёт температурных режимов в текущем кандидате отсутствуют."
+                remaining: "Нужны исходные данные дома и инженерная проверка достижения температурных режимов."
+              - id: "REQ-G20-HVAC-002"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Место внутреннего блока кондиционера, шум и направление воздушного потока не координировались."
+                remaining: "Нужны модель, трасса отвода конденсата, наружный блок и проверка относительно рабочих/спальных зон."
+              - id: "REQ-G20-HVAC-003"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Существующая вентиляция и солнечные теплопоступления не оценивались."
+                remaining: "Нужны сведения по вентиляции, окнам и солнцезащите до предложения дополнительного оборудования."
+              - id: "REQ-G20-HVAC-004"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Радиаторы, поддержание минимальной температуры и тёплый пол санузла не получили инженерной координации."
+                remaining: "Нужны данные о существующем отоплении и схема тёплого пола с профильными специалистами."
+              - id: "REQ-G20-AUTO-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Есть концептуальные точки/управления для световых сцен, проектора, экрана и моторизированного затемнения."
+                remaining: "Протоколы, экосистема, исполнительные устройства и совместимость с климатом не выбраны."
+              - id: "REQ-G20-HOME-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Для некоторых устройств предусмотрены резервы, но не найдены места для робота-пылесоса, обычного пылесоса и сушилки для белья."
+                remaining: "Нужна отдельная проверка мест хранения и питания/обслуживания."
+              - id: "REQ-G20-BUDGET-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Смета и сравнение минимально достаточных комплектаций не составлялись."
+                remaining: "Числовой лимит не придумывать; после фиксации вариантов составить сравнительную смету."
+              - id: "REQ-G20-PRIORITY-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Приоритет безопасности и функциональности принят как принцип оценки планировки."
+                remaining: "Многие safety/functional критерии оборудования, маршрутов, кухни и электроинженерии ещё не проверены; приоритет записан, исполнение не доказано."
+              - id: "REQ-G20-MAINT-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Материалы и отделки текущим кандидатом не выбраны."
+                remaining: "Нужна ведомость поверхностей/материалов и оценка уборки, обслуживания и стоимости."
+              - id: "REQ-G20-CONSTR-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "K2 размещена рядом с санузлом; sink-first вариант приближает мойку к условному shaft-candidate-B."
+                remaining: "Стояки, слив, вентиляция, уклоны и допустимость переносов неизвестны; CON-G20-004 открыт."
+              - id: "REQ-G20-TIME-001"
+                registry_status: "confirmed"
+                coverage: "COVERED_AT_CONCEPT_LEVEL"
+                basis: "Жёсткая дата переезда/завершения в проекте не назначена; выдуманный календарный срок не вводится."
+                remaining: "При появлении срока обновить календарный план."
+              - id: "REQ-G20-STYLE-001"
+                registry_status: "confirmed"
+                coverage: "NOT_CONFIRMED"
+                basis: "Планировочная/техническая карточка не содержит утверждённого интерьерного решения Warm Minimalism и палитры."
+                remaining: "Нужны визуальный вариант и согласование материалов/цветов."
+              - id: "REQ-G20-FUTURE-001"
+                registry_status: "confirmed"
+                coverage: "PARTIALLY_COVERED"
+                basis: "Некоторые будущие системы имеют концептуальные резервы питания, данных, проектора, экрана и затемнения."
+                remaining: "Не все будущие покупки имеют место, кабельный/электрический резерв и план хранения."
+              - id: "REQ-G20-OPEN-001"
+                registry_status: "confirmed"
+                coverage: "COVERED_AT_CONCEPT_LEVEL"
+                basis: "Положение и тип основных дверных/оконно-балконных проёмов заданы владельцем для эскизной модели и отражены в геометрии."
+                remaining: "Высоты части проёмов, паспорта блоков и динамические сектора открывания требуют отдельной проверки."
+              - id: "REQ-G20-BALCONY-001"
+                registry_status: "confirmed"
+                coverage: "COVERED_AT_CONCEPT_LEVEL"
+                basis: "Полигон A–F зафиксирован; площадь4,5572 м² и периметр9,5603 м рассчитаны без масштабирования."
+                remaining: "Это утверждённая концептуальная геометрия, не натурный обмер."
+              - id: "REQ-G20-WALL-001"
+                registry_status: "proposed"
+                coverage: "PROPOSED_NOT_VERIFIED"
+                basis: "Толщина наружных стен500 мм и перегородок140–160 мм сохраняется как допущение."
+                remaining: "Материал, несущая роль и реальная толщина не подтверждены; статус proposed не менять."
+              - id: "REQ-G20-SHAFT-001"
+                registry_status: "proposed"
+                coverage: "PROPOSED_NOT_VERIFIED"
+                basis: "Короб500×400 мм и его положение остаются условным инженерным резервом."
+                remaining: "Фактические стояки/вентшахта и точка ревизии неизвестны; статус proposed не менять."
+            open_conflict_mapping:
+              - id: "CON-G20-001"
+                relation: "PARTIALLY COVERED"
+                reason: "HIDDEN WORKSTATION AND SIT-STAND MOVEMENT ARE BOTH REQUIRED; AN INTEGRATED MECHANISM IS NOT VERIFIED."
+              - id: "CON-G20-002"
+                relation: "PARTIALLY COVERED"
+                reason: "SPORT STORAGE/AREA RESERVATIONS EXIST; SAFE USE OF SELECTED EQUIPMENT DOES NOT."
+              - id: "CON-G20-003"
+                relation: "PARTIALLY COVERED"
+                reason: "SOFA AND GUEST MAT HAVE NON-OVERLAPPING PLAN ENVELOPES; PRODUCT AND DYNAMIC CLEARANCES ARE OPEN."
+              - id: "CON-G20-004"
+                relation: "PARTIALLY COVERED"
+                reason: "K2 IS NEAR THE BATHROOM IN PLAN; ACTUAL WATER, DRAIN AND VENT CONNECTIONS ARE UNKNOWN."
+              - id: "CON-G20-005"
+                relation: "RESOLVED / CONCEPT GEOMETRY"
+                reason: "OWNER SELECTED THE A-F POLYGON; THIS DOES NOT TURN THE POLYGON INTO A FIELD SURVEY."
+              - id: "CON-G20-006"
+                relation: "RESOLVED / CONCEPT OPENING"
+                reason: "OWNER SELECTED THE 900-MM SWING DOOR IN THE CONCEPT MODEL; LEAF DYNAMICS AND PHYSICAL DIMENSIONS REMAIN TO BE CHECKED."
+            alternatives_or_follow_up_needed:
+              - "WORK: REVISIT DEVICE ARRANGEMENT OR PROVIDE A DISTINCT ALTERNATIVE THAT MEETS THE MONITOR-AND-LAPTOP SIMULTANEOUS-USE REQUIREMENT."
+              - "SPORT: COMPARE THE SHARED SPORTS STRIP WITH AN ALTERNATIVE THAT PROVIDES A SAFE EQUIPMENT OPERATING ENVELOPE; DO NOT CLAIM THE CURRENT STRIP IS DEDICATED."
+              - "KITCHEN: VERIFY PREPARATION SURFACE, permanent small-appliance parking AND COOKING/TRANSIT SEPARATION; consider a route/layout alternative only if the functional requirement fails."
+              - "STORAGE/ENTRY/DINING: DEVELOP THESE MISSING FUNCTIONS AS SEPARATE RESERVATIONS; DO NOT ASSUME THE SIT-STAND TOP SATISFIES THE DINING TABLE REQUIREMENT."
+              - "BATHROOM/HVAC: CREATE SEPARATE CONCEPT COORDINATION FOR FIXTURES, WASHER, SERVICE ACCESS, LEAK PROTECTION, HEATING AND VENTILATION."
+              - "CONSTRUCTION: RETAIN K2 WET-SERVICE CONNECTIONS AS NOT VERIFIED UNTIL RISER/DRAIN/VENT EVIDENCE EXISTS."
+            limitations:
+              - "REGISTRY STATUS CONFIRMED MEANS OWNER-CONFIRMED REQUIREMENT, NOT DESIGN COMPLIANCE."
+              - "THIS AUDIT DOES NOT CHANGE REQUIREMENT PRIORITIES OR RESOLVE ANY CONFLICT."
+              - "NO OWNER-APPROVED ALTERNATIVE IS SELECTED; THE AUDIT ONLY IDENTIFIES WHERE ONE MAY BE NEEDED."
+              - "NO GEOMETRY, furniture[], REGISTERS OR GENERATORS ARE MODIFIED."
           common_geometry:
             kitchen_bounds_owner_mm: {x: [3340, 3940], y: [1710, 4110]}
             kitchen_modules_mm: [600, 400, 800, 600]
@@ -2356,6 +2854,64 @@ planning_reservations:
               panel_plane_owner_y_mm: null
               monitor_view_distance_status: "NOT VERIFIED"
               result: "BETTER SPATIAL MARGINS, BUT OPEN LAPTOP + MONITOR + KEYBOARD/MOUSE WORKFLOW AND LONG-DURATION ERGONOMICS ARE NOT VERIFIED"
+              chair_stow_under_DL16_A_candidate:
+                status: "PARTIAL STOW CANDIDATE / PLAN CLEAR OF DL16 A COMPONENT ENVELOPES / VERTICAL AND PHYSICAL FIT CONDITIONAL / NOT OWNER APPROVED"
+                basis: "CONTROL CHAIR ENVELOPE 645x680 MM; DESK 800x800 AT X=1450…2250/Y=3910…4710; DL16 LAYOUT A COMPONENT PLAN ENVELOPES FROM TECHNICAL CARD 22.28."
+                original_centered_stow_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3970, 4650]}
+                revised_stow_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3850, 4530]}
+                shift_from_original_stow_north_owner_y_mm: 120
+                active_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3170, 3850]}
+                movement: "STRAIGHT SOUTHWARD TRANSLATION 680 MM FROM ACTIVE POSITION TO REVISED PARTIAL-STOW POSITION; PLAN PATH ONLY."
+                swept_bounds_owner_mm: {x: [1527.5, 2172.5], y: [3170, 4530]}
+                tabletop_relationship:
+                  tabletop_bounds_owner_mm: {x: [1450, 2250], y: [3910, 4710]}
+                  chair_depth_mm: 680
+                  chair_depth_overlapped_by_tabletop_mm: 620
+                  chair_protrusion_beyond_north_table_edge_mm: 60
+                  intrusion_into_operator_reservation_mm: 60
+                  note: "CHAIR IS PARTLY UNDER THE RAISED TOP, NOT FULLY CONCEALED; ITS STOWED STATE OCCUPIES THE NORTH 60-MM STRIP OF THE OPERATOR RESERVATION, WHICH IS INACTIVE WHILE THE CHAIR IS STORED."
+                DL16_A_plan_clearances_mm:
+                  motor_heads_to_chair_rear_edge: 63
+                  CBD6S_to_chair_rear_edge: 64
+                  vertical_column_profiles_to_chair_rear_edge: 71.5
+                  note: "CLEARANCES ARE AXIS-ALIGNED PLAN GAPS FROM THE REVISED CHAIR ENVELOPE TO THE REPORTED 22.28 A COMPONENT RECTANGLES; THEY ARE NOT INSTALLATION OR ERGONOMIC CLEARANCES."
+                original_centered_stow_plan_overlaps:
+                  motor_head_overlap_mm: {x_each: 136, y: 57}
+                  CBD6S_overlap_mm: {x: 265, y: 56}
+                  vertical_column_profile_overlap_mm_each: {x: 50, y: 48.5}
+                other_plan_relationships:
+                  final_gap_to_guest_mattress_y_mm: 140
+                  gap_to_open_sofa_x_mm: 127.5
+                  gap_to_D_BALCONY_swing_box_x_mm: 327.5
+                  gap_to_700mm_route_vertical_band_x_mm: 377.5
+                  status: "RECTANGLE CHECK ONLY; DOOR LEAF DYNAMICS AND ACTUAL CHAIR SHAPE NOT MODELLED"
+                vertical_reference_if_table_is_at_stow_height:
+                  tabletop_top_z_mm: 1267
+                  tabletop_underside_z_mm: 1245
+                  chair_standard_back_height_range_mm: [994, 1111]
+                  chair_low_option_height_range_mm: [954, 1054]
+                  chair_high_back_height_range_mm: [1187, 1305]
+                  raw_underside_clearance_standard_back_max_mm: 134
+                  motor_head_height_mm: 46
+                  assumed_motor_head_lower_face_z_mm: 1199
+                  conditional_standard_back_clearance_to_motor_head_mm: 88
+                  controller_height_mm: 38
+                  assumed_controller_lower_face_z_mm: 1207
+                  conditional_standard_back_clearance_to_controller_mm: 96
+                  conditional_low_option_clearance_to_motor_head_mm: 145
+                  high_back_overrun_below_tabletop_underside_mm: 60
+                  assumption: "MOTOR HEAD (46 MM) AND CBD6S (38 MM) ARE ASSUMED TO BE ATTACHED DIRECTLY UNDER THE TABLETOP WITH THEIR HEIGHT DIMENSION VERTICAL; THEIR ACTUAL MOUNTING Z, BRACKETS, FASTENERS, CABLES AND ANY RAILS ARE NOT DEFINED."
+                  status: "ARITHMETICALLY CONDITIONAL ONLY / NO VERTICAL ASSEMBLY OR PRODUCT FIT VERIFIED"
+                guest_mattress_sequence:
+                  mattress_bounds_owner_mm: {x: [1450, 3050], y: [1710, 3710]}
+                  final_chair_to_mattress_gap_y_mm: 140
+                  chair_swept_path_overlap_with_deployed_mattress_m2: 0.3483
+                  required_sequence: "MOVE CHAIR TO REVISED STOW POSITION BEFORE DEPLOYING THE GUEST MATTRESS; REMOVE OR DEFLATE THE MATTRESS BEFORE MOVING THE CHAIR BACK TO THE ACTIVE POSITION."
+                limitations:
+                  - "This is a plan-envelope relocation test, not a physical chair/frame verification."
+                  - "The revised stow is partial: 60 mm of chair depth remains north of the tabletop edge and within the inactive operator reservation."
+                  - "Vertical clearances assume component bodies are attached directly to the tabletop underside; lower supports, rails, mounts, cables and actual chair shape are not included."
+                  - "The standard-back chair envelope is the control reference. The high-back reference exceeds the stow underside and cannot be treated as compatible."
             shared_daylight_issue: "BOTH DESKS LIE IN THE SOUTH WINDOW PROJECTION; MONITOR PLANE IS PARALLEL TO THE GLAZING, NOT PERPENDICULAR. DAYLIGHT REFLECTIONS, SHADING AND WINDOW ACCESS ARE NOT TESTED."
             corrected_device_layout_800x800:
               status: "REPACKED REFERENCE FOOTPRINTS ONLY / NOT ERGONOMIC PASS"
