@@ -409,7 +409,7 @@ def main():
     qa=make_check(cfg,pdf,dxf);qa['checks']['dxf_audit_result']=dxf_info
     qa['checks']['pdf_written']=pdf.exists() and pdf.stat().st_size>0
     (a.out_dir/'geometry_check.json').write_text(
-        json.dumps(qa, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(qa, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     print(json.dumps({'pdf':str(pdf),'dxf':str(dxf),'qa':qa['checks']},ensure_ascii=False,indent=2))
