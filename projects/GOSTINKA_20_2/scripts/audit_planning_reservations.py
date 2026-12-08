@@ -304,7 +304,7 @@ def main() -> int:
     close("route_horizontal_leg_width_mm", route_horizontal["y"][1] - route_horizontal["y"][0], 700)
     close("route_vertical_leg_width_mm", route_vertical["x"][1] - route_vertical["x"][0], 700)
     expected_modes = {"day_idle", "active_work", "owner_sleep", "guest_night"}
-    equal("route_has_four_named_modes", set(route_modes), expected_modes)
+    equal("route_has_four_named_modes", sorted(route_modes), sorted(expected_modes))
     route_mat_overlap = (
         intersection_mm2(route_horizontal, mattress)
         + intersection_mm2(route_vertical, mattress)
