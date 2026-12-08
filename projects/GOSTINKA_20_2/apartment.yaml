@@ -2357,6 +2357,43 @@ planning_reservations:
               monitor_view_distance_status: "NOT VERIFIED"
               result: "BETTER SPATIAL MARGINS, BUT OPEN LAPTOP + MONITOR + KEYBOARD/MOUSE WORKFLOW AND LONG-DURATION ERGONOMICS ARE NOT VERIFIED"
             shared_daylight_issue: "BOTH DESKS LIE IN THE SOUTH WINDOW PROJECTION; MONITOR PLANE IS PARALLEL TO THE GLAZING, NOT PERPENDICULAR. DAYLIGHT REFLECTIONS, SHADING AND WINDOW ACCESS ARE NOT TESTED."
+            corrected_device_layout_800x800:
+              status: "REPACKED REFERENCE FOOTPRINTS ONLY / NOT ERGONOMIC PASS"
+              table_bounds_owner_mm: {x: [1450, 2250], y: [3910, 4710]}
+              keyboard_bounds_owner_mm: {x: [1634.9, 2065.1], y: [4000, 4131.63]}
+              mouse_right_hand_bounds_owner_mm: {x: [2085.1, 2169.4], y: [4003.4, 4128.3]}
+              keyboard_to_mouse_gap_mm: 20
+              keyboard_front_clearance_mm: 90
+              mouse_to_east_table_edge_mm: 80.6
+              mouse_left_hand_mirror_required: true
+              laptop_base_landscape_bounds_owner_mm: {x: [1450, 1807.3], y: [4200, 4450.6]}
+              keyboard_to_laptop_base_gap_mm: 68.37
+              monitor:
+                reference_width_mm: 610
+                panel_bounds_owner_x_mm: [1640, 2250]
+                panel_plane_owner_y_mm: 4700
+                clamp_test_bounds_owner_mm: {x: [1800, 1900], y: [4610, 4710]}
+                user_eye_proxy_owner_xy_mm: [1850, 3850]
+                horizontal_center_offset_mm: 95
+                estimated_eye_to_panel_center_distance_mm: 854.2
+                estimated_horizontal_off_axis_deg: 6.4
+                lower_edge_z_mm: null
+                status: "POSITION REFERENCE ONLY; ARM, HEIGHT, VIEWING POSTURE AND GLARE NOT VERIFIED"
+              laptop_lid:
+                hinge_owner_y_mm: 4450.6
+                reference_lid_length_mm: 215.4
+                open_angle_deg: [110, 120, 135, 150]
+                horizontal_sweep_mm: [73.7, 107.7, 152.3, 186.5]
+                monitor_plane_clearance_at_150deg_mm: 62.9
+                status: "PLAN SWEEP ONLY; REAL HINGE AND VERTICAL COLLISION NOT VERIFIED"
+              dual_display:
+                reference_display_width_sum_mm: 967.3
+                excess_over_table_width_mm: 167.3
+                projected_horizontal_overlap_after_monitor_shift_mm: 167.3
+                result: "NO CLEAN SIDE-BY-SIDE DUAL-DISPLAY FIT ON AN800-MM TOP; DEPTH/HEIGHT STACKING MAY BE TESTED BUT OCCLUSION IS NOT VERIFIED"
+              clean_usage_modes:
+                laptop_only: "OPEN LAPTOP AS THE ONLY DISPLAY; EXTERNAL KEYBOARD AND MOUSE; 27-INCH MONITOR REMOVED"
+                external_monitor_primary: "27-INCH MONITOR AS PRIMARY DISPLAY; LAPTOP CLOSED OR STORED; VERTICAL DOCK SIZE NOT VERIFIED"
           workstation_service_route:
             status: "CONCEPTUAL CEILING/PERIMETER CORRIDOR ONLY / NOT AN INSTALLATION ROUTE"
             low_voltage_source_owner_xyz_mm: [0, 1430, 850]
@@ -2386,6 +2423,85 @@ planning_reservations:
               - "WEST-WALL/CEILING TRANSITION ACROSS P-HALL-STUDIO, CEILING SUBSTRATE, CURTAIN TRACK AND BLACKOUT MOVEMENT ARE NOT VERIFIED."
               - "CABLE SPINE MUST STAY INSIDE THE TABLE ENVELOPE AND ACCOMMODATE430-MM SIT-STAND TRAVEL; NO PRODUCT OR FIXING SELECTED."
               - "NO FLOOR CABLE ROUTE, DRILLING OR CHASING IS APPROVED."
+          sit_stand_frame_precheck:
+            status: "REFERENCE FRAME TYPES FOUND / NO MODEL SELECTED / CHAIR STORAGE NOT VERIFIED"
+            two_column_reference:
+              source_url: "https://spacetronik.store/en/products/adjustable-furniture/electrically-adjustable-frames/standard-desk-frames/1-motor-2-column-segments/spacetronik-ergoline-spe-114eg-electric-desk-frame-12098.html"
+              columns: 2
+              motors: 1
+              recommended_tabletop_width_mm: [500, 800]
+              recommended_tabletop_length_mm: [1000, 1600]
+              published_height_range_mm: [710, 1210]
+              load_kg: 70
+              rotated_800x1200_fits_size_range: true
+              square_800x800_fails_long_side_minimum_by_mm: 200
+              height_target_min_mm: 600
+              height_target_shortfall_mm: 110
+              result: "800x1200 ORIENTATION FITS PUBLISHED TOP RANGE, BUT MINIMUM HEIGHT710 DOES NOT REACH THE PROJECT'S 600-MM TARGET"
+            compact_single_column_reference:
+              source_url: "https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564"
+              max_tabletop_mm: [1000, 800]
+              published_height_range_mm: [610, 1260]
+              load_kg: 80
+              foot_outer_mm: [800, 600]
+              foot_inner_opening_mm: [750, 505]
+              800x800_within_maximum_dimensions: true
+              minimum_tabletop_dimensions_published: false
+              chair_storage_test:
+                chair_size_mm: [645, 680]
+                opening_width_margin_each_mm: 52.5
+                chair_depth_excess_over_opening_mm: 175
+                result: "FULL RECTANGLE DOES NOT FIT INSIDE INNER U-OPENING; PARTIAL ENTRY/ROLL-OVER NOT VERIFIED"
+              result: "COMPACT SINGLE-COLUMN TYPE CAN ACCEPT UP TO800x800, BUT BASE/CHAIR INTERACTION AND LATERAL STABILITY ARE OPEN"
+            overall_result: "NO FRAME + CHAIR-STOW PASS FOR EITHER DESK OPTION"
+          AV:
+            status: "NEW EAST-FACING SOFA / RETRACTABLE SCREEN CONCEPT / NOT OWNER APPROVED"
+            sofa_seated_eye_reference_owner_mm: [1000, 3710]
+            eye_point_status: "PROVISIONAL / NOT MEASURED"
+            screen_plane_owner_x_mm: 3340
+            screen_bounds_owner_mm: {y: [2910, 4510], z: [570, 1470]}
+            image_size_mm: [1600, 900]
+            screen_center_y_mm: 3710
+            screen_center_z_mm: 1020
+            eye_to_screen_distance_mm: 2340
+            horizontal_view_angle_deg: 37.7
+            horizontal_off_axis_angle_deg: 0
+            screen_mount_concept: "RETRACTABLE CEILING-HUNG SCREEN IN FRONT OF THE EAST K2 CABINET FRONTS; SUPPORT AND MOTOR NOT SELECTED"
+            kitchen_front_covered_while_screen_down:
+              prep_module_y_overlap_mm: 600
+              refrigerator_module_y_overlap_mm: 600
+              kitchen_access: "PREP AND FRIDGE ACCESS ARE BLOCKED WHILE SCREEN IS DEPLOYED; KITCHEN MUST BE OFF-LIMITS IN CINEMA MODE."
+            north_wall_nonblocking_alternative:
+              source_section: "TECHNICAL_CARD_22.17"
+              screen_wall_owner_y_mm: 1710
+              screen_bounds_owner_x_mm: [1250, 2850]
+              image_size_mm: [1600, 900]
+              sofa_eye_reference_owner_mm: [1250, 4240]
+              eye_to_screen_distance_mm: 2653
+              horizontal_view_angle_deg: 33.5
+              horizontal_off_axis_angle_deg: 17.5
+              sofa_orientation_mm: [2000, 1400]
+              desk_bounds_owner_mm: {x: [20, 820], y: [2670, 3470]}
+              full_K2_kitchen_access_preserved: true
+              tradeoff: "REQUIRES ALTERNATE SOFA ORIENTATION AND WEST-WALL DESK; STATIC TEST ALREADY EXISTS IN SECTION22.17, NOT OWNER APPROVED"
+            same_control_sofa_nonblocking_screen_found: false
+            simple_kitchen_front_projection_surface:
+              continuous_plane: false
+              reasons: "BASE CABINET FRONT X=3340 AND UPPER CABINET FRONT X=3570 DIFFER BY230 MM; PREP BAY IS OPEN AND MICROWAVE PLATFORM INTERRUPTS THE AREA; NO FLAT CONTINUOUS SURFACE EXISTS IN THE CURRENT MODEL"
+            projector_axis_owner_xy_mm: [1100, 3710]
+            projector_to_screen_horizontal_throw_mm: 2240
+            target_throw_ratio_for_1600mm_image: 1.4
+            lens_center_z_mm: null
+            projector_status: "LOCATION/THROW REFERENCE ONLY; NO MODEL, LENS OR CEILING MOUNT SELECTED"
+            unresolved:
+              - "THE SOFA MUST BE ABLE TO OPEN EASTWARD FROM A WEST-SIDE FOLDED BODY; THE ACTUAL TRANSFORMATION SIDE IS MODEL-DEPENDENT."
+              - "THE SCREEN DOWN BLOCKS ACCESS TO THE PREP MODULE AND FULL-SIZE FRIDGE; A DIFFERENT AV WALL OR AN ACCEPTABLE MODE SEPARATION IS REQUIRED."
+              - "THE DESK IS NEAR THE SOUTH GLAZING; MONITOR BACKLIGHT/GLARE, CURTAINS AND DAILY VISIBILITY ARE NOT CHECKED."
+              - "THE PREVIOUS HALL-TO-WEST-WALL POWER/DATA POINT AND 1900-MM CABLE ROUTE DO NOT REACH THIS TABLE POSITION. A NEW PERIMETER/CEILING ROUTE AND POWER/DATA ENDPOINTS MUST BE COORDINATED."
+              - "THE ROTATED 800x1200 DESK HAS ZERO MAT-EDGE RESERVE AND ONLY30 MM TO THE SOUTH ROOM BOUNDARY; THE COMPACT 800x800 OPTION HAS BETTER MARGINS BUT LOSES33.3% OF WORKTOP AREA."
+              - "A HEIGHT-ADJUSTABLE SIT-STAND FRAME COMPATIBLE WITH EITHER THE ROTATED 800x1200 OR COMPACT 800x800 TOP HAS NOT BEEN SELECTED; LEG/FOOT/CROSSBAR GEOMETRY AND STABILITY ARE NOT VERIFIED."
+              - "CHAIR STOW CLEARANCE AGAINST THE ACTUAL SIT-STAND FRAME, VESA ARM DYNAMICS, LAPTOP LID SWEEP, ERGONOMICS FOR12-18-HOUR WORK AND DEVICE PORT ACCESS ARE NOT VERIFIED."
+              - "THE ACTUAL DOOR-LEAF DYNAMICS, KITCHEN SERVICES, WALL/CEILING SUBSTRATE AND PROJECTION BEAM ARE NOT VERIFIED."
           unresolved:
             - "THE SOFA MUST BE ABLE TO OPEN EASTWARD FROM A WEST-SIDE FOLDED BODY; THE ACTUAL TRANSFORMATION SIDE IS MODEL-DEPENDENT."
             - "THE SCREEN DOWN BLOCKS ACCESS TO THE PREP MODULE AND FULL-SIZE FRIDGE; A DIFFERENT AV WALL OR AN ACCEPTABLE MODE SEPARATION IS REQUIRED."
