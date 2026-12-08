@@ -1869,19 +1869,19 @@ planning_reservations:
             power_points:
               hall_pc_shelf:
                 wall: "WEST HALL WALL / X=0"
-                owner_xyz_mm: [0, 1340, 850]
+                owner_xyz_mm: [0, 1430, 850]
                 serves: ["PC", "ROUTER_OR_NETWORK_SWITCH", "SPARE"]
                 reservation: "4 ORDINARY MAINS SOCKETS; NO UPS SOCKET OR UPS FOOTPRINT"
                 data: "2X RJ45 / ETHERNET TERMINATIONS; ONE FOR THE PC, ONE SPARE OR ROUTER/ONT AS THE FINAL NETWORK TOPOLOGY REQUIRES"
-                relation_to_shelf: "POINT IS 30 MM NORTH OF SHELF END Y=1310 AND 250 MM ABOVE THE 600-MM SHELF TOP; PLACE ON ACCESSIBLE WALL PATCH, NOT BEHIND THE PC CASE."
+                relation_to_shelf: "POINT CENTRE IS 120 MM SOUTH OF SHELF END Y=1310 AND 140 MM NORTH OF PARTITION Y=1570. A 140-MM-WIDE PLATE WOULD LEAVE ABOUT 50 MM TO EACH EDGE; IT SITS OUTSIDE THE SHELF FOOTPRINT AND IS ACCESSIBLE."
                 status: "PROVISIONAL WALL POINT"
               compact_desk:
                 wall: "WEST STUDIO WALL / X=0"
-                owner_xyz_mm: [0, 2700, 1150]
+                owner_xyz_mm: [0, 2580, 450]
                 serves: ["27-INCH MONITOR", "LAPTOP_OR_DOCK", "SIT_STAND_FRAME", "TASK_LAMP"]
                 reservation: "4 ORDINARY MAINS SOCKETS; ONE SEPARATE LOW-VOLTAGE DATA/EMPTY-CONDUIT RESERVE OPTIONAL"
-                height_logic: "Z=1150 IS A PRELIMINARY POINT ABOVE THE PROPOSED MAXIMUM DESK TOP Z=1030; FINAL POSITION MUST CLEAR THE WALL-MOUNTED MONITOR, BRACKET AND CABLE DROP."
-                cable_to_desk: "SHORT WALL-TO-TABLE FLEXIBLE SERVICE LOOP / PROTECTED CABLE DROP; DO NOT RUN ACROSS THE FLOOR OR THROUGH THE CHAIR ZONE."
+                height_logic: "Z=450 IS 150 MM BELOW THE PROPOSED MINIMUM DESK TOP Z=600. THE POINT IS OUTSIDE THE NORTH EDGE OF THE TOP, SO IT DOES NOT RISE WITH THE SIT-STAND FRAME OR SIT BEHIND THE WALL-MOUNTED MONITOR."
+                cable_to_desk: "POINT CENTRE IS 90 MM NORTH OF THE DESK TOP EDGE Y=2670. FOR A PLATE UP TO 150 MM ALONG Y, ABOUT 15 MM REMAINS TO THE TABLE EDGE; KEEP A FLEXIBLE PROTECTED LOOP TO THE TABLE SIDE, WITH NO FLOOR OR CHAIR-ZONE CROSSING."
                 status: "PROVISIONAL WALL POINT"
               sofa_side:
                 wall: "WEST STUDIO WALL / X=0"
@@ -1895,27 +1895,29 @@ planning_reservations:
                 owner_xyz_mm: [3940, 2860, 1100]
                 serves: ["KETTLE_OR_COFFEE_MACHINE"]
                 reservation: "2 ORDINARY COUNTERTOP SOCKETS"
-                relation: "WITHIN THE 800-MM PREPARATION MODULE Y=2710..3510; OUTSIDE THE SINK AND HOB MODULES."
+                relation: "WITHIN THE 800-MM PREPARATION MODULE Y=2710..3510; USE ONLY ON A CLEAR SPLASHBACK STRIP OR ACCESSIBLE CABINET SIDE/UNDERSIDE, NOT BEHIND A COUNTERTOP APPLIANCE OR UPPER-CABINET CARCASS."
                 status: "PROVISIONAL WALL POINT"
               kitchen_prep_2:
                 wall: "EAST STUDIO WALL / X=3940"
                 owner_xyz_mm: [3940, 3260, 1100]
                 serves: ["COFFEE_MACHINE_OR_SMALL_APPLIANCE"]
                 reservation: "2 ORDINARY COUNTERTOP SOCKETS"
-                relation: "WITHIN THE 800-MM PREPARATION MODULE; KEEP THE SOCKETS ABOVE THE SPLASHBACK AND OUT OF THE SINK/HOB ZONES."
+                relation: "WITHIN THE 800-MM PREPARATION MODULE; KEEP THE SOCKETS ON AN ACCESSIBLE SPLASHBACK/SIDE SURFACE ABOVE THE WORKTOP, NOT HIDDEN BEHIND THE KETTLE, COFFEE MACHINE OR UPPER-CABINET BODY."
                 status: "PROVISIONAL WALL POINT"
               kitchen_hob:
-                wall: "EAST STUDIO WALL / X=3940"
-                owner_xyz_mm: [3940, 2510, 650]
+                surface: "ACCESSIBLE SERVICE COMPARTMENT IN THE ADJACENT PREP BASE CABINET; NOT BEHIND THE HOB OR A DRAWER RUN"
+                owner_y_range_mm: [2710, 2810]
+                z_range_mm: [250, 650]
                 serves: ["TWO_ZONE_INDUCTION_HOB"]
-                reservation: "DEDICATED APPLIANCE CONNECTION POINT; NOT A GENERAL COUNTERTOP SOCKET"
-                status: "LOCATION RESERVATION ONLY / LOAD, CONNECTION TYPE AND CIRCUIT BY ELECTRICAL DESIGNER"
+                reservation: "DEDICATED APPLIANCE CONNECTION / TERMINAL POINT; ACCESSIBLE THROUGH A SERVICE PANEL OR CLEAR DOOR SPACE"
+                status: "SERVICE ZONE ONLY / EXACT POSITION DEPENDS ON CABINET AND HOB CONNECTION SPECIFICATION"
               kitchen_hood:
-                wall: "EAST STUDIO WALL / X=3940"
-                owner_xyz_mm: [3940, 2510, 2250]
+                surface: "ACCESSIBLE SIDE/UPPER SERVICE COMPARTMENT OF THE HOOD CABINET; KEEP CLEAR OF THE FLUE/DUCT AND REMOVABLE FILTER ACCESS"
+                owner_y_range_mm: [2310, 2710]
+                z_range_mm: [2000, 2450]
                 serves: ["INTEGRATED_HOOD"]
-                reservation: "ACCESSIBLE CONNECTION IN THE HOOD/UPPER-CABINET SERVICE ZONE"
-                status: "LOCATION RESERVATION ONLY / FINAL HOOD AND MOUNTING NOT SELECTED"
+                reservation: "SERVICEABLE POWER CONNECTION, NOT BURIED BEHIND THE HOOD BODY"
+                status: "SERVICE ZONE ONLY / EXACT POSITION DEPENDS ON HOOD AND UPPER-CABINET ELEVATION"
               kitchen_microwave:
                 wall: "EAST STUDIO WALL / X=3940"
                 owner_y_range_mm: [2810, 3510]
@@ -1951,13 +1953,16 @@ planning_reservations:
                 status: "PROVISIONAL / CURTAIN TRACK GEOMETRY NOT SELECTED"
             data_and_cable_routes:
               hall_pc_to_desk:
-                source_owner_xy_mm: [0, 1340]
-                destination_owner_xy_mm: [0, 2700]
-                wall_route_length_mm_before_service_loops: 1360
-                route: "ALONG THE CONTINUOUS WEST WALL / SKIRTING; RJ45 AT PC SHELF, OPTIONAL RJ45 OR DRAWABLE LOW-VOLTAGE CONDUIT AT DESK."
+                source_owner_xyz_mm: [0, 1430, 850]
+                destination_owner_xyz_mm: [0, 2580, 450]
+                horizontal_wall_run_mm: 1150
+                vertical_wall_drop_mm: 400
+                rectilinear_wall_route_mm_before_service_loops: 1550
+                route: "ALONG THE WEST WALL; PROVIDE A DRAWABLE LOW-VOLTAGE PATH FOR VIDEO/USB FROM THE PC ON THE HALL SHELF TO THE MONITOR AT THE DESK. ETHERNET TERMINATES AT THE PC SHELF; OPTIONAL RJ45 AT THE DESK IS ONLY FOR A DOCK/DEVICE."
                 status: "WALL ROUTE RESERVATION; NO FLOOR CROSSING"
               hall_pc_to_projector:
-                route_waypoints_owner_xy_mm: [[0, 1310], [0, 4040], [1550, 4040], [1550, 4240], [1700, 4240]]
+                route_waypoints_owner_xy_mm: [[0, 1430], [0, 4040], [1550, 4040], [1550, 4240], [1700, 4240]]
+                rectilinear_route_length_mm_before_service_loops: 4510
                 route_type: "CEILING/PERIMETER LOW-VOLTAGE CONDUIT FROM THE HALL WEST WALL; APPROACH PROJECTOR COMPARTMENT FROM ITS WEST SIDE."
                 separation: "KEEP MAINS SUPPLY AND HDMI/ETHERNET/CONTROL IN SEPARATE APPROVED ROUTES; DO NOT ASSUME THEY MAY SHARE A CONDUIT."
                 optical_clearance: "KEEP THE APPROACH WEST OF THE PRELIMINARY PROJECTOR BEAM CONE; DO NOT CROSS THE LENS-TO-SCREEN AXIS."
@@ -1970,8 +1975,40 @@ planning_reservations:
                 route: "CONTROL CABLE OR APPROVED WIRELESS CONTROL; PROVIDE A DRAWABLE PATH TO THE ENTRY AND SOFA CONTROL POINTS."
                 status: "DEVICE PROTOCOL AND CABLE TYPE NOT SELECTED"
               distribution_board:
-                location_owner_xy_mm: null
-                supply_routes: "NOT PLACED; HOME RUNS AND CIRCUIT GROUPING WAIT FOR THE DISTRIBUTION-BOARD LOCATION AND APPLIANCE LOADS."
+                actual_location_owner_xy_mm: null
+                candidate_zone:
+                  wall: "P-HALL-STUDIO / HALL-SIDE FACE"
+                  wall_segment_owner_x_mm: [1250, 1800]
+                  wall_owner_y_mm: 1570
+                  candidate_center_owner_xyz_mm: [1525, 1570, 1400]
+                  planning_envelope_width_height_mm: [400, 600]
+                  envelope_owner_x_mm: [1325, 1725]
+                  horizontal_margin_to_D_ROOM_opening_mm: 75
+                  horizontal_margin_to_hall_end_mm: 75
+                  status: "LOCATION CANDIDATE ONLY / NOT A SELECTED PANEL"
+                  access: "KEEP FACE AND PANEL DOOR ACCESSIBLE FROM HALL; DO NOT HIDE BEHIND STORAGE. SURFACE-MOUNT PROJECTION AND FRONT-DOOR SWING REQUIRE A CLEARANCE CHECK."
+                  construction: "WALL MATERIAL/DEPTH UNKNOWN; DO NOT ASSUME A RECESSED INSTALLATION."
+                incoming_supply:
+                  building_riser_owner_coordinates: null
+                  meter_or_feeder_location: "UNKNOWN"
+                  route_to_candidate: "NOT DRAWN UNTIL BUILDING RISER, METER AND ACTUAL FEED ENTRY ARE KNOWN."
+                supply_routes: "CANDIDATE BOARD ZONE ONLY; CIRCUIT HOME RUNS, CABLE ROUTES AND GROUPING WAIT FOR SOURCE LOCATION AND APPLIANCE LOADS."
+            network_entry:
+              provider_terminal_owner_coordinates: null
+              building_entry_source: "UNKNOWN / NOT SHOWN IN THE CONCEPT PLAN"
+              route_reservation: "LEAVE A DRAWABLE LOW-VOLTAGE PATH FROM THE FUTURE PROVIDER ENTRY TO THE HALL PC SHELF; DO NOT FIX A PENETRATION OR LENGTH BEFORE THE ACTUAL RISER/ONT LOCATION IS KNOWN."
+              separation: "KEEP THE COMMUNICATION TERMINAL SEPARATE FROM THE MAINS DISTRIBUTION BOARD."
+            service_access_checks:
+              hall_pc_socket:
+                result: "POINT CENTRE 120 MM AFTER THE SHELF END; 140 MM BEFORE THE HALL/STUDIO PARTITION. A 140-MM FACEPLATE WOULD LEAVE APPROXIMATELY 50 MM CLEAR EACH SIDE."
+              desk_socket:
+                result: "POINT CENTRE 90 MM BEFORE THE DESK TOP EDGE; A PLATE UP TO 150 MM ALONG Y LEAVES ABOUT 15 MM TO THE TABLE EDGE. Z=450 IS BELOW THE MINIMUM PROPOSED TABLETOP Z=600; DISPLAY AND MOVING TOP DO NOT COVER THE POINT."
+              hob_connection:
+                result: "NO WALL SOCKET DIRECTLY BEHIND THE HOB. USE A SERVICEABLE ADJACENT PREP-BASE-CABINET COMPARTMENT AFTER DRAWER/CARCASS COORDINATION."
+              projector_socket:
+                result: "SERVICE POINT REMAINS INSIDE THE WEST SIDE OF THE MAXIMUM 1000-MM COMPARTMENT ENVELOPE; HATCH ACCESS AND VENTILATION OPENING MUST REMAIN FREE."
+              screen_and_blackout_motors:
+                result: "SCREEN MOTOR POINT IS OUTSIDE THE 1600-MM IMAGE EDGE; BLACKOUT MOTOR POINT IS OUTSIDE THE 2150-MM GLAZING BLOCK. MOTOR HOUSINGS/TRACK ENDS STILL NEED PRODUCT COORDINATION."
             manual_controls:
               room_entry:
                 wall: "WEST STUDIO WALL / X=0"
@@ -1985,11 +2022,11 @@ planning_reservations:
                 controls: ["SOFA_AMBIENT", "CINEMA_PRESET", "BLACKOUT", "SCREEN_UP_DOWN"]
                 status: "PROVISIONAL LOCAL CONTROL; ACCESSIBLE FROM THE SOFA SIDE"
               kitchen_task:
-                wall: "EAST KITCHEN / ACCESSIBLE END OF PREP ZONE"
+                surface: "ACCESSIBLE FRONT UNDERSIDE OR END PANEL OF UPPER CABINET"
                 owner_y_range_mm: [2710, 3510]
-                z_range_mm: [1000, 1200]
+                z_range_mm: [1400, 1600]
                 controls: ["UNDER_CABINET_TASK"]
-                status: "PROVISIONAL MANUAL CONTROL; EXACT POINT TO AVOID SINK SPLASH AND UPPER-CABINET DOOR SWINGS"
+                status: "INTEGRATED MANUAL CONTROL; DO NOT PLACE ON THE WALL BEHIND THE UPPER-CABINET BODY; FINAL POSITION AFTER CABINET ELEVATION"
             lighting:
               status: "LAYERED LOW-GLARE CONCEPT / PHOTOMETRIC CALCULATION NOT PERFORMED"
               target_cct_K: 3000
