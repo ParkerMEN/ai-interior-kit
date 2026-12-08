@@ -1712,6 +1712,49 @@ planning_reservations:
               limitations:
                 - "800x800-mm sit-stand frame, stability, leg/frame geometry and ergonomics for 12-18-hour daily work are not verified."
                 - "The existing hall PC-shelf candidate and a wall-routed cable reserve are recorded below; power/data endpoints and the monitor mount remain unplaced."
+              device_motion_test:
+                status: "PARTIAL PARAMETRIC ENVELOPE / NOT A MODEL-VERIFIED CLEARANCE PASS"
+                coordinate_basis: "Local device coordinates are measured from the 800x800-mm tabletop west edge; the tabletop begins at owner X=20 mm, 20 mm from the west wall X=0."
+                monitor:
+                  mounting_assumption: "WALL-MOUNTED 27-INCH DISPLAY; NO ARTICULATING DESK ARM IN THIS COMPACT TEST"
+                  reference_width_mm: 610
+                  centered_side_margin_each_mm: 95
+                  mount_plane_owner_x_mm: null
+                  lower_edge_z_mm: null
+                  projection_from_wall_mm: null
+                  bracket_or_arm_sweep_mm: null
+                  status: "STATIC PLAN WIDTH ONLY; VESA PATTERN, BRACKET DEPTH, HEIGHT AND ADJUSTABILITY NOT DIMENSIONED"
+                laptop_lid:
+                  body_size_mm_width_by_depth: [250.6, 357.3]
+                  current_bounds_local_mm: {x: [80, 330.6], y: [50, 407.3]}
+                  current_hinge_side_wall_clearance_mm: 100
+                  hinge_edge_assumption: "WEST/WALL-SIDE EDGE AT LOCAL X=80; ACTUAL HINGE ORIENTATION NOT SPECIFIED"
+                  assumed_screen_diagonal_in: 16
+                  assumed_aspect_ratio: "16:10 PARAMETRIC REFERENCE ONLY"
+                  derived_panel_height_mm: 219.1
+                  rounded_sweep_length_mm: 220
+                  tested_opening_angles_deg: [110, 120, 135, 150]
+                  lid_projection_toward_wall_mm: [75.2, 110.0, 155.6, 190.5]
+                  current_raw_wall_clearance_by_angle_mm: [24.8, -10.0, -55.6, -90.5]
+                  status: "CURRENT PLAN POSITION IS NOT A ROBUST PASS IF THE HINGE IS ON THE WALL SIDE; ANGLE AND HINGE ORIENTATION ARE UNKNOWN"
+                  forward_shift_candidate_mm: 120
+                  candidate_bounds_local_mm: {x: [200, 450.6], y: [50, 407.3]}
+                  candidate_wall_side_hinge_clearance_mm: 220
+                  candidate_gap_to_keyboard_mm: 49.4
+                  candidate_raw_wall_clearance_by_angle_mm: [144.8, 110.0, 64.4, 29.5]
+                  candidate_status: "ALTERNATIVE ENVELOPE ONLY / NOT MOVED OR OWNER-APPROVED / MOUNT PROJECTION AND VERTICAL CLEARANCE STILL UNKNOWN"
+                  vertical_sweep_rise_by_angle_mm: [206.7, 190.5, 155.6, 110.0]
+                  max_lid_top_z_at_1030mm_tabletop_height_mm: 1236.7
+                  monitor_lower_edge_needed_for_no_vertical_overlap_mm: 1236.7
+                  vertical_clearance_status: "NOT VERIFIED; MONITOR LOWER EDGE AND PANEL PLANE ARE NULL"
+                legacy_1200x800_arm_projection_check:
+                  monitor_panel_x_owner_mm: [1733.65, 2343.65]
+                  laptop_base_x_owner_mm: [1356.35, 1713.65]
+                  nominal_x_projection_gap_mm: 20
+                  leftward_panel_center_shift_trigger_mm: 20
+                  clamp_test_bounds_owner_mm: {x: [1988.65, 2088.65], y: [1710, 1810]}
+                  status: "PLAN-PROJECTION TRIGGER ONLY / ARTICULATED ARM SWEEP AND PANEL Y/Z ARE NOT VERIFIED"
+                  note: "The legacy 1200x800 device layout is separate from the compact 800x800 wall-mounted-monitor test; do not merge their mount assumptions."
           pc_side_shelf:
             status: "REUSE EXISTING HALL STORAGE RESERVATION / COMPACT K2 COORDINATION TEST / NOT APPROVED"
             source: "planning_reservations.sport_storage_candidates.pc_shelf_shifted_candidate"
