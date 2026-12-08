@@ -2525,7 +2525,16 @@ planning_reservations:
                 chair_storage: "NOT DIMENSIONED / NOT VERIFIED"
                 result: "800x800 SYSTEM CONFIGURATIONS EXIST, BUT ELECTRIC MINIMUM HEIGHT650 MM IS50 MM ABOVE THE PROJECT TARGET"
               kosmaz_two_linak_dl16:
-                source_url: "https://kosmaz.pl/pl/sklep/produkty/nogi-podstawy-stelaze-do-stolow-i-biurek/stelaz-biurka-z-elektryczna-regulacja-wysokosci-dla-blatow-o-wymiarach-800x800-mm-bialy-skladany%2C51%2C60555"
+                source_url: "https://kosmaz.pl/pl/sklep/produkt/index.php/pl/sklep/produkty/nogi-podstawy-stelaze-do-stolow-i-biurek/stelaz-biurka-z-elektryczna-regulacja-wysokosci-dla-blatow-o-wymiarach-800x800-mm-bialy-skladany%2C51%2C60585"
+                outer_foot_spread_mm: 680
+                foot_length_mm: 700
+                outer_tabletop_support_span_mm: 710
+                centered_800x800_nominal_margins_mm:
+                  tabletop_support_span_side_margin_each: 45
+                  foot_spread_side_margin_each: 60
+                  foot_length_end_margin_each: 50
+                full_chair_storage: false
+                chair_storage_result: "CHAIR MINIMUM SIDE645 MM EXCEEDS THE LISTED544-MM INTERNAL SPAN BY101 MM"
                 columns: 2
                 actuators: "LINAK DL16"
                 tabletop_mm: [800, 800]
@@ -2538,6 +2547,43 @@ planning_reservations:
                 height_datum: "SELLER LISTING DOES NOT CLEARLY DEFINE WHETHER THE HEIGHT IS FRAME OR TABLETOP TOP"
                 result: "SQUARE TOP IS ADVERTISED; MINIMUM HEIGHT IS30 MM ABOVE TARGET; THE645-MM CHAIR SIDE EXCEEDS THE LISTED544-MM INNER SPAN BY101 MM"
                 evidence_limit: "SELLER PAGE COULD NOT BE OPENED FOR INDEPENDENT DIMENSIONED-DRAWING REVIEW; SPECIFICATIONS ARE LISTING DATA"
+              additional_catalogue_checks:
+                spacetronik_spe_224ri:
+                  source_url: "https://spacetronik.pl/en/products/electric-desk-frame-spacetronik-spe-224ri-20566"
+                  published_height_mm: [600, 1250]
+                  recommended_tabletop_width_mm: [1200, 1800]
+                  recommended_tabletop_depth_mm: [600, 800]
+                  adjustable_frame_width_mm: [1120, 1490]
+                  frame_depth_mm: 680
+                  minimum_recommended_top_width_excess_over_800_mm: 400
+                  result: "HEIGHT RANGE REACHES600 MM, BUT THE PUBLISHED TOP WIDTH RECOMMENDATION STARTS AT1200 MM; NOT AN800x800 CANDIDATE"
+                modulit_bssd_l10_18_24_g:
+                  source_url: "https://www.modulit.eu/ergonomic-office-solutions/ergonomic-furniture-solutions/sit-stand-desk-elements/"
+                  published_height_mm: [580, 1230]
+                  recommended_tabletop_length_mm: [1200, 2000]
+                  recommended_tabletop_width_mm: [600, 800]
+                  minimum_top_length_excess_over_800_mm: 400
+                  result: "HEIGHT RANGE INCLUDES600 MM, BUT RECOMMENDED TOP LENGTH STARTS AT1200 MM; NOT AN800x800 CANDIDATE"
+                ergoswiss_TA:
+                  source_url: "https://www.ergoswiss.com/fileadmin/Downloads/Hydraulikhubsysteme/Kataloge/Catalogue_Hydraulics_Ergoswiss_2025_01_web.pdf#page=23"
+                  TA_2:
+                    frame_dimension_A_mm: 600
+                    floor_foot_depth_mm: 600
+                    minimum_height_mm: 700
+                    maximum_stroke_mm: 500
+                    nominal_top_side_overhang_each_mm_for_800_top: 100
+                    shortfall_vs_target_600_mm: 100
+                    system_type: "MODULAR HYDRAULIC BASE FRAME; ELECTRIC DRIVE UNIT OR HAND CRANK PUMP ALSO REQUIRED"
+                    result: "NOMINAL A DIMENSION AND FOOT DEPTH CAN BE RESERVED UNDER800x800 TOP; MINIMUM HEIGHT700 MM IS100 MM ABOVE TARGET"
+                  TA_4:
+                    frame_dimension_B_min_mm: 1030
+                    floor_foot_depth_mm: 600
+                    minimum_height_mm: 660
+                    maximum_stroke_mm: 500
+                    width_excess_over_800_top_mm: 230
+                    shortfall_vs_target_600_mm: 60
+                    result: "BASE IS230 MM WIDER THAN THE800-MM TOP AND MINIMUM HEIGHT IS60 MM ABOVE TARGET"
+                  evidence_note: "Catalogue edition January2025; TA-2/TA-4 assembly includes legs, top supports, feet and crossbar; pump/drive unit is required. Full CAD drawing for final configuration is not part of this comparison."
               custom_two_linak_dl16:
                 source_url: "https://www.linak.com/products/lifting-columns/dl16"
                 current_2d_drawing_url: "https://assets.linak.com/asset/590184044899/document_sddgh5d1pt77309uicahjiek5p?content-disposition=inline"
@@ -2661,7 +2707,7 @@ planning_reservations:
                   - "FOOT/BASE DESIGN, TOP ATTACHMENT AND ANTI-RACKING STIFFNESS ARE NOT ENGINEERED."
                   - "CONTROL BOX, SYNCHRONISATION, CABLES, COLLISION PROTECTION AND ACTUAL LOAD DISTRIBUTION REQUIRE SELECTION."
                   - "CHAIR PARKING, FEET SPAN AND VERTICAL CLEARANCE ARE UNKNOWN."
-            overall_result: "NO READY-MADE FRAME + CHAIR-STOW PASS; WINI AND KOSMAZ MISS THE600-MM HEIGHT TARGET; CUSTOM2xLINAK DL16 IS A DESIGN PATH ONLY; POPS MAX U-MOUTH AND HEIGHT DATUM REMAIN UNCONFIRMED"
+            overall_result: "NO REVIEWED READY-MADE FRAME PASSES800x800 + 600-MM MINIMUM HEIGHT + FULL 645x680 CHAIR STORAGE; POPS MAX IS THE CLOSEST DIMENSIONAL CANDIDATE BUT CHAIR ENTRY IS PARTIAL/CONDITIONAL; CUSTOM2xLINAK DL16 REMAINS A DESIGN PATH ONLY"
           AV:
             status: "NORTH AND EAST WALL SCREENS PLUS CENTRAL CEILING-SCREEN CANDIDATE / NO OWNER APPROVAL"
             sofa_seated_eye_reference_owner_mm: [1000, 3710]
@@ -2830,6 +2876,48 @@ planning_reservations:
                   required_vertical_lens_shift_percent_image_height: 67.56
                   conditional_ceiling_drop_mm: 1300
                   status: "GEOMETRICALLY PLAUSIBLE WITH SAME LENS SHIFT; LONG DROP OVER THE SOFA MAKES THIS LESS PREFERRED; SUPPORT/IMPACT/BEAM CLEARANCE NOT VERIFIED"
+                north_shifted_axis_PWN_22_30:
+                  lens_owner_xyz_mm: [0, 3300, 1400]
+                  screen_center_owner_xyz_mm: [2400, 3300, 1020]
+                  screen_bounds_owner_mm: {y: [2800, 3800], z: [738.75, 1301.25]}
+                  image_size_mm: [1000, 562.5]
+                  horizontal_throw_mm: 2400
+                  target_throw_ratio: 2.4
+                  vertical_lens_offset_mm: 380
+                  required_vertical_lens_shift_percent_image_height: 67.56
+                  axis_shift_north_from_PW_mm: 410
+                  horizontal_axis_alignment: "LENS AND SCREEN CENTRES SHARE THE SAME Y; NO HORIZONTAL LENS SHIFT ASSUMED"
+                  view_geometry:
+                    viewer_reference_owner_xy_mm: [1000, 3710]
+                    screen_centre_off_axis_deg: 16.32
+                    eye_to_screen_centre_distance_mm: 1458.8
+                    apparent_horizontal_image_angle_deg: 36.70
+                  beam_slice_at_x_1000:
+                    fraction_of_throw: 0.416667
+                    centre_ray_owner_xyz_mm: [1000, 3300, 1241.67]
+                    horizontal_beam_width_mm: 416.67
+                    horizontal_beam_y_bounds_mm: [3091.67, 3508.33]
+                    viewer_reference_y_mm: 3710
+                    viewer_reference_clearance_to_nearest_beam_edge_mm: 201.67
+                    vertical_beam_height_mm: 234.38
+                    vertical_beam_z_bounds_mm: [1124.48, 1358.85]
+                    geometry_method: "LINEAR SIMILAR-TRIANGLE SCALING OF THE TEST IMAGE ENVELOPE; NOT A MODEL-SPECIFIC OPTICAL CONE OR HUMAN-HEAD COLLISION MODEL"
+                    result: "REFERENCE XY POINT IS OUTSIDE THE CALCULATED BEAM SLICE BY201.67 MM; EYE/HEAD Z AND FULL BODY ENVELOPE UNKNOWN; NO PHYSICAL BEAM CLEARANCE PASS"
+                  route_and_clearance_check:
+                    north_route_band_edge_y_mm: 2550
+                    screen_north_edge_y_mm: 2800
+                    nominal_north_route_margin_mm: 250
+                    screen_plane_owner_x_mm: 2400
+                    east_route_band_west_x_mm: 2550
+                    nominal_screen_to_east_route_margin_mm: 150
+                    local_screen_to_K2_front_width_mm: 940
+                    baseline_K2_work_aisle_mm: 1067
+                    desk_screen_corner_gap_diagonal_mm: 186.01
+                    microwave_shelf_vertical_gap_mm: 128.75
+                    upper_cabinet_vertical_gap_mm: 278.75
+                    guest_night: "SCREEN MUST BE STOWED; THE X=2400 SCREEN PLANE STILL INTERSECTS THE GUEST-MATTRESS RESERVATION"
+                    status: "NORTH/EAST 2D ROUTE MARGINS ARE GEOMETRIC ONLY; 940-MM KITCHEN CORRIDOR REMAINS; SCREEN CASING, BOTTOM BAR, USER MOVEMENT AND REAL BEAM ARE NOT VERIFIED"
+                  status: "PROMISING OFF-AXIS GEOMETRY ONLY; REFERENCE POINT OUTSIDE TEST BEAM SLICE; NO HEAD-CLEARANCE OR OPTICAL PASS; PROJECTOR/SCREEN NOT SELECTED"
                 lens_shift_reference:
                   image_height_mm: 562.5
                   epson_examples_percent: [64, 75]
