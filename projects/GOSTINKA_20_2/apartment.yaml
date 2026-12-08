@@ -2283,7 +2283,7 @@ planning_reservations:
               owner_sleep: "SOFA OPEN ON WEST SIDE; ROUTE RUNS EAST OF SLEEPING ENVELOPE THROUGH K2 AISLE"
               guest_night: "SOFA OPEN; ROUTE CROSSES MATTRESS BY OWNER APPROVAL; WORK AND COOKING OFF"
             mat_route_overlap_m2: 1.70
-            mat_operator_zone_overlap_m2_in_guest_mode: 0.66
+            mat_operator_zone_overlap_by_desk_option_m2: {rotated_800x1200: 0.66, compact_800x800: 0.495}
             limitations:
               - "ROUTE SHARES THE K2 COOKING AISLE; TRANSIT AND COOKING ARE ALTERNATE MODES."
               - "D-ROOM AND D-BALCONY MUST BE FULLY OPEN BEFORE PASSAGE; LEAF THICKNESS, HANDLES AND DYNAMIC SWEEPS ARE NOT MODELED."
