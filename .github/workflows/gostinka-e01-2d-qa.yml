@@ -1,0 +1,82 @@
+name: GOSTINKA E-01 2D QA
+
+on:
+  pull_request:
+    paths:
+      - "projects/GOSTINKA_20_2/apartment.yaml"
+      - "projects/GOSTINKA_20_2/scripts/build_e01_concept.py"
+      - ".github/workflows/gostinka-e01-2d-qa.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-2d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout pull request
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install 2D build dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pyyaml shapely ezdxf reportlab pillow
+
+      - name: Compile generator
+        run: python -m py_compile projects/GOSTINKA_20_2/scripts/build_e01_concept.py
+
+      - name: Build E-01 2D geometry and QA
+        run: |
+          python projects/GOSTINKA_20_2/scripts/build_e01_concept.py \
+            projects/GOSTINKA_20_2/apartment.yaml \
+            --out-dir build/e01-2d-qa
+
+      - name: Verify generated QA provenance and canonical planning structure
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          import yaml
+
+          model_path = Path("projects/GOSTINKA_20_2/apartment.yaml")
+          report_path = Path("build/e01-2d-qa/geometry_check.json")
+          model = yaml.safe_load(model_path.read_text(encoding="utf-8"))
+          report = json.loads(report_path.read_text(encoding="utf-8"))
+
+          expected_hash = hashlib.sha256(model_path.read_bytes()).hexdigest()
+          assert report["config_sha256"] == expected_hash, "QA report does not match the YAML bytes"
+          assert report["checks"]["all_passed"] is True, "Base geometry QA failed"
+          assert model["furniture"] == [], "Concept model must not add furniture"
+          assert model["lights"] == [] and model["sockets"] == [] and model["switches"] == []
+
+          candidate = model["planning_reservations"]["coordinated_layout_candidate_03"]
+          for key in (
+              "sofa_north_shift_test_100",
+              "kitchen_core_depth_555_test",
+              "full_K2_vs_rotated_desk_comparison",
+              "conclusion",
+          ):
+              assert key in candidate, f"Missing or mis-nested planning key: {key}"
+
+          checks = report["checks"]
+          assert checks["internal_polygon_area_m2"] == 18.6608
+          assert checks["internal_area_difference_m2"] == 0.17204
+          assert checks["geometry_total_interior_plus_balcony_m2"] == 23.218
+          print("E-01 2D QA passed; YAML provenance matches; furniture/lights/points remain empty.")
+          print(f"YAML SHA-256: {expected_hash}")
+          PY
+
+      - name: Upload generated 2D QA artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: GOSTINKA_E01_2D_QA
+          path: build/e01-2d-qa/
+          if-no-files-found: error
+          retention-days: 14
