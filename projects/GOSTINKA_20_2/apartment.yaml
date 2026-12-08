@@ -2438,6 +2438,16 @@ planning_reservations:
               height_target_min_mm: 600
               height_target_shortfall_mm: 110
               result: "800x1200 ORIENTATION FITS PUBLISHED TOP RANGE, BUT MINIMUM HEIGHT710 DOES NOT REACH THE PROJECT'S 600-MM TARGET"
+            two_column_low_height_reference:
+              source_url: "https://www.topcousinsb2b.fi/en/products/tc-basic-2-electric-desk-frame-grey"
+              recommended_tabletop_length_mm: [1000, 1600]
+              recommended_tabletop_width_mm: [600, 800]
+              published_height_range_mm: [590, 1240]
+              frame_width_range_mm: [955, 1385]
+              load_kg: 80
+              square_800x800_fails_long_side_minimum_by_mm: 200
+              height_range_matches_target_zone: true
+              result: "LOWER HEIGHT RANGE IS CLOSER TO THE PROJECT TARGET, BUT THE PUBLISHED MINIMUM TOP LENGTH IS1000 MM, SO AN800x800 TOP IS OUTSIDE THE SIZE RANGE"
             compact_single_column_reference:
               source_url: "https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564"
               max_tabletop_mm: [1000, 800]
@@ -2451,7 +2461,9 @@ planning_reservations:
                 chair_size_mm: [645, 680]
                 opening_width_margin_each_mm: 52.5
                 chair_depth_excess_over_opening_mm: 175
-                result: "FULL RECTANGLE DOES NOT FIT INSIDE INNER U-OPENING; PARTIAL ENTRY/ROLL-OVER NOT VERIFIED"
+                rotated_chair_depth_mm: 645
+                rotated_chair_depth_excess_over_opening_mm: 140
+                result: "NEITHER 645x680 NOR ROTATED 680x645 CHAIR RECTANGLE FITS FULLY INSIDE INNER U-OPENING; PARTIAL ENTRY/ROLL-OVER NOT VERIFIED"
               result: "COMPACT SINGLE-COLUMN TYPE CAN ACCEPT UP TO800x800, BUT BASE/CHAIR INTERACTION AND LATERAL STABILITY ARE OPEN"
             overall_result: "NO FRAME + CHAIR-STOW PASS FOR EITHER DESK OPTION"
           AV:
