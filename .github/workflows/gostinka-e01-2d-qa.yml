@@ -5,6 +5,7 @@ on:
     paths:
       - "projects/GOSTINKA_20_2/apartment.yaml"
       - "projects/GOSTINKA_20_2/scripts/build_e01_concept.py"
+      - "projects/GOSTINKA_20_2/scripts/audit_planning_reservations.py"
       - ".github/workflows/gostinka-e01-2d-qa.yml"
 
 permissions:
@@ -28,14 +29,22 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install pyyaml shapely ezdxf reportlab pillow
 
-      - name: Compile generator
-        run: python -m py_compile projects/GOSTINKA_20_2/scripts/build_e01_concept.py
+      - name: Compile 2D generator and planning audit
+        run: |
+          python -m py_compile projects/GOSTINKA_20_2/scripts/build_e01_concept.py
+          python -m py_compile projects/GOSTINKA_20_2/scripts/audit_planning_reservations.py
 
       - name: Build E-01 2D geometry and QA
         run: |
           python projects/GOSTINKA_20_2/scripts/build_e01_concept.py \
             projects/GOSTINKA_20_2/apartment.yaml \
             --out-dir build/e01-2d-qa
+
+      - name: Audit planning-reservation rectangles and route
+        run: |
+          python projects/GOSTINKA_20_2/scripts/audit_planning_reservations.py \
+            --config projects/GOSTINKA_20_2/apartment.yaml \
+            --out build/e01-2d-qa/planning_reservation_audit.json
 
       - name: Verify generated QA provenance and canonical planning structure
         run: |
@@ -47,12 +56,16 @@ jobs:
 
           model_path = Path("projects/GOSTINKA_20_2/apartment.yaml")
           report_path = Path("build/e01-2d-qa/geometry_check.json")
+          planning_audit_path = Path("build/e01-2d-qa/planning_reservation_audit.json")
           model = yaml.safe_load(model_path.read_text(encoding="utf-8"))
           report = json.loads(report_path.read_text(encoding="utf-8"))
+          planning_audit = json.loads(planning_audit_path.read_text(encoding="utf-8"))
 
           expected_hash = hashlib.sha256(model_path.read_bytes()).hexdigest()
-          assert report["config_sha256"] == expected_hash, "QA report does not match the YAML bytes"
+          assert report["config_sha256"] == expected_hash, "Base QA report does not match the YAML bytes"
+          assert planning_audit["source_sha256"] == expected_hash, "Planning audit does not match the YAML bytes"
           assert report["checks"]["all_passed"] is True, "Base geometry QA failed"
+          assert planning_audit["arithmetic_consistency_passed"] is True, "Planning reservation arithmetic audit failed"
           assert model["furniture"] == [], "Concept model must not add furniture"
           assert model["lights"] == [] and model["sockets"] == [] and model["switches"] == []
 
@@ -64,13 +77,17 @@ jobs:
               "conclusion",
           ):
               assert key in candidate, f"Missing or mis-nested planning key: {key}"
+          owner_control = candidate["full_K2_vs_rotated_desk_comparison"]["owner_control_sofa_full_K2_desk_search"]
+          assert owner_control["status"].endswith("NOT OWNER APPROVED")
 
           checks = report["checks"]
           assert checks["internal_polygon_area_m2"] == 18.6608
           assert checks["internal_area_difference_m2"] == 0.17204
           assert checks["geometry_total_interior_plus_balcony_m2"] == 23.218
-          print("E-01 2D QA passed; YAML provenance matches; furniture/lights/points remain empty.")
+          print("E-01 base geometry QA and planning arithmetic audit passed.")
+          print("YAML provenance matches; furniture/lights/sockets/switches remain empty.")
           print(f"YAML SHA-256: {expected_hash}")
+          print(f"Planning arithmetic checks: {len(planning_audit['checks'])}")
           PY
 
       - name: Upload generated 2D QA artifacts
