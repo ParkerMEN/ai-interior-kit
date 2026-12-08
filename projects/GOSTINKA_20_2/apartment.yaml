@@ -2539,7 +2539,14 @@ planning_reservations:
                 result: "SQUARE TOP IS ADVERTISED; MINIMUM HEIGHT IS30 MM ABOVE TARGET; THE645-MM CHAIR SIDE EXCEEDS THE LISTED544-MM INNER SPAN BY101 MM"
                 evidence_limit: "SELLER PAGE COULD NOT BE OPENED FOR INDEPENDENT DIMENSIONED-DRAWING REVIEW; SPECIFICATIONS ARE LISTING DATA"
               custom_two_linak_dl16:
-                source_url: "https://cdn.linak.com/-/media/files/data-sheet-source/en/lifting-column-dl16-data-sheet-eng.pdf"
+                source_url: "https://www.linak.com/products/lifting-columns/dl16"
+                current_2d_drawing_url: "https://assets.linak.com/asset/590184044899/document_sddgh5d1pt77309uicahjiek5p?content-disposition=inline"
+                current_2d_drawing_date: "2026-09-03"
+                datasheet_url: "https://assets.linak.com/asset/590184044899/document_c5so9q8ftt2s77qhd7647h892r?content-disposition=inline"
+                datasheet_footer_copyright: "2018.01; PDF is currently linked from LINAK's product page"
+                outer_profile_length_mm: 498
+                column_outer_profile_mm: [50, 80]
+                motor_housing_mm: [177, 97, 46]
                 columns: 2
                 installation_length_mm: 560
                 stroke_mm: 650
