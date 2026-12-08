@@ -1932,20 +1932,20 @@ planning_reservations:
                 exact_point: "TBD WITH FINAL FRIDGE DOOR HINGE AND CABINET LAYOUT."
               projector:
                 surface: "CEILING / INSIDE WEST SERVICE EDGE OF CONCEALABLE PROJECTOR COMPARTMENT"
-                owner_xyz_mm: [1600, 4240, 2400]
+                owner_xyz_mm: [1700, 4240, 2400]
                 serves: ["PROJECTOR"]
                 reservation: "2 ORDINARY MAINS SOCKETS WITH ACCESS FROM THE SERVICE HATCH"
                 relation: "WEST SIDE OF THE PROJECTOR AXIS X=2050; WITHIN THE CURRENT MAXIMUM 1000-MM-WIDE COMPARTMENT RESERVATION AND OUTSIDE THE 700-MM FLOOR ROUTE."
                 status: "PROVISIONAL SERVICE POINT / ACTUAL HEIGHT DEPENDS ON CEILING BOX AND PROJECTOR BODY"
               screen_motor:
                 surface: "NORTH WALL / SCREEN RIGHT-HAND SERVICE END"
-                owner_xyz_mm: [2880, 1710, 1550]
+                owner_xyz_mm: [3000, 1710, 1550]
                 serves: ["MOTORIZED_PROJECTION_SCREEN"]
                 reservation: "1 POWER POINT AND SEPARATE CONTROL/LOW-VOLTAGE ROUTE"
                 status: "PROVISIONAL / SCREEN MOTOR SIDE AND HOUSING DIMENSIONS NOT SELECTED"
               blackout_track_motor:
                 surface: "SOUTH CEILING / RIGHT END OF GLAZING TRACK"
-                owner_xyz_mm: [3320, 4860, 2600]
+                owner_xyz_mm: [3420, 4860, 2600]
                 serves: ["MOTORIZED_BLACKOUT_TRACK"]
                 reservation: "1 POWER POINT AND CONTROL ROUTE; FINAL MOTOR SIDE TO FOLLOW CURTAIN TRACK SUPPLIER."
                 status: "PROVISIONAL / CURTAIN TRACK GEOMETRY NOT SELECTED"
@@ -1957,7 +1957,7 @@ planning_reservations:
                 route: "ALONG THE CONTINUOUS WEST WALL / SKIRTING; RJ45 AT PC SHELF, OPTIONAL RJ45 OR DRAWABLE LOW-VOLTAGE CONDUIT AT DESK."
                 status: "WALL ROUTE RESERVATION; NO FLOOR CROSSING"
               hall_pc_to_projector:
-                route_waypoints_owner_xy_mm: [[0, 1310], [0, 4040], [1550, 4040], [1550, 4240]]
+                route_waypoints_owner_xy_mm: [[0, 1310], [0, 4040], [1550, 4040], [1550, 4240], [1700, 4240]]
                 route_type: "CEILING/PERIMETER LOW-VOLTAGE CONDUIT FROM THE HALL WEST WALL; APPROACH PROJECTOR COMPARTMENT FROM ITS WEST SIDE."
                 separation: "KEEP MAINS SUPPLY AND HDMI/ETHERNET/CONTROL IN SEPARATE APPROVED ROUTES; DO NOT ASSUME THEY MAY SHARE A CONDUIT."
                 optical_clearance: "KEEP THE APPROACH WEST OF THE PRELIMINARY PROJECTOR BEAM CONE; DO NOT CROSS THE LENS-TO-SCREEN AXIS."
