@@ -11,6 +11,19 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-10 · GOSTINKA_20_2: сценарии одновременного открытия холодильника, фасадов и СВЧ (этап23.01)
+
+- NKBA Guideline2: двери входа и приборов не должны мешать друг другу; используем как planning recommendation, не закон Испании. Текущая страница NKBA описывает 5-е издание руководства; проверяемый публичный текст Guideline2 сохраняется ссылкой.
+- K2: fridge screen box X2740…3340/Y3510…4110; Bosch FFL020MS2 body X3440…3785/Y2939…3381 — пересечения нет. Но shelf envelope X3390…3940/Y2835…3485 оставляет только50мм поX и25мм поY до холодильного box; реальные двери и operator sweep неизвестны.
+- S-2100-A/B: холодильник и СВЧ — соседние модули. Для A использован reference Bosch left hinge; для B Siemens side-opening built-in; refrigerator hinge not specified. Simultaneous opening not approved.
+- S-2100 refrigerator screen box потенциально пересекает активное chair envelope0,0438м²; это bounding boxes, не доказанная дверная коллизия. Кресло нужно убрать перед доступом к холодильнику.
+- Консервативный режим: fridge OR one drawer/front OR microwave OR sink service. Prep освободить перед СВЧ; транзит остановить пока открыт ящик/дверь; верхний шкаф над fridge и дверцу холодильника не открывать вместе.
+- Нет door-sweep PASS; REQ-G20-KITCHEN-003 NO PASS; CON-G20-001/002/003/004 OPEN. Не менялись YAML, furniture[], geometry, drawings, CSV;3D не запускался.
+- Обновлены technical card, README, HANDOFF, knowledge/hot.md и knowledge/log.md.
+
+**Следующий этап23.02:** сервисное извлечение и уборка холодильника/СВЧ, место для временного перемещения и доступ к отключению.
+
+
 ## 2026-12-10 · GOSTINKA_20_2: front-access screening нижних модулей и фасадов (этап23.00)
 
 - Hettich Actro5D catalogue2026 подтверждает полное выдвижение450/500мм и требуемую глубину корпуса453/503мм; 40/70кг — нагрузочные классы выбранных версий направляющих, не расчёт конкретного ящика.
