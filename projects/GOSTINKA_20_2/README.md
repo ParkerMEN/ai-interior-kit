@@ -746,4 +746,16 @@ B переносит мойку на900мм влево. В A тумба мойк
 
 Источники: [NKBA Guideline16–17](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=17), [NKBA Guideline22](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25), [Bosch kitchen appliance planning](https://www.bosch-home.com/ne/experience-bosch/kitchen-planning-tips/kitchen-appliances), [Bosch PIB375FB1E 306mm dimensional reference](https://media3.bosch-home.com/Documents/specsheet/en-GB/PIB375FB1E.pdf#page=3), [CTE DB-HS](https://www.codigotecnico.org/DocumentosCTE/Salubridad.html) и [DB-HS C HS5 p.125](https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf#page=125).
 
-**Следующий этап22.80:** проверить отдельное размещение СВЧ вне мокрого модуля при сохранении S-2100-A, чтобы сама prep500 могла служить площадкой под горячую посуду. Без изменения геометрии, выбора моделей и3D.
+## Этап22.80 — отдельная СВЧ вне мокрого модуля
+
+Для S-2100-A свободный сегмент стены между проёмом D-ROOM и холодильной колонной составляет590мм. Ниша600мм не помещается на10мм; размещениеX=1300…1900 пересекало бы холодильную колонну и оставалось бы над подходом. Кроме того, холодильник отделяет такую нишу от prep500.
+
+Проверен размерный reference свободностоящей Bosch FFL020MS2:442×345×260мм, 11,6кг. По gross footprint он входит в открытую платформу500×400мм над prep500; столешница500×600 непосредственно под ним может оставаться landing area381×406мм. Но руководство родственной версии FFL020MS2B запрещает закрытую мебельную нишу, требует открытых вентиляционных отверстий, прочной ровной опоры и показывает боковой зазор100мм. В500-мм bay корпус оставляет только58мм суммарного бокового остатка. Полка550мм может дать100мм от холодильника, но выступает50мм в сторону панели. Поэтому открытая полка над prep500 — CONDITIONAL CANDIDATE, без installation/ergonomics PASS.
+
+Вертикальный тест Z=1140…1400мм (нижняя отметка открытой платформы +260мм корпуса) проходит только грубый верхний ориентир NKBA по высоте низа1372мм; персональная высота плеча и control height не подтверждены. Высота столешницы и положение розетки в S-2100-A тоже не заданы. Не переносить старые K2 sockets/reservations.
+
+S-2100-A сохраняется; CON-G20-004 OPEN; общий kitchen PASS отсутствует. H-2, YAML, furniture[], геометрия, drawings и CSV не менялись;3D не запускался.
+
+Источники: [Bosch FFL020MS2](https://www.bosch-home.com/de/de/product/kochen-backen/mikrowellen/mikrowellen-freistehend/FFL020MS2), [Bosch FFL020MS2B manual](https://www.siriusbuyinggroup.co.uk/wp-content/uploads/pim_614432_user_manual_II_FFL020MS2B-1.pdf#page=6), [NKBA Guideline21](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=24), [NKBA Guideline22](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25).
+
+**Следующий этап22.81:** проверить узкий freestanding envelope для500-мм открытой площадки против550-мм полки с выступом50мм; уточнить доступ к ручке/органам управления и door sweep без выбора изделия. Без изменения S-2100-A, H-2, YAML и реестров; без3D.
