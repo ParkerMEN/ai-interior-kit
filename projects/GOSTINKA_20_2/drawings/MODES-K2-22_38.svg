@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="940" viewBox="0 0 1500 940" role="img" aria-labelledby="title desc">
+<title id="title">GOSTINKA E-01 — K2 mode comparison, stage 22.38</title>
+<desc id="desc">Four schematic use modes for the current full K2 candidate: day and work, owner sleep, guest night, and exercise. Illustrates sofa, desk, active and parked chair, guest mattress, full kitchen and shared aisle.</desc>
+
+<defs>
+ <style>
+  .bg{fill:#f6f5f0}.title{font:700 28px Arial,sans-serif;fill:#25333a}
+  .sub{font:14px Arial,sans-serif;fill:#58676d}.card{fill:#fffefa;stroke:#d6dbd6;stroke-width:1.5}
+  .head{font:700 20px Arial,sans-serif;fill:#25333a}.body{font:14px Arial,sans-serif;fill:#344249}
+  .small{font:12px Arial,sans-serif;fill:#46555c}.tiny{font:10px Arial,sans-serif;fill:#46555c}
+  .room{fill:#fff;stroke:#657178;stroke-width:1.5}
+  .kitchen{fill:#dcb294;stroke:#965f3f;stroke-width:1.2}
+  .fridge{fill:#d9dfe2;stroke:#647681;stroke-width:1.2}
+  .aisle{fill:#deeadf;stroke:#819984;stroke-width:1;stroke-dasharray:4 3}
+  .desk{fill:#a8cbb3;stroke:#3d7955;stroke-width:1.2}
+  .op{fill:#bdaed5;fill-opacity:.12;stroke:#7d6ba5;stroke-width:1;stroke-dasharray:4 3}
+  .chair{fill:#9d89bf;stroke:#66518d;stroke-width:1.1}
+  .chairPark{fill:none;stroke:#66518d;stroke-width:1.5;stroke-dasharray:4 3}
+  .sofa{fill:#8baec0;stroke:#355f75;stroke-width:1.3}
+  .sofaExt{fill:#c3d6de;stroke:#355f75;stroke-width:1}
+  .mat{fill:#f2d78c;fill-opacity:.65;stroke:#ad8425;stroke-width:1.3;stroke-dasharray:4 3}
+  .sport{fill:#8fbcb5;fill-opacity:.85;stroke:#39736c;stroke-width:1.3}
+  .route{stroke:#5f8768;stroke-width:2;stroke-dasharray:5 4;fill:none}
+  .warn{fill:#fff3dc;stroke:#c18c37;stroke-width:1.2}
+  .ok{fill:#eaf1ec;stroke:#8da393;stroke-width:1.2}
+  .divider{stroke:#d8ddd8;stroke-width:1}
+ </style>
+</defs>
+<rect class="bg" width="1500" height="940"/>
+<text class="title" x="56" y="48">GOSTINKA E-01 — режимы использования K2</text>
+<text class="sub" x="56" y="76">Этап 22.38 · один базовый план, четыре разных состояния · не четыре независимые расстановки</text>
+
+
+ <g transform="translate(56 108)">
+  <rect class="card" x="0" y="0" width="690" height="360" rx="14"/>
+  <text class="head" x="24" y="36">1. День / работа</text>
+  <text class="small" x="24" y="59">Диван сложен · матрас убран · кресло активно</text>
+  <g transform="translate(24 84)">
+   <rect class="room" x="0" y="0" width="256" height="210"/>
+   <rect class="aisle" x="148" y="0" width="69" height="156"/>
+   <rect class="kitchen" x="217" y="0" width="39" height="156"/>
+   <rect class="kitchen" x="217" y="0" width="39" height="39"/>
+   <rect class="kitchen" x="217" y="39" width="39" height="26"/>
+   <rect class="kitchen" x="217" y="65" width="39" height="52"/>
+   <rect class="fridge" x="217" y="117" width="39" height="39"/>
+   <text class="tiny" x="236.5" y="18" text-anchor="middle">Мойка</text>
+   <text class="tiny" x="236.5" y="54" text-anchor="middle">Панель</text>
+   <text class="tiny" x="236.5" y="95" text-anchor="middle">Подг.</text>
+   <text class="tiny" x="236.5" y="140" text-anchor="middle">Хол.</text>
+   <rect class="desk" x="1" y="62" width="65" height="52"/>
+   <text class="tiny" x="33.5" y="89" text-anchor="middle">Стол</text>
+   <rect class="op" x="66" y="62" width="55" height="52"/>
+   <text class="tiny" x="93.5" y="75" text-anchor="middle">Зона</text>
+   <text class="tiny" x="93.5" y="87" text-anchor="middle">работы</text>
+   <rect class="sofa" x="16" y="145" width="130" height="65"/><text class="tiny" x="81" y="178" text-anchor="middle">Диван сложен</text>
+ <rect class="chair" x="73" y="66" width="42" height="44" rx="5"/><text class="tiny" x="94" y="91" text-anchor="middle" fill="#fff">Кресло</text>
+ <path class="route" d="M181 6 L181 150"/><path d="M175 143 L181 153 L187 143" stroke="#5f8768" fill="none" stroke-width="2"/>
+   <text class="tiny" x="180.5" y="171" text-anchor="middle">общая полоса</text>
+   <text class="tiny" x="180.5" y="184" text-anchor="middle">кухня / проход</text>
+  </g>
+  <line class="divider" x1="304" y1="82" x2="304" y2="300"/>
+  <text class="body" x="324" y="104">• Стол1000×800; кресло в рабочей зоне.</text>
+  <text class="body" x="324" y="132">• Кухня и холодильник доступны.</text>
+  <text class="body" x="324" y="160">• Матрас хранится; диван сложен.</text>
+  <text class="body" x="324" y="188">• Проход идёт по общей полосе K2.</text>
+  <rect class="ok" x="324" y="218" width="340" height="66" rx="8"/>
+  <text class="small" x="340" y="245">Работа и кухня могут использоваться.</text>
+  <text class="small" x="340" y="265">Готовка и проход по полосе — по очереди.</text>
+  <text class="tiny" x="24" y="334">Схема режима: предметы показаны по тем же координатным резервам K2, без деталей механизмов.</text>
+ </g>
+
+
+ <g transform="translate(754 108)">
+  <rect class="card" x="0" y="0" width="690" height="360" rx="14"/>
+  <text class="head" x="24" y="36">2. Сон владельца</text>
+  <text class="small" x="24" y="59">Диван раскрыт · матрас убран · кресло не используется</text>
+  <g transform="translate(24 84)">
+   <rect class="room" x="0" y="0" width="256" height="210"/>
+   <rect class="aisle" x="148" y="0" width="69" height="156"/>
+   <rect class="kitchen" x="217" y="0" width="39" height="156"/>
+   <rect class="kitchen" x="217" y="0" width="39" height="39"/>
+   <rect class="kitchen" x="217" y="39" width="39" height="26"/>
+   <rect class="kitchen" x="217" y="65" width="39" height="52"/>
+   <rect class="fridge" x="217" y="117" width="39" height="39"/>
+   <text class="tiny" x="236.5" y="18" text-anchor="middle">Мойка</text>
+   <text class="tiny" x="236.5" y="54" text-anchor="middle">Панель</text>
+   <text class="tiny" x="236.5" y="95" text-anchor="middle">Подг.</text>
+   <text class="tiny" x="236.5" y="140" text-anchor="middle">Хол.</text>
+   <rect class="desk" x="1" y="62" width="65" height="52"/>
+   <text class="tiny" x="33.5" y="89" text-anchor="middle">Стол</text>
+   <rect class="op" x="66" y="62" width="55" height="52"/>
+   <text class="tiny" x="93.5" y="75" text-anchor="middle">Зона</text>
+   <text class="tiny" x="93.5" y="87" text-anchor="middle">работы</text>
+   <rect class="sofaExt" x="16" y="119" width="130" height="26"/><rect class="sofa" x="16" y="145" width="130" height="65"/>
+ <text class="tiny" x="81" y="136" text-anchor="middle">Раскрытие</text><text class="tiny" x="81" y="180" text-anchor="middle">Диван открыт</text>
+ <rect class="chairPark" x="21" y="66" width="42" height="44" rx="5"/><text class="tiny" x="42" y="91" text-anchor="middle">Кресло</text>
+ <path class="route" d="M181 6 L181 150"/><path d="M175 143 L181 153 L187 143" stroke="#5f8768" fill="none" stroke-width="2"/>
+   <text class="tiny" x="180.5" y="171" text-anchor="middle">общая полоса</text>
+   <text class="tiny" x="180.5" y="184" text-anchor="middle">кухня / проход</text>
+  </g>
+  <line class="divider" x1="304" y1="82" x2="304" y2="300"/>
+  <text class="body" x="324" y="104">• Открытое спальное место2000×1400.</text>
+  <text class="body" x="324" y="132">• Между диваном и кухонной полосой — около23 мм.</text>
+  <text class="body" x="324" y="160">• Проход к балкону остаётся восточнее дивана.</text>
+  <text class="body" x="324" y="188">• Общая полоса по-прежнему обслуживает кухню.</text>
+  <rect class="warn" x="324" y="218" width="340" height="66" rx="8"/>
+  <text class="small" x="340" y="245">Не проходить между диваном и кухней.</text>
+  <text class="small" x="340" y="265">Транзит — только по общей полосе K2.</text>
+  <text class="tiny" x="24" y="334">Схема режима: предметы показаны по тем же координатным резервам K2, без деталей механизмов.</text>
+ </g>
+
+
+ <g transform="translate(56 500)">
+  <rect class="card" x="0" y="0" width="690" height="360" rx="14"/>
+  <text class="head" x="24" y="36">3. Гостевая ночь</text>
+  <text class="small" x="24" y="59">Диван раскрыт · матрас разложен · работа и готовка выключены</text>
+  <g transform="translate(24 84)">
+   <rect class="room" x="0" y="0" width="256" height="210"/>
+   <rect class="aisle" x="148" y="0" width="69" height="156"/>
+   <rect class="kitchen" x="217" y="0" width="39" height="156"/>
+   <rect class="kitchen" x="217" y="0" width="39" height="39"/>
+   <rect class="kitchen" x="217" y="39" width="39" height="26"/>
+   <rect class="kitchen" x="217" y="65" width="39" height="52"/>
+   <rect class="fridge" x="217" y="117" width="39" height="39"/>
+   <text class="tiny" x="236.5" y="18" text-anchor="middle">Мойка</text>
+   <text class="tiny" x="236.5" y="54" text-anchor="middle">Панель</text>
+   <text class="tiny" x="236.5" y="95" text-anchor="middle">Подг.</text>
+   <text class="tiny" x="236.5" y="140" text-anchor="middle">Хол.</text>
+   <rect class="desk" x="1" y="62" width="65" height="52"/>
+   <text class="tiny" x="33.5" y="89" text-anchor="middle">Стол</text>
+   <rect class="op" x="66" y="62" width="55" height="52"/>
+   <text class="tiny" x="93.5" y="75" text-anchor="middle">Зона</text>
+   <text class="tiny" x="93.5" y="87" text-anchor="middle">работы</text>
+   <rect class="sofaExt" x="16" y="119" width="130" height="26"/><rect class="sofa" x="16" y="145" width="130" height="65"/>
+ <rect class="mat" x="84.5" y="0" width="130" height="104" rx="5"/>
+ <text class="tiny" x="149.5" y="47" text-anchor="middle">Матрас</text><text class="tiny" x="149.5" y="60" text-anchor="middle">2000×1600</text>
+ <rect class="chairPark" x="21" y="66" width="42" height="44" rx="5"/><text class="tiny" x="42" y="91" text-anchor="middle">Кресло</text>
+   <text class="tiny" x="180.5" y="171" text-anchor="middle">общая полоса</text>
+   <text class="tiny" x="180.5" y="184" text-anchor="middle">кухня / проход</text>
+  </g>
+  <line class="divider" x1="304" y1="82" x2="304" y2="300"/>
+  <text class="body" x="324" y="104">• Кресло убрать под стол ДО матраса.</text>
+  <text class="body" x="324" y="132">• Матрас не касается мебели, но занимает часть прохода.</text>
+  <text class="body" x="324" y="160">• Готовка и работа отключены.</text>
+  <text class="body" x="324" y="188">• Проход по матрасу разрешён владельцем.</text>
+  <rect class="warn" x="324" y="218" width="340" height="66" rx="8"/>
+  <text class="small" x="340" y="245">Сначала парковка кресла, затем матрас.</text>
+  <text class="small" x="340" y="265">Перед работой матрас убрать.</text>
+  <text class="tiny" x="24" y="334">Схема режима: предметы показаны по тем же координатным резервам K2, без деталей механизмов.</text>
+ </g>
+
+
+ <g transform="translate(754 500)">
+  <rect class="card" x="0" y="0" width="690" height="360" rx="14"/>
+  <text class="head" x="24" y="36">4. Спорт</text>
+  <text class="small" x="24" y="59">Диван сложен · матрас убран · кухня и транзит остановлены</text>
+  <g transform="translate(24 84)">
+   <rect class="room" x="0" y="0" width="256" height="210"/>
+   <rect class="aisle" x="148" y="0" width="69" height="156"/>
+   <rect class="kitchen" x="217" y="0" width="39" height="156"/>
+   <rect class="kitchen" x="217" y="0" width="39" height="39"/>
+   <rect class="kitchen" x="217" y="39" width="39" height="26"/>
+   <rect class="kitchen" x="217" y="65" width="39" height="52"/>
+   <rect class="fridge" x="217" y="117" width="39" height="39"/>
+   <text class="tiny" x="236.5" y="18" text-anchor="middle">Мойка</text>
+   <text class="tiny" x="236.5" y="54" text-anchor="middle">Панель</text>
+   <text class="tiny" x="236.5" y="95" text-anchor="middle">Подг.</text>
+   <text class="tiny" x="236.5" y="140" text-anchor="middle">Хол.</text>
+   <rect class="desk" x="1" y="62" width="65" height="52"/>
+   <text class="tiny" x="33.5" y="89" text-anchor="middle">Стол</text>
+   <rect class="op" x="66" y="62" width="55" height="52"/>
+   <text class="tiny" x="93.5" y="75" text-anchor="middle">Зона</text>
+   <text class="tiny" x="93.5" y="87" text-anchor="middle">работы</text>
+   <rect class="sofa" x="16" y="145" width="130" height="65"/><text class="tiny" x="81" y="178" text-anchor="middle">Диван сложен</text>
+ <rect class="chairPark" x="21" y="66" width="42" height="44" rx="5"/><text class="tiny" x="42" y="91" text-anchor="middle">Кресло</text>
+ <rect class="sport" x="163" y="17" width="39" height="117" rx="4"/><text class="tiny" x="182.5" y="71" text-anchor="middle" transform="rotate(-90 182.5 71)">Коврик600×1800</text>
+   <text class="tiny" x="180.5" y="171" text-anchor="middle">общая полоса</text>
+   <text class="tiny" x="180.5" y="184" text-anchor="middle">кухня / проход</text>
+  </g>
+  <line class="divider" x1="304" y1="82" x2="304" y2="300"/>
+  <text class="body" x="324" y="104">• Коврик600×1800 помещается в полосе1067×2400.</text>
+  <text class="body" x="324" y="132">• Кухня и проход в это время не используются.</text>
+  <text class="body" x="324" y="160">• Дорожка остаётся сложенной в прихожей.</text>
+  <text class="body" x="324" y="188">• Безопасный рабочий конверт дорожки здесь не помещается.</text>
+  <rect class="warn" x="324" y="218" width="340" height="66" rx="8"/>
+  <text class="small" x="340" y="245">Спорт — отдельный режим.</text>
+  <text class="small" x="340" y="265">Коврик — да; беговая дорожка — нет подтверждения.</text>
+  <text class="tiny" x="24" y="334">Схема режима: предметы показаны по тем же координатным резервам K2, без деталей механизмов.</text>
+ </g>
+
+<text class="small" x="56" y="900">Общее ограничение: полоса1067 мм служит и кухонной рабочей зоной, и маршрутом к балкону, и зоной коврика в спортивном режиме.</text>
+<text class="tiny" x="56" y="923">Схема концептуальная. Не подтверждает фактическую кинематику дверей, механизма дивана или совместимость кресла с выбранной рамой.</text>
+</svg>
