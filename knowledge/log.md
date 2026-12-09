@@ -531,3 +531,17 @@ confidence: "high"
 - Reference 20L Siemens integrated microwave: appliance382×594×317; niche560–568×362–365×300. Cabinet grid module600×650×340 exists; actual inside dimensions, ventilation and anchoring need selected-model install data.
 - Created drawings/KITCHEN-SINK-500-MICROWAVE-22_74.svg. No owner-approved variant; CON-G20-004 OPEN; apartment.yaml, furniture[], coords, and CSV registers unchanged; no 3D.
 - Next stage22.75: compare sink/tap access for500/600 base modules and test above-sink microwave position in S-2100 at coarse vertical level, including user stature1600mm and hot-dish handling.
+
+
+## 2026-12-09 · GOSTINKA_20_2: доступ к мойке и эргономика СВЧ S-2100 (этап22.75)
+
+- Уточнено: минимальная ширина тумбы не равна внешней ширине мойки. Franke AZN611-86: внешний габарит860×500мм, чаша340×420×160мм, вырез840×480мм, минимум тумба450мм. AZN651: внешний1000×500мм, чаши340×420×155 и170×280×80мм, вырез980×480мм, минимум тумба600мм.
+- При привязке правого края к X=3940 AZN611-86 заходит на360мм в предшествующий400-мм модуль панели S-2000; AZN651 заходит на400мм в панельный модуль S-2100. Это контрпримеры к чтению min cabinet, не выбор изделий и не доказательство, что компактные мойки отсутствуют.
+- S-2100 даёт на100мм больше номинальной ширины тумбы, но не подтверждает увеличение основной чаши. Высота столешницы, высота/вылет смесителя и внутренняя ширина тумб неизвестны; доступ к рычагу/чаше не получает PASS.
+- При неизменном порядке prep500→hob400→sink500/600 нет подтверждённой чистой поверхности рядом с мойкой. NKBA Guideline11/12 приводит ориентиры610/457мм для sink landing и914×610мм непрерывной подготовки рядом; это reference, не испанская норма.
+- Нижний верхний шкаф referenceZ=1140…1790мм; проём365мм по центру —Z=1282,5…1647,5мм, верхняя кромка на47,5мм выше роста1600мм. NKBA Guideline21 связывает низ СВЧ с высотой плеча пользователя и ограничивает его1372мм; рост не раскрывает плечо. BAuA даёт популяционные shoulder-height percentiles, но не индивидуальный размер.
+- NKBA Guideline22 рекомендует381мм посадочной зоны со стороны ручки; в текущей конфигурации свободная безопасная площадка не найдена. Siemens указывает, что side-opening подходит для elevated installation, но это не решает перенос горячей посуды. HSE объясняет риск подъёма груза выше плеч/головы.
+- Сохранены горловины690/590мм и фронт765/365мм; при открытом диване готовка выключена. Ни sink, ни tap, ни microwave handling не получили PASS; CON-G20-004 OPEN.
+- apartment.yaml, furniture[], H-2 coords, drawings, CSV registers не менялись; 3D не запускался.
+- Источники: Franke AZN611-86/AZN651; NKBA Guidelines11,12,21,22; Siemens BF520LMA1; BAuA Fb1023; HSE L23. URLs указаны в technical card22.75.
+- Следующий этап22.76: снизить нишу СВЧ внутри650-мм шкафа и повторить посадочную площадку для горячей посуды; проверить малые наружные габариты мойки вместе с cutout и hob, не выбирая изделия и не меняя geometry.
