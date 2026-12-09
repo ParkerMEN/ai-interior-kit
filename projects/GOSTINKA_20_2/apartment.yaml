@@ -2413,7 +2413,7 @@ planning_reservations:
                 at_open_sofa_north_edge_y3540:
                   x_bounds_owner_mm: [1712.6, 2224.1]
                   z_bounds_mm: [1548.3, 1836.1]
-                  overlap_with_sofa_plan_x_mm: 537.4
+                  overlap_with_sofa_plan_x_mm: 511.5
                 at_folded_sofa_body_north_edge_y3940:
                   x_bounds_owner_mm: [1813.7, 2087.3]
                   z_bounds_mm: [1711.9, 1865.8]
