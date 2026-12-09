@@ -626,3 +626,19 @@ confidence: "high"
 - Источники: Bosch FFL020MS2B official spec sheet (https://media3.bosch-home.com/Documents/specsheet/en-GB/FFL020MS2B.pdf#page=2); Bosch FFL020M… manual (https://media3.bosch-home.com/Documents/9001625720_D.pdf#page=6); Siemens HF12M240 official product page (https://www.siemens-home.bsh-group.com/de/de/product/HF12M240); Siemens HF12M240 official manual (https://media3.bsh-group.com/Documents/9000695397_G.pdf#page=16); NKBA Guideline21–22 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=24).
 - Следующий этап22.82: сравнить gross fit верхнего модуля СВЧ над sink600 в S-2100-B с prep500 непосредственно со стороны ручки; проверить доступ/landing, не решая перенос мокрой точки и без выбора изделия/3D.
 
+
+
+## 2026-12-09 · GOSTINKA_20_2: верхний модуль СВЧ над sink600 в S-2100-B (этап22.82)
+
+- S-2100-B: холодильник X1840…2440; мойка600 X2440…3040; prep500 X3040…3540; панель400 X3540…3940. Верхний модуль СВЧ600 над мойкой, prep500 справа.
+- Siemens BF520LMA1 dimensional reference: корпус382×594×317мм; проём362–365×560–568×300мм; левая петля, controls/access справа. Верхний корпус600×650×340 только gross fit. При боковинах16/18/20мм внутренняя ширина568/564/560мм; фактический проём и монтажная пластина не подтверждены.
+- Siemens manual: min install height850мм; rear panel behind appliance removed; ventilation slots/intake clear; cabinet90°C, adjacent fronts65°C; 3мм to adjacent appliance; vertical handle-free profile is not suitable. Если plug inaccessible, all-pole isolator gap≥3мм.
+- Низкое координационное положение проёмаZ1140…1502/1505, сдвиг вниз142,5мм от центрированного. Shoulder height и точная высота controls неизвестны. NKBA GL21: bottom≤1372мм, ideally76мм below shoulder; controls1168–1219мм. Эргономический PASS отсутствует.
+- Left hinge places handle/control access to the right, towards prep500. Prep500×600 принимает площадку381×406мм (запасы119/194мм), но kettle+coffee machine занимают≈404мм ширины; поверхность нужно освобождать.
+- Bosch freestanding442×345×260 gross-fits open support600×400, но manual запрещает installation/use inside fitted unit or behind door. Только отдельная открытая опора, без PASS.
+- Мойка под СВЧ; смеситель, высота столешницы, брызги/пар, горячий перенос, дверь холодильника и розетка неизвестны. В проверенной Siemens инструкции не обнаружен отдельный запрет на microwave above kitchen sink; безопасность не подтверждена.
+- Вывод: built-in upper600 over sink600 в S-2100-B с левой петлёй и prep500 справа — ведущий функциональный кандидат, без installation/ergonomics PASS. B не утверждён; мокрая точка сдвигается900мм; CON-G20-004 OPEN, общий kitchen PASS отсутствует. A остаётся альтернативой.
+- H-2, apartment.yaml, furniture[], геометрия, drawings и CSV не менялись;3D не запускался.
+- Источники: Siemens BF520LMA1 official product page (https://www.siemens-home.bsh-group.com/es/es/product/cookingbaking/hornos/compactos/BF520LMA1); spec sheet (https://media3.bsh-group.com/Documents/specsheet/fr-BE/BF520LMA1.pdf#page=3); installation manual (https://media3.bsh-group.com/Documents/9001611128_I.pdf#page=16); Bosch FFL020MS2 product page (https://www.bosch-home.com/de/de/product/kochen-backen/mikrowellen/mikrowellen-freistehend), spec sheet (https://media3.bsh-group.com/Documents/specsheet/en-GB/FFL020MS2B.pdf#page=2), official manual (https://media3.bsh-group.com/Documents/9001625720_D.pdf); NKBA Guideline21–22 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=24).
+- Следующий этап22.83: проверить низкую посадку built-in, mounting plate, control reach, door sweep vs fridge access, hot-dish transfer to prep500, faucet splash/steam and electrical point. Без выбора изделия, переноса мокрой точки и3D.
+
