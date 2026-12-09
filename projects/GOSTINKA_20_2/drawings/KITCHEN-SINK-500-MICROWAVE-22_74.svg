@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+  <title>GOSTINKA E-01 — S-2000 with 500 sink base vs S-2100 with 600 sink base, stage 22.74</title>
+  <desc>Two plans compare 2000 mm and 2100 mm kitchen runs, each retaining a 500 mm prep unit. S-2000 has a 500 mm sink base and 690 mm static entry throat; S-2100 has a 600 mm sink base and 590 mm throat. An independent 600 mm upper wall niche fits in the free wall segment only for S-2000, but that position is above an approach route and is not ergonomically approved. Alternative microwave niche locations above the sink avoid the fridge and hood. Vertical cabinet stack is illustrative only.</desc>
+  <defs>
+    <style>
+      .h1{font:700 25px Arial,sans-serif;fill:#1f2933}
+      .sub{font:13px Arial,sans-serif;fill:#53616b}
+      .panel{font:700 18px Arial,sans-serif;fill:#1f2933}
+      .note{font:12px Arial,sans-serif;fill:#263238}
+      .small{font:11px Arial,sans-serif;fill:#263238}
+      .tiny{font:9.5px Arial,sans-serif;fill:#263238}
+      .room{fill:#fff;stroke:#596773;stroke-width:2}
+      .door{fill:#f1f3f5;stroke:#87929c;stroke-width:1.5;stroke-dasharray:6 4}
+      .fridge{fill:#c9d0d7;stroke:#586675;stroke-width:1.5}
+      .prep{fill:#f4ead9;stroke:#997751;stroke-width:1.5}
+      .hob{fill:#d7d2c8;stroke:#6f6556;stroke-width:1.5}
+      .sink{fill:#d4e5e9;stroke:#477986;stroke-width:1.5}
+      .sofa{fill:#dedbd5;fill-opacity:.38;stroke:#77736d;stroke-width:1.7;stroke-dasharray:6 4}
+      .body{fill:#bcb8b1;fill-opacity:.72;stroke:#77736d;stroke-width:1.4}
+      .niche{fill:#dcefe4;fill-opacity:.75;stroke:#43825a;stroke-width:2;stroke-dasharray:6 4}
+      .nicheAlt{fill:#f8edcd;fill-opacity:.78;stroke:#a67a27;stroke-width:2;stroke-dasharray:5 4}
+      .conflict{fill:#f8dddd;fill-opacity:.9;stroke:#b52f2f;stroke-width:2;stroke-dasharray:5 3}
+      .cab{fill:#ebe9e4;stroke:#78756d;stroke-width:1.4}
+      .appliance{fill:#e2eef7;stroke:#47718f;stroke-width:1.5}
+      .upper{fill:#e7eaf0;stroke:#596773;stroke-width:1.4}
+      .warn{fill:#fff4e8;stroke:#bf7b28;stroke-width:1.2}
+      .arrow{stroke:#4b5563;stroke-width:1.2;fill:none;marker-start:url(#arr);marker-end:url(#arr)}
+      .dim{stroke:#4b5563;stroke-width:1;fill:none}
+    </style>
+    <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#4b5563"/></marker>
+  </defs>
+
+  <text x="48" y="42" class="h1">GOSTINKA_20_2 — линия S-2000 / S-2100 и верхняя ниша СВЧ</text>
+  <text x="48" y="68" class="sub">Этап 22.74 · H-2 мебель сохранена · масштаб планов условный 0,15 px/mm · не рабочий чертёж</text>
+
+  <text x="50" y="112" class="panel">A · S-2000 · мойка в модуле500 мм</text>
+  <text x="820" y="112" class="panel">B · S-2100 · мойка в модуле600 мм</text>
+
+  <!-- Plan A -->
+  <g id="plan-s2000">
+    <rect x="50" y="180" width="591" height="355" class="room"/>
+    <text x="58" y="198" class="tiny">комната · X=0…3940 · Y=1710…4075</text>
+    <rect x="102.5" y="180" width="135" height="135" class="door"/>
+    <text x="170" y="245" text-anchor="middle" class="tiny">D-ROOM</text>
+    <text x="170" y="258" text-anchor="middle" class="tiny">swing-box</text>
+    <text x="170" y="271" text-anchor="middle" class="tiny">900×900</text>
+
+    <rect x="341" y="180" width="90" height="90" class="fridge"/>
+    <rect x="431" y="180" width="75" height="90" class="sink"/>
+    <rect x="506" y="180" width="75" height="90" class="prep"/>
+    <rect x="581" y="180" width="60" height="90" class="hob"/>
+    <text x="386" y="216" text-anchor="middle" class="tiny">холодильник</text>
+    <text x="386" y="230" text-anchor="middle" class="tiny">600</text>
+    <text x="468.5" y="216" text-anchor="middle" class="tiny">мойка</text>
+    <text x="468.5" y="230" text-anchor="middle" class="tiny">500</text>
+    <text x="543.5" y="216" text-anchor="middle" class="tiny">подготовка</text>
+    <text x="543.5" y="230" text-anchor="middle" class="tiny">500</text>
+    <text x="611" y="216" text-anchor="middle" class="tiny">панель</text>
+    <text x="611" y="230" text-anchor="middle" class="tiny">400</text>
+
+    <rect x="245" y="180" width="90" height="51" class="niche"/>
+    <text x="290" y="204" text-anchor="middle" class="tiny">СВЧ600</text>
+    <text x="290" y="217" text-anchor="middle" class="tiny">в свободном</text>
+    <text x="290" y="229" text-anchor="middle" class="tiny">сегменте*</text>
+    <rect x="431" y="180" width="90" height="51" class="nicheAlt"/>
+    <text x="476" y="200" text-anchor="middle" class="tiny">альтернатива</text>
+    <text x="476" y="214" text-anchor="middle" class="tiny">над мойкой</text>
+
+    <rect x="341" y="324.75" width="300" height="210.25" class="sofa"/>
+    <rect x="341" y="384.75" width="300" height="150.25" class="body"/>
+    <text x="490" y="352" text-anchor="middle" class="tiny">диван открыт · начало Y=2675</text>
+    <text x="490" y="449" text-anchor="middle" class="tiny">корпус сложенного дивана</text>
+
+    <text x="50" y="563" class="note">Ряд:600 + 500 + 500 + 400 = 2000 мм.</text>
+    <text x="50" y="582" class="note">Свободная стеновая полоса перед кухней:1250…1940 = 690 мм.</text>
+    <text x="50" y="601" class="note">* Ниша X=1300…1900: 50 мм от края проёма,40 мм до холодильной колонны.</text>
+    <text x="50" y="620" class="note">Ниша над мойкой: X=2540…3140 (500 мм мойки +100 мм подготовки).</text>
+  </g>
+
+  <!-- Plan B -->
+  <g id="plan-s2100">
+    <rect x="820" y="180" width="591" height="355" class="room"/>
+    <text x="828" y="198" class="tiny">комната · X=0…3940 · Y=1710…4075</text>
+    <rect x="872.5" y="180" width="135" height="135" class="door"/>
+    <text x="940" y="245" text-anchor="middle" class="tiny">D-ROOM</text>
+    <text x="940" y="258" text-anchor="middle" class="tiny">swing-box</text>
+    <text x="940" y="271" text-anchor="middle" class="tiny">900×900</text>
+
+    <rect x="1096" y="180" width="90" height="90" class="fridge"/>
+    <rect x="1186" y="180" width="90" height="90" class="sink"/>
+    <rect x="1276" y="180" width="75" height="90" class="prep"/>
+    <rect x="1351" y="180" width="60" height="90" class="hob"/>
+    <text x="1141" y="216" text-anchor="middle" class="tiny">холодильник</text>
+    <text x="1141" y="230" text-anchor="middle" class="tiny">600</text>
+    <text x="1231" y="216" text-anchor="middle" class="tiny">мойка</text>
+    <text x="1231" y="230" text-anchor="middle" class="tiny">600</text>
+    <text x="1313.5" y="216" text-anchor="middle" class="tiny">подготовка</text>
+    <text x="1313.5" y="230" text-anchor="middle" class="tiny">500</text>
+    <text x="1381" y="216" text-anchor="middle" class="tiny">панель</text>
+    <text x="1381" y="230" text-anchor="middle" class="tiny">400</text>
+
+    <rect x="1015" y="180" width="90" height="51" class="conflict"/>
+    <text x="1060" y="204" text-anchor="middle" class="tiny">СВЧ600</text>
+    <text x="1060" y="217" text-anchor="middle" class="tiny">перекрывает</text>
+    <text x="1060" y="229" text-anchor="middle" class="tiny">холодильник</text>
+    <rect x="1186" y="180" width="90" height="51" class="nicheAlt"/>
+    <text x="1231" y="200" text-anchor="middle" class="tiny">СВЧ600</text>
+    <text x="1231" y="214" text-anchor="middle" class="tiny">над мойкой</text>
+
+    <rect x="1111" y="324.75" width="300" height="210.25" class="sofa"/>
+    <rect x="1111" y="384.75" width="300" height="150.25" class="body"/>
+    <text x="1261" y="352" text-anchor="middle" class="tiny">диван открыт · начало Y=2675</text>
+    <text x="1261" y="449" text-anchor="middle" class="tiny">корпус сложенного дивана</text>
+
+    <text x="820" y="563" class="note">Ряд:600 + 600 + 500 + 400 = 2100 мм.</text>
+    <text x="820" y="582" class="note">Свободная стеновая полоса перед кухней:1250…1840 = 590 мм.</text>
+    <text x="820" y="601" class="note">Ниша600 в этом сегменте не помещается: недостаёт10 мм;</text>
+    <text x="820" y="620" class="note">при сохранении50 мм от проёма пересекает холодильную колонну на60 мм.</text>
+    <text x="820" y="639" class="note">Рабочая альтернатива: X=2440…3040 над мойкой600, без наложения на вытяжку/холодильник.</text>
+  </g>
+
+  <!-- Comparison and vertical envelope -->
+  <rect x="50" y="674" width="900" height="370" rx="6" class="warn"/>
+  <text x="74" y="711" class="panel">Сопоставление вариантов</text>
+  <text x="74" y="746" class="note">S-2000: входная статическая горловина690 мм; тумба мойки500 мм; подготовка500 мм (0,30 м²).</text>
+  <text x="74" y="773" class="note">S-2100: входная статическая горловина590 мм; тумба мойки600 мм; подготовка500 мм (0,30 м²).</text>
+  <text x="74" y="800" class="note">Разница100 мм полностью приходится на ширину тумбы мойки. Ни одна чаша не выбрана.</text>
+  <text x="74" y="835" class="note">Перед кухней до сложенного дивана:765 мм; до открытой поверхности:365 мм — одинаково в обоих вариантах.</text>
+  <text x="74" y="870" class="note">500 мм — стандартная ширина нижнего модуля в системе-примере, но не гарантия совместимости любой мойки.</text>
+  <text x="74" y="897" class="note">Минимальная тумба зависит от мойки: у примеров Franke встречаются450 и600 мм.</text>
+  <text x="74" y="932" class="note">Ниша над мойкой требует проверки высоты смесителя, брызг, открывания фасада и электрической точки.</text>
+  <text x="74" y="959" class="note">Ниша в свободном сегменте S-2000 висит над подходом: геометрия есть, но безопасная высота/работа</text>
+  <text x="74" y="981" class="note">с горячей посудой над маршрутом не подтверждены. Не считать это предпочтительной позицией.</text>
+  <text x="74" y="1018" class="small">Подход кухни при открытом диване365 мм остаётся режимным ограничением: готовка в таком режиме выключена.</text>
+
+  <g id="vertical-cabinet">
+    <text x="1010" y="711" class="panel">Вертикальный габарит верхнего ряда</text>
+    <rect x="1115" y="770" width="190" height="130" class="cab"/>
+    <rect x="1115" y="614" width="190" height="156" class="upper"/>
+    <rect x="1142" y="794" width="136" height="73" class="appliance"/>
+    <text x="1210" y="648" text-anchor="middle" class="small">верхнее хранение</text>
+    <text x="1210" y="666" text-anchor="middle" class="small">600×910 мм</text>
+    <text x="1210" y="747" text-anchor="middle" class="small">600×650 мм</text>
+    <text x="1210" y="822" text-anchor="middle" class="tiny">проём СВЧ</text>
+    <text x="1210" y="838" text-anchor="middle" class="tiny">362–365 мм</text>
+    <text x="1324" y="620" class="tiny">Z=2700</text>
+    <text x="1324" y="772" class="tiny">Z=1790</text>
+    <text x="1324" y="900" class="tiny">Z=1140</text>
+    <text x="1010" y="932" class="note">Сумма модулей650+910=1560 мм; низ стека Z=1140, потолок2700.</text>
+    <text x="1010" y="955" class="note">600×650×340 — модульная ссылка; фактическая внутренняя ниша и вентиляция</text>
+    <text x="1010" y="978" class="note">проверяются по инструкции выбранной СВЧ и корпуса. Z-положение не утверждено.</text>
+    <text x="1010" y="1018" class="small">Siemens: проём560–568×362–365×300; корпус382×594×317 мм. Не выбор модели.</text>
+  </g>
+
+  <text x="50" y="1090" class="sub">Схема — только общий плановый и вертикальный fit. Нет PASS по чаше/сифону, крану, высоте загрузки, вентиляции, крепежу, электрике и фактическим коммуникациям.</text>
+</svg>

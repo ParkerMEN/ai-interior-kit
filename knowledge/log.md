@@ -519,3 +519,15 @@ confidence: "high"
 - Источники габаритов: Philips HD9318/10 kettle; Philips Café Gourmet HD5416/60; Philips 5500 Series (larger reference); Siemens BF520LMA1. Это источники размеров, не рекомендации купить модели.
 - Создана схема projects/GOSTINKA_20_2/drawings/KITCHEN-S2000-APPLIANCE-22_73.svg. apartment.yaml, furniture[], CSV-реестры, координаты и 3D не менялись; CON-G20-004 остаётся OPEN.
 - Следующий этап22.74: проверить prep500 + sink500 в линии2000 против prep500 + sink600 в линии2100; разместить верхнюю нишу СВЧ600 в свободной стеновой полосе без напольного L-возврата.
+
+## 2026-12-09 · GOSTINKA_20_2: сравнение S-2000/S-2100 и места для ниши СВЧ (этап22.74)
+
+- Сопоставлены линии при одинаковой prep500×600 (0,30м²): S-2000 =600+500+500+400 (холодильник/мойка/prep/панель), S-2100 =600+600+500+400. Разница100мм относится к ширине тумбы мойки.
+- Входная статическая горловина:690мм (S-2000) против590мм (S-2100). Front-to-folded-sofa remains765мм; front-to-open-sofa365мм в обеих схемах.
+- Standard 130-mm reference grid Sachsenküchen предусматривает base width500 и wall-unit width600, wall-unit depth340, heights650/910. Это не выбор марки; 500мм cabinet не гарантирует fit любой sink.
+- Franke manufacturer pages show minimum cabinet sizes vary by sink: 450мм for ANTEA AZN 611-86, 600мм for ANTEA AZN 651. Sink500 stays conditional on later-compatible sink choice.
+- Отдельная ниша600 в свободном участке: S-2000 свободно690мм; X=1300…1900 оставляет50мм от D-ROOM opening и40мм до fridge. S-2100 свободно590мм; niche misses by10мм, and at X1300…1900 overlaps fridge reservation60мм.
+- Рабочее верхнее положение над мойкой: S-2000 X=2540…3140 (sink500 +100 prep), S-2100 X=2440…3040 (sink600). Neither overlaps fridge or hob hood in plan. Faucet clearance, splash, door opening, hot-load access remain unchecked.
+- Reference 20L Siemens integrated microwave: appliance382×594×317; niche560–568×362–365×300. Cabinet grid module600×650×340 exists; actual inside dimensions, ventilation and anchoring need selected-model install data.
+- Created drawings/KITCHEN-SINK-500-MICROWAVE-22_74.svg. No owner-approved variant; CON-G20-004 OPEN; apartment.yaml, furniture[], coords, and CSV registers unchanged; no 3D.
+- Next stage22.75: compare sink/tap access for 500/600 base modules and test the above-sink microwave position at coarse vertical level, including user stature1600mm and hot-dish handling.
