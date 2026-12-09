@@ -522,12 +522,12 @@ confidence: "high"
 
 ## 2026-12-09 · GOSTINKA_20_2: сравнение S-2000/S-2100 и места для ниши СВЧ (этап22.74)
 
-- Сопоставлены линии при одинаковой prep500×600 (0,30м²): S-2000 =600+500+500+400 (холодильник/мойка/prep/панель), S-2100 =600+600+500+400. Разница100мм относится к ширине тумбы мойки.
-- Входная статическая горловина:690мм (S-2000) против590мм (S-2100). Front-to-folded-sofa remains765мм; front-to-open-sofa365мм в обеих схемах.
-- Standard 130-mm reference grid Sachsenküchen предусматривает base width500 и wall-unit width600, wall-unit depth340, heights650/910. Это не выбор марки; 500мм cabinet не гарантирует fit любой sink.
+- Сопоставлены линии при сохранении исходного H-2 порядка холодильник→prep→панель→мойка. S-2000 =600+500+400+500; S-2100 =600+500+400+600. Обе сохраняют prep500×600 (0,30м²); ширина тумбы мойки различается на100мм.
+- Входная статическая горловина:690мм (S-2000) против590мм (S-2100). Front-to-folded-sofa remains765мм; front-to-open-sofa365мм в обеих схемах. S-2100 сохраняет sink600 у восточного края как в H-2; S-2000 сокращает sink до500 и смещает его западную границу на100мм.
+- Standard 130-mm reference grid Sachsenküchen предусматривает base width500/600 и wall-unit width600, depth340, heights650/910. Это не выбор марки; 500мм cabinet не гарантирует fit любой sink.
 - Franke manufacturer pages show minimum cabinet sizes vary by sink: 450мм for ANTEA AZN 611-86, 600мм for ANTEA AZN 651. Sink500 stays conditional on later-compatible sink choice.
-- Отдельная ниша600 в свободном участке: S-2000 свободно690мм; X=1300…1900 оставляет50мм от D-ROOM opening и40мм до fridge. S-2100 свободно590мм; niche misses by10мм, and at X1300…1900 overlaps fridge reservation60мм.
-- Рабочее верхнее положение над мойкой: S-2000 X=2540…3140 (sink500 +100 prep), S-2100 X=2440…3040 (sink600). Neither overlaps fridge or hob hood in plan. Faucet clearance, splash, door opening, hot-load access remain unchecked.
+- Отдельная ниша600 в свободном участке: S-2000 свободно690мм; X=1300…1900 оставляет50мм от D-ROOM opening и40мм до fridge. S-2100 свободно590мм; niche misses by10мм, and at X1300…1900 overlaps fridge reservation60мм. Free-segment location sits above the approach and has no ergonomic PASS.
+- Верхняя ниша над мойкой: S-2000 would overlap the hob hood envelope by100мм; it does not fit there in the preserved module order. S-2100 niche X=3340…3940 aligns above sink600 and does not overlap fridge or hood. Faucet/splash/reach/opening remain unchecked.
 - Reference 20L Siemens integrated microwave: appliance382×594×317; niche560–568×362–365×300. Cabinet grid module600×650×340 exists; actual inside dimensions, ventilation and anchoring need selected-model install data.
 - Created drawings/KITCHEN-SINK-500-MICROWAVE-22_74.svg. No owner-approved variant; CON-G20-004 OPEN; apartment.yaml, furniture[], coords, and CSV registers unchanged; no 3D.
-- Next stage22.75: compare sink/tap access for 500/600 base modules and test the above-sink microwave position at coarse vertical level, including user stature1600mm and hot-dish handling.
+- Next stage22.75: compare sink/tap access for500/600 base modules and test above-sink microwave position in S-2100 at coarse vertical level, including user stature1600mm and hot-dish handling.

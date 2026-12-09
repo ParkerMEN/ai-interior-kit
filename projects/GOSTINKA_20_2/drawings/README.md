@@ -7,4 +7,4 @@
 
 - [KITCHEN-S2000-APPLIANCE-22_73.svg](KITCHEN-S2000-APPLIANCE-22_73.svg) — footprint чайника/кофеварки на prep400/500, свободная передняя полоса, сравнение компактной и автоматической кофемашины, габарит ниши СВЧ. Не рабочий чертёж; доступ и вертикальная компоновка не получили PASS.
 
-- [KITCHEN-SINK-500-MICROWAVE-22_74.svg](KITCHEN-SINK-500-MICROWAVE-22_74.svg) — comparison of 2000/2100 mm runs with the same 500 mm prep, 500/600 mm sink base, entry throat, independent upper niche clearance, over-sink niche alternatives and a gross vertical module stack. Plan and vertical envelopes only; sink, splash, reach and installation are not approved.
+- [KITCHEN-SINK-500-MICROWAVE-22_74.svg](KITCHEN-SINK-500-MICROWAVE-22_74.svg) — comparison of 2000/2100 mm runs in preserved H-2 module order; 500/600 mm sink base, entry throat, independent upper niche clearance, conflict with hood and a gross vertical module stack. Plan and vertical envelopes only; sink, splash, reach and installation are not approved.
