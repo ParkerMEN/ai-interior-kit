@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="920" viewBox="0 0 1580 920">
+  <title>GOSTINKA E-01 — kitchen return study and compact straight alternative S-2000, stage 22.72</title>
+  <desc>Three schematic plans compare the H-2 baseline with an east kitchen return, a west kitchen return and a shortened straight 2000 mm kitchen row. Both L returns conflict with the fixed H-2 sofa or shared central lane. The shortened straight row increases the static entrance throat from 590 to 690 mm.</desc>
+  <defs>
+    <pattern id="bad" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#fee2e2"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#c24141" stroke-width="2.5"/>
+    </pattern>
+    <pattern id="lane" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#d9e8dc" fill-opacity=".7"/>
+      <circle cx="4" cy="4" r="1" fill="#548b61"/>
+    </pattern>
+    <style>
+      .h1{font:700 25px Arial,sans-serif;fill:#1f2933}
+      .sub{font:13px Arial,sans-serif;fill:#52616b}
+      .panel{font:700 17px Arial,sans-serif;fill:#1f2933}
+      .note{font:12px Arial,sans-serif;fill:#263238}
+      .small{font:10.5px Arial,sans-serif;fill:#263238}
+      .tiny{font:9.5px Arial,sans-serif;fill:#263238}
+      .room{fill:#fff;stroke:#596773;stroke-width:2}
+      .kitchen{fill:#eadcc7;stroke:#997751;stroke-width:1.7}
+      .fridge{fill:#c4cbd2;stroke:#52616b;stroke-width:1.3}
+      .prep{fill:#f4ead9;stroke:#997751;stroke-width:1.3}
+      .hob{fill:#d7d2c8;stroke:#6f6556;stroke-width:1.3}
+      .sink{fill:#d4e5e9;stroke:#477986;stroke-width:1.3}
+      .sofa{fill:#dedbd5;fill-opacity:.5;stroke:#77736d;stroke-width:2;stroke-dasharray:6 4}
+      .body{fill:#bcb8b1;stroke:#77736d;stroke-width:1.5}
+      .desk{fill:#dce7f3;stroke:#43688b;stroke-width:1.5}
+      .swing{fill:none;stroke:#919ca6;stroke-width:1.3;stroke-dasharray:4 3}
+      .lane{fill:url(#lane);stroke:#548b61;stroke-width:1.2;stroke-dasharray:4 3}
+      .bad{fill:url(#bad);stroke:#b52f2f;stroke-width:1.6}
+      .window{stroke:#1686a8;stroke-width:4}
+      .arrow{stroke:#4b5563;stroke-width:1.2;fill:none;marker-start:url(#arr);marker-end:url(#arr)}
+    </style>
+    <marker id="arr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#4b5563"/></marker>
+  </defs>
+
+  <text x="54" y="40" class="h1">GOSTINKA_20_2 — кухня H-2: L-возвраты и прямая линия S-2000</text>
+  <text x="54" y="65" class="sub">Этап 22.72 · координаты владельца X вправо, Y вниз · крупные плановые envelopes · без изменения apartment.yaml</text>
+
+  <text x="50" y="112" class="panel">A · возврат к востоку</text>
+  <text x="550" y="112" class="panel">B · возврат к западу</text>
+  <text x="1050" y="112" class="panel">C · прямая линия S-2000</text>
+
+  <!-- panel A -->
+  <g id="east-return">
+    <rect x="50" y="150" width="323.08" height="264.86" class="room"/>
+    <rect x="78.7" y="150" width="73.8" height="73.8" class="swing"/>
+    <rect x="255" y="349.38" width="65.6" height="65.6" class="swing"/>
+    <rect x="200.88" y="150" width="172.2" height="49.2" class="kitchen"/>
+    <rect x="200.88" y="150" width="49.2" height="49.2" class="fridge"/>
+    <rect x="250.08" y="150" width="41" height="49.2" class="prep"/>
+    <rect x="291.08" y="150" width="32.8" height="49.2" class="hob"/>
+    <rect x="323.88" y="150" width="49.2" height="49.2" class="sink"/>
+    <rect x="323.88" y="199.2" width="49.2" height="49.2" class="bad"/>
+    <rect x="209.08" y="229.13" width="164" height="114.8" rx="4" class="sofa"/>
+    <rect x="209.08" y="261.93" width="164" height="82" class="body"/>
+    <rect x="51.64" y="305.8" width="65.6" height="98.4" class="desk"/>
+    <text x="83" y="350" class="tiny" text-anchor="middle">стол</text>
+    <text x="83" y="362" class="tiny" text-anchor="middle">1200×800</text>
+    <text x="348.5" y="225" class="tiny" text-anchor="middle">возврат</text>
+    <text x="348.5" y="238" class="tiny" text-anchor="middle">600×600</text>
+    <text x="289" y="287" class="tiny" text-anchor="middle">диван открыт</text>
+    <text x="289" y="302" class="tiny" text-anchor="middle">2000×1400</text>
+    <text x="50" y="438" class="small">Пересечение с диваном:600×235=0,141 м².</text>
+    <text x="50" y="456" class="small">Сократить возврат до365 мм — на235 мм</text>
+    <text x="50" y="472" class="small">короче стандартного модуля600 мм.</text>
+  </g>
+
+  <!-- panel B -->
+  <g id="west-return">
+    <rect x="550" y="150" width="323.08" height="264.86" class="room"/>
+    <rect x="578.7" y="150" width="73.8" height="73.8" class="swing"/>
+    <rect x="755" y="349.38" width="65.6" height="65.6" class="swing"/>
+    <rect x="700.88" y="150" width="172.2" height="49.2" class="kitchen"/>
+    <rect x="700.88" y="150" width="49.2" height="49.2" class="fridge"/>
+    <rect x="750.08" y="150" width="41" height="49.2" class="prep"/>
+    <rect x="791.08" y="150" width="32.8" height="49.2" class="hob"/>
+    <rect x="823.88" y="150" width="49.2" height="49.2" class="sink"/>
+    <rect x="660.88" y="199.2" width="49.2" height="49.2" class="bad"/>
+    <rect x="709.08" y="229.13" width="164" height="114.8" rx="4" class="sofa"/>
+    <rect x="709.08" y="261.93" width="164" height="82" class="body"/>
+    <rect x="551.64" y="305.8" width="65.6" height="98.4" class="desk"/>
+    <rect x="617.88" y="229.13" width="49.2" height="49.2" class="lane"/>
+    <text x="643" y="254" class="tiny" text-anchor="middle">520</text>
+    <text x="685" y="225" class="tiny" text-anchor="middle">возврат600×600</text>
+    <text x="790" y="287" class="tiny" text-anchor="middle">диван открыт</text>
+    <text x="790" y="302" class="tiny" text-anchor="middle">2000×1400</text>
+    <text x="550" y="438" class="small">Полоса1120 мм делится:520 мм слева,</text>
+    <text x="550" y="456" class="small">восточный обход отсутствует. До сектора</text>
+    <text x="550" y="472" class="small">D-ROOM от модуля остаётся90 мм.</text>
+  </g>
+
+  <!-- panel C -->
+  <g id="compact-straight">
+    <rect x="1050" y="150" width="323.08" height="264.86" class="room"/>
+    <rect x="1078.7" y="150" width="73.8" height="73.8" class="swing"/>
+    <rect x="1255" y="349.38" width="65.6" height="65.6" class="swing"/>
+    <rect x="1209.08" y="150" width="164" height="49.2" class="kitchen"/>
+    <rect x="1209.08" y="150" width="49.2" height="49.2" class="fridge"/>
+    <rect x="1258.28" y="150" width="32.8" height="49.2" class="prep"/>
+    <rect x="1291.08" y="150" width="32.8" height="49.2" class="hob"/>
+    <rect x="1323.88" y="150" width="49.2" height="49.2" class="sink"/>
+    <rect x="1209.08" y="229.13" width="164" height="114.8" rx="4" class="sofa"/>
+    <rect x="1209.08" y="261.93" width="164" height="82" class="body"/>
+    <rect x="1051.64" y="305.8" width="65.6" height="98.4" class="desk"/>
+    <line x1="1152.5" y1="150" x2="1209.08" y2="150" class="arrow"/>
+    <text x="1180.8" y="140" class="tiny" text-anchor="middle">690 мм</text>
+    <text x="1233.5" y="180" class="tiny" text-anchor="middle">холод.</text>
+    <text x="1274.7" y="180" class="tiny" text-anchor="middle">400</text>
+    <text x="1307.5" y="180" class="tiny" text-anchor="middle">2 зоны</text>
+    <text x="1348.5" y="180" class="tiny" text-anchor="middle">мойка</text>
+    <text x="1050" y="438" class="small">Линия2000 мм:600 +400 +400 +600.</text>
+    <text x="1050" y="456" class="small">Статическая горловина690 мм (+100 мм),</text>
+    <text x="1050" y="472" class="small">подготовка сокращена с500 до400 мм.</text>
+  </g>
+
+  <!-- comparison notes -->
+  <rect x="50" y="535" width="1480" height="255" rx="8" fill="#f7f8fa" stroke="#d7dde3"/>
+  <text x="74" y="570" class="panel">Итог крупной проверки</text>
+  <text x="74" y="600" class="note">L-восток: стандартный возврат600×600 входит в зону раскрытого дивана на0,141 м². Возврат длиной365 мм не вмещает стандартный модуль600.</text>
+  <text x="74" y="628" class="note">L-запад: возврат600×600 в координатах X=1340…1940, Y=2310…2910 занимает центральную полосу. Односпальный матрас пересекает его на0,11515 м², коврик — на0,051 м².</text>
+  <text x="74" y="656" class="note">Западный возврат оставляет только520 мм между краем стола и модулем; восточного обхода к дивану нет. Это хуже контрольной полосы1120 мм.</text>
+  <text x="74" y="684" class="note">S-2000: линия X=1940…3940, Y=1710…2310. Модули600/400/400/600 сохраняют холодильник, prep, 2-зонную панель и мойку.</text>
+  <text x="74" y="712" class="note">Перед сложенным диваном остаётся765 мм; перед открытым —365 мм. Эти значения не меняются из-за сокращения длины линии по X.</text>
+  <text x="74" y="740" class="note">Не проверены реальная траектория D-ROOM, полный путь из прихожей, работа дверей, эргономика подхода и инженерные коммуникации.</text>
+  <text x="74" y="768" class="note">Результат: L/разнесение не даёт улучшения при сохранении H-2. S-2000 — более чистая альтернатива, но не PASS и не выбор владельца.</text>
+
+  <text x="50" y="842" class="sub">Схема условная, не рабочий чертёж. Возвраты 600×600 — проверочные габариты, а не выбранные изделия. Красная заливка — геометрические конфликты.</text>
+  <text x="50" y="864" class="sub">Статическая горловина — расстояние от границы прямоугольника D-ROOM до крайней кромки кухни; это не подтверждённая ширина прохода в эксплуатации.</text>
+</svg>
