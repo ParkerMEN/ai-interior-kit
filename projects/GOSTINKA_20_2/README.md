@@ -744,6 +744,6 @@ B переносит мойку на900мм влево. В A тумба мойк
 
 Ни один порядок не утверждён; общий kitchen PASS отсутствует. H-2, YAML, furniture[], геометрия, drawings и CSV не менялись; 3D не запускался.
 
-Источники: [NKBA Guideline16–17](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=17), [NKBA Guideline22](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25), [Bosch kitchen appliance planning](https://www.bosch-home.com/ne/experience-bosch/kitchen-planning-tips/kitchen-appliances), [CTE DB-HS](https://www.codigotecnico.org/DocumentosCTE/Salubridad.html) и [DB-HS C HS5 p.125](https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf#page=125).
+Источники: [NKBA Guideline16–17](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=17), [NKBA Guideline22](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25), [Bosch kitchen appliance planning](https://www.bosch-home.com/ne/experience-bosch/kitchen-planning-tips/kitchen-appliances), [Bosch PIB375FB1E 306mm dimensional reference](https://media3.bosch-home.com/Documents/specsheet/en-GB/PIB375FB1E.pdf#page=3), [CTE DB-HS](https://www.codigotecnico.org/DocumentosCTE/Salubridad.html) и [DB-HS C HS5 p.125](https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf#page=125).
 
 **Следующий этап22.80:** проверить отдельное размещение СВЧ вне мокрого модуля при сохранении S-2100-A, чтобы сама prep500 могла служить площадкой под горячую посуду. Без изменения геометрии, выбора моделей и3D.
