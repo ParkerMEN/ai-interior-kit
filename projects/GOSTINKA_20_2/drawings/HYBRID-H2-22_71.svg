@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="980" viewBox="0 0 1580 980">
+  <title>GOSTINKA E-01 — новая укрупнённая компоновка H-2, этап 22.71</title>
+  <desc>План в координатах владельца. Полная компактная кухня 2100 миллиметров на северо-восточной стене, стол 1200 на 800 вдоль западной стены у южного окна, диван 2000 на 1400 в центрально-восточной части. В промежутке между столом и диваном альтернативно размещаются односпальный матрас 900 на 2000 или спортивный коврик 600 на 1800.</desc>
+  <defs>
+    <pattern id="door" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#f3f4f6"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#9ca3af" stroke-width="2"/>
+    </pattern>
+    <pattern id="guest" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f59e0b" fill-opacity=".12"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#b45309" stroke-width="2.3"/>
+    </pattern>
+    <pattern id="sport" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#d6e8d8" fill-opacity=".72"/>
+      <circle cx="4.5" cy="4.5" r="1.2" fill="#3f7d50"/>
+    </pattern>
+    <style>
+      .h1{font:700 26px Arial,sans-serif;fill:#1f2933}
+      .sub{font:13px Arial,sans-serif;fill:#53616b}
+      .panel{font:700 18px Arial,sans-serif;fill:#1f2933}
+      .note{font:12px Arial,sans-serif;fill:#263238}
+      .small{font:11px Arial,sans-serif;fill:#263238}
+      .tiny{font:10px Arial,sans-serif;fill:#263238}
+      .room{fill:#fff;stroke:#596773;stroke-width:2}
+      .kitchen{fill:#eadcc7;stroke:#997751;stroke-width:2}
+      .desk{fill:#dce7f3;stroke:#43688b;stroke-width:2}
+      .chair{fill:#a6bfd5;fill-opacity:.75;stroke:#43688b;stroke-width:2;stroke-dasharray:5 3}
+      .sofa{fill:#dedbd5;fill-opacity:.46;stroke:#77736d;stroke-width:2.5;stroke-dasharray:8 5}
+      .body{fill:#bcb8b1;stroke:#77736d;stroke-width:2}
+      .window{stroke:#1686a8;stroke-width:6}
+      .door{fill:url(#door);stroke:#9ca3af;stroke-width:1.2;stroke-dasharray:4 3}
+      .guestmat{fill:url(#guest);stroke:#b45309;stroke-width:2.2;stroke-dasharray:8 4}
+      .sportmat{fill:url(#sport);stroke:#3f7d50;stroke-width:2.2;stroke-dasharray:4 3}
+      .dim{stroke:#4b5563;stroke-width:1.4;fill:none;marker-start:url(#arr);marker-end:url(#arr)}
+    </style>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse">
+      <path d="M0,0 L7,3.5 L0,7" fill="none" stroke="#4b5563" stroke-width="1"/>
+    </marker>
+  </defs>
+  <text x="54" y="42" class="h1">GOSTINKA_20_2 — компоновка H-2</text>
+  <text x="54" y="68" class="sub">Этап 22.71 · новая перестановка крупных зон · координаты владельца X вправо, Y вниз · мм · не утверждённый вариант</text>
+  <text x="64" y="122" class="panel">План · H-2</text>
+  <g id="plan">
+    <rect x="64" y="155" width="512.2" height="419.9" class="room"/>
+    <rect x="109.5" y="155" width="117" height="117" class="door"/>
+    <rect x="389" y="470.9" width="104" height="104" class="door"/>
+    <rect x="303.2" y="155" width="273" height="78" class="kitchen"/>
+    <rect x="303.2" y="155" width="78" height="78" fill="#d8c6a9" stroke="#997751"/>
+    <rect x="381.2" y="155" width="65" height="78" fill="#f2e7d5" stroke="#997751"/>
+    <rect x="446.2" y="155" width="52" height="78" fill="#e1cfb1" stroke="#997751"/>
+    <rect x="498.2" y="155" width="78" height="78" fill="#d8c6a9" stroke="#997751"/>
+    <text x="439.7" y="175" text-anchor="middle" class="small">кухня 2100×600</text>
+    <text x="342.2" y="204" text-anchor="middle" class="tiny">холод.</text>
+    <text x="413.7" y="204" text-anchor="middle" class="tiny">подг.</text>
+    <text x="472.2" y="204" text-anchor="middle" class="tiny">2 зоны</text>
+    <text x="537.2" y="204" text-anchor="middle" class="tiny">мойка</text>
+    <rect x="316.2" y="280.45" width="260" height="182" rx="5" class="sofa"/>
+    <rect x="316.2" y="332.45" width="260" height="130" rx="4" class="body"/>
+    <text x="446.2" y="307" text-anchor="middle" class="note">диван · открыт</text>
+    <text x="446.2" y="322" text-anchor="middle" class="tiny">2000×1400</text>
+    <text x="446.2" y="395" text-anchor="middle" class="tiny">сложенный корпус</text>
+    <rect x="66.6" y="401.0" width="104" height="156" class="desk"/>
+    <text x="118.6" y="474" text-anchor="middle" class="note">стол</text>
+    <text x="118.6" y="490" text-anchor="middle" class="tiny">1200×800</text>
+    <rect x="181" y="409.8" width="83.85" height="88.4" rx="7" class="chair"/>
+    <text x="222.9" y="457" text-anchor="middle" class="tiny">кресло</text>
+    <rect x="184.9" y="280.45" width="117" height="260" rx="4" class="guestmat"/>
+    <text x="243.4" y="397" text-anchor="middle" class="small">односпальный</text>
+    <text x="243.4" y="413" text-anchor="middle" class="small">матрас</text>
+    <text x="243.4" y="429" text-anchor="middle" class="tiny">900×2000</text>
+    <rect x="204.4" y="291.5" width="78" height="234" rx="4" class="sportmat"/>
+    <text x="243.4" y="480" text-anchor="middle" class="tiny">коврик</text>
+    <text x="243.4" y="493" text-anchor="middle" class="tiny">600×1800</text>
+    <line x1="64" y1="575" x2="576.2" y2="575" class="window"/>
+    <text x="70" y="592" class="tiny">западная стена / южная оконная сторона</text>
+    <text x="68" y="612" class="tiny">Y=1710</text>
+    <text x="575" y="612" text-anchor="end" class="tiny">Y=4940</text>
+    <line x1="170.6" y1="548" x2="316.2" y2="548" class="dim"/>
+    <text x="243.4" y="542" text-anchor="middle" class="tiny">1120 мм между столом и диваном</text>
+  </g>
+  <g id="analysis">
+    <text x="632" y="122" class="panel">Проверка режимов и ограничений</text>
+    <rect x="632" y="155" width="880" height="94" rx="5" fill="#f7f8fa" stroke="#d7dde3"/>
+    <text x="652" y="180" class="panel">Рабочий день</text>
+    <text x="652" y="203" class="note">Диван сложен · стол 1200×800 у западной стены · кресло в операторской полосе.</text>
+    <text x="652" y="225" class="note">Перед кухней остаётся765 мм до сложенного корпуса; входная горловина по плановой оценке590 мм.</text>
+    <rect x="632" y="265" width="880" height="105" rx="5" fill="#fffaf1" stroke="#e5c28a"/>
+    <text x="652" y="290" class="panel">Гостевая ночь · один гость</text>
+    <text x="652" y="313" class="note">Диван открыт2000×1400 + односпальный надувной матрас900×2000 рядом.</text>
+    <text x="652" y="335" class="note">Зазоры:110 мм от матраса до столешницы и110 мм до дивана. Кресло убрать заранее.</text>
+    <text x="652" y="357" class="note">Для двуспального матраса2000×1600 место в этой раскладке не найдено.</text>
+    <rect x="632" y="386" width="880" height="105" rx="5" fill="#f3faf4" stroke="#a8c9b0"/>
+    <text x="652" y="411" class="panel">Спортивный режим</text>
+    <text x="652" y="434" class="note">Коврик600×1800 в той же полосе; боковые остатки260 мм с каждой стороны.</text>
+    <text x="652" y="456" class="note">Кресло убрать; это footprint коврика, не безопасная зона под гантели, штангу, турник или дорожку.</text>
+    <text x="652" y="478" class="note">Матрас и коврик — альтернативные сценарии, не располагаются одновременно.</text>
+    <text x="632" y="535" class="panel">Крупные контрольные числа</text>
+    <text x="652" y="561" class="note">Кухня:2100×600; модули600 + 500 + 400 + 600 мм.</text>
+    <text x="652" y="584" class="note">Кухонный подход:765 мм при сложенном диване;365 мм при открытом — готовка в сценарии сна выключена.</text>
+    <text x="652" y="607" class="note">До консервативных зон D-ROOM и D-BALCONY у открытого дивана: по65 мм.</text>
+    <text x="652" y="630" class="note">От кухни до границы санузла по Y:1060 мм; реальные водяные/сливные точки неизвестны.</text>
+    <text x="632" y="684" class="panel">Что не закрыто</text>
+    <text x="652" y="710" class="note">590 мм между кухней и консервативной зоной D-ROOM — статический проход-кандидат; маршрут и створка не проверены.</text>
+    <text x="652" y="733" class="note">Кухня перенесена на северо-восточную стену; привязка к существующим коммуникациям не подтверждена.</text>
+    <text x="652" y="756" class="note">Открытая кровать занимает часть кухонного подхода; скрытие рабочего места и видимость стола от входа не закрыты.</text>
+    <text x="652" y="779" class="note">Односпальный матрас закрывает только сценарий одного гостя; двухместный сценарий остаётся открытым.</text>
+    <text x="652" y="802" class="note">Не проверены кинематика дивана, хранение кресла, безопасные зоны упражнений и полный транзит.</text>
+  </g>
+  <rect x="70" y="650" width="18" height="13" class="desk"/><text x="96" y="661" class="tiny">стол</text>
+  <rect x="165" y="650" width="18" height="13" class="chair"/><text x="191" y="661" class="tiny">кресло в рабочем режиме</text>
+  <rect x="355" y="650" width="18" height="13" class="sofa"/><text x="381" y="661" class="tiny">спальное место дивана</text>
+  <rect x="565" y="650" width="18" height="13" class="body"/><text x="591" y="661" class="tiny">сложенный корпус</text>
+  <rect x="70" y="685" width="18" height="13" class="guestmat"/><text x="96" y="696" class="tiny">гостевой матрас (альтернатива)</text>
+  <rect x="300" y="685" width="18" height="13" class="sportmat"/><text x="326" y="696" class="tiny">спортивный коврик (альтернатива)</text>
+  <rect x="565" y="685" width="18" height="13" class="door"/><text x="591" y="696" class="tiny">консервативная зона открывания двери</text>
+  <text x="64" y="866" class="sub">Схема условная, не рабочий чертёж. Прозрачные прямоугольники матраса и коврика — альтернативные состояния в свободной полосе1120 мм.</text>
+  <text x="64" y="889" class="sub">Ни H-2, ни положение кухни не утверждены владельцем. Все расчёты — прямоугольные концептуальные envelopes, не нормативный или эргономический PASS.</text>
+</svg>
