@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="760" viewBox="0 0 1170 760" role="img" aria-labelledby="title desc">
+  <title id="title">GOSTINKA E-01 — coarse 2D layout comparison</title>
+  <desc id="desc">Two existing conceptual layout candidates compared by major furniture footprints. AV and detailed mechanisms are excluded. A common hall inset shows the folded treadmill storage reservation.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}
+      .h1{font:700 25px Arial,sans-serif;fill:#202b31}
+      .sub{font:14px Arial,sans-serif;fill:#52616a}
+      .panel{font:700 18px Arial,sans-serif;fill:#202b31}
+      .small{font:12px Arial,sans-serif;fill:#39464d}
+      .tiny{font:10px Arial,sans-serif;fill:#39464d}
+      .room{fill:#fffefa;stroke:#59666d;stroke-width:2}
+      .mat{fill:#f2d98c;fill-opacity:.78;stroke:#b68a24;stroke-width:1.6}
+      .sofa{fill:#7fa1b5;fill-opacity:.8;stroke:#345b72;stroke-width:1.8}
+      .fold{fill:none;stroke:#345b72;stroke-width:1.5;stroke-dasharray:6 4}
+      .desk{fill:#8bbd9e;fill-opacity:.92;stroke:#3e7957;stroke-width:1.7}
+      .op{fill:#b8a4d5;fill-opacity:.3;stroke:#7e68a5;stroke-width:1.2;stroke-dasharray:5 3}
+      .chair{fill:#9d89bf;fill-opacity:.75;stroke:#66518d;stroke-width:1.2}
+      .kitchen{fill:#d7a27b;fill-opacity:.9;stroke:#965b36;stroke-width:1.7}
+      .aisle{fill:#dfe8df;fill-opacity:.55;stroke:#7b9480;stroke-width:1.2;stroke-dasharray:5 3}
+      .tread{fill:#88b9b4;stroke:#356f69;stroke-width:1.6}
+      .line{stroke:#9ca8ac;stroke-width:1}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1170" height="760"/>
+  <text class="h1" x="48" y="48">GOSTINKA E-01 — сравнение основных компоновок</text>
+  <text class="sub" x="48" y="74">Этап 22.36 · крупные габариты в 2D · без проектора, AV и деталировки механизмов</text>
+
+  <text class="panel" x="48" y="116">Общее место хранения в прихожей</text>
+  <rect class="room" x="48" y="132" width="180" height="157"/>
+  <rect class="tread" x="48" y="132" width="66" height="57"/>
+  <text class="tiny" x="55" y="154">Дорожка</text>
+  <text class="tiny" x="55" y="168">660×570</text>
+  <text class="small" x="248" y="151">Контрольный сложенный габарит: 660×570×1660 мм</text>
+  <text class="small" x="248" y="174">Остаётся около 1140 мм ширины прихожей.</text>
+  <text class="small" x="248" y="197">Хранение — кандидат; зазор 60 мм у входной зоны ещё не проверен</text>
+  <text class="small" x="248" y="216">по фактической дуге дверного полотна. Дорожка не выбрана.</text>
+
+  <line class="line" x1="48" y1="310" x2="1122" y2="310"/>
+
+  <text class="panel" x="48" y="342">A. C-2 — повёрнутый стол у западной стены</text>
+  <text class="sub" x="48" y="363">Сохраняет контрольную ориентацию дивана и площадь стола; кухня пока частичная</text>
+  <g transform="translate(48 382)">
+    <rect class="room" x="0" y="0" width="394" height="323"/>
+    <text class="tiny" x="5" y="-8">Студия 3940×3230 мм</text>
+
+    <rect class="kitchen" x="125" y="0" width="125" height="45.5"/>
+    <text class="tiny" x="132" y="18">Кухонный</text>
+    <text class="tiny" x="132" y="31">блок 1250</text>
+
+    <rect class="mat" x="87" y="95" width="160" height="200"/>
+    <text class="small" x="104" y="193">Матрас</text>
+    <text class="tiny" x="101" y="209">1600×2000</text>
+
+    <rect class="sofa" x="252" y="43" width="140" height="200"/>
+    <rect class="fold" x="292" y="43" width="100" height="200"/>
+    <text class="small" x="270" y="138">Диван</text>
+    <text class="tiny" x="270" y="154">1400×2000</text>
+
+    <rect class="op" x="82" y="210" width="85" height="80"/>
+    <rect class="desk" x="-?0" y="-?0" width="0" height="0" opacity="0"/>
+    <rect class="desk" x="2" y="190" width="80" height="120"/>
+    <rect class="chair" x="14" y="216" width="64" height="68"/>
+    <text class="small" x="7" y="326">Стол 800×1200</text>
+  </g>
+
+  <text class="small" x="48" y="730">Полный холодильник не помещён в проверенную схему C-2; спортплощадка отдельно не пересчитана.</text>
+
+  <text class="panel" x="615" y="342">B. Полная K2 + компактный стол</text>
+  <text class="sub" x="615" y="363">Полная кухня с холодильником; меньше рабочая поверхность и свободная зона у стола</text>
+  <g transform="translate(615 382)">
+    <rect class="room" x="0" y="0" width="394" height="323"/>
+    <text class="tiny" x="5" y="-8">Студия 3940×3230 мм</text>
+
+    <rect class="kitchen" x="334" y="0" width="60" height="240"/>
+    <text class="tiny" x="338" y="18">Полная</text>
+    <text class="tiny" x="338" y="31">K2</text>
+    <text class="tiny" x="338" y="44">+ холод.</text>
+
+    <rect class="aisle" x="227.3" y="0" width="106.7" height="240"/>
+    <text class="tiny" x="238" y="17">Общая</text>
+    <text class="tiny" x="238" y="30">полоса</text>
+
+    <rect class="mat" x="145" y="0" width="160" height="200"/>
+    <text class="small" x="188" y="95">Матрас</text>
+    <text class="tiny" x="180" y="111">1600×2000</text>
+
+    <rect class="sofa" x="0" y="100" width="140" height="200"/>
+    <rect class="fold" x="0" y="100" width="100" height="200"/>
+    <text class="small" x="22" y="193">Диван</text>
+    <text class="tiny" x="20" y="209">1400×2000</text>
+
+    <rect class="op" x="142.5" y="140" width="85" height="80"/>
+    <rect class="chair" x="153" y="146" width="64.5" height="68"/>
+    <rect class="desk" x="145" y="220" width="80" height="80"/>
+    <text class="small" x="148" y="265">Стол</text>
+    <text class="tiny" x="148" y="280">800×800</text>
+  </g>
+  <text class="small" x="615" y="730">Гостевой режим: работа и готовка выключены; проход по матрасу разрешён владельцем.</text>
+
+  <g transform="translate(48 748)">
+    <rect class="mat" x="0" y="0" width="14" height="14"/><text class="tiny" x="20" y="12">гостевой матрас</text>
+    <rect class="sofa" x="145" y="0" width="14" height="14"/><text class="tiny" x="165" y="12">диван</text>
+    <rect class="desk" x="235" y="0" width="14" height="14"/><text class="tiny" x="255" y="12">стол</text>
+    <rect class="op" x="310" y="0" width="14" height="14"/><text class="tiny" x="330" y="12">зона кресла</text>
+    <rect class="kitchen" x="430" y="0" width="14" height="14"/><text class="tiny" x="450" y="12">кухня</text>
+    <rect class="tread" x="505" y="0" width="14" height="14"/><text class="tiny" x="525" y="12">хранение дорожки</text>
+  </g>
+  <text class="tiny" x="48" y="758">Схема сравнивает только крупные прямоугольные резервы. Не является рабочим чертежом или подтверждением динамики дверей/мебели.</text>
+</svg>
