@@ -2400,7 +2400,20 @@ planning_reservations:
                 vertical_image_shift_mm: 650
                 vertical_shift_percent_image_height: 72.2222
                 vertical_shift_reserve_vs_96_3_percent_mm: 216.7
-                status: "THROW RATIO IS WITHIN THE PUBLISHED RANGE; HORIZONTAL AND VERTICAL SHIFTS ARE EACH BELOW THEIR INDIVIDUAL LIMITS. THE MANUAL STATES THAT BOTH AXES CANNOT BE MOVED TO THEIR MAXIMUMS SIMULTANEOUSLY; THIS SPECIFIC COMBINED POSITION STILL NEEDS THE LENS-SHIFT DIAGRAM/INSTALLATION CHECK."
+                combined_lens_shift_chart_check_22_34:
+                  chart_source: "EPSON EH-LS12000B USER GUIDE REV07 PAGE40"
+                  chart_source_url: "https://download3.ebz.epson.net/dsc/f/03/00/17/07/81/a33838d74283ebaee6de4e25abd8fae5caa1e6e4/UsersGuide_EHLS12000B_SV_Rev07.pdf#page=40"
+                  published_horizontal_limit_mm_at_1600_image: 753.6
+                  published_vertical_limit_mm_at_900_image: 866.7
+                  normalized_horizontal_use: 0.1592
+                  normalized_vertical_use: 0.75
+                  normalized_sum_read_from_sloped_chart_boundary: 0.9092
+                  remaining_normalized_chart_margin_estimate: 0.0908
+                  remaining_horizontal_shift_at_current_vertical_estimate_mm: 68.4
+                  remaining_vertical_shift_at_current_horizontal_estimate_mm: 78.7
+                  method: "LINEAR INTERPOLATION OF THE STRAIGHT SLOPED BOUNDARIES IN EPSON'S DRAWN HEXAGONAL SHIFT ENVELOPE; NOT A PUBLISHED EQUATION OR TABULATED COMBINED-LIMIT VALUE"
+                  result: "THE7.5%H/72.22%V TEST POINT APPEARS INSIDE THE MANUAL'S COMBINED SHIFT ENVELOPE; KEEP PHYSICAL UNIT TEST OPEN"
+                status: "THROW RATIO IS WITHIN THE PUBLISHED RANGE. BOTH SHIFT VALUES ARE BELOW THEIR INDIVIDUAL LIMITS; THE MANUAL CHART READING IN STAGE22.34 PLACES THE COMBINED POINT INSIDE THE DRAWN SHIFT ENVELOPE WITH ABOUT9.1-PERCENT NORMALIZED MARGIN. PHYSICAL IMAGE POSITION STILL NEEDS CONFIRMATION."
               body_plan_envelope_assumption:
                 orientation: "LENS FACES NORTH; FULL447-MM BODY DEPTH RESERVED SOUTH OF THE LENS PLANE"
                 bounds_owner_mm: {x: [1670, 2190], y: [4400, 4847]}
@@ -2425,12 +2438,16 @@ planning_reservations:
               mounting_and_enclosure:
                 ceiling_reference_z_mm: 2700
                 lens_center_drop_below_ceiling_mm: 800
-                lens_to_mounting_reference_datum_mm: null
+                lens_center_to_ceiling_mount_fixing_reference_mm: 96.1
+                candidate_ceiling_mount_fixing_plane_z_mm: 1996.1
+                candidate_ceiling_to_fixing_plane_drop_mm: 703.9
+                datum_source: "EPSON USER GUIDE PAGE143; LENS CENTRE TO CEILING-MOUNT FIXING REFERENCE IS96.1 MM. FOR INVERTED CEILING MOUNT THE FIXING PLANE IS ABOVE THE LENS CENTRE."
+                lens_to_mounting_reference_datum_mm: 96.1
                 ceiling_substrate_and_anchor_capacity: "UNKNOWN"
                 ventilation_and_enclosure: "DO NOT TREAT A CLOSED BOX AS ACCEPTABLE; AIR INTAKE/EXHAUST CLEARANCES AND ABOUT1027 BTU/H MAX HEAT DISSIPATION REQUIRE MODEL-SPECIFIC VENTILATION"
                 manufacturer_mount_warning: "USE ALL SPECIFIED CEILING-MOUNT FIXINGS AND A SAFETY WIRE; EXACT SUBSTRATE AND ANCHORS MUST BE VERIFIED"
               unresolved:
-                - "VERIFY THE COMBINED7.5-PERCENT HORIZONTAL AND72.22-PERCENT VERTICAL LENS SHIFT AGAINST THE MANUAL'S MOVEMENT-AREA DIAGRAM."
+                - "CONFIRM THE COMBINED7.5-PERCENT HORIZONTAL AND72.22-PERCENT VERTICAL POSITION ON THE ACTUAL PROJECTOR AND SCREEN; STAGE22.34 CHART INTERPOLATION IS NOT A PHYSICAL IMAGE TEST."
                 - "CONFIRM THE LENS-TO-BODY AND LENS-TO-CEILING-MOUNT DATUM FROM THE DIMENSIONED INSTALLATION DRAWING."
                 - "CHECK THE PROJECTOR BODY, MOUNT AND ENCLOSURE AGAINST THE ACTUAL SITTING HEAD ENVELOPE AND THE SOFA MECHANISM."
                 - "CHECK THE CEILING SUBSTRATE, FIXINGS, SAFETY WIRE, POWER/DATA ROUTE AND VENTILATION BEFORE ANY INSTALLATION CLAIM."
