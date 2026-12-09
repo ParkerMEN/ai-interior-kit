@@ -99,9 +99,9 @@
 <text class="micro" x="177.7" y="517" text-anchor="middle">под столом</text>
 
 <!-- Sofa open envelope: 2000 x 1400 in alternate transverse orientation -->
-<rect class="sofaExt" x="130" y="570" width="240" height="48"/>
-<rect class="sofa" x="130" y="618" width="240" height="120"/>
-<rect class="folded" x="130" y="618" width="240" height="120"/>
+<rect class="sofaExt" x="130" y="564.8" width="240" height="48"/>
+<rect class="sofa" x="130" y="612.8" width="240" height="120"/>
+<rect class="folded" x="130" y="612.8" width="240" height="120"/>
 <text class="small" x="250" y="592" text-anchor="middle">РАСКЛАДНАЯ СЕКЦИЯ · 400</text>
 <text class="small" x="250" y="672" text-anchor="middle">ДИВАН · СПАЛЬНОЕ МЕСТО</text>
 <text class="tiny" x="250" y="691" text-anchor="middle">2000×1400 мм</text>
