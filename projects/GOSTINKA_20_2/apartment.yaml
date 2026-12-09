@@ -2347,9 +2347,93 @@ planning_reservations:
               status: "ALTERNATIVE RECESSED CASE ONLY; CEILING CAVITY, CUTOUT AND SUPPORT ARE NOT DEFINED; NOT SELECTED"
             pops_max_top_view_audit:
               official_product_page_url: "https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564"
+              product_sku: "AV47-022-pops-E-max-B"
+              inspected_gallery:
+                frame_image: "PERSPECTIVE PRODUCT RENDER; NO PLAN DATUM OR DIMENSION ARROWS"
+                other_gallery_images: "HANDSET CLOSE-UPS AND HANDSET DIMENSION DRAWING"
               dimensioned_top_view_found_on_inspected_official_page: false
               column_center_and_U_mouth_rotation_confirmed: false
               status: "SELLER'S PUBLISHED OUTER/INNER FOOT DIMENSIONS DO NOT FIX THE COLUMN POSITION OR U-MOUTH ORIENTATION; REQUEST A DIMENSIONED TOP VIEW"
+            north_wall_screen_elevation_test_22_33:
+              status: "CONDITIONAL VERTICAL ENVELOPE TEST / CELEXON COMPARATOR ONLY / NOT A SELECTED SCREEN OR MOUNTING PASS"
+              source_url: "https://images.celexongroup.com/documents/manufacturer-1090773-pdf-1-de-datasheet.pdf"
+              visible_image_mm: [1600, 900]
+              top_black_leader_mm: 450
+              bottom_border_mm: 30
+              case_size_width_height_depth_mm: [1760, 80, 70]
+              image_center_z_mm: 1250
+              image_vertical_bounds_z_mm: [800, 1700]
+              image_rise_from_22_17_mm: 230
+              fabric_exit_or_case_lower_edge_candidate_z_mm: 2150
+              case_upper_edge_candidate_z_mm: 2230
+              assumed_D_ROOM_opening_top_z_mm: 2100
+              nominal_case_gap_above_D_ROOM_mm: 50
+              ceiling_reference_z_mm: 2700
+              case_gap_to_ceiling_mm: 470
+              horizontal_case_bounds_owner_x_mm: [1170, 2930]
+              D_ROOM_east_jamb_owner_x_mm: 1250
+              horizontal_case_plan_projection_into_D_ROOM_mm: 80
+              datum_assumption: "450-MM TOP LEADER MEETS THE CASE EXIT; THE 80-MM CASE IS RESERVED ABOVE THAT EXIT. ACTUAL FABRIC EXIT, BRACKET OFFSETS AND DATUM ARE NOT GIVEN IN THE DATASHEET."
+              status_note: "A 230-MM IMAGE RISE WOULD PUT THE CASE 50 MM ABOVE THE 2100-MM OPENING-HEIGHT PLACEHOLDER. THE OPENING HEIGHT IS NOT MEASURED; THIS IS NOT A PHYSICAL DOOR-CLEARANCE PASS."
+              unresolved:
+                - "D_ROOM HEIGHT AND LINTEL ARE PLACEHOLDERS; VERIFYING THE 50-MM GAP AGAINST A REAL OPENING IS NOT POSSIBLE FROM THE CURRENT INPUT."
+                - "CASE BRACKET CENTRES, ANCHORING, FABRIC EXIT DATUM AND LOWER-BAR PROFILE ARE NOT PUBLISHED."
+                - "RAISING THE IMAGE BY230 MM CHANGES ITS VERTICAL VIEWING ANGLE; SEATED EYE HEIGHT IS NOT RECORDED."
+            epson_EH_LS12000B_projector_test_22_33:
+              status: "OPTICAL AND PLAN ENVELOPE CANDIDATE ONLY / NOT SELECTED / NO CEILING OR HUMAN-CLEARANCE PASS"
+              official_product_page_url: "https://asm.epson.eu/sv_SE/produkter/projector/hemmabio/eh-ls12000b/p/33201"
+              official_user_guide_url: "https://download3.ebz.epson.net/dsc/f/03/00/16/41/09/6077b29ff5c641b04a5cd74fe0795a0b34b35912/UsersGuide_EHLS12000B_EN_Rev07.pdf"
+              published_throw_ratio_range: [1.35, 2.84]
+              published_lens_shift_percent: {vertical: 96.3, horizontal: 47.1}
+              published_body_size_wdh_mm: [520, 447, 193]
+              published_mass_kg: 12.7
+              published_power_normal_peak_w: 302
+              published_max_heat_dissipation_btu_per_hour: 1026.8
+              candidate_lens_center_owner_xyz_mm: [1930, 4400, 1900]
+              screen_center_owner_xyz_mm: [2050, 1710, 1250]
+              optical_geometry:
+                throw_distance_normal_to_screen_mm: 2690
+                throw_ratio_normal_distance_over_image_width: 1.68125
+                lens_to_image_center_ray_length_mm: 2770.02
+                horizontal_image_shift_mm: 120
+                horizontal_shift_percent_image_width: 7.5
+                vertical_image_shift_mm: 650
+                vertical_shift_percent_image_height: 72.2222
+                vertical_shift_reserve_vs_96_3_percent_mm: 216.7
+                status: "THROW RATIO IS WITHIN THE PUBLISHED RANGE; HORIZONTAL AND VERTICAL SHIFTS ARE EACH BELOW THEIR INDIVIDUAL LIMITS. THE MANUAL STATES THAT BOTH AXES CANNOT BE MOVED TO THEIR MAXIMUMS SIMULTANEOUSLY; THIS SPECIFIC COMBINED POSITION STILL NEEDS THE LENS-SHIFT DIAGRAM/INSTALLATION CHECK."
+              body_plan_envelope_assumption:
+                orientation: "LENS FACES NORTH; FULL447-MM BODY DEPTH RESERVED SOUTH OF THE LENS PLANE"
+                bounds_owner_mm: {x: [1670, 2190], y: [4400, 4847]}
+                sofa_open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+                margin_to_sofa_east_edge_mm: 60
+                margin_to_sofa_south_edge_mm: 93
+                gap_to_K2_aisle_start_x2273_mm: 83
+                status: "RECTANGULAR BODY-FOOTPRINT RESERVATION ONLY; THE LENS-TO-CHASSIS DATUM, MOUNT PLATE, VENTS AND ACTUAL CEILING DROP ARE NOT FULLY MODELLED"
+              beam_sections:
+                at_open_sofa_north_edge_y3540:
+                  x_bounds_owner_mm: [1712.6, 2224.1]
+                  z_bounds_mm: [1548.3, 1836.1]
+                  overlap_with_sofa_plan_x_mm: 537.4
+                at_folded_sofa_body_north_edge_y3940:
+                  x_bounds_owner_mm: [1813.7, 2087.3]
+                  z_bounds_mm: [1711.9, 1865.8]
+                at_eye_reference_y4240:
+                  x_bounds_owner_mm: [1889.6, 1984.7]
+                  viewer_eye_reference_x_mm: 1250
+                  nearest_horizontal_gap_to_eye_reference_mm: 639.6
+                status: "SIMPLIFIED BEAM FAN: IT CROSSES THE EASTERN PART OF THE SOFA PLAN BUT MISSES THE SINGLE EYE-REFERENCE XY POINT. HEAD POSITIONS, BACKREST AND OTHER SEATING POSITIONS ARE UNKNOWN; NO HUMAN-CLEARANCE PASS."
+              mounting_and_enclosure:
+                ceiling_reference_z_mm: 2700
+                lens_center_drop_below_ceiling_mm: 800
+                lens_to_mounting_reference_datum_mm: null
+                ceiling_substrate_and_anchor_capacity: "UNKNOWN"
+                ventilation_and_enclosure: "DO NOT TREAT A CLOSED BOX AS ACCEPTABLE; AIR INTAKE/EXHAUST CLEARANCES AND ABOUT1027 BTU/H MAX HEAT DISSIPATION REQUIRE MODEL-SPECIFIC VENTILATION"
+                manufacturer_mount_warning: "USE ALL SPECIFIED CEILING-MOUNT FIXINGS AND A SAFETY WIRE; EXACT SUBSTRATE AND ANCHORS MUST BE VERIFIED"
+              unresolved:
+                - "VERIFY THE COMBINED7.5-PERCENT HORIZONTAL AND72.22-PERCENT VERTICAL LENS SHIFT AGAINST THE MANUAL'S MOVEMENT-AREA DIAGRAM."
+                - "CONFIRM THE LENS-TO-BODY AND LENS-TO-CEILING-MOUNT DATUM FROM THE DIMENSIONED INSTALLATION DRAWING."
+                - "CHECK THE PROJECTOR BODY, MOUNT AND ENCLOSURE AGAINST THE ACTUAL SITTING HEAD ENVELOPE AND THE SOFA MECHANISM."
+                - "CHECK THE CEILING SUBSTRATE, FIXINGS, SAFETY WIRE, POWER/DATA ROUTE AND VENTILATION BEFORE ANY INSTALLATION CLAIM."
         overall_result: "1000x800 IS A STATIC FOOTPRINT FIT; POPS MAX CHAIR PARKING IS A CONDITIONAL TOP-PROJECTION FIT; NORTH-WALL AV HAS NO PROJECTOR/SCREEN INSTALLATION OR HUMAN-HEAD PASS"
       owner_control_sofa_full_K2_desk_search:
         status: "NEW GEOMETRIC CANDIDATE / FULL K2 + OWNER-CONTROL SOFA ORIENTATION + GUEST MATTRESS / NOT OWNER APPROVED"
