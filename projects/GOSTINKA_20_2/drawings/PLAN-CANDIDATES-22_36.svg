@@ -59,7 +59,7 @@
 
     <rect class="op" x="82" y="210" width="85" height="80"/>
     <rect class="desk" x="2" y="190" width="80" height="120"/>
-    <rect class="chair" x="14" y="216" width="64" height="68"/>
+    <rect class="chair" x="92.25" y="216" width="64.5" height="68"/>
     <text class="small" x="7" y="326">Стол 800×1200</text>
   </g>
 
