@@ -2239,6 +2239,14 @@ planning_reservations:
             - "CENTRAL COLUMN/POST, CONTROL BOX, FRAME PROJECTIONS AND CHAIR ARMREST/WHEEL ENVELOPES ARE NOT DRAWN IN THIS INSERTION TEST."
             - "VERTICAL CHAIR PARKING AND THE FRAME/CHAIR CLEARANCE THROUGH THE FULL HEIGHT RANGE ARE UNKNOWN."
             - "610-MM MINIMUM IS ABOVE THE600-MM TARGET; PRODUCT HEIGHT DATUM MUST BE CONFIRMED."
+          dimensioned_top_view_audit:
+            official_product_page_url: "https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564"
+            official_page_dimensioned_top_view_found: false
+            inspected_product_image: "PERSPECTIVE PRODUCT IMAGE; NOT A DIMENSIONED PLAN VIEW"
+            published_foot_dimensions_mm: {outer: [800, 600], inner: [750, 505]}
+            lifting_column_center_relative_to_foot_mm: null
+            U_mouth_orientation_from_dimensioned_drawing: null
+            status: "NO DIMENSIONED TOP VIEW IN THE INSPECTED OFFICIAL LISTING; REQUEST A DIMENSIONED PLAN FROM THE SELLER BEFORE CONFIRMING THE FOOT OR CHAIR INSERTION"
         screen_alignment_audit:
           PWN_screen_center_owner_xy_mm: [2400, 3300]
           compact_K2_sofa_eye_reference_owner_xy_mm: [1250, 4240]
@@ -2263,7 +2271,86 @@ planning_reservations:
             1000x800_candidate: 1380
             note: "The186.01-mm diagonal in P-WN22.30 belongs to the separate south-desk22.28 layout, not this compact west-wall desk."
           status: "P-WN CALCULATION IN22.30 USED A DIFFERENT SOFA EYE REFERENCE; IT IS NOT AN AV PASS FOR COMPACT K2. CONTINUE NORTH-WALL22.17 SCREEN CHECK FOR THIS SOFA ORIENTATION."
-        overall_result: "1000x800 IS A STATIC FOOTPRINT FIT; POPS MAX CHAIR PARKING IS A CONDITIONAL TOP-PROJECTION FIT; NO PHYSICAL FRAME OR AV PASS"
+          north_wall_av_22_32:
+            status: "GEOMETRIC AV PRECHECK ONLY / PROJECTOR, SCREEN AND MOUNTING NOT SELECTED / NO HUMAN-HEAD OR INSTALLATION PASS"
+            screen:
+              wall_owner_y_mm: 1710
+              bounds_owner_x_mm: [1250, 2850]
+              image_size_mm: [1600, 900]
+              center_owner_xyz_mm: [2050, 1710, 1020]
+              image_vertical_bounds_z_mm: [570, 1470]
+            sofa:
+              eye_reference_owner_xy_mm: [1250, 4240]
+              open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
+              folded_body_bounds_owner_mm: {x: [250, 2250], y: [3940, 4940]}
+              provisional_height_envelope_mm: 900
+              height_envelope_status: "CONTROL BODY ENVELOPE ONLY; SELECTED SOFA AND OCCUPANT HEAD GEOMETRY UNKNOWN"
+            projector_lens_hypothesis:
+              owner_xyz_mm: [2050, 4240, 2700]
+              z_reference_status: "CONCEPTUAL CEILING PARAMETER; NOT A MEASURED OR SELECTED LENS HEIGHT"
+              horizontal_plan_throw_mm: 2530
+              plan_distance_over_image_width: 1.58125
+              vertical_offset_from_image_center_mm: 1680
+              vertical_offset_percent_of_image_height: 186.6667
+              direct_center_ray_length_if_tilted_mm: 3036.99
+              direct_center_ray_down_angle_deg: 33.5854
+              straight_ray_length_over_image_width_if_tilted: 1.8981
+              centerline_off_axis_from_eye_deg: 17.5472
+              exact_horizontal_apparent_image_span_deg: 32.3097
+              prior_centered_equivalent_image_angle_deg: 33.5
+              cited_Epson_lens_shift_examples_percent: [64, 75]
+              lens_height_for_75_percent_shift_mm: 1695
+              lens_height_for_64_percent_shift_mm: 1596
+              status: "1.581 IS ONLY PLAN-DISTANCE/IMAGE-WIDTH; IT IS NOT A CONFIRMED PROJECTOR THROW SPEC. 186.67-PERCENT VERTICAL OFFSET EXCEEDS THE CITED EPSON EXAMPLES; A MODEL-SPECIFIC OPTICAL CHECK IS REQUIRED."
+            simplified_beam_sections_if_lens_at_z2700:
+              section_at_open_sofa_north_edge_y3540:
+                x_bounds_owner_mm: [1828.66, 2271.34]
+                z_bounds_mm: [2110.67, 2359.68]
+                overlap_with_open_sofa_plan_x_mm: 421.34
+                lower_beam_edge_clearance_over_900_mm_envelope: 1210.67
+              section_at_folded_sofa_body_north_edge_y3940:
+                x_bounds_owner_mm: [1955.14, 2144.86]
+                z_bounds_mm: [2447.43, 2554.15]
+                lower_beam_edge_clearance_over_900_mm_envelope: 1547.43
+              status: "SIMPLIFIED RECTANGULAR BEAM FAN ONLY; IT IS ABOVE THE 900-MM BODY ENVELOPE AT THE TWO TEST SECTIONS, BUT DOES NOT PROVE OCCUPANT-HEAD CLEARANCE OR PROJECTOR-BODY CLEARANCE"
+            motor_screen_comparator:
+              source_url: "https://images.celexongroup.com/documents/manufacturer-1090773-pdf-1-de-datasheet.pdf"
+              model_reference: "celexon Professional Plus Motor 160x90; comparator only, not selected"
+              visible_area_mm: [1600, 900]
+              black_top_leader_mm: 450
+              black_bottom_side_borders_mm: 30
+              case_size_width_height_depth_mm: [1760, 80, 70]
+              net_mass_kg: 9
+              deployed_fabric_length_mm: 1380
+              centered_case_bounds_owner_x_mm: [1170, 2930]
+              D_ROOM_east_jamb_owner_x_mm: 1250
+              case_plan_projection_into_D_ROOM_mm: 80
+              east_shift_sensitivity:
+                image_bounds_owner_x_mm: [1330, 2930]
+                image_center_owner_x_mm: 2130
+                case_bounds_owner_x_mm: [1250, 3010]
+                case_plan_projection_into_D_ROOM_mm: 0
+                centerline_off_axis_deg: 19.179
+                exact_horizontal_apparent_image_span_deg: 31.7743
+                direct_eye_to_screen_center_distance_mm: 2678.68
+              status: "DIMENSIONAL COMPARATOR ONLY. CASE OVERLAP IS A PLAN-PROJECTION ALERT, NOT A CONFIRMED PHYSICAL DOOR CLASH; CASSETTE MOUNTING HEIGHT AND THE 2100-MM DOOR-HEIGHT PLACEHOLDER ARE NOT VERIFIED."
+              unresolved:
+                - "EXACT CASSETTE/FABRIC DATUM, BRACKET CENTRES, BOTTOM-BAR SECTION AND SERVICE CLEARANCES ARE NOT PUBLISHED IN THIS DATASHEET."
+                - "WALL SUBSTRATE, FIXINGS AND 9-KG PRODUCT SUPPORT ARE NOT VERIFIED."
+                - "THE EAST-SHIFTED SCREEN IS A SENSITIVITY TEST, NOT AN APPROVED CHANGE."
+            recessed_screen_comparator:
+              source_url: "https://images.celexongroup.com/documents/manufacturer-1000000877-pdf-1-de-datasheet.pdf"
+              case_size_width_height_depth_mm: [2043, 105, 135]
+              ceiling_cutout_width_length_mm: [2005, 111]
+              bottom_bar_width_mm: 1722
+              case_overhang_each_side_of_1600_image_if_centered_mm: 221.5
+              status: "ALTERNATIVE RECESSED CASE ONLY; CEILING CAVITY, CUTOUT AND SUPPORT ARE NOT DEFINED; NOT SELECTED"
+            pops_max_top_view_audit:
+              official_product_page_url: "https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564"
+              dimensioned_top_view_found_on_inspected_official_page: false
+              column_center_and_U_mouth_rotation_confirmed: false
+              status: "SELLER'S PUBLISHED OUTER/INNER FOOT DIMENSIONS DO NOT FIX THE COLUMN POSITION OR U-MOUTH ORIENTATION; REQUEST A DIMENSIONED TOP VIEW"
+        overall_result: "1000x800 IS A STATIC FOOTPRINT FIT; POPS MAX CHAIR PARKING IS A CONDITIONAL TOP-PROJECTION FIT; NORTH-WALL AV HAS NO PROJECTOR/SCREEN INSTALLATION OR HUMAN-HEAD PASS"
       owner_control_sofa_full_K2_desk_search:
         status: "NEW GEOMETRIC CANDIDATE / FULL K2 + OWNER-CONTROL SOFA ORIENTATION + GUEST MATTRESS / NOT OWNER APPROVED"
         search_method: "25-MM GRID FOR DESK PLACEMENT AFTER FIXING THE CONTROL-SIZE SOFA AND A 1600x2000-MM GUEST MAT. DESKS TESTED: 1200x800, 800x1200, 800x800. DESK MUST NOT OVERLAP SOFA SLEEP ENVELOPE, MAT, FULL K2 CABINETS OR CONSERVATIVE DOOR SWING BOXES. A NORTH-SIDE 850x800-MM OPERATOR ZONE MUST FIT WITHOUT OVERLAP WITH KITCHEN CABINETS, DOOR BOXES OR FOLDED SOFA BODY. THIS IS A BOUNDED PLACEMENT SEARCH, NOT A PROOF OVER ALL ROOM TRANSFORMATIONS."
