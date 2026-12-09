@@ -345,3 +345,16 @@ confidence: "high"
 - Run#66 для commit 25c044e85111f4850f94464f815802fd99415b95: validate-config success, build skipped; parse-only, 3D не запускался. Ссылка: https://github.com/ParkerMEN/ai-interior-kit/actions/runs/48195854002.
 - Не менялись базовая геометрия, реестры, мебель и статус 3D.
 - Следующий этап22.35: полный вертикальный разрез линзы/кронштейна/корпуса/дивана/экрана; проверить реальные габариты корпуса и головы без выдумывания антропометрии; POPS MAX оставить условным до размерного чертежа сверху.
+
+
+## 2026-12-09 · полный вертикальный конверт Epson EH-LS12000B (этап22.35)
+
+- Размерный лист Epson Rev07 p143: корпус520×447×192,7мм, линза в центре по ширине; точка крепления потолочного кронштейна расположена на96,1мм выше линзы при inverted mount. Для линзыZ1900 — mount referenceZ1996,1; ceiling placeholder2700 даёт703,9мм до mount plane.
+- Консервативный body envelope, если mounting datum является верхней плоскостью корпуса:Z1803,4…1996,1. Контрольный sofa topZ900 даёт903,4мм вертикального расстояния. В плане body X1670…2190/Y4400…4847 располагается над0,23244м² дивана; поля60мм east/93мм south.
+- Исправлена метрика kitchen clearance: прежние83мм были только ΔX; с учётом ΔY290мм кратчайший прямоугольник-to-прямоугольник gap до aisle≈301,6мм. До kitchen cabinets≈1186мм.
+- Beam fan нижний край:Z1548,3 наY3540 (+648,3мм над sofa top),Z1711,9 наY3940 (+811,9мм),Z1834,6 наY4240 (+934,6мм). Eye reference x1250 находится в639,6мм западнее сечения; человеческая голова неизвестна.
+- Manual p10: front-left exhaust, side/top intakes; p17–18: leave space around/under, do not block openings, environmental warning for airborne oil, kitchens as example. No numeric clearance. Max heat1026,8BTU/h. Не создавать закрытый невентилируемый короб.
+- Manual p142: installation tilt0–3°.13,8° ray angle to shifted image centre is not chassis tilt; chassis faces screen squarely and uses lens shift.
+- Ссылки: Epson Rev07 p10 https://download3.ebz.epson.net/dsc/f/03/00/17/07/81/a33838d74283ebaee6de4e25abd8fae5caa1e6e4/UsersGuide_EHLS12000B_SV_Rev07.pdf#page=10 ; p17 https://download3.ebz.epson.net/dsc/f/03/00/17/07/81/a33838d74283ebaee6de4e25abd8fae5caa1e6e4/UsersGuide_EHLS12000B_SV_Rev07.pdf#page=17 ; p142 https://download3.ebz.epson.net/dsc/f/03/00/17/07/81/a33838d74283ebaee6de4e25abd8fae5caa1e6e4/UsersGuide_EHLS12000B_SV_Rev07.pdf#page=142 ; p143 https://download3.ebz.epson.net/dsc/f/03/00/17/07/81/a33838d74283ebaee6de4e25abd8fae5caa1e6e4/UsersGuide_EHLS12000B_SV_Rev07.pdf#page=143 .
+- Run#69 для cf368958: validate-config success, build skipped. Parse-only,3D не запускался. https://github.com/ParkerMEN/ai-interior-kit/actions/runs/48197141336
+- Следующий этап22.36: проверить альтернативные projector positions вне sofa plan/дальше от кухни, соблюдая throw ratio и combined lens shift. Не выбирать и не запускать3D.
