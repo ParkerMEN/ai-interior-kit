@@ -584,3 +584,16 @@ confidence: "high"
 - H-2, apartment.yaml, furniture[], геометрия, drawings и CSV-реестры не менялись; 3D не запускался.
 - Источники: NKBA Guideline22 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25); Siemens General Catalogue Autumn2026, BF520LMA1 left-opening (https://media3.bsh-group.com/Documents/28568295_3_Catalogo_Siemens_2026_interactivo.pdf#page=30); CTE DB-HS (https://www.codigotecnico.org/DocumentosCTE/Salubridad.html) и DB-HS C HS5 стр.125 (https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf#page=125).
 - Следующий этап22.79: проверить компромиссный порядок холодильник600 → панель400 → мойка600 → prep500, чтобы сохранить prep у ручки СВЧ и приблизить мойку к условной SHAFT-CANDIDATE-B; проверить работу и боковые зазоры панели у холодильника. Без изменения H-2/YAML/CSV, без выбора моделей и3D.
+
+
+## 2026-12-09 · GOSTINKA_20_2: быстрая проверка компромиссного порядка S-2100-C (этап22.79)
+
+- Проверен порядок холодильник600 → панель400 → мойка600 → prep500 в том же footprint2100×600мм, X=1840…3940/Y=1710…2310.
+- prep500×600мм непосредственно восточнее sink600 создаёт потенциальную площадку СВЧ381×406мм у ручки, если поверхность свободна и дверь ориентирована ручкой на восток.
+- Панель400 находится между холодильной колонной и мойкой. Reference Domino306мм, центрированный в400-мм модуле, оставляет по47мм до границ; sink outer490мм, центрированный в600-мм модуле, по55мм. Расчётный разрыв наружных контуров около102мм; от панели до холодильной колонны около47мм.
+- Bosch kitchen-planning page предлагает около300мм от hob до tall unit и600мм между hob и sink; это planning guidance производителя, не испанская норма и не монтажная спецификация конкретной модели. NKBA GL17 рекомендует305/381мм посадочной поверхности по сторонам cooking surface. C не показывает соответствующие посадочные участки; схема отклонена.
+- По условной SHAFT-CANDIDATE-B: A sink X3340…3940 overlaps shaft candidate X3440…3940 by500мм; C sink X2840…3440 только касается границыX=3440; обе схемы имеют140мм зазор поY. B sink X2440…3040 имеет400мм gap поX и140мм поY, диагональный зазор423,8мм. Плановая геометрия не является трассой трубы; C лучше B, но хуже A по горизонтальной привязке.
+- S-2100-C не утверждён и не оставлен как ведущий кандидат. Все kitchen variants без общего PASS; CON-G20-004 OPEN.
+- Не менялись H-2, apartment.yaml, furniture[], геометрия, drawings и CSV; 3D не запускался.
+- Источники: NKBA Guidelines GL16–17 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=17), GL22 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25); Bosch planning advice (https://www.bosch-home.com/ne/experience-bosch/kitchen-planning-tips/kitchen-appliances); CTE DB-HS Salubridad (https://www.codigotecnico.org/DocumentosCTE/Salubridad.html) and DB-HS C HS5 p.125 (https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf#page=125).
+- Следующий этап22.80: проверить нишу/полку СВЧ отдельно от мокрой зоны при сохранении S-2100-A; поверхностьprep500 должна служить landing area для горячей посуды. Не менять H-2/YAML/CSV, не выбирать модели и не запускать3D.
