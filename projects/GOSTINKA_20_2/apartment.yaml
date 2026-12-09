@@ -2420,7 +2420,10 @@ planning_reservations:
                 sofa_open_bounds_owner_mm: {x: [250, 2250], y: [3540, 4940]}
                 margin_to_sofa_east_edge_mm: 60
                 margin_to_sofa_south_edge_mm: 93
-                gap_to_K2_aisle_start_x2273_mm: 83
+                historical_x_only_gap_to_K2_aisle_start_x2273_mm: 83
+                nearest_2d_gap_to_K2_aisle_rectangle_mm: 301.6
+                nearest_2d_gap_method: "RECTANGLE-TO-RECTANGLE CORNER DISTANCE: DX=83 MM TO AISLE WEST EDGE AND DY=290 MM TO AISLE SOUTH EDGE; SQRT(83^2+290^2)=301.6 MM. THE OLD83-MM VALUE WAS X-ONLY AND IS NOT THE 2D CLEARANCE."
+                plan_overlap_with_open_sofa_m2: 0.23244
                 status: "RECTANGULAR BODY-FOOTPRINT RESERVATION ONLY; THE LENS-TO-CHASSIS DATUM, MOUNT PLATE, VENTS AND ACTUAL CEILING DROP ARE NOT FULLY MODELLED"
               beam_sections:
                 at_open_sofa_north_edge_y3540:
@@ -2446,7 +2449,89 @@ planning_reservations:
                 ceiling_substrate_and_anchor_capacity: "UNKNOWN"
                 ventilation_and_enclosure: "DO NOT TREAT A CLOSED BOX AS ACCEPTABLE; AIR INTAKE/EXHAUST CLEARANCES AND ABOUT1027 BTU/H MAX HEAT DISSIPATION REQUIRE MODEL-SPECIFIC VENTILATION"
                 manufacturer_mount_warning: "USE ALL SPECIFIED CEILING-MOUNT FIXINGS AND A SAFETY WIRE; EXACT SUBSTRATE AND ANCHORS MUST BE VERIFIED"
+              full_vertical_section_22_35:
+                status: "DIMENSIONAL ENVELOPE ONLY / NO HUMAN-HEAD, AIRFLOW OR STRUCTURAL PASS"
+                floor_reference_z_mm: 0
+                ceiling_reference_z_mm: 2700
+                ceiling_reference_status: "CONCEPT PARAMETER; NOT MEASURED"
+                screen:
+                  image_bounds_z_mm: [800, 1700]
+                  image_center_z_mm: 1250
+                  upper_black_leader_mm: 450
+                  lower_border_mm: 30
+                  total_deployed_fabric_length_mm: 1380
+                  fabric_lower_edge_z_mm: 770
+                  fabric_exit_or_case_lower_edge_candidate_z_mm: 2150
+                  motor_case_bounds_z_mm: [2150, 2230]
+                  motor_case_to_ceiling_gap_mm: 470
+                  motor_case_to_projector_mount_plane_vertical_separation_mm: 153.9
+                  status: "CELEXON DIMENSIONAL COMPARATOR ONLY; SCREEN WALL FIXINGS AND FABRIC EXIT DATUM UNCONFIRMED"
+                projector:
+                  lens_center_z_mm: 1900
+                  ceiling_mount_fixing_reference_z_mm: 1996.1
+                  lens_center_to_mount_fixing_reference_mm: 96.1
+                  ceiling_to_mount_fixing_reference_drop_mm: 703.9
+                  overall_body_height_mm: 192.7
+                  body_vertical_bounds_assuming_mount_reference_is_upper_body_plane_z_mm: [1803.4, 1996.1]
+                  vertical_clearance_body_to_900mm_sofa_top_mm: 903.4
+                  body_datum_method: "CONSERVATIVE WHOLE-HEIGHT RESERVATION: THE CEILING FIXING REFERENCE IS TAKEN AS THE UPPER BODY PLANE AND THE FULL192.7-MM PRODUCT HEIGHT IS RESERVED DOWNWARD. VERIFY WITH THE ACTUAL CEILING MOUNT/INSTALLATION DRAWING."
+                  chassis_orientation: "FRONT/LENS FACES NORTH; CHASSIS REMAINS SQUARE TO SCREEN; USE LENS SHIFT, NOT A13.8-DEGREE PHYSICAL DOWN-TILT"
+                  optical_center_ray_offset_from_screen_normal_deg: 13.8
+                  horizontal_center_ray_offset_deg: 2.55
+                  vertical_center_ray_offset_deg: 13.57
+                  permitted_projector_installation_tilt_deg: [0, 3]
+                  sitting_head_envelope_z_mm: null
+                  sitting_head_envelope_xy_mm: null
+                  head_clearance_status: "NOT VERIFIABLE FROM CURRENT INPUT; SINGLE EYE REFERENCE ONLY"
+                projector_beam_above_sofa_top_sections:
+                  sofa_top_control_z_mm: 900
+                  sofa_top_status: "PLANNING ENVELOPE ONLY; SELECTED SOFA SURFACE HEIGHT UNKNOWN"
+                  at_open_sofa_north_edge_y3540:
+                    beam_x_bounds_mm: [1712.6, 2224.1]
+                    beam_z_bounds_mm: [1548.3, 1836.1]
+                    beam_clearance_above_sofa_top_mm: 648.3
+                    beam_overlap_with_sofa_plan_x_mm: 511.5
+                  at_folded_sofa_body_north_edge_y3940:
+                    beam_x_bounds_mm: [1813.7, 2087.3]
+                    beam_z_bounds_mm: [1711.9, 1865.8]
+                    beam_clearance_above_sofa_top_mm: 811.9
+                    beam_overlap_with_sofa_plan_x_mm: 273.6
+                  at_eye_reference_plane_y4240:
+                    beam_x_bounds_mm: [1889.6, 1984.7]
+                    beam_z_bounds_mm: [1834.6, 1888.1]
+                    beam_clearance_above_sofa_top_mm: 934.6
+                    viewer_eye_reference_xy_mm: [1250, 4240]
+                    horizontal_gap_to_eye_reference_mm: 639.6
+                  status: "SIMPLIFIED LENS-TO-IMAGE-CORNER RAY FAN; IT PASSES ABOVE THE900-MM SOFA BODY ENVELOPE AND DOES NOT CROSS THE SINGLE EYE-REFERENCE XY POINT. IT DOES CROSS THE EASTERN PART OF THE SOFA PLAN. THIS DOES NOT MODEL HEAD HEIGHT, POSTURE, BACKREST OR OTHER SITTING POSITIONS."
+                ventilation:
+                  manufacturer_rule: "LEAVE PLENTY OF SPACE AROUND AND UNDER THE PROJECTOR; DO NOT BLOCK AIR INTAKES/EXHAUST"
+                  documented_numeric_clearance_mm: null
+                  exhaust_location: "FRONT/LEFT SIDE OF LENS AS VIEWED FROM SCREEN"
+                  intake_locations: ["RIGHT SIDE FILTER INTAKE", "TOP INTAKE"]
+                  ceiling_mount_orientation_effect: "THE NORMAL TOP INTAKE FACES DOWNWARD INTO THE ROOM WHEN CEILING-MOUNTED INVERTED; SIDE INTAKE AND FRONT EXHAUST ALSO REQUIRE CLEAR AIR PATHS"
+                  heat_dissipation_btu_per_hour_max: 1026.8
+                  sealed_enclosure_allowed: false
+                  status: "AIRFLOW CANNOT BE PASSED FROM A FOOTPRINT; A CLOSED COMPARTMENT MUST NOT BLOCK THE INTAKES/EXHAUST. THE MANUAL DOES NOT PROVIDE A NUMERIC FREE-SPACE VALUE HERE."
+                kitchen_environment:
+                  nearest_plan_distance_to_K2_cabinet_envelope_mm: 1186
+                  nearest_2d_gap_to_K2_aisle_rectangle_mm: 301.6
+                  manufacturer_environment_warning: "MANUAL WARNS ABOUT LOCATIONS WITH HIGH AIRBORNE OIL PARTICLES, GIVING KITCHENS AS AN EXAMPLE; NO SAFE DISTANCE IS SPECIFIED."
+                  status: "OPEN-PLAN ROOM PROXIMITY TO THE KITCHEN IS AN ENVIRONMENTAL RISK TO ASSESS; THE PROJECTOR IS NOT OVER THE HOB IN THE PLAN, BUT AIRBORNE OIL/DUST EXPOSURE IS NOT VERIFIED."
+                structural_mount:
+                  projector_mass_kg: 12.7
+                  fixing_plane_z_mm: 1996.1
+                  ceiling_to_fixing_plane_drop_mm: 703.9
+                  mount_extension_length_mm: null
+                  ceiling_material_and_anchor_capacity: null
+                  safety_wire: "REQUIRED BY MANUFACTURER INSTALLATION GUIDANCE"
+                  status: "THE703.9-MM CEILING-TO-FIXING-PLANE DIFFERENCE IS NOT A SELECTED POLE LENGTH OR STRUCTURAL APPROVAL"
               unresolved:
+                - "VERIFY THE FULL BODY ENVELOPE AGAINST THE DIMENSIONED CEILING-MOUNT DRAWING; THE192.7-MM BOX IS A CONSERVATIVE RESERVATION FROM THE FIXING PLANE."
+                - "CHECK REAL HEAD/POSTURE AND SOFA MECHANISM BECAUSE THE PROJECTOR BODY IS ABOVE0.23244 M2 OF THE SOFA PLAN."
+                - "DO NOT DESIGN A SEALED ENCLOSURE; OBTAIN A VENTILATED MOUNT/HOUSING SOLUTION WITH ACCESS TO THE FILTER AND ALL INTAKES/EXHAUST."
+                - "ASSESS AIRBORNE OIL/DUST EXPOSURE FROM THE OPEN-PLAN KITCHEN; THE MANUAL GIVES NO SAFE DISTANCE."
+                - "CONFIRM THE ACTUAL CEILING SUBSTRATE, ANCHORS, MOUNT EXTENSION, SAFETY WIRE AND POWER/DATA ROUTE."
+
                 - "CONFIRM THE COMBINED7.5-PERCENT HORIZONTAL AND72.22-PERCENT VERTICAL POSITION ON THE ACTUAL PROJECTOR AND SCREEN; STAGE22.34 CHART INTERPOLATION IS NOT A PHYSICAL IMAGE TEST."
                 - "CONFIRM THE LENS-TO-BODY AND LENS-TO-CEILING-MOUNT DATUM FROM THE DIMENSIONED INSTALLATION DRAWING."
                 - "CHECK THE PROJECTOR BODY, MOUNT AND ENCLOSURE AGAINST THE ACTUAL SITTING HEAD ENVELOPE AND THE SOFA MECHANISM."
