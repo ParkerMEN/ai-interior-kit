@@ -718,3 +718,17 @@ confidence: "high"
 - H-2, apartment.yaml, furniture[], geometry, drawings, CSV unchanged;3D not run. CON-G20-004 OPEN; overall kitchen PASS absent.
 
 - Следующий этап22.88: режимная матрица K2 vs S-2100 по работе, кухне, спорту, сну и гостям.
+
+## 2026-12-09 · GOSTINKA_20_2: режимная матрица K2 и S-2100 (этап22.88)
+
+- Сопоставлены K2 и S-2100 при K2-позициях стола/дивана; S-2100 north wall X1840…3940,Y1710…2310; station500 X1340…1840; K2 kitchen east wall X3340…3940,Y1710…4110; K2 aisle X2273…3340.
+- Day/idle: S-2100 без станции не пересекается с K2 desk/sofa; с station ближайшая диагональ до стола≈302,65мм; путь к балкону для S-2100 не построен. K2 имеет маршрут1023/1067/1027мм, но он shared with kitchen aisle.
+- Work: K2 chair endsX2022,5 while aisle startsX2273, gap250,5; operator zone endsX2100, aisle startsX2273, gap173. S-2100 aisle X1840…3940,Y2310…3377 overlaps active chair182,5×680=0,1241м²; with station aisle X1340…3940 overlap645×680=0,4386м². Tucked chair is clear. Cooking/work become sequential for S-2100.
+- Cooking: K2 prep800×555 gross-fits kettle212×150, coffee230×430, board300×400=742/800 width,58mm left; depth430/555,125mm left; upper microwave reservation600×400. S-2100-B sequence cleaner but prep500 needs to be clear for381×406 hot landing and has no separate appliance parking. S-2100-A has prep near fridge but open shelf microwave remains without install/ventilation PASS.
+- Sport: K2 shared strip1067×2400=2,5608м². S-2100 overlap with strip1067×600=0,6402м²; residual1067×1800=1,9206м², still kitchen aisle. Mat600×1800 gross-fit but no safety reserve, no exercise PASS.
+- Owner sleep: K2 sofa-open x250…2250,y3540…4940 no collision with K2 kitchen; gap to kitchen cabinets1090mm and to D-BALCONY swing box250mm. S-2100 row y1710…2310 has1230mm Y-gap to open sofa at3540.
+- Guest: K2 mat X1300…3300,Y1710…3310 avoids kitchen cabinets/sofa, but overlaps shared aisle1,6432м² and operator clearance0,58м²; owner accepts walking over mattress, desk/cooking/sports must stop. S-2100 cabinet overlap with same mat1460×600=0,876м²; optional station overlap500×600=0,30м². Guest position needs relocation; alternative not checked.
+- Вывод: K2 more complete mode integration and compact appliance parking. S-2100 requires work/cooking alternation, rechecking guest mat and an unmodeled balcony route. Neither approved; CON-G20-004 open, overall kitchen/layout PASS absent.
+- No changes to H-2/apartment.yaml/furniture[]/geometry/drawings/CSV; no 3D.
+
+- Следующий этап22.89: решающие критерии выбора K2/S-2100, проверять только открытые ворота, которые могут изменить выбор.

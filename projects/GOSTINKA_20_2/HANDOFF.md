@@ -319,3 +319,18 @@ S-2000 сохраняет горловину690мм; S-2100 — тумбу600м�
 - apartment.yaml, furniture[], geometry, drawings и CSV неизменны;3D не запускался.
 
 **Следующий этап22.88:** сравнить K2 и S-2100 по сценариям день/работа/готовка/спорт/сон/гости.
+
+## Результат этапа22.88
+
+- База K2: восточная линия2400×600, проход1067мм; стол X100…1300,Y2610…3410; активное кресло X1377,5…2022,5,Y2670…3350; диван open X250…2250,Y3540…4940.
+- База S-2100: северная линияX1840…3940,Y1710…2310; optional station X1340…1840. Для сценарного overlay использована та же K2-ориентация мебели. Это гипотеза совместного плана, не утверждение координат.
+- В K2 активное кресло отделено от рабочего кухонного прохода на250,5мм по конверту кресла; операторская зона заканчивается X2100, проход начинаетсяX2273 —173мм между резервами. У S-2100 chair overlap с aisle 0,1241м²; с дополнительной станцией0,4386м². Задвижение кресла под стол снимает пересечение.
+- K2 prep800×555 gross-fit: чайник212×150 + кофемашина230×430 + board300×400 — суммарная ширина742/800мм, остаток58мм; глубина430/555мм, остаток125мм. Microwave upper open reservation600×400. Не installation/workspace PASS.
+- Спорт: K2 strip1067×2400=2,5608м², shared with kitchen aisle/route, only when kitchen and through-traffic idle. S-2100 пересекает с исходной полосой0,6402м², residual1,9206м² (1067×1800), которое также является кухонным проходом; safety fit не проверен.
+- Сон: K2 диван open не пересекает kitchen cabinets, separation1090мм; S-2100 north row not overlap with sofa in K2-position (Y-gap1230мм).
+- Гости: K2 mattress position X1300…3300,Y1710…3310 не пересекает fixed K2 kitchen/sofa; overlaps passage1,6432м² and operator reservation0,58м², but user accepts walking over mattress; work/cooking/sport off. In S-2100, same mattress placement overlaps base cabinets0,876м² and optional station0,30м². Repositioning mattress not checked; no guest-night PASS.
+- Day/idle: no direct object collision in S-2100 with relocated K2 table/sofa, but station-to-desk corner diagonal≈303мм and S-2100 balcony route not mapped. K2 route exists as geometric candidate but shares kitchen aisle.
+- Итог: K2 — более целостная comparative baseline; S-2100 требует alternation work/cooking, guest mattress relocation and route check. Neither layout owner-approved; CON-G20-004 OPEN.
+- H-2, apartment.yaml, furniture[], geometry, drawings, CSV unchanged;3D not run.
+
+**Следующий этап22.89:** решающие критерии выбора K2/S-2100 и только те открытые проверки, которые могут изменить предпочтение.
