@@ -4,7 +4,7 @@
 
 GOSTINKA_20_2 — концепт-проект студии, модель E-01. Квартира не приобретается; физического доступа и натурного обмера не будет. Не просить владельца делать замеры, фотографии или полевые формы.
 
-**Актуальная точка — после этапа22.95 (2026-12-09).** K2 остаётся ведущей сравнительной базой по доступу: тестовое выдвижение450–500мм оставляет567–617мм от прохода1067мм. S-2100-A/B в горловине590мм оставляют только90–140мм; при раскрытом диване фронт365мм меньше контрольного выдвижения, кухня выключена. Сифон каждой мойки должен оставаться доступным из помещения; внутреннее расположение сифона/кранов/фильтра/ящиков ещё не задано. S-2100-A: freestanding Bosch удобнее для фронтальной уборки корпуса, но вилка и возможность выдвижения для ухода не согласованы. S-2100-B: Siemens built-in обслуживается спереди, но извлечение и отключение после установки не координированы. K2: имеются только прежние K2 service reservations, не финальные розетки; место СВЧ не задано. Hood filters, plinth/legs, cleaning below units and useful storage volume NOT TESTED. Ни один вариант не имеет serviceability PASS. CON-G20-001/002/003/004 OPEN. Следующий этап22.96 — вертикальная досягаемость верхних шкафов/полок/СВЧ для роста1600мм. Без выбора изделий и изменений геометрии.
+**Актуальная точка — после этапа22.96 (2026-12-09).** Рост1600мм не даёт точной высоты плеча/локтя; персональный reach и безопасное снятие горячего не подтверждены. Рабочая проектная зона частого хранения по Siemens —800–1600мм; AMC приводит типовую нижнюю отметку верхнего ряда1400–1500мм. K2 верхний рядZ=1580…2580мм, закрытие до2700мм; СВЧ по высоте не назначена. S-2100-A открытая платформаZ=1140мм, корпус reference до≈1400мм — самый низкий высотный кандидат, но controls/hot-load/clearance не PASS. S-2100-B microwave openingZ=1140…1502/1505мм — в общей зоне частого доступа, но controls1168–1219мм и плечевой offset не проверены. Хранение выше2134мм по NKBA — miscellaneous; тяжелое/частое размещать в нижних ящиках/нижних полках, верхние566мм до2700мм — редкое и лёгкое. Объём хранения не подтверждён. CON-G20-001/002/003/004 OPEN. Следующий этап22.97 — концептуальная карта внутренних полок/ящиков/зон хранения и сервисной зоны сифона; не менять geometry/YAML/CSV, не выбирать бренды и не запускать3D.
 
 ## С чего начать
 
@@ -426,3 +426,17 @@ S-2000 сохраняет горловину690мм; S-2100 — тумбу600м�
 - No changes to apartment.yaml/furniture/coords/geometry/H-2/drawings/CSV; 3D not run; owner decision unchanged.
 
 **Следующий этап22.96:** vertical reach/ergonomic access for high cabinets, shelves and microwave at known user height1600мм. Use existing height reservations and authoritative guidance only; no model selection or geometry edit.
+
+## Результат этапа22.96
+
+- Siemens guide: frequent-use objects800–1600мм от пола; рекомендует drawers в base cabinets для обзора и меньшего количества наклонов.
+- AMC Guía Técnica2025: типовая высота нижней плоскости верхних шкафов1400–1500мм, глубина350–370мм; рабочая поверхность примерно100–150мм ниже уровня локтя. Это отраслевые ориентиры, не обязательная норма.
+- NKBA Guideline21: низ СВЧ примерно76мм ниже плеча и не выше1372мм; controls1168–1219мм по Access Standard. NKBA Guideline27: storage above2134мм counted as miscellaneous. U.S. planning references, not Spanish law.
+- User height1600мм; shoulder/elbow/body reach data absent. Do not equate stature with shoulder height or safe hot-pan reach.
+- K2: upper cabinet band1580…2580мм; top closure2580…2700мм; microwave Z/position not assigned. Only bottom edge lies20мм below upper limit of Siemens frequent-use band. Height >2134 within main band446мм plus top closure120мм.
+- S-2100-A: open microwave platformZ=1140; freestanding reference envelope top≈1400мм. In general frequent-use height band, best vertical candidate only; clearance/controls/hot-load remain NOT VERIFIED.
+- S-2100-B: microwave opening1140…1502/1505мм, within800–1600 band; lower edge under NKBA maximum1372, but exact controls Z and shoulder relationship unknown; install/hot-load NOT PASS.
+- Storage zoning: heavy/frequent cookware in lower drawers; light daily items lower shelf/800–1600; occasional1600–2134; above2134 rare/light. No cabinet volume pass.
+- No changes to apartment.yaml/furniture/geometry/H-2/drawings/CSV; 3D not run.
+
+**Следующий этап22.97:** концептуальная карта внутреннего разбиения полок, выдвижных элементов, категорий хранения и сервисного места сифона K2/S-2100-A/B.
