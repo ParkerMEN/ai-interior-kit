@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <title>GOSTINKA E-01 — kitchen S-2000 appliance and worktop check, stage 22.73</title>
+  <desc>Conceptual comparison of 400 and 500 mm worktop segments. Compact kettle and compact drip coffee maker fit side by side on 400 mm, leaving a 362 mm front strip. A larger automatic coffee machine does not fit next to the kettle on 400 mm but fits on 500 mm. A 20 litre built-in microwave requires a separate 600 mm upper niche; its location and reach height remain unresolved.</desc>
+  <defs>
+    <style>
+      .h1{font:700 25px Arial,sans-serif;fill:#1f2933}
+      .sub{font:13px Arial,sans-serif;fill:#53616b}
+      .panel{font:700 18px Arial,sans-serif;fill:#1f2933}
+      .note{font:12px Arial,sans-serif;fill:#263238}
+      .small{font:11px Arial,sans-serif;fill:#263238}
+      .tiny{font:10px Arial,sans-serif;fill:#263238}
+      .room{fill:#fff;stroke:#596773;stroke-width:2}
+      .fridge{fill:#c9d0d7;stroke:#586675;stroke-width:1.6}
+      .prep{fill:#f4ead9;stroke:#997751;stroke-width:1.6}
+      .hob{fill:#d7d2c8;stroke:#6f6556;stroke-width:1.6}
+      .sink{fill:#d4e5e9;stroke:#477986;stroke-width:1.6}
+      .kettle{fill:#e2eef7;stroke:#47718f;stroke-width:1.8}
+      .coffee{fill:#dce9df;stroke:#4e7656;stroke-width:1.8}
+      .auto{fill:#dfe3ef;stroke:#5a6384;stroke-width:1.8}
+      .clear{fill:#edf5ee;stroke:#548b61;stroke-width:1.5;stroke-dasharray:6 4}
+      .board{fill:#f8e6bf;stroke:#a77b2b;stroke-width:1.6;stroke-dasharray:4 3}
+      .niche{fill:#f5e5e5;stroke:#a44848;stroke-width:2;stroke-dasharray:7 4}
+      .cab{fill:#ebe9e4;stroke:#78756d;stroke-width:1.4}
+      .hood{fill:#d1d6dc;stroke:#596773;stroke-width:1.6}
+      .warn{fill:#fff2e4;stroke:#bf7b28;stroke-width:1.2}
+    </style>
+  </defs>
+  <text x="52" y="40" class="h1">GOSTINKA_20_2 — S-2000: проверка приборов и рабочей поверхности</text>
+  <text x="52" y="66" class="sub">Этап 22.73 · справочные габариты, не выбор изделий · плановая глубина столешницы600 мм</text>
+  <text x="50" y="115" class="panel">A · подготовка400 мм — компактная кофеварка</text>
+  <text x="570" y="115" class="panel">B · подготовка500 мм — более крупная кофемашина</text>
+  <text x="1090" y="115" class="panel">C · верхний ряд и ниша СВЧ</text>
+
+  <g id="prep-400">
+    <rect x="50" y="150" width="120" height="180" class="prep"/>
+    <text x="110" y="142" text-anchor="middle" class="tiny">400×600 мм</text>
+    <rect x="57" y="153" width="48" height="66" rx="4" class="kettle"/>
+    <rect x="105" y="153" width="58.8" height="71.4" rx="4" class="coffee"/>
+    <text x="81" y="184" text-anchor="middle" class="tiny">чайник</text>
+    <text x="81" y="197" text-anchor="middle" class="tiny">160×223</text>
+    <text x="134" y="184" text-anchor="middle" class="tiny">фильтр-</text>
+    <text x="134" y="197" text-anchor="middle" class="tiny">кофеварка</text>
+    <text x="134" y="210" text-anchor="middle" class="tiny">196×238</text>
+    <rect x="50" y="223.8" width="120" height="106.2" class="clear"/>
+    <rect x="65" y="244" width="90" height="60" rx="2" class="board"/>
+    <text x="110" y="270" text-anchor="middle" class="tiny">доска</text>
+    <text x="110" y="283" text-anchor="middle" class="tiny">300×200</text>
+    <text x="50" y="356" class="note">356 мм приборов из400</text>
+    <text x="50" y="375" class="note">Остаток по ширине44 мм</text>
+    <text x="50" y="394" class="note">Свободная полоса362 мм</text>
+    <text x="50" y="413" class="note">Площадь полосы0,1448 м²</text>
+    <text x="50" y="441" class="small">Только компактная фильтр-</text>
+    <text x="50" y="457" class="small">кофеварка; вентиляция,</text>
+    <text x="50" y="473" class="small">открытие крышек и розетки</text>
+    <text x="50" y="489" class="small">не входят в footprint.</text>
+  </g>
+
+  <g id="prep-500">
+    <rect x="570" y="150" width="150" height="180" class="prep"/>
+    <text x="645" y="142" text-anchor="middle" class="tiny">500×600 мм</text>
+    <rect x="584" y="153" width="48" height="66" rx="4" class="kettle"/>
+    <rect x="632" y="153" width="73.2" height="111.3" rx="4" class="auto"/>
+    <text x="608" y="184" text-anchor="middle" class="tiny">чайник</text>
+    <text x="608" y="197" text-anchor="middle" class="tiny">160×223</text>
+    <text x="668.6" y="200" text-anchor="middle" class="tiny">автомат.</text>
+    <text x="668.6" y="213" text-anchor="middle" class="tiny">244×371</text>
+    <rect x="570" y="264.3" width="150" height="65.7" class="clear"/>
+    <rect x="585" y="267.3" width="90" height="60" rx="2" class="board"/>
+    <text x="630" y="292" text-anchor="middle" class="tiny">доска300×200</text>
+    <text x="570" y="356" class="note">404 мм приборов из500</text>
+    <text x="570" y="375" class="note">Остаток по ширине96 мм</text>
+    <text x="570" y="394" class="note">Свободная полоса229 мм</text>
+    <text x="570" y="413" class="note">Запас перед доской29 мм</text>
+    <text x="570" y="441" class="small">Более широкий формат</text>
+    <text x="570" y="457" class="small">кофемашины укладывается</text>
+    <text x="570" y="473" class="small">только в500мм; режим работы</text>
+    <text x="570" y="489" class="small">требует проверки доступа.</text>
+  </g>
+
+  <g id="run-2000">
+    <text x="50" y="550" class="panel">Контрольная линия S-2000 · плановая последовательность A</text>
+    <rect x="50" y="575" width="360" height="108" class="room"/>
+    <rect x="50" y="575" width="108" height="108" class="fridge"/>
+    <rect x="158" y="575" width="72" height="108" class="prep"/>
+    <rect x="230" y="575" width="72" height="108" class="hob"/>
+    <rect x="302" y="575" width="108" height="108" class="sink"/>
+    <text x="104" y="620" text-anchor="middle" class="small">холодильник</text>
+    <text x="104" y="638" text-anchor="middle" class="tiny">600</text>
+    <text x="194" y="620" text-anchor="middle" class="small">prep</text>
+    <text x="194" y="638" text-anchor="middle" class="tiny">400</text>
+    <text x="266" y="620" text-anchor="middle" class="small">2 зоны</text>
+    <text x="266" y="638" text-anchor="middle" class="tiny">400</text>
+    <text x="356" y="620" text-anchor="middle" class="small">мойка</text>
+    <text x="356" y="638" text-anchor="middle" class="tiny">600</text>
+    <text x="50" y="711" class="note">Площадь prep400×600=0,24 м².</text>
+    <text x="50" y="731" class="note">Поток: холодильник→prep→панель;</text>
+    <text x="50" y="751" class="note">мойка стоит за панелью по линии.</text>
+
+    <text x="445" y="550" class="panel">Сценарий B · мойка рядом с prep</text>
+    <rect x="445" y="575" width="360" height="108" class="room"/>
+    <rect x="445" y="575" width="108" height="108" class="fridge"/>
+    <rect x="553" y="575" width="108" height="108" class="sink"/>
+    <rect x="661" y="575" width="72" height="108" class="prep"/>
+    <rect x="733" y="575" width="72" height="108" class="hob"/>
+    <text x="499" y="620" text-anchor="middle" class="small">холод.</text>
+    <text x="499" y="638" text-anchor="middle" class="tiny">600</text>
+    <text x="607" y="620" text-anchor="middle" class="small">мойка</text>
+    <text x="607" y="638" text-anchor="middle" class="tiny">600</text>
+    <text x="697" y="620" text-anchor="middle" class="small">prep</text>
+    <text x="697" y="638" text-anchor="middle" class="tiny">400</text>
+    <text x="769" y="620" text-anchor="middle" class="small">2 зоны</text>
+    <text x="769" y="638" text-anchor="middle" class="tiny">400</text>
+    <text x="445" y="711" class="note">Поток: холодильник→мойка→prep→</text>
+    <text x="445" y="731" class="note">панель. Мойка смещается на800мм</text>
+    <text x="445" y="751" class="note">западнее; вводы не подтверждены.</text>
+  </g>
+
+  <g id="microwave-niche">
+    <text x="870" y="550" class="panel">Верхний ряд · вертикальная координация</text>
+    <rect x="870" y="575" width="670" height="240" class="room"/>
+    <line x1="870" y1="590" x2="1540" y2="590" stroke="#3b556b" stroke-width="4"/>
+    <text x="1528" y="581" text-anchor="end" class="tiny">потолок Z=2700</text>
+    <rect x="900" y="605" width="120" height="185" class="cab"/>
+    <text x="960" y="690" text-anchor="middle" class="tiny">верхний</text>
+    <text x="960" y="704" text-anchor="middle" class="tiny">шкаф</text>
+    <rect x="1020" y="605" width="120" height="185" class="niche"/>
+    <text x="1080" y="674" text-anchor="middle" class="small">ниша</text>
+    <text x="1080" y="690" text-anchor="middle" class="small">СВЧ</text>
+    <text x="1080" y="708" text-anchor="middle" class="tiny">600 мм</text>
+    <rect x="1140" y="605" width="120" height="185" class="hood"/>
+    <text x="1200" y="674" text-anchor="middle" class="small">вытяжка</text>
+    <text x="1200" y="690" text-anchor="middle" class="tiny">над панелью</text>
+    <rect x="1260" y="605" width="250" height="185" class="cab"/>
+    <text x="1385" y="690" text-anchor="middle" class="small">верхние шкафы</text>
+    <text x="1385" y="706" text-anchor="middle" class="tiny">до потолка</text>
+    <text x="870" y="841" class="note">Ниша СВЧ20 л: проём560–568×362–365×300 мм.</text>
+    <text x="870" y="861" class="note">Требует номинальный модуль600 мм; положение и высота ещё не назначены.</text>
+    <text x="870" y="881" class="note">Не допускать пересечения ниши с холодильной колонной/вытяжкой;</text>
+    <text x="870" y="901" class="note">доступность по росту и безопасная работа над проходом не проверены.</text>
+  </g>
+
+  <rect x="50" y="790" width="755" height="94" rx="5" class="warn"/>
+  <text x="70" y="819" class="panel">Что даёт этап</text>
+  <text x="70" y="844" class="note">400мм достаточно только для компактной кофеварки; 500мм заметно надёжнее.</text>
+  <text x="70" y="866" class="note">Ниша СВЧ по ширине/глубине возможна, но её размещение не доказано. Общий PASS отсутствует.</text>
+  <text x="50" y="936" class="sub">Схема условная, не рабочий чертёж. Точные отступы для пара, открывания, обслуживания, электрических точек и вытяжки не рассчитывались.</text>
+</svg>
