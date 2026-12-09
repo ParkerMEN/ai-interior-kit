@@ -334,3 +334,13 @@ confidence: "high"
 - Epson manual/product page requires appropriate ceiling attachment points and safety wire; actual substrate, anchors, airflow and enclosure not checked.
 - No changes to room base geometry, registers or furniture[]. 3D remains not started; wait for run#65 YAML parse-only result.
 - Next22.34: request POPS MAX dimensioned plan; verify D-ROOM height/case mount datum; check Epson joint lens shift, body/head clearance, mount and ventilation. No selection or 3D.
+
+
+## 2026-12-09 · совместный lens shift и datum потолочного крепления (этап22.34)
+
+- Epson EH-LS12000B User Guide Rev07 стр.40: shift chart показывает H×47%, V×96%; максимумы по двум осям одновременно недостижимы. Для рассчитанной пары7,5%H/72,22%V нормированные доли≈15,9% и75,0%; линейная оценка по наклонной границе диаграммы≈90,9% envelope use, остаток≈9,1%. При фиксированном V условный запас H≈68мм, при фиксированном H запас V≈79мм. Это визуальная интерполяция рисунка, не заводская формула и не измерение аппарата.
+- Руководство стр.143: расстояние от центра линзы до точки крепления потолочного кронштейна96,1мм. При перевёрнутой потолочной установке и lens centreZ=1900 плоскость точки крепления≈Z1996,1; от ceiling placeholderZ2700 до плоскости≈703,9мм. Кронштейн/адаптер/основание не включены.
+- POPS MAX listing rechecked: официальный ракурс рамы и рисунки ручного контроллера, но размерного top view U-основания не найден; центр колонны и устье U не подтверждены.
+- Источники: Epson User Guide Rev07 p40 https://download3.ebz.epson.net/dsc/f/03/00/17/07/81/a33838d74283ebaee6de4e25abd8fae5caa1e6e4/UsersGuide_EHLS12000B_SV_Rev07.pdf#page=40 ; Epson p143 https://download3.ebz.epson.net/dsc/f/03/00/17/07/81/a33838d74283ebaee6de4e25abd8fae5caa1e6e4/UsersGuide_EHLS12000B_SV_Rev07.pdf#page=143 ; POPS MAX https://www.vesalainen.fi/en_US/shop/pops-max-electric-table-frame-564 .
+- Не менялись базовая геометрия, реестры, мебель и статус 3D.
+- Следующий этап22.35: полный вертикальный разрез линзы/кронштейна/корпуса/дивана/экрана; проверить реальные габариты корпуса и головы без выдумывания антропометрии; POPS MAX оставить условным до размерного чертежа сверху.
