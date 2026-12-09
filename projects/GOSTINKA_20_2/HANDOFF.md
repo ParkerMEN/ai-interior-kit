@@ -4,7 +4,7 @@
 
 GOSTINKA_20_2 — концепт-проект студии, модель E-01. Квартира не приобретается; физического доступа и натурного обмера не будет. Не просить владельца делать замеры, фотографии или полевые формы.
 
-**Актуальная точка — после этапа22.96 (2026-12-09).** Рост1600мм не даёт точной высоты плеча/локтя; персональный reach и безопасное снятие горячего не подтверждены. Рабочая проектная зона частого хранения по Siemens —800–1600мм; AMC приводит типовую нижнюю отметку верхнего ряда1400–1500мм. K2 верхний рядZ=1580…2580мм, закрытие до2700мм; СВЧ по высоте не назначена. S-2100-A открытая платформаZ=1140мм, корпус reference до≈1400мм — самый низкий высотный кандидат, но controls/hot-load/clearance не PASS. S-2100-B microwave openingZ=1140…1502/1505мм — в общей зоне частого доступа, но controls1168–1219мм и плечевой offset не проверены. Хранение выше2134мм по NKBA — miscellaneous; тяжелое/частое размещать в нижних ящиках/нижних полках, верхние566мм до2700мм — редкое и лёгкое. Объём хранения не подтверждён. CON-G20-001/002/003/004 OPEN. Следующий этап22.97 — концептуальная карта внутренних полок/ящиков/зон хранения и сервисной зоны сифона; не менять geometry/YAML/CSV, не выбирать бренды и не запускать3D.
+**Актуальная точка — после этапа22.97 (2026-12-09).** Концептуальная карта: K2 dry-base modules hob400+prep800=1200мм gross width/0,72м² footprint при D600; S-2100-A/B hob400+prep500=900мм/0,54м². Это не внутренний литраж. В K2 в prep есть отдельный100-мм координатный service reserve панели. K2 upper bays заданы в YAML: sink storage500, hood600 (сервис), prep-open-appliance700 (без шкафа), fridge overhead600 (редкое лёгкое хранение). S-2100-A: prep500 нижнее хранение для аксессуаров/досок, open microwave platform сверху, hood; остальные верхние модули не картированы. S-2100-B: prep500 drawer candidate, sink600 сервис, hob400 conditional; built-in microwave occupies upper module600×650×340 над sink, hood требует доступа к фильтру; остаток корпуса не считать pantry. Для каждой мойки обязателен открытый service pocket: CTE DB-HS5 §5.1.2 — сифоны доступны из того же помещения и должны иметь очистной регистр. Полезный объём и REQ-G20-KITCHEN-003 capacity PASS не подтверждены. CON-G20-001/002/003/004 OPEN. Следующий этап22.98 — gross-fit типовых категорий хранения в этих зонах, без личного списка/мебельного выбора/геометрии/CSV/3D.
 
 ## С чего начать
 
@@ -440,3 +440,17 @@ S-2000 сохраняет горловину690мм; S-2100 — тумбу600м�
 - No changes to apartment.yaml/furniture/geometry/H-2/drawings/CSV; 3D not run.
 
 **Следующий этап22.97:** концептуальная карта внутреннего разбиения полок, выдвижных элементов, категорий хранения и сервисного места сифона K2/S-2100-A/B.
+
+## Результат этапа22.97
+
+- Сухие нижние модули (hob+prep) номинально: K2 1200мм/0,72м² при D600; S-2100-A/B 900мм/0,54м². Это gross envelope, не полезная вместимость.
+- K2 prep800 имеет100-мм координатный резерв сервисного подключения панели; не засчитывать весь корпус в свободные ящики.
+- K2 upper bays: SINK_STORAGE500; HOOD600; PREPARATION_OPEN_APPLIANCE_ZONE700 (без закрытого шкафа); REFRIGERATOR_OVERHEAD600. По назначению хранения — верх над мойкой только лёгкое/периодическое; fridge-overhead — редкое/лёгкое.
+- S-2100-A: base prep500 ограничен постоянной парой бытовых приборов сверху; базовый storage role — принадлежности подготовки/доска, hob400 — условное cookware, sink600 — service pocket. Upper: open microwave shelf and hood; other units are undefined.
+- S-2100-B: prep500 drawer candidate; sink600 service; hob400 conditional. Built-in microwave upper module600×650×340 occupies candidate cabinet above sink; no residual shelf volume credited. Hood service/filter access retained; other uppers undefined.
+- Each sink unit must keep accessible trap and threaded cleaning plug from same room under CTE DB-HS5 §5.1.2. Don't place full-width fixed drawers before trap/valves; possible detergent container only if real leftover side compartment exists.
+- Siemens guide recommends drawers in base units for visibility / reduced bending and keeping frequently used items in reach. No exact drawer count, organizer, shelf height or liters assigned.
+- Weekly food stock, dinnerware capacity and personal inventory not verified; REQ-G20-KITCHEN-003 no PASS.
+- No changes to apartment.yaml/furniture/coordinates/geometry/H-2/drawings/CSV; 3D not run.
+
+**Следующий этап22.98:** gross-fit common storage item envelopes (plates, glasses, pans, boards, containers, and one-week dry food storage) into designated roles, without inventing personal inventory or changing geometry.

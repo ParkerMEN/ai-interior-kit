@@ -20,19 +20,19 @@ GOSTINKA_20_2 — концепт студии E-01; квартира не при
 Комната в концептуальной геометрии3940×3230мм; коридор1800×1570мм; санузел1980×1570мм. Площади ДДУ20,20м², внутренняя площадь по расчёту18,83284м², сумма прямоугольных контуров18,6608м²; разницу0,17204м² не устранять подгонкой. Балкон4,5572м². Стены500мм и короб500×400мм остаются UNVERIFIED / ASSUMPTION.
 
 
-## Сравнение планировок — этап22.96
+## Сравнение планировок — этап22.97
 
-**Общий ориентир:** Siemens guide — часто используемые предметы800–1600мм от пола; AMC 2025 — нижняя отметка верхних шкафов обычно1400–1500мм; NKBA Guideline21 — низ СВЧ76мм ниже плеча, не выше1372мм, controls1168–1219мм; Guideline27 — хранение выше2134мм считается вспомогательным. Источники — отраслевые/планировочные, не испанская обязательная норма. Рост1600мм не даёт точной высоты плеча, локтя или личного предела захвата.
+**Номинальная сухая нижняя часть:** K2 hob400+prep800=1200мм/0,72м² при глубине600мм; S-2100-A/B hob400+prep500=900мм/0,54м². Это gross footprint, не объём хранения. K2 prep имеет100-мм координатный reserve для service connection панели.
 
-**K2:** верхний ряд1580…2580мм и добор2580…2700мм. Нижний край всего на20мм ниже верхней границы частой зоны; СВЧ по высоте не размещена. Над2134мм находятся446мм основного ряда и120мм добора; отнести к редкому/лёгкому хранению.
+**K2:** sink600 service pocket; hob400 — conditional drawer/cookware; prep800 — основной drawer stack для инструментов, досок, контейнеров, посуды и сухого недельного запаса; fridge600 — fridge. Upper: sink-storage500; hood600 service-only; prep-open-appliance700 no upper storage; fridge-overhead600 rare/light only.
 
-**S-2100-A:** freestanding microwave platform1140мм, корпус-reference до≈1400мм; в диапазоне частого доступа. Controls, hot-load and clearance remain NOT VERIFIED.
+**S-2100-A:** fridge600; prep500 — ограниченное хранение принадлежностей/доски под постоянно стоящей парой приборов; hob400 — conditional cookware; sink600 — service pocket. Upper microwave open shelf over prep and hood; other uppers not mapped, no volume credited.
 
-**S-2100-B:** microwave opening1140…1502/1505мм; within common frequent-use band800–1600mm and lower than NKBA bottom cap1372mm. Control height, shoulder offset and safe hot transfer not verified. Upper storage above2134mm in top tier=566мм.
+**S-2100-B:** fridge600; sink600 service pocket; prep500 drawer candidate; hob400 conditional. Upper built-in microwave occupies module600×650×340 over sink; don't count remainder as shelf without mounting/vent/service check. Hood and filter service access only; other uppers not mapped.
 
-**Storage zones:** heavy items lower drawers; daily light items lower shelf/800–1600; occasional1600–2134; above2134 rare/light. No capacity or personal ergonomics PASS.
+**Сифон:** CTE DB-HS5 §5.1.2 requires individual traps accessible from same room and individual traps to have threaded cleaning plug. No full-width fixed drawer before trap/valves; side residual storage only after plumbing layout.
 
-**Итог:** A — лучший по низкой высоте платформы; B — подходит по общей высотной оболочке, но управление и hot-load неизвестны; K2 — верхний ряд относительно высок, СВЧ Z не задана. CON-G20-001/002/003/004 OPEN. Следующий этап22.97 — концептуальная карта внутренних полок/ящиков/хранения и сервисной зоны сифона.
+**Итог:** K2 has more gross base storage footprint; S-2100-B better workflow but not volume; A open microwave platform consumes upper preparation bay. No storage capacity or kitchen requirement pass. CON-G20-001/002/003/004 OPEN. Следующий этап22.98 — fit generic storage envelopes (plates, glasses, cookware, boards, containers and weekly dry stock).
 
 ## Открытые конфликты и инженерные ворота
 
@@ -40,4 +40,4 @@ CON-G20-001 — скрытие подъёмного рабочего места 
 
 ## Следующий этап
 
-22.97 — концептуальная карта внутренних полок/ящиков/категорий хранения и сервисной зоны сифона. Ни одна планировка не выбрана.
+22.98 — gross-fit типовых предметов хранения в назначенных зонах. Ни одна планировка не выбрана.
