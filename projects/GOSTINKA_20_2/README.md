@@ -734,4 +734,16 @@ B переносит мойку на900мм влево. В A тумба мойк
 
 Источники: [NKBA Guideline22](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25), [Siemens Autumn2026 catalogue](https://media3.bsh-group.com/Documents/28568295_3_Catalogo_Siemens_2026_interactivo.pdf#page=30), [CTE DB-HS](https://www.codigotecnico.org/DocumentosCTE/Salubridad.html) и [HS5, стр.125](https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf#page=125).
 
-**Следующий этап22.79:** проверить компромиссный порядок холодильник600 → панель400 → мойка600 → подготовка500, чтобы сохранить prep рядом с СВЧ и вернуть мойку к условной шахте B. Без изменения H-2, YAML, furniture[] и CSV; без выбора изделий и3D.
+## Этап22.79 — быстрая проверка порядка холодильник → панель → мойка → подготовка
+
+Проверен порядок S-2100-C в том же пятне2100×600мм: холодильник600 → панель400 → мойка600 → подготовка500. Он даёт подготовительную поверхность500×600мм рядом со стороной ручки СВЧ; условная площадка больше ориентира NKBA381×406мм. Мойка подходит к западной границе условной SHAFT-CANDIDATE-B.
+
+Но варочная панель оказывается непосредственно между холодильной колонной и мойкой. При центрировании Domino306мм в модуле400мм остаётся по47мм по бокам; для внешнего контура sink Base600490мм в модуле600мм — по55мм. Расчётный зазор между контурами панели и мойки около102мм, до холодильной колонны около47мм. Bosch в planning guide рекомендует около300мм до высокой колонны и600мм до мойки; это рекомендация, а не местная норма, но показывает масштаб тесноты. NKBA Guideline17 рекомендует площадки305/381мм по сторонам cooking surface — в C они не обеспечены. Схема отклонена как рабочий компромисс.
+
+По условной shaft-зоне A сохраняет500мм пересечения X и140мм зазора по Y; C только соприкасается с зоной по границе X и сохраняет140мм зазора по Y; B имеет ближайший диагональный зазор423,8мм. C ближе B, но не восстанавливает горизонтальную привязку A. Эти величины не являются трубными трассами. CON-G20-004 остаётся OPEN.
+
+Ни один порядок не утверждён; общий kitchen PASS отсутствует. H-2, YAML, furniture[], геометрия, drawings и CSV не менялись; 3D не запускался.
+
+Источники: [NKBA Guideline16–17](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=17), [NKBA Guideline22](https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25), [Bosch kitchen appliance planning](https://www.bosch-home.com/ne/experience-bosch/kitchen-planning-tips/kitchen-appliances), [CTE DB-HS](https://www.codigotecnico.org/DocumentosCTE/Salubridad.html) и [DB-HS C HS5 p.125](https://www.codigotecnico.org/pdf/Documentos/HS/DccHS.pdf#page=125).
+
+**Следующий этап22.80:** проверить отдельное размещение СВЧ вне мокрого модуля при сохранении S-2100-A, чтобы сама prep500 могла служить площадкой под горячую посуду. Без изменения геометрии, выбора моделей и3D.
