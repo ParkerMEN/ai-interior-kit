@@ -557,3 +557,16 @@ confidence: "high"
 - No edits to apartment.yaml, furniture[], H-2 coordinates, drawings or CSV registers; no3D.
 - Sources: VERDE/Primy sink catalogue pp.32–33, NKBA Guidelines, Siemens BF520LMA1; URLs in technical card22.76.
 - Next22.77: check tap hole/lever access/drip zone for both envelopes and examine an alternative microwave location that provides381-mm landing without changing H-2 or registers.
+
+
+## 2026-12-09 · GOSTINKA_20_2: смесительная зона и альтернативное положение СВЧ (этап22.77)
+
+- Для размерных примеров VERDE/Primy 4085F/Base500 и 4092F/Base600 сопоставлены внешний контур, чаша и undermount cutout. При центрировании cutout на глубине столешницы600мм остаётся по97,5мм передней/задней полосы; боковые остатки cutout —47,5мм для Base500 и72,5мм для Base600. Это арифметические gross-поля, не минимальные монтажные отступы.
+- В каталоге не указаны точка/диаметр отверстия смесителя и расстояния от него до кромок. Положение крана, зона капель, достаточность задней перемычки, основание смесителя и доступ к рычагу при росте1600мм не подтверждены; ни один sink/tap PASS не выдан.
+- NKBA Guideline22: reference площадки минимум381×406мм над/под/рядом со стороной ручки СВЧ; Access Standard требует поверхность перед ней или непосредственно рядом. Это американская рекомендация, не испанская норма.
+- Проверен S-2100-B в том же footprint X=1840…3940/Y=1710…2310: холодильник600, мойка600 (X=2440…3040), prep500 (X=3040…3540), панель400 (X=3540…3940). Ниша СВЧ над мойкой смежна с prep500×600 на стороне ручки при восточной ориентации ручки; геометрическая площадка больше381×406мм.
+- Условие: prep500 должна быть свободна во время извлечения горячей посуды. Прежние footprint чайника и крупной кофемашины≈404мм занимают большую часть500-мм ширины, оставляя≈96мм, поэтому одновременное постоянное хранение техники и полная площадка не подтверждены.
+- В S-2100-B мокрый модуль смещается на900мм влево относительно прежнего S-2100-A; реальное подключение и трассировка воды/слива неизвестны. Общие границы кухни, горловина590мм и фронт765/365мм сохраняются.
+- Не менялись H-2 в реестре, apartment.yaml, furniture[], геометрия, drawings и CSV; 3D не запускался. S-2100-B условен, не утверждён владельцем; CON-G20-004 OPEN; общий PASS кухни отсутствует.
+- Источники: VERDE/Primy Kitchen Sinks Catalogue pp.32–33 (https://www.emiratesceramic.ae/uploads/VERDE-CATALOGUE-Kitchen-Sinks-PRC.pdf#page=17); NKBA Kitchen Planning Guidelines, Guideline21–22 pp.24–25 (https://kb.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25); Siemens BF520LMA1 (https://www.siemens-home.bsh-group.com/es/es/product/cookingbaking/hornos/compactos/BF520LMA1).
+- Следующий этап22.78: сравнить S-2100-A/B по основным режимам, освобождению prep500 и последствиям смещения мокрой точки на900мм; не менять H-2/YAML/CSV, не выбирать модели, не запускать3D.
