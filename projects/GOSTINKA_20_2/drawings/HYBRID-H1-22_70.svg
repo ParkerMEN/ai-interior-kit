@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="900" viewBox="0 0 1520 900">
+  <title>GOSTINKA E-01 — укрупнённая гибридная компоновка H-1, этап 22.70</title>
+  <desc>Два плана в координатах владельца. Слева — гибрид H-1 на базе K2 с кухней, увеличенным столом 1200 на 800, диваном, альтернативным гостевым матрасом и спортивным ковриком. Справа — положение стола вдоль западной стены у окна, которое пересекает открытый диван.</desc>
+  <defs>
+    <pattern id="swing" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="#f3f4f6"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#9ca3af" stroke-width="2"/>
+    </pattern>
+    <pattern id="collision" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#fee2e2"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#dc2626" stroke-width="3"/>
+    </pattern>
+    <style>
+      .h1{font:700 25px Arial,sans-serif;fill:#1f2933}
+      .sub{font:13px Arial,sans-serif;fill:#52616b}
+      .panel{font:700 18px Arial,sans-serif;fill:#1f2933}
+      .note{font:12px Arial,sans-serif;fill:#263238}
+      .tiny{font:10px Arial,sans-serif;fill:#263238}
+      .room{fill:#fff;stroke:#596773;stroke-width:2}
+      .kitchen{fill:#eadcc7;stroke:#997751;stroke-width:2}
+      .aisle{fill:#d7e8d9;fill-opacity:.6;stroke:#5d8a69;stroke-width:2;stroke-dasharray:7 5}
+      .desk{fill:#dce7f3;stroke:#43688b;stroke-width:2}
+      .chair{fill:#9db7d0;fill-opacity:.65;stroke:#43688b;stroke-width:2;stroke-dasharray:5 3}
+      .sofa{fill:#dedbd5;stroke:#77736d;stroke-width:2}
+      .body{fill:#bcb8b1;stroke:#77736d;stroke-width:2}
+      .guest{fill:#f4bd88;fill-opacity:.24;stroke:#b45309;stroke-width:2;stroke-dasharray:8 5}
+      .mat{fill:#f4bd88;fill-opacity:.65;stroke:#a74b16;stroke-width:2;stroke-dasharray:7 4}
+      .swing{fill:url(#swing);stroke:#9ca3af;stroke-width:1.2;stroke-dasharray:4 3}
+      .window{stroke:#1686a8;stroke-width:5}
+    </style>
+  </defs>
+
+  <text x="55" y="42" class="h1">GOSTINKA_20_2 — гибридная компоновка H-1</text>
+  <text x="55" y="68" class="sub">Этап 22.70 · укрупнённая 2D-проверка · система владельца X вправо, Y вниз · размеры в мм</text>
+
+  <text x="68" y="119" class="panel">H-1 · полная K2 + стол 1200×800</text>
+  <text x="820" y="119" class="panel">Конфликт · стол у западной стены/окна</text>
+
+  <g id="hybrid-h1">
+    <rect x="68" y="160" width="512.2" height="419.9" class="room"/>
+    <rect x="113.5" y="160" width="117" height="117" class="swing"/>
+    <rect x="393" y="475.90000000000003" width="104" height="104" class="swing"/>
+    <rect x="363.49" y="160" width="138.71" height="312" class="aisle"/>
+    <rect x="502.2" y="160" width="78" height="312" class="kitchen"/>
+    <text x="432.78000000000003" y="184" text-anchor="middle" class="tiny">общая полоса 1067×2400</text>
+    <text x="541.2" y="286" text-anchor="middle" class="note">полная</text>
+    <text x="541.2" y="302" text-anchor="middle" class="note">кухня</text>
+    <text x="541.2" y="319" text-anchor="middle" class="tiny">2400 мм</text>
+    <rect x="237" y="160" width="260" height="208" class="guest"/>
+    <text x="367" y="278" text-anchor="middle" class="tiny">гостевой матрас · альтернативный режим</text>
+    <rect x="70.6" y="284.8" width="156" height="104" class="desk"/>
+    <text x="148.60000000000002" y="327.8" text-anchor="middle" class="note">стол 1200×800</text>
+    <text x="148.60000000000002" y="343.8" text-anchor="middle" class="tiny">длинная сторона по X</text>
+    <rect x="239.925" y="292.6" width="83.85000000000001" height="88.4" rx="7" class="chair"/>
+    <text x="281.85" y="339.6" text-anchor="middle" class="tiny">кресло</text>
+    <rect x="100.5" y="397.9" width="260" height="182" rx="5" class="sofa"/>
+    <rect x="100.5" y="449.90000000000003" width="260" height="130" rx="5" class="body"/>
+    <text x="230.5" y="420" text-anchor="middle" class="note">диван · открыт 2000×1400</text>
+    <text x="230.5" y="512.3" text-anchor="middle" class="tiny">корпус сложенного дивана</text>
+    <rect x="393.845" y="199" width="78" height="234" rx="3" class="mat"/>
+    <text x="432.845" y="316" text-anchor="middle" class="tiny">коврик</text>
+    <text x="432.845" y="329" text-anchor="middle" class="tiny">600×1800</text>
+    <line x1="68" y1="580" x2="580.2" y2="580" class="window"/>
+    <text x="74" y="596" class="tiny">запад</text>
+    <text x="575" y="596" text-anchor="end" class="tiny">окно / балкон</text>
+    <text x="70" y="612" class="tiny">Y=1710</text>
+    <text x="580" y="612" text-anchor="end" class="tiny">Y=4940</text>
+  </g>
+
+  <g id="window-desk-test">
+    <rect x="820" y="160" width="512.2" height="419.9" class="room"/>
+    <rect x="1115.49" y="160" width="138.71" height="312" class="aisle"/>
+    <rect x="1254.2" y="160" width="78" height="312" class="kitchen"/>
+    <rect x="852.5" y="397.9" width="260" height="182" rx="5" class="sofa"/>
+    <rect x="852.5" y="449.90000000000003" width="260" height="130" rx="5" class="body"/>
+    <rect x="822.6" y="407" width="104" height="156" class="desk"/>
+    <text x="874.6" y="483.7" text-anchor="middle" class="tiny">стол 800×1200</text>
+    <rect x="852.5" y="407" width="74.10000000000001" height="156" fill="url(#collision)" stroke="#b91c1c" stroke-width="1.5"/>
+    <text x="889.55" y="501.7" text-anchor="middle" class="tiny">пересечение</text>
+    <text x="889.55" y="514.7" text-anchor="middle" class="tiny">0,684 м²</text>
+    <line x1="820" y1="580" x2="1332.2" y2="580" class="window"/>
+    <text x="826" y="596" class="tiny">запад</text>
+    <text x="1328" y="596" text-anchor="end" class="tiny">окно / балкон</text>
+    <text x="822" y="612" class="tiny">Y=1710</text>
+    <text x="1332" y="612" text-anchor="end" class="tiny">Y=4940</text>
+  </g>
+
+  <text x="68" y="650" class="note">H-1: стол увеличен до0,96 м² (+20% к K2), но его длинная сторона направлена в комнату.</text>
+  <text x="68" y="672" class="note">Зазоры: до гостевого матраса80 мм; до открытого дивана70 мм; до полосы по операторской зоне203 мм.</text>
+  <text x="68" y="694" class="note">Гостевой режим: кресло переместить заранее; кухня/работа выключены. Матрас не пересекает стол и диван.</text>
+  <text x="68" y="716" class="note">Спорт: коврик помещается с полями233,5/300 мм; готовка и транзит остановлены.</text>
+  <text x="820" y="650" class="note">Положение C у окна: стол X=20…820, Y=3610…4810.</text>
+  <text x="820" y="672" class="note">Пересечение с открытым диваном:570×1200=684000 мм²=0,684 м².</text>
+  <text x="820" y="694" class="note">Это проверка только при сохранении K2-положения дивана; другой перенос</text>
+  <text x="820" y="716" class="note">дивана потребует повторно проверить кухню, дверь балкона и гостевой матрас.</text>
+
+  <rect x="68" y="755" width="18" height="13" class="desk"/><text x="94" y="766" class="tiny">стол</text>
+  <rect x="160" y="755" width="18" height="13" class="chair"/><text x="186" y="766" class="tiny">кресло в рабочем режиме</text>
+  <rect x="360" y="755" width="18" height="13" class="sofa"/><text x="386" y="766" class="tiny">диван-кровать</text>
+  <rect x="505" y="755" width="18" height="13" class="kitchen"/><text x="531" y="766" class="tiny">кухня</text>
+  <rect x="625" y="755" width="18" height="13" class="guest"/><text x="651" y="766" class="tiny">гостевой матрас</text>
+  <rect x="820" y="755" width="18" height="13" class="mat"/><text x="846" y="766" class="tiny">коврик, спортивный режим</text>
+  <rect x="1080" y="755" width="18" height="13" fill="url(#collision)" stroke="#b91c1c"/><text x="1106" y="766" class="tiny">конфликт</text>
+
+  <text x="68" y="813" class="sub">Схема условная, не рабочий чертёж. Прозрачные зоны гостевого матраса и коврика — альтернативные режимы, а не одновременная мебель.</text>
+  <text x="68" y="834" class="sub">Проверены прямоугольные конверты. Не подтверждены динамика дверей, полный маршрут, эргономика/режим сидя-стоя, безопасность спорта и коммуникации.</text>
+  <text x="68" y="855" class="sub">H-1 — кандидат для следующего сравнения, не решение владельца; apartment.yaml и реестры не меняются.</text>
+</svg>
