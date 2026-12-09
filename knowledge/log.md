@@ -640,5 +640,19 @@ confidence: "high"
 - Вывод: built-in upper600 over sink600 в S-2100-B с левой петлёй и prep500 справа — ведущий функциональный кандидат, без installation/ergonomics PASS. B не утверждён; мокрая точка сдвигается900мм; CON-G20-004 OPEN, общий kitchen PASS отсутствует. A остаётся альтернативой.
 - H-2, apartment.yaml, furniture[], геометрия, drawings и CSV не менялись;3D не запускался.
 - Источники: Siemens BF520LMA1 official product page (https://www.siemens-home.bsh-group.com/es/es/product/cookingbaking/hornos/compactos/BF520LMA1); spec sheet (https://media3.bsh-group.com/Documents/specsheet/fr-BE/BF520LMA1.pdf#page=3); installation manual (https://media3.bsh-group.com/Documents/9001611128_I.pdf#page=16); Bosch FFL020MS2 product page (https://www.bosch-home.com/de/de/product/kochen-backen/mikrowellen/mikrowellen-freistehend), spec sheet (https://media3.bsh-group.com/Documents/specsheet/en-GB/FFL020MS2B.pdf#page=2), official manual (https://media3.bsh-group.com/Documents/9001625720_D.pdf); NKBA Guideline21–22 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=24).
-- Следующий этап22.83: проверить низкую посадку built-in, mounting plate, control reach, door sweep vs fridge access, hot-dish transfer to prep500, faucet splash/steam and electrical point. Без выбора изделия, переноса мокрой точки и3D.
+- Следующий этап22.84: свести S-2100-A/B по мокрой точке, дверям, посадке горячей посуды и питанию; не проектировать фактическую трассу и не утверждать перенос.
 
+
+
+## 2026-12-09 · GOSTINKA_20_2: низкая встроенная СВЧ, мойка и питание (этап22.83)
+
+- По инструкции Siemens (upper-cabinet connection plate) размер x — расстояние от нижнего отверстия пластины до нижней плоскости шкафа: боковина16–17мм →140мм;17,5–18,5мм →133мм;19–20мм →126мм. При нижней плоскости шкафаZ=1140мм расчётная отметка отверстия —1280/1273/1266мм.
+- Ширина модуля600мм даёт чистый проём568/564/560мм при боковинах16/18/20мм. Значения находятся в диапазоне560–568мм;20мм — ровно минимум. Заднюю стенку за прибором убрать, вентиляционные отверстия не перекрывать; минимальная высота установки850мм.
+- В инструкции найдено расхождение термостойкости: раздел12.1 —95/70°C, раздел12.4 —90/65°C; требуется уточнение по точной версии. Управление/кнопка справа, левая петля; высота осей регуляторов не опубликована.
+- Холодильник находится слева от СВЧ. Его петля/свип неизвестны, поэтому clash-проверка не завершена. Prep500×600 вмещает381×406мм landing area с остатками119/194мм, когда убраны чайник+кофемашина≈404мм ширины и доска. Передача горячей посуды остаётся plan-level only.
+- Мойка4092F/Base600 не задаёт отверстие смесителя; при вырезе455×405мм, центрированном на глубине600мм, формальный остаток до передней/задней кромки97,5мм, но пригодность под основание крана не доказана. Высота смесителя, излив и брызги под СВЧ не проверены.
+- BF520LMA1:220–230В,1270Вт,10А, заземлённая вилка, кабель1300мм. Siemens требует заземлённую розетку, запрещает удлинители/многорозеточные блоки; при недоступной вилке — всеполюсный изолятор с разрывом≥3мм. В REBT ITC-BT-25 C5 — вспомогательные кухонные розетки; точный circuit assignment и точка не определены.
+- Вывод: S-2100-B остаётся ведущим функциональным кандидатом, но installation/ergonomics/water/electrical PASS отсутствуют. A — альтернатива; CON-G20-004 OPEN; общий kitchen PASS нет.
+- H-2, apartment.yaml, furniture[], геометрия, drawings и CSV не менялись; 3D не запускался.
+- Источники: Siemens product page/spec/manual (https://www.siemens-home.bsh-group.com/es/es/product/cookingbaking/hornos/compactos/BF520LMA1; https://media3.bsh-group.com/Documents/specsheet/fr-BE/BF520LMA1.pdf#page=3; https://media3.bsh-group.com/Documents/9001611128_I.pdf#page=16); NKBA Guidelines21–22 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=24); BOE REBT/ITC-BT-25 (https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099&p=20250903&tn=0).
+- Следующий этап22.84: матрица S-2100-A/B по мокрой точке, дверям, горячей посадке и электропитанию.
