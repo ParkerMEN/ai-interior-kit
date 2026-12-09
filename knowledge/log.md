@@ -11,6 +11,19 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-10 · GOSTINKA_20_2: сервисное извлечение/уборка холодильника и СВЧ (этап23.02)
+
+- Fridge pull-forward600мм: K2 aisle1067→467мм; S-2100 clearance765→165мм до сложенного дивана; при раскрытом диване365−600=−235мм. Никакой staged parking bay600×600мм не зарезервирован.
+- Bosch built-in comparator KIV86VS30G:1772мм,541×545мм,61,887кг; niche560×550мм; air inlet/outlet at plinth/top min200см² each. K2 carcass depth555 gives only5мм gross-margin to niche minimum550, before wall/back/cord/channel losses. Это не product selection.
+- Fridge type built-in/freestanding not resolved; K2 only historical side/top outlet reservation; S2100 electrical points not assigned. Toe-kick, feet, floor-cleaning access unknown.
+- Freestanding microwave A Bosch FFL020MS2 442×345×260мм,11.6kg, cable130cm. Manual requires level stable support and clear vents, not decorative door/fitted unit. S2100-A shelf500×400 has58×55мм geometric margin; front cleaning easy, but behind-clean requires moving device. Prep500×600 fits footprint but daily kettle/coffee pair404mm conflicts (442+404=846>500); no separate staging spot/outlet.
+- Built-in microwave B Siemens BF520LM382×594×317mm. Upper cabinet installation needs ≥300mm depth, no rear panel behind in tall unit, vents clear; if plug inaccessible, all-pole isolator with ≥3mm contact gap. Manual includes mounting plate/screws; service extraction needs front access and release of fixings by qualified service, exact removal sequence not specified. Staging594×317mm not allocated.
+- All service/removal/cleaning PASS absent. REQ-G20-KITCHEN-003 NO PASS; CON-G20-001/002/003/004 open. apartment.yaml/furniture/geometry/drawings/CSV unchanged;3D not run.
+- Updated technical card, README, HANDOFF, knowledge/hot.md, knowledge/log.md.
+
+**Следующий этап23.03:** определить проектные сервисные требования к цоколю, вентиляции и розеткам/отключению; без прокладки трасс и изменений геометрии.
+
+
 ## 2026-12-10 · GOSTINKA_20_2: сценарии одновременного открытия холодильника, фасадов и СВЧ (этап23.01)
 
 - NKBA Guideline2: двери входа и приборов не должны мешать друг другу; используем как planning recommendation, не закон Испании. Текущая страница NKBA описывает 5-е издание руководства; проверяемый публичный текст Guideline2 сохраняется ссылкой.
