@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="760" viewBox="0 0 1170 760" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="795" viewBox="0 0 1170 795" role="img" aria-labelledby="title desc">
   <title id="title">GOSTINKA E-01 — coarse 2D layout comparison</title>
   <desc id="desc">Two existing conceptual layout candidates compared by major furniture footprints. AV and detailed mechanisms are excluded. A common hall inset shows the folded treadmill storage reservation.</desc>
   <defs>
@@ -58,13 +58,12 @@
     <text class="tiny" x="270" y="154">1400×2000</text>
 
     <rect class="op" x="82" y="210" width="85" height="80"/>
-    <rect class="desk" x="-?0" y="-?0" width="0" height="0" opacity="0"/>
     <rect class="desk" x="2" y="190" width="80" height="120"/>
     <rect class="chair" x="14" y="216" width="64" height="68"/>
     <text class="small" x="7" y="326">Стол 800×1200</text>
   </g>
 
-  <text class="small" x="48" y="730">Полный холодильник не помещён в проверенную схему C-2; спортплощадка отдельно не пересчитана.</text>
+  <text class="small" x="48" y="730">C-2 сохраняет стол 0,96 м²; полный холодильник не помещён, спортплощадка не пересчитана.</text>
 
   <text class="panel" x="615" y="342">B. Полная K2 + компактный стол</text>
   <text class="sub" x="615" y="363">Полная кухня с холодильником; меньше рабочая поверхность и свободная зона у стола</text>
@@ -96,7 +95,7 @@
     <text class="small" x="148" y="265">Стол</text>
     <text class="tiny" x="148" y="280">800×800</text>
   </g>
-  <text class="small" x="615" y="730">Гостевой режим: работа и готовка выключены; проход по матрасу разрешён владельцем.</text>
+  <text class="small" x="615" y="730">Стол 0,64 м² (−33% к 1200×800); гостевой режим — работа и готовка выключены.</text>
 
   <g transform="translate(48 748)">
     <rect class="mat" x="0" y="0" width="14" height="14"/><text class="tiny" x="20" y="12">гостевой матрас</text>
@@ -106,5 +105,5 @@
     <rect class="kitchen" x="430" y="0" width="14" height="14"/><text class="tiny" x="450" y="12">кухня</text>
     <rect class="tread" x="505" y="0" width="14" height="14"/><text class="tiny" x="525" y="12">хранение дорожки</text>
   </g>
-  <text class="tiny" x="48" y="758">Схема сравнивает только крупные прямоугольные резервы. Не является рабочим чертежом или подтверждением динамики дверей/мебели.</text>
+  <text class="tiny" x="48" y="778">Схема сравнивает только крупные прямоугольные резервы. Это не рабочий чертёж и не подтверждение динамики дверей/мебели.</text>
 </svg>
