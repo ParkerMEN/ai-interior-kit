@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="850" viewBox="0 0 1500 850">
+  <title>GOSTINKA E-01 — sports footprint comparison C-2 and K2, stage 22.69</title>
+  <desc>Conceptual 2D comparison of a 600 by 1800 mm exercise mat in partial-kitchen C-2 and full-kitchen K2. It shows mat footprint only, not safety clearance.</desc>
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#fbe7e7"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#c85a5a" stroke-width="3"/>
+    </pattern>
+    <style>
+      .h1{font:700 26px Arial,sans-serif;fill:#1f2933}
+      .sub{font:400 14px Arial,sans-serif;fill:#52616b}
+      .panel{font:700 18px Arial,sans-serif;fill:#1f2933}
+      .small{font:12px Arial,sans-serif;fill:#31434d}
+      .tiny{font:10px Arial,sans-serif;fill:#31434d}
+      .room{fill:#fff;stroke:#596773;stroke-width:2}
+      .table{fill:#dce7f3;stroke:#43688b;stroke-width:2}
+      .sofa{fill:#dedbd5;stroke:#77736d;stroke-width:2}
+      .kitchen{fill:#eadcc7;stroke:#997751;stroke-width:2}
+      .mat{fill:#f4bd88;fill-opacity:.82;stroke:#a74b16;stroke-width:3;stroke-dasharray:8 5}
+      .aisle{fill:#a8c9b0;fill-opacity:.22;stroke:#5d8a69;stroke-width:2;stroke-dasharray:7 5}
+      .route{fill:none;stroke:#6f9e7b;stroke-width:92;stroke-opacity:.18;stroke-linecap:round;stroke-linejoin:round}
+      .routeLine{fill:none;stroke:#4f805d;stroke-width:2;stroke-dasharray:8 7}
+      .fridge{fill:#bac3cb;stroke:#52616b;stroke-width:2}
+      .access{fill:url(#hatch);stroke:#b44c4c;stroke-width:2;stroke-dasharray:6 4}
+    </style>
+  </defs>
+
+  <text x="62" y="48" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#263238">GOSTINKA_20_2 — спорт: сравнение плановых конвертов</text>
+  <text x="62" y="76" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#52616b">Этап22.69 · координаты владельца, мм · проверяется только footprint коврика 600×1800</text>
+
+  <text x="72" y="128" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#263238">C-2 partial — коврик вне основной полосы маршрута</text>
+  <text x="834" y="128" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#263238">Полная K2 — коврик в общей полосе кухни/прохода</text>
+
+  <!-- C-2 room -->
+  <rect x="72" y="174" width="520.08" height="426.36" class="room"/>
+  <polyline points="177.6,220.2 177.6,282.9 349.2,282.9 349.2,530.4 454.8,553.5" class="route"/>
+  <polyline points="177.6,220.2 177.6,282.9 349.2,282.9 349.2,530.4 454.8,553.5" class="routeLine"/>
+  <rect x="237" y="174" width="165" height="73.26" class="kitchen"/>
+  <text x="319.5" y="210.7" font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#263238">кухонное ядро</text>
+  <rect x="74.64" y="424.8" width="105.6" height="158.4" class="table"/>
+  <text x="127.44" y="505.32" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#263238">стол</text>
+  <text x="127.44" y="523.8" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#263238">800×1200</text>
+  <rect x="460.08" y="192.48" width="132" height="264" class="sofa"/>
+  <text x="526.08" y="312.6" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#263238">диван</text>
+  <text x="526.08" y="331.08" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#263238">сложен</text>
+  <rect x="72" y="331.08" width="79.2" height="79.2" class="fridge"/>
+  <text x="111.6" y="370.68" font-family="Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle" fill="#263238">холодильник</text>
+  <rect x="151.2" y="331.08" width="79.2" height="79.2" class="access"/>
+  <text x="190.8" y="368.04" font-family="Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#263238">доступ</text>
+  <rect x="202.02" y="345.6" width="79.2" height="237.6" class="mat"/>
+  <text x="241.62" y="457.8" font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#263238">коврик</text>
+  <text x="241.62" y="476.28" font-family="Arial, sans-serif" font-size="9" font-weight="400" text-anchor="middle" fill="#263238">600×1800</text>
+  <text x="357.12" y="319.2" font-family="Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#263238">700 мм</text>
+  <text x="357.12" y="337.68" font-family="Arial, sans-serif" font-size="9" font-weight="400" text-anchor="middle" fill="#263238">маршрут</text>
+  <text x="76" y="622.36" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#263238">Y=1710</text>
+  <text x="592.08" y="622.36" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end" fill="#263238">Y=4940</text>
+
+  <!-- K2 room -->
+  <rect x="834" y="174" width="520.08" height="426.36" class="room"/>
+  <rect x="1134.04" y="174" width="140.84" height="316.8" class="aisle"/>
+  <rect x="1274.88" y="174" width="79.2" height="316.8" class="kitchen"/>
+  <text x="1314.48" y="317.88" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#263238">кухня</text>
+  <text x="1204.46" y="187.2" font-family="Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#263238">общая полоса 1067×2400</text>
+  <rect x="836.64" y="300.72" width="132" height="105.6" class="table"/>
+  <text x="902.64" y="350.88" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#263238">стол</text>
+  <text x="902.64" y="368.04" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#263238">1000×800</text>
+  <rect x="867" y="468.36" width="264" height="132" class="sofa"/>
+  <text x="999" y="526.44" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#263238">диван</text>
+  <text x="999" y="543.6" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#263238">сложен</text>
+  <rect x="1164.86" y="213.6" width="79.2" height="237.6" class="mat"/>
+  <text x="1204.46" y="328.44" font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#263238">коврик</text>
+  <text x="1204.46" y="346.92" font-family="Arial, sans-serif" font-size="9" font-weight="400" text-anchor="middle" fill="#263238">600×1800</text>
+
+  <!-- Frame labels and lower notes -->
+  <text x="72" y="634" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#263238">C-2 partial</text>
+  <text x="72" y="656" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#263238">Свободный коридор: 930×2055 мм. Матрас центрирован в нём.</text>
+  <text x="72" y="676" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#263238">Остатки: 165 мм по бокам; 125/130 мм по длине. До стола — 165 мм.</text>
+  <text x="72" y="696" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#263238">До полосы 700-мм маршрута: 125 мм у горизонтальной ветви, 165 мм у дальней.</text>
+  <text x="72" y="716" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#a23d3d">При отдельном холодильнике доступ пересекает коврик на 215×490 мм = 0,10535 м².</text>
+
+  <text x="834" y="634" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start" fill="#263238">Полная K2</text>
+  <text x="834" y="656" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#263238">Полоса: 1067×2400 мм. Для коврика остаётся 233,5 мм по бокам и 300 мм по концам.</text>
+  <text x="834" y="676" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#263238">Но это та же полоса, которая обслуживает кухню и проход к балкону.</text>
+  <text x="834" y="696" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#263238">Во время спорта готовка и транзит выключаются. Это режим, не постоянная свободная зона.</text>
+  <text x="834" y="716" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#8b5622">В C-2 тестируется partial kitchen; полноразмерного холодильника в линии нет.</text>
+
+  <!-- Legend and scope -->
+  <rect x="72" y="752" width="18" height="13" class="mat"/>
+  <text x="98" y="764" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#263238">коврик</text>
+  <rect x="190" y="752" width="18" height="13" class="aisle"/>
+  <text x="216" y="764" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#263238">общая полоса / маршрут</text>
+  <rect x="390" y="752" width="18" height="13" class="access"/>
+  <text x="416" y="764" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#263238">зона доступа холодильника</text>
+  <rect x="660" y="752" width="18" height="13" class="table"/>
+  <text x="686" y="764" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#263238">стол</text>
+  <rect x="760" y="752" width="18" height="13" class="kitchen"/>
+  <text x="786" y="764" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#263238">кухня</text>
+  <rect x="900" y="752" width="18" height="13" class="sofa"/>
+  <text x="926" y="764" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#263238">диван</text>
+  <text x="72" y="815" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#52616b">Важно: габарит коврика — не безопасная зона для гантелей, штанги, турника или беговой дорожки; это не план расстановки и не PASS.</text>
+</svg>
