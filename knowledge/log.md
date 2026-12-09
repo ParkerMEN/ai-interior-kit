@@ -820,3 +820,17 @@ confidence: "high"
 - Обновлены: техническая карточка, README, HANDOFF, knowledge/hot.md, knowledge/log.md.
 
 **Следующий этап23.04:** проверить сохранение сервисного доступа и резервов вентиляции/питания в K2/S-2100 без назначения точек и корректировки планировки.
+
+
+## 2026-12-10 · GOSTINKA_20_2: сохранение сервисных резервов K2 / S-2100 (этап23.04)
+
+- K2 has two relevant concept reserves: open microwave platform550×650mm with an open wall bay and a broad electrical reservation; this is the most serviceable current microwave candidate, but exact socket/plug access remains unverified.
+- Found overlap in the K2 refrigerator point: planning range Y3510…4110/Z1800…2500 on the east wall is behind the refrigerator body at lower heights and the overhead refrigerator cabinet at higher heights. Preserve the requirement only on an actual exposed side/adjacent service face; current range is not an accessible wall socket.
+- K2 overhead cabinet Y3510…4110/Z2050…2650 occupies the top of the refrigerator column; no continuous upper air outlet is reserved. At600mm width,200cm² net vent area equals33.3mm clear height only for100% free area; actual grille gross size and plinth height remain unknown.
+- S-2100-A has open microwave shelf500×400mm but no reserved fridge/microwave socket. Prep500 side panel is only a possible, unproven service face.
+- S-2100-B Siemens built-in microwave needs open rear/inlet ventilation and, if plug inaccessible, accessible all-pole isolator≥3mm at the installation side. A separate dry service panel/outlet has not been reserved; do not assume sink600 cabinet can host mains point without electrical/plumbing separation.
+- Pull-forward fridge600mm: K2 residual aisle467mm; S-2100 residual distance165mm to folded sofa. No parking600×600mm. All branches NO service/electrical/ventilation PASS.
+- No edits to apartment.yaml, furniture[], geometry, drawings or registers; 3D not run.
+- Updated technical card, README, HANDOFF, knowledge/hot.md, knowledge/log.md.
+
+**Следующий этап23.05:** concept service interfaces for K2 and quantify the trade-off between upper storage above the refrigerator and a model-compliant ventilation path.
