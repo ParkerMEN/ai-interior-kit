@@ -702,3 +702,19 @@ confidence: "high"
 - Источники: Teka hood guide (https://www.teka.com/es-es/que-campana-extractora-comprar/); TL1 52 page/manual (https://www.teka.com/es-es/producto/tl1-52_40474400/; https://d7rh5s3nxmpy4.cloudfront.net/CMP1219/files/1/TL1_52-UserManual-ES-DE-EN-FR-PT-TR-EL-UK-RU-CS-SK-PL-HU-BG-RO-AR.pdf); CATA G-45 X (https://www.cata.com/es-es/catalogo/cata/campanas/grupos-filtrantes/g-45-x/); Teka CNL6610 (https://www.teka.com/es-es/producto/cnl-6610_40436830/); Teka CC485 BK (https://www.teka.com/es-es/producto/cc-485-bk_112910006/); BOE Orden FOM/588/2017 (https://www.boe.es/eli/es/o/2017/06/15/fom588).
 
 - Следующий этап22.87: совместная2D-проверка кухни, подъёмного стола и возможной станции приборов; оценить конфликт зон и свободную площадь.
+
+## 2026-12-09 · GOSTINKA_20_2: совместная компоновка S-2100 и мебели (этап22.87)
+
+- Общие координаты S-2100-A/B: X1840…3940,Y1710…2310 (2100×600). С базовым working_place tabletop X1300…2500,Y1710…2510 пересечение660×600=0,396м².
+- Базовый sofa folded X2940…3940,Y1850…3850 пересекается с кухней на1000×460=0,460м²; open sleeping X2540…3940,Y1850…3850 —1400×460=0,644м².
+- Proposed station500×600 X1340…1840,Y1710…2310 пересекается с базовым столом на500×600=0,30м². Базовые desk/sofa reserves и S-2100 — разные несовместимые ветки.
+- Scenario using existing K2 alternate locations: desk X100…1300,Y2610…3410; chair active X1377,5…2022,5,Y2670…3350; chair stowed X377,5…1022,5,Y2670…3350; sofa open X250…2250,Y3540…4940; folded X250…2250,Y3940…4940. With these placements direct rectangle collisions with S-2100 and station disappear.
+- Station nearest corner to K2 desk is offset40mm X /300mm Y, diagonal≈302,65mm; not a passage width. Main kitchen nearest corner to desk offset540/300mm, diagonal≈617,82mm.
+- Concept working aisle with station: X1340…3940,Y2310…3377 (2600×1067). Active chair intersection645×680=0,4386м²; stowed chair X377,5…1022,5 has no intersection and317,5mm X gap. Base work and kitchen modes must alternate.
+- Without station aisle beginsX1840; active chair overlap182,5×680=0,1241м²; chair tuck again clears it.
+- Kitchen footprint: S-2100 main1,26м²; plus station0,30 ->1,56м². K2 line2400×600 ->1,44м². S-2100+station adds0,12м² base area and200mm line length. Including 1067-mm access envelope, length difference corresponds to0,2134м² extra zone, not all exclusively occupied floor.
+- K2 prep800×555: kettle212×150 + auto coffee machine230×430 + board300×400 require742мм combined width of800;58мм remain. Max depth430 of555 leaves125. Upper microwave reservation600×400. Gross footprint only, not operational clearance/electrical/ventilation pass.
+- Result: base S-2100 positions are incompatible with base desk/sofa. K2-positioned desk and wide-aisle sofa remove hard object conflicts; station is possible only as a separate sequential mode. K2 currently uses less kitchen area and already accommodates the appliances by gross footprint; no plan is selected.
+- H-2, apartment.yaml, furniture[], geometry, drawings, CSV unchanged;3D not run. CON-G20-004 OPEN; overall kitchen PASS absent.
+
+- Следующий этап22.88: режимная матрица K2 vs S-2100 по работе, кухне, спорту, сну и гостям.
