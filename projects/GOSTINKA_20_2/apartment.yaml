@@ -2464,7 +2464,8 @@ planning_reservations:
                   fabric_exit_or_case_lower_edge_candidate_z_mm: 2150
                   motor_case_bounds_z_mm: [2150, 2230]
                   motor_case_to_ceiling_gap_mm: 470
-                  motor_case_to_projector_mount_plane_vertical_separation_mm: 153.9
+                  motor_case_to_projector_mount_plane_z_difference_only_mm: 153.9
+                  z_difference_note: "THE SCREEN CASE AND PROJECTOR ARE AT DIFFERENT XY LOCATIONS; THIS IS ONLY A COORDINATE DIFFERENCE, NOT A PHYSICAL CLEARANCE."
                   status: "CELEXON DIMENSIONAL COMPARATOR ONLY; SCREEN WALL FIXINGS AND FABRIC EXIT DATUM UNCONFIRMED"
                 projector:
                   lens_center_z_mm: 1900
@@ -2510,8 +2511,9 @@ planning_reservations:
                   intake_locations: ["RIGHT SIDE FILTER INTAKE", "TOP INTAKE"]
                   ceiling_mount_orientation_effect: "THE NORMAL TOP INTAKE FACES DOWNWARD INTO THE ROOM WHEN CEILING-MOUNTED INVERTED; SIDE INTAKE AND FRONT EXHAUST ALSO REQUIRE CLEAR AIR PATHS"
                   heat_dissipation_btu_per_hour_max: 1026.8
-                  sealed_enclosure_allowed: false
-                  status: "AIRFLOW CANNOT BE PASSED FROM A FOOTPRINT; A CLOSED COMPARTMENT MUST NOT BLOCK THE INTAKES/EXHAUST. THE MANUAL DOES NOT PROVIDE A NUMERIC FREE-SPACE VALUE HERE."
+                  sealed_enclosure_verified: false
+                  housing_requirement: "A FULLY CLOSED OR UNVENTILATED BOX CANNOT BE ACCEPTED; ANY HOUSING WOULD NEED TO KEEP EVERY INTAKE AND EXHAUST OPEN AND BE VALIDATED AGAINST THE MANUAL."
+                  status: "AIRFLOW CANNOT BE PASSED FROM A FOOTPRINT; THE MANUAL DOES NOT PROVIDE A NUMERIC FREE-SPACE VALUE HERE."
                 kitchen_environment:
                   nearest_plan_distance_to_K2_cabinet_envelope_mm: 1186
                   nearest_2d_gap_to_K2_aisle_rectangle_mm: 301.6
