@@ -545,3 +545,15 @@ confidence: "high"
 - apartment.yaml, furniture[], H-2 coords, drawings, CSV registers не менялись; 3D не запускался.
 - Источники: Franke AZN611-86/AZN651; NKBA Guidelines11,12,21,22; Siemens BF520LMA1; BAuA Fb1023; HSE L23. URLs указаны в technical card22.75.
 - Следующий этап22.76: снизить нишу СВЧ внутри650-мм шкафа и повторить посадочную площадку для горячей посуды; проверить малые наружные габариты мойки вместе с cutout и hob, не выбирая изделия и не меняя geometry.
+
+
+## 2026-12-09 · GOSTINKA_20_2: lower microwave position and compact sink envelopes (22.76)
+
+- Lowering the 365-mm microwave opening to the cabinet bottom gives Z=1140…1505mm versus centered Z=1282.5…1647.5mm: both edges shift down142.5mm; top edge is95mm below the user's1600mm height. Gross clearance above opening285mm; above the382-mm appliance body268mm. Shelves, mounting, ventilation and installation gaps are not checked.
+- The S-2100 over-sink niche still lacks a safe 381-mm side landing: west side is the 400-mm hob, east side has no worktop, and prep500 is separated by the hob. Hob cannot be used for hot cookware. No functional PASS.
+- VERDE/Primy catalogue envelopes: 4085F Base500, external440×440, bowl400×400, undermount cutout405×405mm; 4091F Base500, external380×440, bowl340×400, cutout345×405mm; 4092F Base600, external490×440, bowl450×400, cutout455×405mm. Their full outer widths fit the respective module width as gross envelopes; no product selected and no installation PASS.
+- At600-mm countertop depth, a440-mm sink depth leaves160mm total front/back margin, nominally80mm each if centered. Actual tap hole, rear rail, front rail, clips, cabinet clear width, siphon and cutout placement remain unchecked.
+- S-2000 retains690-mm throat; S-2100 retains590-mm throat and600-mm sink cabinet. CON-G20-004 OPEN; no overall kitchen PASS.
+- No edits to apartment.yaml, furniture[], H-2 coordinates, drawings or CSV registers; no3D.
+- Sources: VERDE/Primy sink catalogue pp.32–33, NKBA Guidelines, Siemens BF520LMA1; URLs in technical card22.76.
+- Next22.77: check tap hole/lever access/drip zone for both envelopes and examine an alternative microwave location that provides381-mm landing without changing H-2 or registers.
