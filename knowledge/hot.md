@@ -54,7 +54,7 @@ Prep500×600мм принимает площадку381×406мм (остатки
 
 S-2100-B остаётся условным функциональным кандидатом, A — альтернативой; мокрая точка в B сдвигается900мм и не подтверждена. CON-G20-004 OPEN; общего kitchen PASS нет. H-2, apartment.yaml, furniture[], геометрия, drawings и CSV не менялись;3D не запускался.
 
-**Следующий этап22.85:** проверить восточный торец S-2100-B — панель400мм у стены, боковые отступы/вытяжку и рабочую площадку рядом.
+**Следующий этап22.86:** проверить постоянную парковку чайника/кофемашины вне prep500 и стандартные варианты габарита/позиции вытяжки без переноса мокрой точки.
 
 
 ## Кухня — результат этапа22.84
@@ -74,3 +74,18 @@ A выигрывает по плановой близости к условно�
 Ссылка на DB-HS ведёт на консолидированный информационный текст CTE, который сам по себе не имеет юридической силы; для нормативного вывода сверять публикации BOE и проект здания.
 
 **Следующий этап22.85:** проверка панели400мм у восточной стены, её боковых зазоров, вытяжки и рабочей площадки.
+
+
+## Кухня — результат этапа22.85
+
+S-2100-B hob400 на восточном торце X3540…3940, центрX3740. Bosch 30см Domino reference PIB375FB1E: корпус306×527мм, вырез270×490…500мм. При центрировании на модуле400×600мм cutout side margins65мм, корпус margins47мм; front/back cutout margin50…55мм. Bosch diagram: min50 side clearance, min40 до стены. Получается только gross-fit, запас небольшой и не installation PASS.
+
+Prep500 — единственная countertop side landing у панели; с востока стена. NKBA GL17 рекомендует305/381мм по сторонам (не испанская норма). Kettle+coffee≈404мм, оставляя96мм ширины, когда стоят на prep500. Поэтому постоянное место приборов и полноценная рабочая/горячая landing area одновременно пока не доказаны.
+
+Hob center B X3740; старый internal-A centerX3140. Ось hood при переходе к B смещается на600мм восточнее. Условный hood600, центрированный над hob, выйдет за восточную стену на100мм; смещение влево на100мм требует проверить capture zone. Hood model, width, vertical Z, duct and outlet unknown. Bosch DWB98PR50 example: min550mm and recommendation650mm above electric hob, but exact manual prevails; not a universal rule.
+
+BOE Orden FOM/588/2017 / DB-HS3: system for cooking-contaminant extraction independent from general room ventilation, minimum50l/s=180m³/h. Existing duct/installed flow not known. Conditional plumbing shaft candidate is not a confirmed extractor duct.
+
+**Итог:** hob gross-fits 400 module for one 30cm induction reference, but eastern end B remains conditional; no hob-install, landing, hood or ventilation PASS. S-2100-A remains alternative; CON-G20-004 OPEN; overall kitchen PASS absent. H-2, apartment.yaml, furniture[], geometry, drawings and CSV unchanged; no 3D.
+
+**Следующий этап22.86:** проверить постоянную парковку чайника/кофемашины вне prep500 и стандартные варианты габарита/позиции вытяжки без переноса мокрой точки.

@@ -671,4 +671,18 @@ confidence: "high"
 - Горловина590мм, фронт765/365мм, приготовление при открытом диване выключено. H-2, apartment.yaml, furniture[], геометрия, drawings, CSV не менялись;3D не запускался.
 - Источники: CTE DB-HS5 (https://www.codigotecnico.org/pdf/Documentos/HS/DBHS.pdf#page=113; https://www.codigotecnico.org/pdf/Documentos/HS/DBHS.pdf#page=117); BOE REBT ITC-BT-25 (https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099&p=20250903&tn=0); Siemens BF520LMA1 page/spec/manual; Bosch FFL020MS2B manual; NKBA Guidelines21–22.
 - CTE DB-HS PDF помечен как консолидированный информационный текст без самостоятельной юридической силы; для правовой проверки ориентироваться на BOE и проект здания.
-- Следующий этап22.85: проверить восточный торец S-2100-B — панель400мм у стены, боковые отступы, вытяжку и рабочую площадку.
+- Следующий этап22.86: проверить постоянную парковку чайника/кофемашины вне prep500 и стандартные варианты габарита/позиции вытяжки.
+
+
+## 2026-12-09 · GOSTINKA_20_2: восточный торец варочной панели S-2100-B (этап22.85)
+
+- S-2100-B hob400: X3540…3940, Y1710…2310, centreX3740. Bosch PIB375FB1E dimensional reference: external body306×527mm; cutout270×490…500mm. In nominal400×600 bay, centring yields65mm cutout margin each side,47mm body margin each side and50…55mm front/back cutout margins.
+- Bosch diagram gives min50mm side clearance and separate min40mm from hob cutout to wall. Arithmetic margins from the nominal centred opening are15mm/25mm. GROSS FIT only; no installation PASS due to no chosen hob, exact template or worktop structure.
+- Only countertop side landing is prep500 on west; east is wall/line end. NKBA GL17 gives305mm on one side and381mm on the other (planning guideline, not Spanish code). Kettle+coffee appliance envelope≈404mm leaves96mm free on prep500, so permanent parking and a usable work/landing area cannot be assumed simultaneously.
+- Hob centre B X3740 versus A internal position X3140, a 600mm shift east. Conditional hood envelope600mm centred on B would spanX3440…4040 and protrude100mm beyond the east boundary X3940. A 100mm west offset could keep its outer envelope in X3340…3940, but capture-zone alignment is unknown. Actual hood dimensions/position/duct are absent.
+- Bosch catalogue DWB98PR50 example states min550mm / recommended650mm above electric surface; model-specific reference only. The cooktop surface Z and hood bottom Z are not available.
+- BOE Orden FOM/588/2017 amended CTE DB-HS3: cooking area must have a contaminant-extraction system independent of general room ventilation, min50l/s = 180m³/h. Actual installed flow and duct route unknown. Plumbing shaft candidate is not a verified hood duct.
+- Result: hob fits nominal400×600 for one 30cm induction reference, but B remains conditional: one landing side only, prep500 overloaded by permanent appliances, no hood or extraction PASS. A remains an alternative. CON-G20-004 OPEN; no overall kitchen PASS.
+- H-2, apartment.yaml, furniture[], geometry, drawings and CSV registers unchanged; 3D not run.
+- Sources: Bosch PIB375FB1E catalog technical diagram (https://media3.bosch-home.com/Documents/24873080_Bosch_Major_Domestic_Appliances_Built-in_Catalogue_2024.pdf#page=50); BOE Orden FOM/588/2017 (https://www.boe.es/buscar/doc.php?id=BOE-A-2017-7163); NKBA GL17 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=18).
+- Следующий этап22.86: проверить постоянную парковку чайника/кофемашины вне prep500 и стандартные варианты габарита/позиции вытяжки.
