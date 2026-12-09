@@ -11,6 +11,19 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-10 · GOSTINKA_20_2: вертикальные уровни хранения и исправление размерных осей (этап22.99)
+
+- Повторная сверка источников обнаружила важную ошибку этапа22.98: IKEA 365+ банка2,3л — длина170, ширина80, высота300мм. Четыре банки стоя занимают340×160мм, не340×600. FDA No.2 can —Ø87,3×115,9мм, три footprint≈270×90мм, не270×120.
+- В prep500×600 помещён контрольный общий план480×520: коробка посуды270×260×300 (в плане300×270), 6 стаканов180×270, 4 сухие банки340×160 и 3 консервные банки270×90. Требуемый clear height320мм определяется высокой сухой банкой. Load/access не проверены.
+- Cookware: K2 footprint610×480, maximum product height150мм with lid; reserve180мм. S-2100 full set does not yet have a proven one-level plan. 6×1л containers footprint420×450 or630×300, height60, reserve80mm.
+- APTITLIG board450×280×16мм совместно с 6 контейнерами fits K2 in630×580, but not S-2100 in500×600; S-2100 needs separate flat level or vertical slot.
+- Concept K2 height program320+180+80=580mm clear before constructional losses. K2 upper cabinets start Z1580mm; almost all above Siemens frequently-used range800–1600mm. User height1600mm does not determine shoulder/eye reach; no personal reach PASS.
+- REQ-G20-KITCHEN-003 remains NO PASS. No owner decision; CON-G20-001/002/003/004 open. apartment.yaml, furniture[], geometry, drawings, CSV unchanged;3D not run.
+- Updated technical card, README, HANDOFF, knowledge/hot.md and knowledge/log.md.
+
+**Следующий этап23.00:** фронтальный доступ к выдвижным уровням и фасадам по gross-конвертам, без выбора механизмов и изменения геометрии.
+
+
 ## 2026-12-09 · GOSTINKA_20_2: gross-fit предметов хранения K2 / S-2100 (этап22.98)
 
 - Сформированы контрольные размерные конверты по открытым карточкам IKEA и стандартному формату банки FDA: комплект посуды18шт. (6×24см,6×20см,6×19см); стакан90×140мм; сковорода420×260мм; ковш2л350×190мм; кастрюля3л290×220мм; доска450×280мм; контейнер1л210×150×60мм; банка2,3л300×170×80мм; консерва округлена до90×120мм.
