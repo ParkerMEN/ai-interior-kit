@@ -611,3 +611,18 @@ confidence: "high"
 - Не менялись H-2, S-2100-A, apartment.yaml, furniture[], геометрия, drawings и CSV;3D не запускался.
 - Источники: Bosch FFL020MS2 official product page (https://www.bosch-home.com/de/de/product/kochen-backen/mikrowellen/mikrowellen-freistehend/FFL020MS2); Bosch FFL020MS2B manual pp.2,6 (https://www.siriusbuyinggroup.co.uk/wp-content/uploads/pim_614432_user_manual_II_FFL020MS2B-1.pdf#page=6); NKBA Guideline21 p.24 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=24) и Guideline22 p.25 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=25).
 - Следующий этап22.81: сравнить узкий freestanding envelope с500-мм shelf и550-мм shelf с выступом50мм; проверить сторону ручки, door sweep и высоту controls, сохранив prep500 чистой. Без выбора товара, изменения геометрии и3D.
+
+
+## 2026-12-09 · GOSTINKA_20_2: сравнение узкого СВЧ-envelope, опоры550мм и дверного вылета (этап22.81)
+
+- Уточнена трактовка руководства Bosch FFL020M…: на схеме бокового зазора показано «100», но единица измерения не напечатана и текстом не указана. Это не доказанное требование100мм для Bosch FFL020MS2. Руководство всё же подтверждает freestanding use, требование ровной прочной опоры и свободных вентиляционных прорезей; установка в мебельный блок не предусмотрена.
+- Официальный лист Bosch FFL020MS2B: корпус260×442×345мм, масса12,2кг, левая петля; органы управления справа. На500-мм открытой опоре остаётся58мм суммарно сбоку, но вентиляционный PASS не подтверждён.
+- Контрольный Siemens HF12M240: ширина461мм; официальный manual требует минимум10см свободного пространства слева у вентиляционных прорезей. Получается561мм общего envelope: дефицит61мм для500 и11мм для550. Изготовитель помечает модель как недоступную; она используется только как размерный/вентиляционный контроль.
+- Для условного Bosch442+100 слева корпус занимаетX=2540…2982 и выступает42мм за prep500. Контрольная Domino306мм, центрированная в hob400, начинаетсяX≈2987: зазор до корпуса≈5мм. Опора550 заканчиваетсяX=2990 и пересекает плановый контур панели≈3мм. Это проекция конвертов; вертикальные зазоры и тепловое взаимодействие не проверены.
+- При тестовом открытии дверцы Bosch на90° её ширина442мм даёт вылет за фронт столешницы≈187…242мм. При известном проходе765мм до сложенного дивана в плане остаётся523…578мм. Высота двери1140…1400мм; удобство посадки горячего блюда на prep500 под открытой дверцей не подтверждено.
+- Prep500×600мм gross-fit включает посадочную площадку381×406мм. Контрольная Z-отметка органов управления, плечо, столешница и питание неизвестны; ergonomic/install PASS отсутствует.
+- Итог: open shelf над prep500 остаётся CONDITIONAL / NOT APPROVED; S-2100-A сохранён. CON-G20-004 OPEN; общий kitchen PASS отсутствует.
+- H-2, apartment.yaml, furniture[], геометрия, drawings и CSV-реестры не менялись; 3D не запускался.
+- Источники: Bosch FFL020MS2B official spec sheet (https://media3.bosch-home.com/Documents/specsheet/en-GB/FFL020MS2B.pdf#page=2); Bosch FFL020M… manual (https://media3.bosch-home.com/Documents/9001625720_D.pdf#page=6); Siemens HF12M240 official product page (https://www.siemens-home.bsh-group.com/de/de/product/HF12M240); Siemens HF12M240 official manual (https://media3.bsh-group.com/Documents/9000695397_G.pdf#page=16); NKBA Guideline21–22 (https://media.nkba.org/uploads/2022/05/Kitchen-Planning-Guidelines.pdf#page=24).
+- Следующий этап22.82: сравнить gross fit верхнего модуля СВЧ над sink600 в S-2100-B с prep500 непосредственно со стороны ручки; проверить доступ/landing, не решая перенос мокрой точки и без выбора изделия/3D.
+
