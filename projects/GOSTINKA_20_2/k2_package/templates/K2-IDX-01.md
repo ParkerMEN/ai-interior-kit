@@ -154,7 +154,11 @@
 | Нет противоречивых или устаревших ссылок | NOT REVIEWED | |
 | Scope MAP-01 и MAP-02 полный | NOT REVIEWED | |
 | Все интерфейсы GA-01 прослеживаются к строкам DT/MAP согласно primary owner | NOT REVIEWED | |
-| Supporting detail не создаёт второго Primary Document | NOT REVIEWED |\n| Каждый Source ID разрешается в одну существующую запись реестра | NOT REVIEWED |\n| Каждый Supporting Source ID связан с точным документом, редакцией и locator | NOT REVIEWED |\n| Gate и Primary Document соответствуют разрешённой матрице | NOT REVIEWED |\n| Нет неизвестных ID, циклических зависимостей или конфликтующих редакций | NOT REVIEWED | |
+| Supporting detail не создаёт второго Primary Document | NOT REVIEWED |
+| Каждый Source ID разрешается в одну существующую запись реестра | NOT REVIEWED |
+| Каждый Supporting Source ID связан с точным документом, редакцией и locator | NOT REVIEWED |
+| Gate и Primary Document соответствуют разрешённой матрице | NOT REVIEWED |
+| Нет неизвестных ID, циклических зависимостей или конфликтующих редакций | NOT REVIEWED | |
 | UNKNOWN / условные значения не замаскированы | NOT REVIEWED | |
 | Подписи и даты проверки присутствуют | NOT REVIEWED | |
 
