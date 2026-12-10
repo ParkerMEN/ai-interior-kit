@@ -76,6 +76,10 @@ IN-09 и IN-10A/B/C остаются отдельными методически
 
 Статусы без изменений: IN-01…IN-07 NOT PROVIDED; IN-08 BLOCKED; IN-09 NOT DEFINED; IN-10A/B/C BLOCKED; IN-11 NOT PROVIDED. Ни один gate не повышен; шаблоны имеют TEMPLATE / NOT REVIEWED / NOT FOR MANUFACTURE. YAML/furniture/geometry/drawings/CSV не менялись; 3D не запускался.
 
+## Результат этапа23.36
+
+Проведён структурный аудит семи K2-шаблонов. В GA-01 исправлены множественные primary detail owners I-05/I-10/I-11 и добавлен I-11 в виды V-03/V-05. K2-IDX-01 задаёт один Primary Document и точный locator на Claim ID; Supporting evidence отделено. MAP-01/02 корректно ограничивают отрицательные выводы полным scope; C0-A/B раздельны; DT-03 ждёт OEM-01. Это QA структуры, не проверка конструкции. Gate-статусы без изменений: IN-01…IN-07 NOT PROVIDED; IN-08 BLOCKED; IN-09 NOT DEFINED; IN-10A/B/C BLOCKED; IN-11 NOT PROVIDED. DOCUMENT REVIEWED/PHYSICAL TESTED/PASS нет. YAML/furniture/geometry/drawings/CSV не менялись; 3D не запускался.
+
 ## Следующий этап
 
-23.36 — проверить внутреннюю согласованность созданных форм, единственность первичного локатора и корректную обработку отрицательных выводов/неопределённых данных; не заполнять шаблоны внешними данными и не выпускать чертежи.
+23.37 — проверить трассируемость интерфейсов GA-01 к точным локаторам DT-01/02/03 и MAP-01/02 и отсутствие дублирования первичных утверждений в K2-IDX-01.
