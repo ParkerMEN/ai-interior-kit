@@ -838,5 +838,18 @@ S-2000 сохраняет горловину690мм; S-2100 — тумбу600м�
 
 Источники: [Parker PIP / Seal Retention](https://discover.parker.com/oes-seal-retention); [Parker Self-Retaining Seals TSD 5449](https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/Parker_TechSeal_Self_Retaining_Seals_TSD_5449.pdf); [Parker EZ-Lok Retained Seals](https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/Engineered-Solutions-22---EZ-Lok-Retained-Seals.pdf); [Rogers Technical Sealing Guide](https://rogerscorp.com/-/media/project/rogerscorp/documents/elastomeric-material-solutions/bisco/english/technical-information/sealing-design-guide.pdf); [Rogers Foam Bonding Failure Modes (2026)](https://www.rogerscorp.com/blog/2026/foam-bonding-failure-modes-how-to-interpret-peel-test-results).
 
-**Следующий этап23.20:** сервисная процедура замены одного контура Qn для варианта A и carrier D; проверить обратимость, подготовку/очистку и восстановление длины петли без снятия соседей.
+
+## Результат этапа23.20 — сервисная замена одного контура Qn
+
+- Описана desk-level процедура для A (PIP/friction-fit в канавке съёмной Q-панели) и D (отдельный сменный carrier). C0 и три соседние секции остаются установленными.
+- Для A: снять Qn; уложить на чистую защищённую поверхность; аккуратно извлечь старую петлю; очистить/высушить/осмотреть канал; сверить новую петлю и свободную длину; уложить от одной точки последовательно по контуру без растяжения/скручивания; проверить полную посадку; вернуть Qn по нормали.
+- Parker демонстрирует метод для hollow O-ring: начать в одной точке и последовательно вдавливать по пазу; не растягивать кольцо вокруг канавки; снятие — мягко вытянуть старый seal. Это аналогия для будущего PIP-профиля K2; инструкции выбранного профиля будут приоритетны.
+- Не использовать универсальные растворители/абразивы/металлические инструменты; очистка должна быть совместима с панелью, покрытием и уплотнителем. При дефекте паза остановить замену, не компенсировать клеем.
+- Для D предпочтительна замена carrier в сборе. Переклейка gasket на carrier — только на верстаке и по OEM-инструкции PSA. Крепления carrier не проходят через активную sealing line.
+- Для PSA критичны чистота, давление, температура и dwell; 3M-параметры не переносятся на K2 без конкретного продукта. При отказе фиксировать место разрушения: clean peel / cohesive failure / foam split / foam tear.
+- PASS нет: физический макет и циклы не выполнены. Не выбраны материал, профиль, клей, химия, инструмент, carrier, размеры, допуски или холодильник. Геометрия/YAML/furniture/drawings/CSV не менялись; 3D не запускался; решение владельца не создавалось.
+
+Источники: [Parker hollow O-ring install video](https://www.youtube.com/watch?v=pCMwwuyfrso); [Parker PIP retention](https://discover.parker.com/oes-seal-retention); [Parker EZ-Lok](https://www.parker.com/content/dam/Parker-com/Literature/Engineered-Seals-Division/Engineered-Solutions-14---EZ-Lok---WEAR-Lok.pdf); [Hammond replacement manual](https://cdn.automationdirect.com/static/manuals/hammondenclosures/BUL87980.pdf); [Rogers Technical Sealing Guide](https://rogerscorp.com/-/media/project/rogerscorp/documents/elastomeric-material-solutions/bisco/english/technical-information/sealing-design-guide.pdf); [3M PSA guide](https://www.3m.com/3M/en_US/consumer-electronics-us/applications/electronics-bonding/design-challenges/); [Rogers 2026 peel failure modes](https://www.rogerscorp.com/blog/2026/foam-bonding-failure-modes-how-to-interpret-peel-test-results).
+
+**Следующий этап23.21:** контрольная матрица после замены уплотнения: посадка, дефекты, удержание, циклы, контакт и отдельное испытание утечки после определения целевой защиты.
 
