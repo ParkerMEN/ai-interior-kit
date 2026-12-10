@@ -811,5 +811,19 @@ S-2000 сохраняет горловину690мм; S-2100 — тумбу600м�
 
 Источники: [DOE-HDBK-1140-2001 §2.4.5 и §2.4.12.2](https://ergodoc.com/docs/DOE-HDBK-1140%20Human%20Factors%20Ergonomics%20Handbook%20for%20the%20Design%20for%20Ease%20of%20Maintenance%20%282001%29.pdf#page=48); [Southco Quarter-turn Fasteners](https://files.southco.com/static/Literature/7-1.en.pdf); [Southco D5, визуальная индикация](https://southco.com/en_us_int/fasteners/emdzusemreg-quarter-turn-fasteners/emdzusemreg-turn-to-close-turn-to-open-quarter-turn-fasteners/d5-dzus-panel-line-quarter-turn-fasteners).
 
-**Следующий этап23.18:** проверить независимые контуры уплотнения четырёх секций и отдельного центрального узла C0, непрерывность стыков в центре и риск защемления при фронтальном снятии. Без назначения материала и степени сжатия.
+
+## Результат этапа23.18 — топология уплотнения секций K2
+
+- IIBEC описывает риск четырёхстороннего стыка: четыре 90-градусных уплотнения могут оставить маленькую щель даже при хорошей компрессии и совмещении; пересечение требует отдельной sealing detail. Это аналогия из фасадных панелей, не готовый узел K2.
+- Предпочтительная для проверки топология — четыре независимых замкнутых контура Q1–Q4 на отдельных непрерывных посадочных дорожках. Это сохраняет независимое снятие; применимость зависит от фактической ширины и непрерывности посадочных lands на неподвижном кресте.
+- Не сводить четыре конца ленты простым butt joint в центре. Общая сетка 2×2 может связать съёмные панели и осложнить независимый сервис; пока не предпочтительна.
+- У C0 отдельная замкнутая прокладка нужна только если накладка закрывает реальное отверстие в защищённый объём. Если закрывает лишь крепёж на сплошном кресте, функциональный seal пока не обоснован.
+- Для отдельных контуров сравнивать die-cut / molded corners с заводскими соединёнными extrusions; не ставить стык в углу или центральном узле. Удерживающая дорожка/канал предотвращает смещение; не растягивать прокладку.
+- Панель закрывается по нормали без бокового скольжения/проворота. Жёсткая посадочная база управляет gap; не затягивать крепёж для «выправления» панели. Компрессия, gap, допуски и класс защиты не назначены.
+- Макет не построен; нет PASS по центральному пересечению, повторному снятию, sealing contact, долговременной деформации, dust/water protection, вентиляции, электрике или refrigerator service.
+- Не выбраны материал, профиль, размеры, клей, производитель, число/координаты креплений и модель холодильника. Геометрия/YAML/furniture/drawings/CSV не менялись; 3D не запускался; решение владельца не создавалось.
+
+Источники: [IIBEC, four-way gasket junctions](https://iibec.org/publication-post/2019-cts-derananian-donlon/); [Rogers Technical Sealing Guide](https://www.modusadvanced.com/hubfs/Brochures-Guides/Poron-and-Bisco-Technical-Sealing-Guide.pdf); [Rogers enclosure seal design, 2025](https://www.rogerscorp.com/blog/2025/the-mechanics-of-enclosure-seal-design-gap-spacing-cfd-and-compressibility); [Pawling/Trelleborg, Splicing & Notching](https://www.pawlingep.com/en/technical-information/compression-seals-and-gaskets/splicing-and-notching-options); [Cooper Standard, Gasket Corner & Joint Designs](https://www.cooperstandard.com/es/node/417); [Parker O-Ring Handbook](https://robots.engin.umich.edu/uploads/ORD5700.pdf#page=55).
+
+**Следующий этап23.19:** сравнить удержание и замену каждого независимого контура: паз на панели, паз на раме, adhesive carrier и комбинированная фиксация. Без выбора материала и размеров.
 

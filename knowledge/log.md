@@ -11,6 +11,20 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-10 · GOSTINKA_20_2: топология уплотнения четырёх секций K2 (этап23.18)
+
+- IIBEC описывает четырёхстороннее пересечение: четыре 90° gasket ends могут оставить щель даже при совмещении/сжатии; узел требует отдельной sealing detail. Это аналогия из фасадных панелей, а не готовая конструкция K2.
+- Основная гипотеза — четыре независимых замкнутых loop Q1–Q4 на отдельных непрерывных посадочных дорожках неподвижной рамы. Возможность разделить дорожки и обеспечить посадочную ширину креста не проверена.
+- Четыре конца, сведённые в центре простым butt joint, не принимаются как доказанный герметичный стык. Общая сетка 2×2 может связать панели и осложнить независимый сервис.
+- C0 получает отдельный loop только если закрывает реальное отверстие в защищённый объём. Если это накладка над сплошным крестом, функциональный gasket не обоснован.
+- Рассмотрены цельные die-cut/molded contours, factory splices на прямых участках, удержание в канале и запрет растягивания; панель должна закрываться прямым движением без бокового сдвига.
+- Физический макет не построен. Не заданы material/profile/gap/compression/class IP/NEMA/число циклов; PASS нет. Геометрия/YAML/furniture/drawings/CSV не менялись; 3D не запускался; решение владельца не создавалось.
+- Обновлены техническая карточка, README, HANDOFF, knowledge/hot.md и knowledge/log.md.
+
+Источники: [IIBEC, four-way gasket junctions](https://iibec.org/publication-post/2019-cts-derananian-donlon/); [Rogers Technical Sealing Guide, gasket design](https://www.modusadvanced.com/hubfs/Brochures-Guides/Poron-and-Bisco-Technical-Sealing-Guide.pdf); [Rogers enclosure seal design, 2025](https://www.rogerscorp.com/blog/2025/the-mechanics-of-enclosure-seal-design-gap-spacing-cfd-and-compressibility); [Pawling/Trelleborg, Splicing & Notching](https://www.pawlingep.com/en/technical-information/compression-seals-and-gaskets/splicing-and-notching-options); [Cooper Standard, Gasket Corner & Joint Designs](https://www.cooperstandard.com/es/node/417); [Parker O-Ring Handbook](https://robots.engin.umich.edu/uploads/ORD5700.pdf#page=55).
+
+**Следующий этап23.19:** сравнить удержание и замену независимых уплотнительных контуров, без выбора материала и размеров.
+
 ## 2026-12-10 · GOSTINKA_20_2: однокрышечный доступ и макет креплений K2 (этап23.17)
 
 - DOE-HDBK-1140-2001 §2.4.12.2 задаёт ориентир: доступ к обслуживаемому элементу не должен требовать снятия более одной access cover; §2.4.5 — не разбирать/не повреждать соседние элементы, предпочтительна прямая траектория извлечения.
