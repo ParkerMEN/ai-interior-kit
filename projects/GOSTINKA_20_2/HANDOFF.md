@@ -784,5 +784,18 @@ S-2000 сохраняет горловину690мм; S-2100 — тумбу600м�
 
 Источники: [DOE Human Factors Design Guidelines, §1.10.4.4](https://digital.library.unt.edu/ark:/67531/metadc1203754/m2/1/high_res_d/6341066.pdf); [Mott User Guide, стр.5](https://mott.ca/wp-content/uploads/2021/03/Phenolic-Resin-Cabinetry-User-Guide-1.pdf#page=5); [Hettich RV7D, стр.35](https://web.hettich.com/fileadmin/media/RES/VB_Leichtbau_2014_13552_en.pdf#page=35); [Rogers Sealing and Gasketing Design Guide](https://tools.rogerscorp.com/documents/993/hpf/poron/industrial/Sealing-Gasketing-Design-Guide.aspx).
 
-**Следующий этап23.16:** сравнить принципы независимого удержания секций на крестовой раме по фронтальной доступности, повторной сборке и защите от ошибочной фиксации — без выбора фурнитуры и размеров.
+
+## Результат этапа23.16 — принципы крепления секций K2
+
+- Сопоставлены четыре класса: невыпадающий винт; парный мебельный соединитель/эксцентрик; простая пружинная защёлка; невыпадающий четвертьоборотный крепёж.
+- Предварительный лидер для макетной проверки — четвертьоборотный узел с штифтом, удерживаемым в каждой панели, и ответным гнездом на неподвижной раме. Требовать положительную фиксацию и различимое состояние «закрыто/открыто»; это не характеристика всех четвертьоборотных изделий.
+- Невыпадающий винт оставлен контрольным вариантом: понятная механика и отсутствие свободного крепежа, но больше операций и риск разной ручной затяжки.
+- Мебельный соединитель условен: Hettich RV 7 D показывает крепление задней стенки изнутри; системы Minifix требуют согласованной пары и точной посадочной геометрии. Совместимость с доступом K2 не доказана.
+- Простую защёлку не считать единственным удержанием без проверки положительной фиксации, защиты от случайного отжатия и повторяемости прижима.
+- Для всех вариантов сохраняются отдельная база посадки, независимость каждой секции, отдельный контур уплотнения и независимая центральная крышка. Шайба под головкой крепежа не заменяет непрерывное уплотнение панели.
+- Нет PASS по извлечению, повторной сборке, ошибочной фиксации, уплотнению, раме, хранению секций, вентиляции, электрике или сервису холодильника. Не выбраны изделие, материал, размеры, отверстия, координаты и усилия. YAML/furniture/геометрия/drawings/CSV не менялись;3D не запускался; решение владельца не создавалось.
+
+Источники: [DOE-HDBK-1140-2001, таблица выбора доступа](https://archives.standards.doxcelerate.com/documents/doe-hdbk-1140-2001-human-factors-ergonomics-handbook-for-the-design-for-ease-of-maintenance-part-2-of-3); [Southco Quarter-turn Fasteners](https://media.southco.com/media/static/Literature/7-1.en.pdf#page=1); [Southco LP-137-1](https://southco.com/en_any_int/lp-137-1); [Hettich RV 7 D](https://shop.hettich.com/is_EN/Further-products/Connecting-technology/Rear-panel-connector/RV-7-D-rear-panel-connector%2C-Zinc-die-cast-nickel-plated/p/56614); [Häfele Minifix](https://www.hafele.com.cn/en/product/connector-housing-haefele-minifix-12-zinc-alloy-with-rim/P-00861330/); [Rogers Sealing and Gasketing Design Guide](https://tools.rogerscorp.com/documents/993/hpf/poron/industrial/Sealing-Gasketing-Design-Guide.aspx).
+
+**Следующий этап23.17:** схема контрольного макета для невыпадающего винта и четвертьоборотного крепежа; проверка сборки, неполной фиксации и независимости центральной крышки без выбора изделия и размеров.
 
