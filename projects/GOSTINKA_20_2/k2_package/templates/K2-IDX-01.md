@@ -69,7 +69,7 @@
 
 | Document ID | Название | Тип | Configuration ID | Configuration revision | Document revision | Дата | Статус | Автор | Проверил | Файл / источник | Листов | Заменяет |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| K2-IDX-01 | Индекс / evidence register | Контрольное приложение | — | — |—| — | TEMPLATE ONLY | — | — | templates/K2-IDX-01.md | — | — |
+| K2-IDX-01 | Индекс / evidence register | Контрольное приложение | — | — | — | — | TEMPLATE ONLY | — | — | templates/K2-IDX-01.md | — | — |
 | K2-GA-01 | Общий сборочный вид | Лист | — | — |—| — | NOT RECEIVED | — | — | — | — | — |
 | K2-DT-01 | Периметр / швы / Q-петли | Лист | — | — |—| — | NOT RECEIVED | — | — | — | — | — |
 | K2-DT-02 | Узел C0 | Лист | — | — |—| — | NOT RECEIVED | — | — | — | — | — |
@@ -85,7 +85,7 @@
 
 | Claim ID | Gate | Точная формулировка утверждения | Primary Document ID | Configuration ID / revision | Document revision | Точный locator (лист / вид / разрез / страница / строка) | Что подтверждается | Ограничения | Supporting evidence | Результат | Проверил / дата |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [CLAIM-ID — уникальный] | IN-[XX] | [одно неделимое утверждение] | [ОДИН ID] | [ID/rev] |[Document revision]| [один точный locator] | [факт] | [ограничения] | [доп. источники] | NOT REVIEWED | — |
+| [CLAIM-ID — уникальный] | IN-[XX] | [одно неделимое утверждение] | [ОДИН ID] | [ID/rev] | [Document revision] | [один точный locator] | [факт] | [ограничения] | [доп. источники] | NOT REVIEWED | — |
 
 ### Предопределённые первичные документы
 
@@ -131,7 +131,7 @@
 
 | Source ID | Тип (OEM / компонент / конструкция / тест) | Издатель | Точный model / P-N | Source revision / date | Configuration ID / revision applicability | Файл / URL | Страница / рисунок | Claim ID | Ограничения применимости | Проверено / кем / дата |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [SRC-ID] | [тип] | [издатель] | [код] | [rev/date] |NOT REVIEWED| [источник] | [locator] | [Claim ID] | [ограничения] | NOT REVIEWED |
+| [SRC-ID] | [тип] | [издатель] | [код] | [rev/date] | [configuration applicability] | [источник] | [locator] | [Claim ID] | [ограничения] | NOT REVIEWED |
 
 ## 5. Журнал изменений
 
