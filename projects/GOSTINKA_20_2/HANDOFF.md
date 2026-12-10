@@ -825,5 +825,18 @@ S-2000 сохраняет горловину690мм; S-2100 — тумбу600м�
 
 Источники: [IIBEC, four-way gasket junctions](https://iibec.org/publication-post/2019-cts-derananian-donlon/); [Rogers Technical Sealing Guide](https://www.modusadvanced.com/hubfs/Brochures-Guides/Poron-and-Bisco-Technical-Sealing-Guide.pdf); [Rogers enclosure seal design, 2025](https://www.rogerscorp.com/blog/2025/the-mechanics-of-enclosure-seal-design-gap-spacing-cfd-and-compressibility); [Pawling/Trelleborg, Splicing & Notching](https://www.pawlingep.com/en/technical-information/compression-seals-and-gaskets/splicing-and-notching-options); [Cooper Standard, Gasket Corner & Joint Designs](https://www.cooperstandard.com/es/node/417); [Parker O-Ring Handbook](https://robots.engin.umich.edu/uploads/ORD5700.pdf#page=55).
 
-**Следующий этап23.19:** сравнить удержание и замену каждого независимого контура: паз на панели, паз на раме, adhesive carrier и комбинированная фиксация. Без выбора материала и размеров.
+
+## Результат этапа23.19 — удержание и замена независимых gasket loops K2
+
+- Сопоставлены: A — самофиксирующийся паз на съёмной секции; B — паз на неподвижной раме; C — PSA на плоской поверхности; D — отдельный сменный carrier/комбинированная фиксация.
+- Основной макетный кандидат — A: каждый независимый loop закреплён в своей посадочной дорожке на Q-панели и уходит вместе с ней. Замену прокладки можно выполнять на вынесенной панели, не трогая соседние контуры.
+- Parker подтверждает классы friction-fit / press-in-place seals с удержанием стенками паза без обязательного клея и быстрым обслуживанием. Это принцип, не выбор изделия.
+- Важно: обычный undercut/dovetail может зажать растянутый или перекрученный seal и удерживать его деформированным; паз и профиль должны быть спроектированы как пара, без насильственного растягивания петли.
+- D — резерв для панели, в которой нельзя выполнять паз: отдельный carrier с прокладкой, крепления вне sealing line. B остаётся вариантом, если frame-side seal защищён лучше и доступна замена через одну открытую ячейку. C (PSA-only) не основной для регулярного доступа из-за peel-режима, подготовки поверхности и возможных остатков клея.
+- Не ставить механический крепёж сквозь активную sealing line без армированной конструкции; не соединять carrier через несколько панелей.
+- Макет не построен. Нет PASS по retention, replacement, stretch/peel, циклам, sealing contact, центральному узлу или dust/water protection. Не выбраны профиль, материал, паз, клей, carrier, размеры и поставщик. Геометрия/YAML/furniture/drawings/CSV не менялись; 3D не запускался; решение владельца не создавалось.
+
+Источники: [Parker PIP / Seal Retention](https://discover.parker.com/oes-seal-retention); [Parker Self-Retaining Seals TSD 5449](https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/Parker_TechSeal_Self_Retaining_Seals_TSD_5449.pdf); [Parker EZ-Lok Retained Seals](https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/Engineered-Solutions-22---EZ-Lok-Retained-Seals.pdf); [Rogers Technical Sealing Guide](https://rogerscorp.com/-/media/project/rogerscorp/documents/elastomeric-material-solutions/bisco/english/technical-information/sealing-design-guide.pdf); [Rogers Foam Bonding Failure Modes (2026)](https://www.rogerscorp.com/blog/2026/foam-bonding-failure-modes-how-to-interpret-peel-test-results).
+
+**Следующий этап23.20:** сервисная процедура замены одного контура Qn для варианта A и carrier D; проверить обратимость, подготовку/очистку и восстановление длины петли без снятия соседей.
 
