@@ -11,6 +11,21 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-10 · GOSTINKA_20_2: удержание и замена уплотнительных контуров K2 (этап23.19)
+
+- Сравнены A: self-retaining groove на съёмной Q-панели; B: groove на фиксированной раме; C: PSA на плоской поверхности; D: сменный carrier/комбинированная фиксация.
+- Предпочтительный кандидат на макет — A: своя PIP/friction-fit дорожка каждой Q-панели; gasket снимается и заменяется вместе с отдельной панелью на верстаке, без вмешательства в контуры соседей.
+- Parker описывает self-retaining seals: friction-fit и press-in-place удерживаются стенками паза без клея и допускают сервисную замену. Это подтверждает принцип, но не размеры и пригодность K2.
+- Обычный dovetail/undercut может защемить растянутую/перекрученную петлю и не позволить восстановить форму; профиль и groove должны проектироваться как пара.
+- D — резерв: сменный carrier, если панель не допускает паз; его крепления вне sealing line. B может затруднять чистку/замену на фиксированной раме. C удобен при производстве, но требует контроля PSA/peel, поверхности и удаления остатков при замене.
+- Rogers предупреждает о растяжении прокладок, влиянии carrier на размерную стабильность, факторах PSA и риске механического крепежа через gasket.
+- Макет не построен, PASS нет. Не выбраны материал, профиль, клей, carrier, groove, габариты и число циклов. Геометрия/YAML/furniture/drawings/CSV не менялись; 3D не запускался; решение владельца не создавалось.
+- Обновлены техническая карточка, README, HANDOFF, knowledge/hot.md и knowledge/log.md.
+
+Источники: [Parker Seal Retention](https://discover.parker.com/oes-seal-retention); [Parker Self-Retaining Seals TSD 5449](https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/Parker_TechSeal_Self_Retaining_Seals_TSD_5449.pdf); [Parker EZ-Lok](https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/Engineered-Solutions-22---EZ-Lok-Retained-Seals.pdf); [Rogers Technical Sealing Guide](https://rogerscorp.com/-/media/project/rogerscorp/documents/elastomeric-material-solutions/bisco/english/technical-information/sealing-design-guide.pdf); [Rogers Foam Bonding Failure Modes, 2026](https://www.rogerscorp.com/blog/2026/foam-bonding-failure-modes-how-to-interpret-peel-test-results).
+
+**Следующий этап23.20:** сервисная процедура замены одной петли Qn для варианта A и carrier D, без назначения материала и размеров.
+
 ## 2026-12-10 · GOSTINKA_20_2: топология уплотнения четырёх секций K2 (этап23.18)
 
 - IIBEC описывает четырёхстороннее пересечение: четыре 90° gasket ends могут оставить щель даже при совмещении/сжатии; узел требует отдельной sealing detail. Это аналогия из фасадных панелей, а не готовая конструкция K2.
