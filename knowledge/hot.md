@@ -108,3 +108,16 @@ IN-09 и IN-10A/B/C остаются отдельными методически
 - Не менять apartment.yaml, furniture[], геометрию, drawings, CSV; 3D не запускать. Не выбирать холодильник, C0, профиль, материал, крепёж, P/N, размеры, допуски, сечения, маршруты или критерии испытаний.
 
 Следующий этап23.40: сквозной QA терминов и статусов gate во всех K2-шаблонах и README набора.
+
+
+## GOSTINKA_20_2 / K2 — этап23.40 (2026-12-10)
+
+Унифицированы определения статусов во всех семи шаблонах K2 и в README набора:
+- Состояние документа: TEMPLATE ONLY / PRELIMINARY / DOCUMENT REVIEWED.
+- Состояние данных/gate: NOT PROVIDED / NOT VERIFIED / UNKNOWN / NOT SELECTED / NOT APPLICABLE (с обоснованием) / NOT DEFINED / BLOCKED.
+- Результат проверки: PHYSICAL TESTED / PASS. PHYSICAL TESTED фиксирует факт испытания, не успех; PASS требует заранее утверждённого критерия и проверяемого доказательства.
+- DOCUMENT REVIEWED не означает PHYSICAL TESTED или PASS. IN-01…IN-08 и IN-11 — документальные gates; IN-09 — методический; IN-10A/B/C — физические.
+
+Gate-статусы без изменений: IN-01…IN-07 NOT PROVIDED; IN-08 BLOCKED; IN-09 NOT DEFINED; IN-10A/B/C BLOCKED; IN-11 NOT PROVIDED. Не менялись геометрия, YAML, furniture[], drawings, CSV; 3D не запускался. Не выбирались модель, C0, компоненты, материалы, размеры или критерии тестов.
+
+Следующий этап23.41: сверить локальные gate-status поля и статусы строк IDX/GA/DT/MAP с общей матрицей; не повышать статусы без доказательств.
