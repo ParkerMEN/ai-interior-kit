@@ -69,15 +69,15 @@
 
 | Document ID | Название | Тип | Configuration ID | Configuration revision | Document revision | Дата | Статус | Автор | Проверил | Файл / источник | Листов | Заменяет |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| K2-IDX-01 | Индекс / evidence register | Контрольное приложение | — | — | — | TEMPLATE ONLY | — | — | templates/K2-IDX-01.md | — | — |—|
-| K2-GA-01 | Общий сборочный вид | Лист | — | — | — | NOT RECEIVED | — | — | — | — | — |—|
-| K2-DT-01 | Периметр / швы / Q-петли | Лист | — | — | — | NOT RECEIVED | — | — | — | — | — |—|
-| K2-DT-02 | Узел C0 | Лист | — | — | — | NOT RECEIVED | — | — | — | — | — |—|
-| K2-DT-03 | Верх / низ / OEM-airflow | Лист | — | — | — | NOT RECEIVED | — | — | — | — | — |—|
-| K2-MAP-01 | Крепёж и отверстия | Ведомость | — | — | — | TEMPLATE ONLY | — | — | templates/K2-MAP-01.md | — | — |—|
-| K2-MAP-02 | Кабельные / технические маршруты | Ведомость | — | — | — | TEMPLATE ONLY | — | — | templates/K2-MAP-02.md | — | — |—|
-| K2-SP-01 | Уплотнение и основания | Приложение | — | — | — | NOT RECEIVED | — | — | — | — | — |—|
-| K2-OEM-01 | OEM-пакет точной модели | Приложение | — | — | — | BLOCKED / NOT RECEIVED | — | — | — | — | — |—|
+| K2-IDX-01 | Индекс / evidence register | Контрольное приложение | — | — |—| — | TEMPLATE ONLY | — | — | templates/K2-IDX-01.md | — | — |
+| K2-GA-01 | Общий сборочный вид | Лист | — | — |—| — | NOT RECEIVED | — | — | — | — | — |
+| K2-DT-01 | Периметр / швы / Q-петли | Лист | — | — |—| — | NOT RECEIVED | — | — | — | — | — |
+| K2-DT-02 | Узел C0 | Лист | — | — |—| — | NOT RECEIVED | — | — | — | — | — |
+| K2-DT-03 | Верх / низ / OEM-airflow | Лист | — | — |—| — | NOT RECEIVED | — | — | — | — | — |
+| K2-MAP-01 | Крепёж и отверстия | Ведомость | — | — |—| — | TEMPLATE ONLY | — | — | templates/K2-MAP-01.md | — | — |
+| K2-MAP-02 | Кабельные / технические маршруты | Ведомость | — | — |—| — | TEMPLATE ONLY | — | — | templates/K2-MAP-02.md | — | — |
+| K2-SP-01 | Уплотнение и основания | Приложение | — | — |—| — | NOT RECEIVED | — | — | — | — | — |
+| K2-OEM-01 | OEM-пакет точной модели | Приложение | — | — |—| — | BLOCKED / NOT RECEIVED | — | — | — | — | — |
 
 ## 3. Реестр утверждений и первичных локаторов
 
@@ -85,7 +85,7 @@
 
 | Claim ID | Gate | Точная формулировка утверждения | Primary Document ID | Configuration ID / revision | Document revision | Точный locator (лист / вид / разрез / страница / строка) | Что подтверждается | Ограничения | Supporting evidence | Результат | Проверил / дата |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [CLAIM-ID — уникальный] | IN-[XX] | [одно неделимое утверждение] | [ОДИН ID] | [ID/rev] | [один точный locator] | [факт] | [ограничения] | [доп. источники] | NOT REVIEWED | — |[Document revision]|
+| [CLAIM-ID — уникальный] | IN-[XX] | [одно неделимое утверждение] | [ОДИН ID] | [ID/rev] |[Document revision]| [один точный locator] | [факт] | [ограничения] | [доп. источники] | NOT REVIEWED | — |
 
 ### Предопределённые первичные документы
 
@@ -131,7 +131,7 @@
 
 | Source ID | Тип (OEM / компонент / конструкция / тест) | Издатель | Точный model / P-N | Source revision / date | Configuration ID / revision applicability | Файл / URL | Страница / рисунок | Claim ID | Ограничения применимости | Проверено / кем / дата |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [SRC-ID] | [тип] | [издатель] | [код] | [rev/date] | [источник] | [locator] | [Claim ID] | [ограничения] | NOT REVIEWED |NOT REVIEWED|
+| [SRC-ID] | [тип] | [издатель] | [код] | [rev/date] |NOT REVIEWED| [источник] | [locator] | [Claim ID] | [ограничения] | NOT REVIEWED |
 
 ## 5. Журнал изменений
 
