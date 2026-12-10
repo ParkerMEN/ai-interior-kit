@@ -80,12 +80,12 @@ IN-09 и IN-10A/B/C остаются отдельными методически
 
 Проведён структурный аудит семи K2-шаблонов. В GA-01 исправлены множественные primary detail owners I-05/I-10/I-11 и добавлен I-11 в виды V-03/V-05. K2-IDX-01 задаёт один Primary Document и точный locator на Claim ID; Supporting evidence отделено. MAP-01/02 корректно ограничивают отрицательные выводы полным scope; C0-A/B раздельны; DT-03 ждёт OEM-01. Это QA структуры, не проверка конструкции. Gate-статусы без изменений: IN-01…IN-07 NOT PROVIDED; IN-08 BLOCKED; IN-09 NOT DEFINED; IN-10A/B/C BLOCKED; IN-11 NOT PROVIDED. DOCUMENT REVIEWED/PHYSICAL TESTED/PASS нет. YAML/furniture/geometry/drawings/CSV не менялись; 3D не запускался.
 
-## Следующий этап
-
-23.38 — проверить номера разделов, структуру таблиц и согласованность Interface ID/Claim ID после внесённых правок; не заполнять локаторы и gates без исходных документов.
-
 ## Результат этапа23.37
 
 В GA-01 добавлено поле target detail locator; DT-01 явно связывает I-02a–d с Q1–Q4, I-03 со швами, I-11 с сервисным открытием Qn; DT-02 связан с I-04, DT-03 с I-08/I-09/I-10, MAP-01 с I-06, MAP-02 с I-07. I-01/I-05 в DT-01 только supporting detail, primary owner остаётся GA-01. K2-IDX-01 получил проверки уникальности Claim ID, одного Primary Document и точного locator, покрытия интерфейсов. Все фактические locators/Claim ID остаются NOT ASSIGNED; реальную трассируемость подтвердить пока нельзя. Gate-статусы без изменений; DOCUMENT REVIEWED/PHYSICAL TESTED/PASS нет. YAML/furniture/geometry/drawings/CSV не менялись; 3D не запускался.
+
+## Следующий этап
+
+23.38 — проверить номера разделов, структуру таблиц и согласованность Interface ID/Claim ID после внесённых правок; не заполнять локаторы и gates без исходных документов.
 
 **Следующий этап23.38:** проверить номера разделов, таблицы и согласованность Interface ID/Claim ID после внесённых правок; не заполнять locators и gates без исходных документов.
