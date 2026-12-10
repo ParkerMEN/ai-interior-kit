@@ -171,10 +171,10 @@
 | Нет противоречивых или устаревших ссылок | NOT REVIEWED | |
 | Scope MAP-01 и MAP-02 полный | NOT REVIEWED | |
 | Все интерфейсы GA-01 прослеживаются к строкам DT/MAP согласно primary owner | NOT REVIEWED | |
-| Supporting detail не создаёт второго Primary Document | NOT REVIEWED |
-| Каждый Source ID разрешается в одну существующую запись реестра | NOT REVIEWED |
-| Каждый Supporting Source ID связан с точным документом, редакцией и locator | NOT REVIEWED |
-| Gate и Primary Document соответствуют разрешённой матрице | NOT REVIEWED |
+| Supporting detail не создаёт второго Primary Document | NOT REVIEWED | |
+| Каждый Source ID разрешается в одну существующую запись реестра | NOT REVIEWED | |
+| Каждый Supporting Source ID связан с точным документом, редакцией и locator | NOT REVIEWED | |
+| Gate и Primary Document соответствуют разрешённой матрице | NOT REVIEWED | |
 | Нет неизвестных ID, циклических зависимостей или конфликтующих редакций | NOT REVIEWED | |
 | UNKNOWN / условные значения не замаскированы | NOT REVIEWED | |
 | Подписи и даты проверки присутствуют | NOT REVIEWED | |
@@ -184,6 +184,9 @@
 | Затронутые claims имеют решение NO IMPACT / REVALIDATION REQUIRED / SUPERSEDED | NOT REVIEWED | |
 | Устаревшие документы/источники не используются без повторной проверки | NOT REVIEWED | |
 | Заменённые записи сохранены и связаны через superseded / successor | NOT REVIEWED | |
+| Для каждого затронутого Claim ID есть отдельная строка с ровно одним Gate и disposition | NOT REVIEWED | |
+| NO IMPACT имеет обоснование и locator; SUPERSEDED имеет разрешимый successor Claim ID | NOT REVIEWED | |
+| Статусные переходы соответствуют матрице раздела5.2; CLOSED/CANCELLED терминальны | NOT REVIEWED | |
 | Изменение не закрыто без повторной проверки и требуемого утверждения | NOT REVIEWED | |
 
 Результат документальной проверки назначается отдельно каждому gate. Общий статус комплекта не копируется автоматически на все gates.
