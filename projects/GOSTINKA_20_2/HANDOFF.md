@@ -798,5 +798,18 @@ S-2000 сохраняет горловину690мм; S-2100 — тумбу600м�
 
 Источники: [DOE-HDBK-1140-2001, таблица выбора доступа](https://archives.standards.doxcelerate.com/documents/doe-hdbk-1140-2001-human-factors-ergonomics-handbook-for-the-design-for-ease-of-maintenance-part-2-of-3); [Southco Quarter-turn Fasteners](https://media.southco.com/media/static/Literature/7-1.en.pdf#page=1); [Southco LP-137-1](https://southco.com/en_any_int/lp-137-1); [Hettich RV 7 D](https://shop.hettich.com/is_EN/Further-products/Connecting-technology/Rear-panel-connector/RV-7-D-rear-panel-connector%2C-Zinc-die-cast-nickel-plated/p/56614); [Häfele Minifix](https://www.hafele.com.cn/en/product/connector-housing-haefele-minifix-12-zinc-alloy-with-rim/P-00861330/); [Rogers Sealing and Gasketing Design Guide](https://tools.rogerscorp.com/documents/993/hpf/poron/industrial/Sealing-Gasketing-Design-Guide.aspx).
 
-**Следующий этап23.17:** проверить принцип «одна крышка на доступ» и возможность управлять креплениями секции без предварительного снятия центральной крышки; затем на нейтральном макете сравнить невыпадающий винт и четвертьоборотный крепёж. Без выбора изделия и размеров.
+
+## Результат этапа23.17 — однокрышечный доступ и контрольный макет K2
+
+- DOE-HDBK-1140-2001 §2.4.12.2: обслуживание не должно требовать снятия более одной access cover; §2.4.5: извлечение не должно требовать разборки/повреждения соседей, предпочтительна прямая траектория.
+- Рабочая гипотеза: центральная накладка C0 остаётся на кресте при снятии секции; она закреплена только на неподвижной раме, не перекрывает лицевые поля/крепления секций и не входит в траекторию извлечения. Любая одна секция становится единственной снимаемой крышкой для доступа за ней.
+- Предыдущая последовательность «сначала снять C0, затем секцию» больше не является обязательным условием обслуживания секции. Она допустима только для отдельного обслуживания самого центрального узла.
+- Сравнение макета: A — captive screw; B — captive quarter-turn stud/receptacle. Одинаковые опорные базы и абстрактные точки; количество и координаты не назначать. Для A нужен однозначный фронтальный признак полной посадки; для B предпочтителен подтверждённый изготовителем индикатор locked/unlocked, если он предусмотрен серией.
+- Протокол: открыть/снять любую Q1–Q4 без снятия C0 и освобождения соседей; движение по нормали; вернуть без бокового скольжения по уплотнению; намеренно оставить одну точку незапертой и проверить обнаружение; затем снять C0 отдельно и убедиться, что секции не ослабли.
+- Это desk-level concept/mock-up protocol; физический макет не построен. Нет PASS по one-cover access, removal, reassembly, error detection, sealing, frame stiffness, storage, ventilation/electrical или refrigerator service.
+- Не выбраны крепёж, материалы, толщины, число/координаты точек, размеры и модель холодильника. Геометрия/YAML/furniture/drawings/CSV не менялись; 3D не запускался; решение владельца не создавалось.
+
+Источники: [DOE-HDBK-1140-2001 §2.4.5 и §2.4.12.2](https://ergodoc.com/docs/DOE-HDBK-1140%20Human%20Factors%20Ergonomics%20Handbook%20for%20the%20Design%20for%20Ease%20of%20Maintenance%20%282001%29.pdf#page=48); [Southco Quarter-turn Fasteners](https://files.southco.com/static/Literature/7-1.en.pdf); [Southco D5, визуальная индикация](https://southco.com/en_us_int/fasteners/emdzusemreg-quarter-turn-fasteners/emdzusemreg-turn-to-close-turn-to-open-quarter-turn-fasteners/d5-dzus-panel-line-quarter-turn-fasteners).
+
+**Следующий этап23.18:** проверить независимые контуры уплотнения четырёх секций и отдельного центрального узла C0, непрерывность стыков в центре и риск защемления при фронтальном снятии. Без назначения материала и степени сжатия.
 
