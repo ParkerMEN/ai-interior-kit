@@ -11,6 +11,21 @@ confidence: "high"
 
 # Журнал проекта
 
+## 2026-12-10 · GOSTINKA_20_2: сервисная замена уплотнения одной секции K2 (этап23.20)
+
+- Описана desk-level процедура для A (PIP/friction-fit в канавке съёмной Q-панели) и D (отдельный сменный carrier). C0 и три соседние панели остаются установленными.
+- Для A: снять Qn; уложить на чистую защищённую поверхность; аккуратно извлечь старую петлю; очистить/высушить/осмотреть канал; сверить новую петлю и свободную длину; уложить от одной точки последовательно по контуру без растяжения/скручивания; проверить полную посадку; вернуть Qn по нормали.
+- Parker показывает такой способ на hollow O-ring: начало в одной точке, последовательное вдавливание по пазу; запрещено растягивать кольцо вокруг канавки. Это аналогия для K2, а не утверждённая инструкция конкретного профиля.
+- Для D предпочтительна замена carrier в сборе. Переклейка gasket на carrier — только на верстаке и по OEM-инструкции PSA. Не назначались химия, растворитель, давление, время или температура.
+- Установлены остановочные условия: повреждённый паз/основа, несоответствие контура, растяжение/скрутка, отрыв/надрыв; не исправлять клеем или обрезкой.
+- Проверка после сборки — положение, видимая посадка, сохранение C0/соседей; визуальный контакт не доказывает пыле-/водонепроницаемость.
+- Физический макет и циклы не выполнены; PASS нет. Не выбраны материал, профиль, PSA, carrier, размеры, химия и допуски. Геометрия/YAML/furniture/drawings/CSV не менялись; 3D не запускался; решение владельца не создавалось.
+- Обновлены техническая карточка, README, HANDOFF, knowledge/hot.md и knowledge/log.md.
+
+Источники: [Parker hollow O-ring install video](https://www.youtube.com/watch?v=pCMwwuyfrso); [Parker PIP retention](https://discover.parker.com/oes-seal-retention); [Parker EZ-Lok](https://www.parker.com/content/dam/Parker-com/Literature/Engineered-Seals-Division/Engineered-Solutions-14---EZ-Lok---WEAR-Lok.pdf); [Hammond replacement instructions](https://cdn.automationdirect.com/static/manuals/hammondenclosures/BUL87980.pdf); [Rogers Technical Sealing Guide](https://rogerscorp.com/-/media/project/rogerscorp/documents/elastomeric-material-solutions/bisco/english/technical-information/sealing-design-guide.pdf); [3M PSA guidance](https://www.3m.com/3M/en_US/consumer-electronics-us/applications/electronics-bonding/design-challenges/); [Rogers 2026 peel failure modes](https://www.rogerscorp.com/blog/2026/foam-bonding-failure-modes-how-to-interpret-peel-test-results).
+
+**Следующий этап23.21:** контрольная матрица после замены: посадка, дефекты, удержание, циклы, контакт и отдельное испытание утечки после определения target protection.
+
 ## 2026-12-10 · GOSTINKA_20_2: удержание и замена уплотнительных контуров K2 (этап23.19)
 
 - Сравнены A: self-retaining groove на съёмной Q-панели; B: groove на фиксированной раме; C: PSA на плоской поверхности; D: сменный carrier/комбинированная фиксация.
