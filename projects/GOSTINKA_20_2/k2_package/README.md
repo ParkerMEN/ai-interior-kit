@@ -68,3 +68,8 @@ DOCUMENT REVIEWED не означает PHYSICAL TESTED или PASS. Налич�
 Единый журнал Change Control ведётся в K2-IDX-01, раздел5; локальные копии журналов в листах не создавать. До изменения фиксируются Change ID и значения до/после отдельно для Configuration revision, Variant, Document revision и Source revision. Затем выполняется анализ влияния на все связанные Claim ID, Gate, Primary Document, supporting sources, locators, интерфейсы и scope.
 
 Изменённый источник/документ не наследует прежнюю доказательную силу автоматически. Затронутые claims получают решение NO IMPACT с обоснованием, REVALIDATION REQUIRED или SUPERSEDED со ссылкой на замену. Пока повторная проверка не завершена, старое доказательство не считается действующим для закрытия gate. История сохраняется append-only; исправления и замены оформляются новыми связанными записями. Состояние change review отдельно от статуса документа/gate; REVALIDATED не означает физический PASS или утверждение владельцем.
+
+
+### Уточнение Change Control — этап23.46
+
+Основная строка журнала K2-IDX-01 фиксирует событие изменения; влияние на claims оформляется отдельной строкой на каждый Claim ID в матрице раздела5.1. Каждая строка связывает один Claim ID ровно с одним Gate, разрешённым Primary Document и точным locator, а также с disposition NO IMPACT / REVALIDATION REQUIRED / SUPERSEDED. Если claims не затронуты, это подтверждается явной записью NO CLAIM IMPACT с обоснованием и locator. Статусные переходы и условия закрытия/отмены определены таблицей раздела5.2 IDX; CLOSED и CANCELLED терминальны.
