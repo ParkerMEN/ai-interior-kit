@@ -3,7 +3,7 @@ type: "hot"
 title: "Состояние проекта"
 status: "current"
 created: "2026-11-29"
-updated: "2026-12-10"
+updated: "2026-12-11"
 category: ["project-state"]
 sources: ["registers/requirements.csv", "registers/decisions.csv", "registers/conflicts.csv"]
 confidence: "high"
@@ -11,7 +11,15 @@ confidence: "high"
 
 # Состояние проекта
 
-## K2 — актуальный срез этапа23.35 (2026-12-10)
+## K2 — актуальный срез этапа23.47 (2026-12-11)
+
+- Этап23.47 завершён: K2-IDX-01 сверён с `registers/requirements.csv`, `registers/decisions.csv` и `registers/conflicts.csv`. Пространства REQ-G20 / DEC-G20 / CON-G20 отделены от K2 Claim ID / Source ID / Change ID.
+- В K2 Claim register, Source register и Change Control остаются только placeholders [CLAIM-ID], [SRC-ID], [CHANGE-ID]; фактических K2-записей и точных locators нет. Построчная трассируемость и реальная история изменений — NOT REVIEWABLE.
+- Этап23.48 отложен до появления хотя бы одной фактической K2 Claim/Source/Change-записи. Не создавать фиктивные ID или crosswalk.
+- Gate-статусы: IN-01…IN-07 NOT PROVIDED; IN-08 BLOCKED; IN-09 NOT DEFINED; IN-10A/B/C BLOCKED; IN-11 NOT PROVIDED. DOCUMENT REVIEWED / PHYSICAL TESTED / PASS отсутствуют.
+- Геометрия, apartment.yaml, furniture[], drawings, CSV и 3D не менялись на этапе23.47.
+
+## K2 — исторический срез этапа23.35 (2026-12-10)
 
 - Созданы пустые каркасы в k2_package/templates/: K2-IDX-01, K2-MAP-01/02, K2-GA-01, K2-DT-01/02/03; k2_package/README.md описывает порядок применения.
 - Каркасы содержат поля штампа, ID конфигурации/ревизии, scope, статусы, claim/source locators, таблицы и контрольные списки; нет геометрии, размеров, допусков, P/N, материалов и реальных маршрутов.
