@@ -1135,3 +1135,12 @@ Gate-статусы без изменений: IN-01…IN-07 NOT PROVIDED; IN-08
 README набора K2 и шесть листовых шаблонов ссылаются на единый журнал в IDX; отдельные журналы на листах не создаются. Реальные Change ID, Claim ID и Source ID не назначены и не выдумывались. Никаких изменений в registers/*.csv или решениях владельца не вносилось. Gate-статусы без изменений: IN-01…IN-07 NOT PROVIDED; IN-08 BLOCKED; IN-09 NOT DEFINED; IN-10A/B/C BLOCKED; IN-11 NOT PROVIDED. DOCUMENT REVIEWED / PHYSICAL TESTED / PASS не присваивались. Геометрия/YAML/furniture/drawings/CSV не менялись; 3D не запускался.
 
 Следующий этап23.46: структурный QA обновлённого Change Control — проверить число столбцов, обязательность полей, целостность переходов статусов, append-only/superseded-связи и соответствие change log правилам трассируемости IDX. Фактические записи не создавать.
+
+
+## GOSTINKA_20_2 / K2 — этап23.47 (2026-12-11)
+
+Проведена сверка K2-IDX-01 с каноническими проектными реестрами `registers/requirements.csv`, `registers/decisions.csv` и `registers/conflicts.csv`. В них присутствуют записи GOSTINKA_20_2 с пространствами ID REQ-G20, DEC-G20 и CON-G20. В K2 Claim register, Source register и Change Control остаются только шаблонные placeholders `[CLAIM-ID]`, `[SRC-ID]`, `[CHANGE-ID]`; фактических K2 Claim ID, Source ID, Change ID и точных locators нет. Поэтому построчная трассируемость K2 к реестрам проекта — NOT REVIEWABLE: реальных K2-строк для сопоставления пока нет.
+
+В K2-IDX-01 закреплено разделение пространств идентификаторов: REQ/DEC/CON — требования, решения и конфликты проекта; они не подменяют Claim/Source/Change ID и не закрывают K2 gates. При необходимости допускается ссылка на них как на контекст с сохранением исходного префикса и точного CSV locator; открытый конфликт не считается утверждённым решением. Фиктивные crosswalk-записи не создавались.
+
+Gate-статусы без изменений: IN-01…IN-07 NOT PROVIDED; IN-08 BLOCKED; IN-09 NOT DEFINED; IN-10A/B/C BLOCKED; IN-11 NOT PROVIDED. DOCUMENT REVIEWED / PHYSICAL TESTED / PASS не присваивались. Геометрия, apartment.yaml, furniture[], drawings и CSV-реестры не менялись; 3D не запускался. Следующий этап23.48 — повторить построчную сверку после появления хотя бы одной фактической K2 Claim/Source/Change-записи; до этого не заполнять шаблоны фиктивными ID.
