@@ -3,13 +3,22 @@ type: "hot"
 title: "Состояние проекта"
 status: "current"
 created: "2026-11-29"
-updated: "2026-12-10"
+updated: "2026-12-11"
 category: ["project-state"]
 sources: ["registers/requirements.csv", "registers/decisions.csv", "registers/conflicts.csv"]
 confidence: "high"
 ---
 
 # Состояние проекта
+
+## GOSTINKA_20_2 — актуальный статус K2 (2026-12-11, этап23.47)
+
+- Этап23.47 сверил K2-IDX-01 с проектными CSV: 48 требований REQ-G20, 24 решения DEC-G20 и 6 конфликтов CON-G20. Эти ID принадлежат реестрам проекта и не заменяют K2 Claim ID / Source ID / Change ID.
+- В K2-IDX-01 фактических Claim/Source/Change-записей и точных locators пока нет — только placeholders. Построчная трассируемость и фактическая история изменений остаются NOT REVIEWABLE; фиктивный crosswalk запрещён.
+- Следующий этап23.48 имеет явное условие запуска: повторная построчная сверка только после появления хотя бы одной фактической K2 Claim/Source/Change-записи. Пока условие не выполнено, не создавать пустые/фиктивные записи.
+- Gate-статусы не менялись: IN-01…IN-07 NOT PROVIDED; IN-08 BLOCKED; IN-09 NOT DEFINED; IN-10A/B/C BLOCKED; IN-11 NOT PROVIDED. DOCUMENT REVIEWED / PHYSICAL TESTED / PASS не присваивались.
+- Геометрия, apartment.yaml, furniture[], drawings, CSV-реестры и 3D не затрагивать в рамках этой ветки K2 без отдельного основания.
+
 
 GOSTINKA_20_2 — концепт студии E-01; квартира не приобретается. Натурного доступа, обмеров и фотофиксации нет и не планируется. Не просить владельца о выезде, замерах или фото. `apartment.yaml` — единственный источник геометрии; `registers/*.csv` — машинная истина.
 
