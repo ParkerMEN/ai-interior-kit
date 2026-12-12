@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="760" viewBox="0 0 1380 760">
+<title>GOSTINKA_20_2 — этап 24.03: сравнение санузла и дверная координация</title>
+<desc>Сравнение вариантов A и B санузла и схематическая проверка прихожей/двери комнаты. Не монтажный чертёж.</desc>
+<defs><style>
+.head{font:700 23px Arial;fill:#1f2933}.sub{font:14px Arial;fill:#53616b}.room{fill:#fff;stroke:#34424c;stroke-width:9}.fixture{fill:#dce7f3;stroke:#466d91;stroke-width:4}.wet{fill:#cfe4ee;stroke:#28759a;stroke-width:4}.store{fill:#e7e2d9;stroke:#776b5a;stroke-width:4}.access{fill:#f4d6a5;fill-opacity:.32;stroke:#b7791f;stroke-width:2;stroke-dasharray:8 6}.swing{fill:#e8c8c8;fill-opacity:.25;stroke:#a64b4b;stroke-width:3;stroke-dasharray:9 6}.txt{font:700 12px Arial;fill:#26323c}.small{font:11px Arial;fill:#26323c}.note{font:13px Arial;fill:#26323c}
+</style></defs>
+<rect width="1380" height="760" fill="#fff"/>
+<text x="35" y="38" class="head">GOSTINKA_20_2 · этап 24.03 · сравнение компоновок</text>
+<text x="35" y="62" class="sub">Схема owner coordinates · размеры в мм · жёлтый — зона доступа; красный — консервативная зона дверного хода</text>
+<text x="65" y="112" class="head">A · санузел 1980×1570</text>
+<text x="505" y="112" class="head">B · санузел 1980×1570</text>
+<!-- A -->
+<g transform="translate(65 145) scale(.235)">
+<rect width="1980" height="1570" class="room"/>
+<rect x="-12" y="250" width="24" height="700" fill="#fff"/>
+<rect x="640" y="0" width="450" height="350" class="fixture"/>
+<text x="690" y="170" class="txt">Раковина</text>
+<rect x="1180" y="0" width="800" height="800" class="wet"/>
+<text x="1440" y="390" class="txt">ДУШ 800×800</text>
+<rect x="1440" y="1030" width="540" height="370" class="fixture"/>
+<text x="1610" y="1230" class="txt">WC</text>
+<rect x="0" y="970" width="400" height="600" class="store"/>
+<text x="45" y="1270" class="txt">Top-loader</text>
+<!-- access rectangles -->
+<rect x="0" y="220" width="800" height="750" class="access"/>
+<rect x="515" y="350" width="700" height="450" class="access"/>
+<rect x="740" y="990" width="700" height="450" class="access"/>
+<rect x="430" y="770" width="750" height="800" class="access"/>
+</g>
+<!-- B -->
+<g transform="translate(505 145) scale(.235)">
+<rect width="1980" height="1570" class="room"/>
+<rect x="-12" y="250" width="24" height="700" fill="#fff"/>
+<rect x="640" y="0" width="450" height="350" class="fixture"/>
+<text x="690" y="170" class="txt">Раковина</text>
+<rect x="1440" y="0" width="540" height="370" class="fixture"/>
+<text x="1610" y="210" class="txt">WC</text>
+<rect x="1180" y="770" width="800" height="800" class="wet"/>
+<text x="1430" y="1190" class="txt">ДУШ 800×800</text>
+<rect x="0" y="970" width="400" height="600" class="store"/>
+<text x="45" y="1270" class="txt">Top-loader</text>
+<rect x="0" y="220" width="800" height="750" class="access"/>
+<rect x="515" y="350" width="700" height="450" class="access"/>
+<rect x="740" y="0" width="700" height="450" class="access"/>
+<rect x="430" y="770" width="750" height="800" class="access"/>
+</g>
+<text x="65" y="535" class="small">A: доступ к душу и WC перекрывается.</text>
+<text x="505" y="535" class="small">B: этот конфликт устранён; общие зоны у раковины/машины остаются.</text>
+<text x="65" y="556" class="small">D-BATH: западная стена, Y=250…950; машина начинается Y=970 (зазор20).</text>
+<text x="505" y="556" class="small">Footprints A/B не пересекаются; зоны доступа не являются независимыми.</text>
+<!-- Hall diagram -->
+<text x="950" y="112" class="head">C · дверная координация</text>
+<g transform="translate(950 145) scale(.235)">
+<rect width="1800" height="1570" class="room"/>
+<!-- door openings -->
+<rect x="720" y="-12" width="900" height="24" fill="#fff"/>
+<rect x="1788" y="250" width="24" height="700" fill="#fff"/>
+<rect x="350" y="1558" width="900" height="24" fill="#fff"/>
+<!-- door swing envelope bath -->
+<path d="M1800 950 L1100 950 A700 700 0 0 1 1800 250 Z" class="swing"/>
+<!-- treadmill, sport, shoe, wardrobe -->
+<rect x="0" y="0" width="660" height="570" class="store"/>
+<text x="120" y="270" class="txt">Дорожка</text>
+<rect x="0" y="590" width="650" height="350" class="store"/>
+<text x="90" y="790" class="txt">Спорт-шкаф</text>
+<rect x="0" y="960" width="520" height="180" class="fixture"/>
+<text x="90" y="1060" class="txt">Обувница</text>
+<rect x="1420" y="960" width="380" height="500" class="store"/>
+<text x="1480" y="1190" class="txt">Шкаф</text>
+</g>
+<text x="950" y="535" class="small">Шкаф начинается через10 мм от номинального сектора D-BATH.</text>
+<text x="950" y="556" class="small">D-ENTRY наружу; D-ROOM внутрь комнаты (см. проверку в отчёте).</text>
+<text x="35" y="650" class="note">Красная область — прямоугольный/секторный screening дверного полотна, а не точная кинематика выбранной двери.</text>
+<text x="35" y="678" class="note">H-2 стол пересекается с консервативным сектором D-ROOM. До корректировки координат стол и полку ПК не фиксировать.</text>
+<text x="35" y="706" class="sub">Не назначены стояки, выпуск, электрика, вентиляция, крепления и реальные толщины наличников/полотен.</text>
+<text x="35" y="734" class="sub">Источники габаритов и допусков см. MASTER_PLAN_E01_24_01.md, разделы24.02–24.03.</text>
+</svg>
