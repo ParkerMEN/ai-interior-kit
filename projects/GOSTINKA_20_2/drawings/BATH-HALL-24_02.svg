@@ -18,25 +18,26 @@
  <!-- door opening west, owner y 250..950 -->
  <rect x="-12" y="250" width="24" height="700" fill="#fff"/>
  <path d="M0 950 L700 950" stroke="#b7791f" stroke-width="8" stroke-dasharray="30 18" fill="none"/>
- <!-- basin NW -->
- <rect x="0" y="0" width="450" height="350" class="fixture"/>
- <text x="35" y="145" class="txt">Раковина</text><text x="35" y="205" class="small">450×350</text>
- <!-- washer -->
- <rect x="480" y="0" width="400" height="600" class="store"/>
- <text x="520" y="240" class="txt">AEG</text><text x="520" y="300" class="txt">Top-loader</text><text x="520" y="365" class="small">400×600</text>
- <path d="M530 70 Q680 -70 830 70" stroke="#8a6d42" stroke-width="10" fill="none" stroke-dasharray="20 15"/>
- <!-- WC north -->
- <rect x="900" y="0" width="370" height="540" class="fixture"/>
- <text x="950" y="210" class="txt">WC</text><text x="930" y="270" class="small">370×540</text>
- <!-- shower SE -->
- <rect x="1180" y="770" width="800" height="800" class="wet"/>
- <path d="M1180 770 L1980 1570 M1980 770 L1180 1570" stroke="#28759a" stroke-width="6" opacity=".45"/>
- <text x="1380" y="1120" class="txt">ДУШ</text><text x="1370" y="1180" class="small">800×800</text>
+ <!-- basin north-central -->
+ <rect x="640" y="0" width="450" height="350" class="fixture"/>
+ <text x="680" y="145" class="txt">Раковина</text><text x="680" y="205" class="small">450×350</text>
+ <!-- washer SW -->
+ <rect x="0" y="970" width="400" height="600" class="store"/>
+ <text x="35" y="1190" class="txt">AEG</text><text x="20" y="1250" class="txt">Top-loader</text><text x="25" y="1310" class="small">400×600</text>
+ <path d="M30 1020 Q200 900 370 1020" stroke="#8a6d42" stroke-width="10" fill="none" stroke-dasharray="20 15"/>
+ <!-- WC east -->
+ <rect x="1440" y="1030" width="540" height="370" class="fixture"/>
+ <text x="1610" y="1190" class="txt">WC</text><text x="1560" y="1250" class="small">370×540</text>
+ <!-- shower NE -->
+ <rect x="1180" y="0" width="800" height="800" class="wet"/>
+ <path d="M1180 0 L1980 800 M1980 0 L1180 800" stroke="#28759a" stroke-width="6" opacity=".45"/>
+ <text x="1410" y="360" class="txt">ДУШ</text><text x="1400" y="420" class="small">800×800</text>
  <!-- access areas -->
- <rect x="1180" y="20" width="800" height="750" class="warn" opacity=".45"/>
- <rect x="1000" y="540" width="700" height="450" class="warn" opacity=".35"/>
- <text x="1250" y="690" class="micro">зона подхода к душу</text>
- <text x="1270" y="850" class="micro">совместные зоны</text>
+ <rect x="0" y="220" width="800" height="750" class="warn" opacity=".32"/>
+ <rect x="430" y="770" width="750" height="800" class="warn" opacity=".38"/>
+ <rect x="740" y="990" width="700" height="450" class="warn" opacity=".25"/>
+ <text x="30" y="900" class="micro">подход к машине</text>
+ <text x="600" y="1510" class="micro">общая зона доступа</text>
 </g>
 <text x="70" y="590" class="small">Сантехника: footprint без пересечений. Зоны подхода пересекаются; требуется второй вариант.</text>
 <text x="70" y="612" class="small">D-BATH: проём на западной стене, owner Y=250…950; открывание наружу.</text>
