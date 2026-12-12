@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1180" viewBox="0 0 1040 1180">
+<title>GOSTINKA_20_2 — общий координационный план E-01, редакция 0.1</title>
+<desc>Концептуальная схема по owner coordinates. Основная комната показывает связку H-2 и S-2100; прихожая — ранее зарезервированное хранение. Санузел и балкон показаны без утверждённой расстановки.</desc>
+<defs>
+ <pattern id="guest" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#f3c98b" fill-opacity=".35"/><line x1="0" y1="0" x2="0" y2="12" stroke="#a45b16" stroke-width="2"/></pattern>
+ <pattern id="sport" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#cfe2d1"/><circle cx="5" cy="5" r="1.5" fill="#477b50"/></pattern>
+ <pattern id="unresolved" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#f1f2f3"/><line x1="0" y1="0" x2="0" y2="12" stroke="#9aa3aa" stroke-width="2"/></pattern>
+ <style>
+ .t{font:700 24px Arial,sans-serif;fill:#1e2932}.s{font:13px Arial,sans-serif;fill:#53616b}.room{fill:#fff;stroke:#34424c;stroke-width:24}.hall{fill:#f4f4f0;stroke:#34424c;stroke-width:24}.bath{fill:#edf1f2;stroke:#34424c;stroke-width:24}.k{fill:#eadcc7;stroke:#92724c;stroke-width:16}.d{fill:#dce7f3;stroke:#456b8e;stroke-width:16}.sofa{fill:#c7c3bb;fill-opacity:.7;stroke:#716c65;stroke-width:16;stroke-dasharray:40 22}.body{fill:#a9a59e;stroke:#716c65;stroke-width:14}.mat{fill:url(#guest);stroke:#a45b16;stroke-width:14;stroke-dasharray:35 18}.sport{fill:url(#sport);stroke:#477b50;stroke-width:14;stroke-dasharray:24 15}.stor{fill:#e2e4e6;stroke:#697781;stroke-width:12}.txt{font:120px Arial,sans-serif;fill:#25313a}.sm{font:92px Arial,sans-serif;fill:#25313a}.tiny{font:72px Arial,sans-serif;fill:#25313a}
+ </style>
+</defs>
+<rect width="1040" height="1180" fill="#fff"/>
+<text x="40" y="42" class="t">GOSTINKA_20_2 · общий план E-01 · 24.01</text>
+<text x="40" y="68" class="s">Owner coordinates · X вправо, Y вниз · условный масштаб 0,13 px/mm · концепт, не для монтажа</text>
+<g transform="translate(180 110) scale(.13)">
+ <!-- rooms -->
+ <rect x="0" y="0" width="1800" height="1570" class="hall"/>
+ <rect x="1960" y="0" width="1980" height="1570" class="bath"/>
+ <rect x="0" y="1710" width="3940" height="3230" class="room"/>
+ <polygon points="0,5440 0,6020 1100,6820 2840,6820 3940,6020 3940,5440" fill="#f6f0e7" stroke="#2875a8" stroke-width="24"/>
+ <!-- hallway storage chain -->
+ <rect x="0" y="0" width="660" height="570" class="stor"/>
+ <text x="40" y="240" class="tiny">Дорожка</text><text x="40" y="350" class="tiny">660×570</text>
+ <rect x="0" y="590" width="650" height="350" class="stor"/>
+ <text x="40" y="760" class="tiny">Спорт</text><text x="40" y="860" class="tiny">650×350</text>
+ <rect x="0" y="960" width="650" height="350" class="stor"/>
+ <text x="40" y="1130" class="tiny">Полка ПК</text><text x="40" y="1230" class="tiny">650×350</text>
+ <text x="800" y="520" class="sm">ПРИХОЖАЯ</text><text x="800" y="650" class="tiny">шкаф / обувница / крючки — компоновка впереди</text>
+ <!-- bath intentionally unresolved -->
+ <rect x="1960" y="0" width="1980" height="1570" fill="url(#unresolved)" fill-opacity=".32" stroke="none"/>
+ <text x="2100" y="610" class="sm">САНУЗЕЛ</text>
+ <text x="2100" y="760" class="tiny">1980×1570</text>
+ <text x="2100" y="920" class="tiny">душ / WC / раковина / СМ</text>
+ <text x="2100" y="1080" class="tiny">габариты собраны, посадка не выбрана</text>
+ <!-- kitchen -->
+ <rect x="1840" y="1710" width="2100" height="600" class="k"/>
+ <rect x="1840" y="1710" width="600" height="600" fill="#d8c6a9" stroke="#92724c" stroke-width="12"/>
+ <rect x="2440" y="1710" width="500" height="600" fill="#f3e8d8" stroke="#92724c" stroke-width="12"/>
+ <rect x="2940" y="1710" width="400" height="600" fill="#e1cfb1" stroke="#92724c" stroke-width="12"/>
+ <rect x="3340" y="1710" width="600" height="600" fill="#d8c6a9" stroke="#92724c" stroke-width="12"/>
+ <text x="1900" y="1990" class="tiny">Хол.600</text><text x="2490" y="1990" class="tiny">Подг.500</text><text x="2970" y="1990" class="tiny">Панель400</text><text x="3390" y="1990" class="tiny">Мойка600</text>
+ <!-- sofa opened envelope and folded body -->
+ <rect x="1940" y="2675" width="2000" height="1400" class="sofa"/>
+ <rect x="1940" y="3075" width="2000" height="1000" class="body"/>
+ <text x="2500" y="3480" class="sm">ДИВАН</text><text x="2500" y="3620" class="tiny">корпус 2000×1000</text><text x="2500" y="3740" class="tiny">сон 2000×1400</text>
+ <!-- desk -->
+ <rect x="20" y="3610" width="1200" height="800" class="d"/>
+ <text x="90" y="3970" class="sm">СТОЛ</text><text x="90" y="4110" class="tiny">1200×800</text>
+ <!-- chair active position -->
+ <rect x="900" y="3670" width="645" height="680" fill="#9db8d0" fill-opacity=".65" stroke="#456b8e" stroke-width="12" stroke-dasharray="30 18"/>
+ <text x="940" y="4020" class="tiny">кресло*</text>
+ <!-- guest / sport alternative envelopes -->
+ <rect x="930" y="2675" width="900" height="2000" class="mat"/>
+ <text x="990" y="2850" class="tiny">Матрас 1-м</text><text x="990" y="2960" class="tiny">900×2000*</text>
+ <rect x="1080" y="2760" width="600" height="1800" class="sport"/>
+ <text x="1110" y="3200" class="tiny">Спорт*</text><text x="1110" y="3310" class="tiny">600×1800</text>
+ <!-- balcony -->
+ <text x="1200" y="6120" class="sm">БАЛКОН</text><text x="1200" y="6280" class="tiny">оставлен свободным</text>
+ <!-- room labels -->
+ <text x="1200" y="2440" class="tiny">СТУДИЯ 3940×3230</text>
+</g>
+<text x="40" y="1030" class="s">* Гостевой матрас, спорт и активное кресло — альтернативные режимы. Санузел пока без координатной расстановки.</text>
+<text x="40" y="1054" class="s">Балкон не используется для визуальной приватности; шторы/плёнка — отдельное решение.</text>
+<text x="40" y="1092" class="s">Схема показывает текущую координационную базу, а не утверждённую планировку или строительный чертёж.</text>
+</svg>
